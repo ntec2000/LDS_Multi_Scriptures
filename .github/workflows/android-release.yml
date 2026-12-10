@@ -60,6 +60,8 @@ jobs:
           rm -rf "$WWW" && mkdir -p "$WWW"
           unzip -q /tmp/web.zip -d "$WWW"
           rm -f "$WWW/README.md" "$WWW/.nojekyll"
+          # Play build: app name without "LDS", share link to the Play listing
+          python3 -I store/tools/play_rebrand.py "$WWW" io.github.ntec2000.scriptures
           ls -la "$WWW"
 
       - name: Work out version

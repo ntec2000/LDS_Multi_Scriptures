@@ -106,7 +106,7 @@ This is an unofficial app made by an individual. It is not affiliated with or en
 | `feature-graphic-1024x500.png` | 그래픽 이미지 | 1024×500 |
 | `screenshots/ko-*.png`, `en-1-home.png` | 휴대전화 스크린샷 | 1080×1920, 2~8장 |
 
-스크린샷은 v3.1.5 웹 번들로 찍었습니다. 앱 안의 제목(“LDS 다국어 경전”)이나 아이콘을 바꾸면 다시 찍어야 합니다.
+스크린샷은 플레이용 이름 변경을 적용한 v3.1.5 웹 번들로 찍었습니다. 아이콘을 바꾸면 다시 찍어야 합니다.
 
 ## 출시 노트 / Release notes (v3.1.5)
 
