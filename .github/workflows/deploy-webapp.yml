@@ -27,6 +27,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: privacy.html
+          sparse-checkout-cone-mode: false
+          path: repo
       - name: Download web app bundle from release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -41,6 +46,8 @@ jobs:
           fi
           unzip -q web.zip -d site
           touch site/.nojekyll
+          # Privacy policy page (Google Play needs a public URL): .../privacy.html
+          cp repo/privacy.html site/privacy.html
           ls -la site
       - name: Configure Pages
         uses: actions/configure-pages@v5
