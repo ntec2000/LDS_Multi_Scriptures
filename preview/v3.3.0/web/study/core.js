@@ -34,7 +34,17 @@
     const terms=normalize(query).match(/"[^"]+"|\S+/g)||[];
     return entries.filter(e=>(series==='all'||e.article.series===series)&&terms.every(t=>{t=t.replace(/^"|"$/g,'');return (e.title+' '+e.body+' '+e.refs+' '+e.article.number).includes(t);})).map(e=>({...e,score:terms.reduce((s,t)=>s+(e.title.includes(t.replace(/"/g,''))?10:1),0)})).sort((a,b)=>query?b.score-a.score||a.article.number-b.article.number:sort==='newest'?(b.article.publishedAt||'').localeCompare(a.article.publishedAt||'')||b.article.number-a.article.number:a.article.series.localeCompare(b.article.series)||a.article.number-b.article.number).map(e=>e.article);
   }
-  function merge(base,incoming){validate(incoming);if(incoming.generation<(base.generation||0))return base;const map=new Map(base.articles.map(a=>[a.series+':'+a.number,a]));incoming.articles.forEach(a=>map.set(a.series+':'+a.number,a));return {...incoming,articles:[...map.values()]};}
+  function sourceShape(a){return JSON.stringify([a.title,a.url,a.references,a.blocks.map(b=>[b.id,b.type,b.en,b.src,b.altEn,b.captionEn,b.credit,b.rows&&b.rows.map(row=>row.map(c=>[c.en,c.header,c.colspan,c.rowspan,c.scope]))])]);}
+  function preserveTranslation(old,next){
+    if(!old||old.revision!==next.revision||sourceShape(old)!==sourceShape(next)||next.status==='reviewed')return next;
+    if(old.status==='reviewed')return {...old,...next,titleKo:old.titleKo,blocks:old.blocks,status:'reviewed'};
+    const copy=JSON.parse(JSON.stringify(next));
+    function fill(to,from,keys){keys.forEach(k=>{if(!to[k]&&from[k])to[k]=from[k];});}
+    fill(copy,old,['titleKo','translationEngine','translationPurpose','translatedAt']);
+    copy.blocks.forEach((b,i)=>{fill(b,old.blocks[i],['ko','altKo','captionKo']);if(b.rows)b.rows.forEach((row,r)=>row.forEach((c,n)=>fill(c,old.blocks[i].rows[r][n],['ko'])));});
+    return copy;
+  }
+  function merge(base,incoming){validate(incoming);if(incoming.generation<(base.generation||0))return base;const map=new Map(base.articles.map(a=>[a.series+':'+a.number,a]));incoming.articles.forEach(a=>{const id=a.series+':'+a.number;map.set(id,preserveTranslation(map.get(id),a));});return {...incoming,articles:[...map.values()]};}
   const api={validate,sourceURL,mediaURL,index,search,merge};
   if(typeof module!=='undefined')module.exports=api;else root.StudyCore=api;
 })(globalThis);

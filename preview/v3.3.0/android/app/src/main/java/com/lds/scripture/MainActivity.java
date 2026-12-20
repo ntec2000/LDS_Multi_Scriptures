@@ -16,7 +16,6 @@ import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.webkit.CookieManager;
-import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -26,12 +25,8 @@ import android.webkit.WebResourceResponse;
 import androidx.webkit.WebViewAssetLoader;
 import android.widget.FrameLayout;
 
-/**
- * LDS Multilingual Scriptures — WebView shell (v2.17.0)
- *  - Bridge "Android": share(text), openUrl(url), exitApp()   [same API as the previous shell]
- *  - Full-screen HTML5 video (onShowCustomView / onHideCustomView)
- *  - Links leaving the app / Church site open in the external browser
- *  - Third-party cookies allowed so embedded Church pages (hymns, video) work as on the web
+/** HTTPS asset-based shell. External HTTPS pages open in the browser.
+ * No broad JavaScript interface, third-party cookies or file-origin permissions.
  */
 public class MainActivity extends Activity {
 
@@ -61,7 +56,7 @@ public class MainActivity extends Activity {
         s.setDatabaseEnabled(true);
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
-        // Same as the previous shell: app pages (file://) may call the Church content API without CORS failures
+        // Local content is served through WebViewAssetLoader over HTTPS.
         s.setAllowFileAccessFromFileURLs(false);
         s.setAllowUniversalAccessFromFileURLs(false);
         s.setLoadWithOverviewMode(true);
@@ -123,13 +118,14 @@ public class MainActivity extends Activity {
 
     private String exportData;
     private android.webkit.ValueCallback<Uri[]> importCallback;
-    void exportArchive(String json) {
+    boolean exportArchive(String json) {
+        if(exportData!=null)return false;
         exportData=json;
         Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT);
         intent.addCategory(Intent.CATEGORY_OPENABLE);
         intent.setType("application/json");
         intent.putExtra(Intent.EXTRA_TITLE,"scripture-study-archive.json");
-        startActivityForResult(intent,330);
+        try {startActivityForResult(intent,330);return true;} catch(ActivityNotFoundException e) {exportData=null;return false;}
     }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
@@ -149,7 +145,7 @@ public class MainActivity extends Activity {
         }
     }
 
-    @Override protected void onDestroy() { if (deviceTranslation != null) deviceTranslation.close(); if (wv != null) wv.destroy(); super.onDestroy(); }
+    @Override protected void onDestroy() { if(importCallback!=null){importCallback.onReceiveValue(null);importCallback=null;} if (deviceTranslation != null) deviceTranslation.close(); if (wv != null) wv.destroy(); super.onDestroy(); }
 
     private class ShellClient extends WebViewClient {
         @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {

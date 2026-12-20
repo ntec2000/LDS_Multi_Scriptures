@@ -37,11 +37,12 @@ final class DeviceTranslation {
                     final String requestId = id;
                     String action = input.getString("action");
                     if ("export".equals(action)) {
-                        activity.exportArchive(input.getString("text"));answer(reply,id,true,"파일 저장 위치 선택");return;
+                        boolean opened=activity.exportArchive(input.getString("text"));answer(reply,id,opened,opened?"파일 저장 위치 선택":"파일 저장 창을 먼저 닫거나 파일 앱을 확인해 주세요.");return;
                     }
                     if (raw.length()>14000) {answer(reply,id,false,"문단이 너무 깁니다.");return;}
                     if (busy) { answer(reply,id,false,"다른 번역 작업이 진행 중입니다."); return; }
                     if ("prepare".equals(action)) {
+                        if(ready){answer(reply,id,true,"번역 준비 완료");return;}
                         busy = true;
                         translator.downloadModelIfNeeded(new DownloadConditions.Builder().requireWifi().build())
                             .addOnSuccessListener(v -> {ready=true;busy=false;answer(reply,requestId,true,"기기 번역 모델 준비 완료");})

@@ -1,3 +1,13 @@
+# LDS 다국어 경전 3.3.0-preview.1
+
+이번 안정화 작업과 남은 검증은 [작업 기록](RELEASE-REPORT.md), [기능 범위](FEATURES-ko-en.md), [업데이트 이력](CHANGELOG.md)에 기록했습니다. 최신 Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
+
+KnoWhy/Evidence 전체 원문·번역과 신규 글 자동 수집은 아직 미연결이며 실제 Android 번역 실행 검증은 남았습니다. 정식 스토어 출시본이 아닙니다.
+
+---
+
+## 이전 3.2.0 기록
+
 # LDS 다국어 경전 v3.2.0
 
 한·영 본문, 공식 머리말과 소개를 저장해 읽는 경전 앱입니다.

@@ -5,7 +5,7 @@ New-Item -ItemType Directory $project | Out-Null
 Copy-Item (Join-Path $PSScriptRoot 'android/*') $project -Recurse -Force
 $www=Join-Path $project 'app/src/main/assets/www'
 New-Item -ItemType Directory -Force $www | Out-Null
-Copy-Item (Join-Path $PSScriptRoot 'web/*') $www -Recurse -Force
+Get-ChildItem (Join-Path $PSScriptRoot 'web') | Where-Object { $_.Name -ne 'qa' } | Copy-Item -Destination $www -Recurse -Force
 # Use an ASCII SDK path. Copy platforms/android-36 when its original path contains non-ASCII characters.
 if($SdkPath -match '[^\x00-\x7F]'){throw 'Use an ASCII SDK path (copy platform android-36; link build-tools/platform-tools/licenses if needed).'}
 [IO.File]::WriteAllText((Join-Path $project 'local.properties'),'sdk.dir='+$SdkPath.Replace('\','/'))
