@@ -9,16 +9,17 @@
   function read(key){return new Promise((resolve,reject)=>{const r=db.transaction('state').objectStore('state').get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
   function write(key,value){return new Promise((resolve,reject)=>{const t=db.transaction('state','readwrite');t.objectStore('state').put(value,key);t.oncomplete=resolve;t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error);});}
   async function fetchJSON(url){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('자료 서버에 연결하지 못했습니다.');const bytes=Number(r.headers.get('content-length'));if(bytes>25000000)throw Error('자료 파일이 너무 큽니다.');const raw=await r.text();if(raw.length>25000000)throw Error('자료 파일이 너무 큽니다.');return C.validate(JSON.parse(raw));}finally{clearTimeout(timer);}}
-  function bilingual(parent,en,ko,tag='p'){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';parent.append(e,k);}
+  function bilingual(parent,en,ko,tag='p'){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';if(!ko)e.classList.add('translation-fallback');parent.append(e);if(ko)parent.append(k);}
   function external(url,title){const a=node('a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
   function render(){
+    if(document.body.dataset.researchEnabled==='false')return;
     const results=C.search(entries,{query:$('query').value,series:$('series').value,sort:$('sort').value});$('results').replaceChildren();
     if(!results.length){const box=node('div','','empty');box.append(node('h2',current.articles.length?'검색 결과가 없습니다.':'학습 자료를 준비하고 있습니다.'),node('p',current.articles.length?'다른 단어나 글 번호로 검색해 보세요.':'현재 개발본에는 실제 번역 자료가 아직 포함되지 않았습니다. 아래 연구 자료에서 원문을 찾아볼 수 있습니다.'));$('results').append(box);}
-    for(const a of results.slice(0,limit)){const card=node('button','','card');card.append(node('span',`${a.series==='knowhy'?'KnoWhy':'Evidence'} #${a.number} · ${a.status==='reviewed'?'검수 완료':'번역 초안'}`,'badge'),node('h2',a.titleKo),node('p',a.title),node('p',(a.references||[]).join(' · ')));card.onclick=()=>openArticle(a);$('results').append(card);}
+    for(const a of results.slice(0,limit)){const card=node('button','','card');card.append(node('span',`${a.series==='knowhy'?'KnoWhy':'Evidence'} #${a.number} · ${a.status==='reviewed'?'검수 완료':'번역 초안'}`,'badge'),node('h2',a.titleKo||a.title),node('p',a.title),node('p',(a.references||[]).join(' · ')));card.onclick=()=>openArticle(a);$('results').append(card);}
     $('more').hidden=results.length<=limit;$('more').textContent=`더 보기 (${Math.min(limit,results.length)}/${results.length})`;
   }
   function openArticle(a){
-    const out=$('reader-body');out.replaceChildren();const title=node('h2',a.titleKo);title.id='reader-title';out.append(node('p',`${a.series} #${a.number} · ${a.status==='reviewed'?'검수 완료':'자동 번역 초안 · 검수 전'}`,'badge'),title,node('p',a.title,'en'),external(a.url,'원문 보기'));
+    const out=$('reader-body');out.replaceChildren();const title=node('h2',a.titleKo||a.title);title.id='reader-title';out.append(node('p',`${a.series} #${a.number} · ${a.status==='reviewed'?'검수 완료':'자동 번역 초안 · 검수 전'}`,'badge'),title,node('p',a.title,'en'),external(a.url,'원문 보기'));
     for(const b of a.blocks){
       if(b.type==='table'){
         const wrap=node('div','','table-wrap');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label',(b.ko||b.en)+' — 가로로 스크롤할 수 있는 표');const table=node('table',''),caption=node('caption','');bilingual(caption,b.en,b.ko);table.append(caption);const body=node('tbody','');
@@ -30,6 +31,7 @@
     $('reader').showModal();$('reader').scrollTop=0;
   }
   async function refresh(){
+    if(document.body.dataset.researchEnabled==='false')return;
     if(busy)return;busy=true;$('refresh').disabled=true;
     try{const incoming=await fetchJSON('published.json');
       if(incoming.generation<current.generation){status('이전 버전의 자료입니다. 저장된 최신 자료를 유지합니다.');return;}
@@ -43,11 +45,12 @@
       const next=C.merge(current,incoming);await write('archive',next);const added=next.articles.length-current.articles.length;current=next;entries=C.index(current.articles);render();status(`저장 ${current.articles.length}개 · 신규 ${added}개 · ${new Date().toLocaleString('ko-KR')} 확인`);
     }catch(_){status('새 자료 확인 또는 기기 번역·저장에 실패했습니다. 기존 자료를 유지합니다.');}finally{busy=false;$('refresh').disabled=false;}
   }
+  function linkStatus(message){$('link-status').textContent=message;}
   function renderPersonal(){
-    $('personal').replaceChildren();personal.forEach((p,i)=>{const row=node('div',''),remove=node('button','삭제');row.append(external(p.url,p.title),remove);remove.onclick=async()=>{const next=personal.filter((_,n)=>n!==i);try{await write('personal',next);personal=next;renderPersonal();}catch{status('링크를 저장하지 못했습니다.');}};$('personal').append(row);});
+    $('personal').replaceChildren();personal.forEach((p,i)=>{const row=node('div',''),remove=node('button','삭제');row.append(external(p.url,p.title),remove);remove.onclick=async()=>{const next=personal.filter((_,n)=>n!==i);try{await write('personal',next);personal=next;renderPersonal();}catch{linkStatus('링크를 저장하지 못했습니다.');}};$('personal').append(row);});
   }
   for(const s of STUDY_SOURCES){const card=node('div','','source');card.append(node('span',s.kind,'badge'),node('p',''),external(s.url,s.title),node('p',s.description));$('sources').append(card);}
-  $('link-form').onsubmit=async e=>{e.preventDefault();const title=$('link-title').value.trim(),url=$('link-url').value.trim();if(!title||!C.sourceURL(url)){status('제목과 https 주소를 입력해 주세요.');return;}if(personal.length>=200){status('개인 링크는 최대 200개까지 저장할 수 있습니다.');return;}const next=[...personal,{title,url}];try{await write('personal',next);personal=next;renderPersonal();$('link-form').reset();status('개인 링크를 이 기기에 저장했습니다.');}catch{status('링크를 저장하지 못했습니다.');}};
+  $('link-form').onsubmit=async e=>{e.preventDefault();const title=$('link-title').value.trim(),url=$('link-url').value.trim();if(!title||!C.sourceURL(url)){linkStatus('제목과 https 주소를 입력해 주세요.');return;}if(personal.length>=200){linkStatus('개인 링크는 최대 200개까지 저장할 수 있습니다.');return;}const next=[...personal,{title,url}];try{await write('personal',next);personal=next;renderPersonal();$('link-form').reset();linkStatus('개인 링크를 이 기기에 저장했습니다.');}catch{linkStatus('링크를 저장하지 못했습니다.');}};
   $('query').value=new URLSearchParams(location.search).get('q')||'';
   let debounce;$('query').oninput=()=>{clearTimeout(debounce);debounce=setTimeout(()=>{limit=pageSize;render();},180);};['series','sort'].forEach(id=>$(id).onchange=()=>{limit=pageSize;render();});$('mode').onchange=e=>document.body.dataset.mode=e.target.value;$('more').onclick=()=>{limit+=pageSize;render();};$('refresh').onclick=refresh;
   $('theme').onclick=()=>document.body.classList.toggle('dark');$('close-reader').onclick=()=>$('reader').close();$('close-image').onclick=()=>$('lightbox').close();$('font-up').onclick=()=>{font=Math.min(30,font+2);document.documentElement.style.setProperty('--size',font+'px');};$('font-down').onclick=()=>{font=Math.max(16,font-2);document.documentElement.style.setProperty('--size',font+'px');};

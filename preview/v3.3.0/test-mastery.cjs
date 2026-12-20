@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),m=require('./web/assets/doctrinal-mastery.js');
+assert.equal(m.entries.length,96);
+for(const course of ['ot','nt','bom','dc'])assert.equal(m.entries.filter(e=>e.course===course).length,24);
+assert(m.contains('1-ne',3,7));assert(!m.contains('1-ne',3,6));
+assert(m.contains('dc',121,36));assert(m.contains('dc',121,41));assert(m.contains('dc',121,42));assert(!m.contains('dc',121,37));assert(!m.contains('dc',121,40));
+const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(__dirname+'/web/assets/data.js','utf8'),c);
+for(const e of m.entries)for(const r of e.ranges)for(let v=r[0];v<=r[1];v++)assert(c.window.SCRIPTURE_DB[e.book]?.[e.chapter]?.kor?.[v-1],JSON.stringify(e));
+const html='<div class="vi " id="v7" onclick="vpOpen()"><div class="vnum">7</div><div class="vtexts" style="user-select:text"><div class="vt1">본문</div></div></div>';
+assert(m.decorate(html,'1-ne',3,'kor').includes('교리 익히기'));
+assert.equal(m.decorate(html,'1-ne',4,'kor'),html);
+assert(m.decorate(html,'1-ne',3,'eng').includes('Doctrinal Mastery'));
+console.log('PASS: 96 references, 4 courses, bundled verse coverage, discontinuous ranges, bilingual decoration and negative chapter');

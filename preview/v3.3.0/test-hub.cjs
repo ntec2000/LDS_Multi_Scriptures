@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),vm=require('vm'),fs=require('fs'),C=require('./web/study/hub-core.js');
+const c={window:{}};c.window=c;vm.createContext(c);for(const name of ['hub-data.js','hub-catalog.js'])vm.runInContext(fs.readFileSync(__dirname+'/web/study/'+name,'utf8'),c);
+assert(c.STUDY_CATALOG.every(C.validLink));assert.equal(C.search(c.STUDY_CATALOG,{q:'KnoWhys'}).length,1);
+assert(C.search(c.STUDY_CATALOG,{context:{book:'isa',chapter:58,verse:6},related:true}).some(x=>x.id==='isa58'));
+assert.equal(C.search(c.STUDY_CATALOG,{context:{book:'john',chapter:1,verse:1},related:true}).length,0);
+assert(!C.safeURL('javascript:alert(1)'));assert(!C.safeURL('https://user:pass@example.com'));
+const b=c.STUDY_BOOKS.find(b=>b.id==='1-ne'),p=C.plan(b,30,'2026-12-20');assert(C.validPlan(p,c.STUDY_BOOKS));
+const chapters=[];for(let i=0;i<30;i++){const day=new Date(Date.UTC(2026,11,20+i)).toISOString().slice(0,10);chapters.push(...C.assignment(p,day));}assert.deepEqual(chapters,Array.from(b.chapters));assert.equal(new Set(chapters).size,chapters.length);
+assert.equal(C.dayNumber('2026-12-31','2027-01-01'),2);assert(!C.validPlan({...p,completed:['999']},c.STUDY_BOOKS));
+const html=fs.readFileSync(__dirname+'/web/study/hub.html','utf8');for(const m of html.matchAll(/(?:src|href)="([^"?#]+\.(?:js|css))"/g))assert(fs.existsSync(__dirname+'/web/study/'+m[1]));
+console.log('PASS catalog validity, bilingual search, reference matching, unsafe URLs, complete nonduplicated schedule, year rollover, import validation and local assets');

@@ -122,6 +122,7 @@ public class MainActivity extends Activity {
     }
 
     private String exportData;
+    private android.webkit.ValueCallback<Uri[]> importCallback;
     void exportArchive(String json) {
         exportData=json;
         Intent intent=new Intent(Intent.ACTION_CREATE_DOCUMENT);
@@ -132,6 +133,11 @@ public class MainActivity extends Activity {
     }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
+        if(request==331 && importCallback!=null) {
+            importCallback.onReceiveValue(result==RESULT_OK && data!=null && data.getData()!=null
+                && "content".equals(data.getData().getScheme()) ? new Uri[]{data.getData()} : null);
+            importCallback=null;
+        }
         if(request==330) {
             if(result==RESULT_OK && data!=null && data.getData()!=null && exportData!=null) {
                 try(java.io.OutputStream out=getContentResolver().openOutputStream(data.getData())) {
@@ -161,6 +167,16 @@ public class MainActivity extends Activity {
     }
 
     private class ShellChrome extends WebChromeClient {
+        @Override public boolean onShowFileChooser(WebView view, android.webkit.ValueCallback<Uri[]> callback, FileChooserParams params) {
+            if(view.getUrl()==null || !isInternal(Uri.parse(view.getUrl()))) return false;
+            if(importCallback!=null) importCallback.onReceiveValue(null);
+            importCallback=callback;
+            Intent intent=new Intent(Intent.ACTION_OPEN_DOCUMENT);
+            intent.addCategory(Intent.CATEGORY_OPENABLE);
+            intent.setType("application/json");
+            try {startActivityForResult(intent,331);} catch(ActivityNotFoundException e) {importCallback.onReceiveValue(null);importCallback=null;}
+            return true;
+        }
         @Override
         public void onShowCustomView(View view, CustomViewCallback callback) {
             if (customView != null) { callback.onCustomViewHidden(); return; }
