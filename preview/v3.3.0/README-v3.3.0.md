@@ -1,4 +1,4 @@
-# LDS 경전 3.3.0-preview.1
+# LDS 경전 3.3.0-preview.2
 
 현재 구현·검증·미완료 사항은 [작업 기록](RELEASE-REPORT.md)을 기준으로 합니다.
 전체 Scripture Central 번역 자료를 포함한 완성 출시본이 아닙니다.
@@ -7,7 +7,7 @@
 웹: `python -m http.server 8771 --bind 127.0.0.1 --directory web` 실행 후 localhost:8771 접속.
 Android: JDK 17, Android SDK 36, Gradle 9.4.1 환경에서 build-android.ps1에 SdkPath/JavaPath/GradlePath 지정.
 패키징: `python package.py`. QA 자료, 빌드 캐시, 서명 키는 제외합니다.
-설치 패키지: com.lds.scripture.preview, versionCode 30301. 기존 앱과 별도 설치되며 데이터 자동 이전은 없습니다.
+설치 패키지: com.lds.scripture.preview, versionCode 30302. preview.1과 같은 패키지의 업데이트입니다. 기존 정식 앱과는 별도 설치되며 정식 앱 데이터 자동 이전은 없습니다.
 
 ## 번역
 Android ML Kit 기기 번역을 연결했으며 자체 서버 키는 필요하지 않습니다.
