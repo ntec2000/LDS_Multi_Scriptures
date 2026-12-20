@@ -56,15 +56,6 @@ Object.assign(UI_STRINGS.jpn,{
   ver_label:'バージョン'
 });
 
-// ── meta cache (chapter headings/summaries + audio) ──
-S.mc=S.mc||{};
-function savMC(){try{
-  var keys=Object.keys(S.mc);
-  if(keys.length>200){for(var i=0;i<keys.length-200;i++)delete S.mc[keys[i]];}
-  localStorage.setItem('lds_mc',JSON.stringify(S.mc));
-}catch(e){}}
-try{var _mc=localStorage.getItem('lds_mc');if(_mc)S.mc=JSON.parse(_mc);}catch(e){}
-
 function metaUri(bid,ch){
   var sec=getSecURI(bid);
   if(bid==='od/1')return'/scriptures/dc-testament/od/1';
@@ -72,61 +63,6 @@ function metaUri(bid,ch){
   if(bid==='dc')return'/scriptures/dc-testament/dc/'+ch;
   return'/scriptures/'+sec+'/'+bid+'/'+ch;
 }
-function metaById(wrap,id){
-  var els=wrap.querySelectorAll('[id]');
-  for(var i=0;i<els.length;i++){if(els[i].getAttribute('id')===id)return els[i].textContent.trim();}
-  return'';
-}
-function parseMeta(d){
-  var m={sub:'',intro:'',title:'',sum:'',audio:[]};
-  try{
-    var body=(d.content&&d.content.body)||'';
-    if(body){
-      var wrap=document.createElement('div');wrap.innerHTML=body;
-      wrap.querySelectorAll('sup,.verse-number,rt,script,style').forEach(function(e){e.remove();});
-      m.sub=metaById(wrap,'subtitle1');
-      m.intro=metaById(wrap,'intro1');
-      m.title=metaById(wrap,'title_number1');
-      m.sum=metaById(wrap,'study_summary1');
-    }
-    var au=(d.meta&&d.meta.audio)||[];
-    if(au&&au.length){m.audio=au.map(function(a){return{url:a.mediaUrl,variant:a.variant||'audio'};}).filter(function(a){return a.url;});}
-  }catch(e){}
-  return m;
-}
-function fetchMeta(lang,bid,ch){
-  var ck=lang+'__'+bid+'__'+ch;
-  if(S.mc[ck])return Promise.resolve(S.mc[ck]);
-  var url='https://www.churchofjesuschrist.org/study/api/v3/language-pages/type/content?lang='+lang+'&uri='+encodeURIComponent(metaUri(bid,ch));
-  return new Promise(function(resolve,reject){
-    xhrJson(url,function(d){var m=parseMeta(d);S.mc[ck]=m;savMC();resolve(m);},function(){reject();});
-  });
-}
-
-// ── render chapter heading / book front matter ──
-function renderChHead(m1,m2,showL2){
-  var box=document.getElementById('ch-head');if(!box||!m1)return;
-  var fs=S.st.fs;
-  var isFirst=(parseInt(S.ch)===1)||(S.book&&(S.book.chapter_count||1)===1);
-  var h='';
-  if(isFirst&&(m1.sub||m1.intro)){
-    h+='<div style="padding:4px 2px 12px;border-bottom:1px solid var(--border);margin-bottom:14px">';
-    if(m1.sub)h+='<div style="font-size:'+(fs+2)+'px;font-weight:700;color:var(--primary2);text-align:center;margin-bottom:'+((showL2&&m2&&m2.sub)?'2px':'10px')+'">'+eh(m1.sub)+'</div>';
-    if(showL2&&m2&&m2.sub)h+='<div style="font-size:'+fs+'px;font-style:italic;color:var(--fg2);text-align:center;margin-bottom:10px">'+eh(m2.sub)+'</div>';
-    if(m1.intro)h+='<div style="font-size:'+Math.max(12,fs-2)+'px;line-height:1.7;color:var(--fg2);text-align:justify">'+eh(m1.intro)+'</div>';
-    if(showL2&&m2&&m2.intro)h+='<div style="font-size:'+Math.max(11,fs-3)+'px;line-height:1.65;color:var(--fg3);font-style:italic;text-align:justify;margin-top:7px">'+eh(m2.intro)+'</div>';
-    h+='</div>';
-  }
-  if(m1.title||m1.sum){
-    h+='<div style="padding:0 2px 14px;margin-bottom:8px;border-bottom:1px solid var(--border)">';
-    if(m1.title)h+='<div style="font-size:'+(fs+1)+'px;font-weight:700;color:var(--fg);text-align:center;margin-bottom:6px">'+eh(m1.title)+'</div>';
-    if(m1.sum)h+='<div style="font-size:'+Math.max(12,fs-2)+'px;line-height:1.6;color:var(--fg2);text-align:justify">'+eh(m1.sum)+'</div>';
-    if(showL2&&m2&&m2.sum)h+='<div style="font-size:'+Math.max(11,fs-3)+'px;line-height:1.55;color:var(--fg3);font-style:italic;text-align:justify;margin-top:5px">'+eh(m2.sum)+'</div>';
-    h+='</div>';
-  }
-  box.innerHTML=h;
-}
-
 // ── official audio player ──
 function audioVarLabel(v){
   if(v==='female')return t('audio_female');
@@ -190,20 +126,6 @@ function setupAudio(m1){
     vsel+'</div>';
 }
 
-// ── orchestrator: load meta for current chapter (online) ──
-function loadChapterMeta(){
-  if(!S.book)return;
-  var bid=S.book.id,ch=S.ch,l1=S.st.l1,l2=S.st.l2;
-  var isBible=false;
-  var showL2=S.st.sl2&&!isBible&&l2!==l1;
-  fetchMeta(l1,bid,ch).then(function(m1){
-    setupAudio(m1);
-    if(showL2){
-      fetchMeta(l2,bid,ch).then(function(m2){renderChHead(m1,m2,true);}).catch(function(){renderChHead(m1,null,false);});
-    }else{renderChHead(m1,null,false);}
-  }).catch(function(){});
-}
-
 // ── Font selector: two columns ──
 function buildFontRows(){
   return'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0">'+
@@ -238,27 +160,76 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
-  {v:'v2.15',d:'2026.06',eng:['Chapter screen: tap the top-bar language button to pick primary & secondary languages, applied instantly','Scripture selection screen now shows book names in your primary language (English-only when primary is English)','Guide to the Scriptures content now supports pinch-to-zoom font resizing','Top-bar language & font-size controls now appear on all reading screens, and font size applies app-wide'],kor:['장 화면 상단 언어 버튼에서 주언어·부언어를 선택해 즉시 적용','경전 선택 화면에서 책 이름을 주언어로 표시(주언어가 영어이면 영어만 표시)','경전안내서 내용 화면에서 핀치 줌으로 글자 크기 조절 지원','상단 언어·글자크기 메뉴를 모든 읽기 화면에 표시하고 글자 크기를 앱 전체에 적용']},
-  {v:'v2.14',d:'2026.06',eng:['Old Testament & New Testament now support dual-language (secondary language) display, like the other scriptures','Added a Technology Stack section to the About screen'],kor:['구약전서·신약전서에서도 다른 경전과 동일하게 두 언어(부언어) 동시 표시 지원','정보 화면에 기술 스택 정보 추가']},
-  {v:'v2.13',d:'2026.06',eng:['Guide to the Scriptures: two-screen flow — pick a topic, then read it full-screen','Guide content shown paragraph-by-paragraph, primary then secondary language','Guide to the Scriptures cover added next to Pearl of Great Price','Home scripture grid: name labels removed from under the cover images','Sidebar: banner image above Home; title shown on two lines','Note editor: color swatches arranged in two rows','Fixed pinch-zoom on the chapter screen (no more "undefined"; summary kept)','Pinch-zoom now resizes the chapter summary and verses together'],
-   kor:['경전 안내서: 두 화면 흐름 — 주제를 먼저 선택, 전체 화면으로 읽기','안내서 내용을 단락별로 주언어·부언어 표시','값진 진주 옆에 경전 안내서 표지 추가','홈 경전 목록: 표지 아래 이름 글자 제거','슬라이드 메뉴: 홈 위에 배너 이미지, 제목 두 줄 표시','노트 작성: 색상 표시 2단(두 줄)으로 표시','장 화면 핀치줌 오류 수정(undefined 제거, 요약 유지)','핀치줌 시 요약과 절이 함께 확대/축소']},  {v:'v2.12',d:'2026.06',eng:['Word/phrase-level highlight within a verse (verse menu + selection)','Text selection toolbar: web search & highlight added','Guide to the Scriptures added (bilingual split view)','Note color picker: 10 colors as box swatches','Pinch-zoom now also resizes chapter heading & summary','Chapter page: tighter margins, larger verse numbers','Book of Mormon front matter shown as cards','Home & sidebar header redesigned with logo','App-share link updated'],
-   kor:['절 안의 단어·문장 단위 형광 (절 메뉴·선택)','본문 선택 메뉴에 웹검색·형광 추가','경전 안내서 추가 (이중언어 분할 화면)','노트 색상 10종 박스 선택','핀치줌이 장 머리말·요약도 함께 확대','장 페이지: 여백 축소·절 번호 확대','몰몬경 표제지 등 박스로 표시','홈·슬라이드바 상단 로고 적용','앱 공유 링크 수정']},
-  {v:'v2.11',d:'2026.06',eng:['Book preface & subtitle shown at the start of each book','Chapter heading and summary shown atop every chapter','Official Church audio playback per chapter (primary language)','App display language limited to fully supported languages; instant full-UI switch','Default UI language set to English','Highlight color picker enlarged — 10 colors in two rows','Font selector shown in a two-column layout'],
-   kor:['각 책 시작에 책 서문·부제 표시','모든 장 상단에 장 머리말·요약 표시','장별 교회 공식 음성 재생 (주언어)','앱 표시 언어를 완전 지원 언어로 제한 · 전체 UI 즉시 전환','기본 표시 언어 영어로 설정','형광펜 색상 선택 확대 — 두 줄 10색','글꼴 선택 2열 레이아웃']},
-  {v:'v2.9',d:'2026.06',eng:['Articles of Faith shown in full without verse numbers','Official Declarations & introductions interleaved by language','Title page / introduction / witnesses as card layout','Settings: app language + appearance merged; scripture language separated','Search runs on the app display language','Secondary language disabled for Old/New Testament','Highlights expanded to 10 colors'],
-   kor:['신앙개조 절번호 없이 전체 표시','공식선언·소개 단락별 인터리빙 (주/추가 언어)','표제지·소개·증언 박스 카드 레이아웃','설정: 앱 표시언어+외관 통합 / 경전 언어 분리','검색 앱 표시 언어 기반 동작','구약·신약 추가언어 비활성화','형광펜 10색 확장']},
-  {v:'v2.8',d:'2026.06',eng:['Launcher icon applied','Screen transition fix for legacy WebView','Secondary-language loading stabilized (XHR)','Share feature fixed','Copy toast fix'],
-   kor:['런처 아이콘 정식 적용','화면 전환 오류 수정 (구형 WebView 호환)','추가 언어 로드 안정화 (XHR)','공유하기 기능 정상화','텍스트 복사 토스트 수정']},
-  {v:'v2.7',d:'2026.06',eng:['App display language selection (Korean/English/Japanese)','Paragraph-level 1↔2 language interleaving','Simplified verse menu (4 buttons)','Bookmark/note icons at verse end','About / Share localized'],
-   kor:['앱 표시 언어 선택 (한·영·일)','단락별 1↔2언어 인터리빙','절 메뉴 단순화 (4버튼)','북마크·노트 절 끝 아이콘','About·공유 다국어화']},
-  {v:'v2.6',d:'2026.06',eng:['Official Declarations without verse numbers','Three/Eight Witnesses bundled','Secondary-language HTML parsing fixed','Text selection & copy enabled','Version history page added'],
-   kor:['공식선언 절번호 삭제','세·여덟 증인 증언 내장','추가언어 파싱 수정','본문 선택·복사 가능','버전 이력 페이지 추가']},
-  {v:'v2.5',d:'2026.06',eng:['Language cache persisted locally (LRU 150)','Supported languages 20 → 37','Bilingual title pages / introductions'],
-   kor:['언어 캐시 영구 저장 (LRU 150)','지원 언어 20→37개','이중언어 표제지·소개']},
-  {v:'v2.0',d:'2026.01',eng:['Full SPA redesign','Live secondary-language API loading','Dual-language display','Notes & dark mode'],
-   kor:['전체 SPA 재설계','추가 언어 API 실시간 로드','이중언어 동시 표시','노트·다크 모드']},
-  {v:'v1.0',d:'2025.10',eng:['Initial release','Korean/English offline bundle','OT/NT/BoM/D&C included'],
-   kor:['최초 출시','한·영 오프라인 내장','구약·신약·몰몬경·교성 수록']}
+  {v:'v3.1.0',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['iPhone/iPad web app published on GitHub Pages — install with Safari “Add to Home Screen” (no App Store); same features as the Android app'],kor:['아이폰·아이패드용 웹 앱 GitHub Pages 공개 — 사파리 ‘홈 화면에 추가’로 설치(앱스토어 불필요), 안드로이드 앱과 같은 기능']},
+  {v:'v3.1.1',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Offline storage: app files and bundled Korean/English scriptures are saved on first visit; the web app updates itself automatically when online'],kor:['오프라인 저장: 첫 실행 때 앱 파일과 내장 한·영 경전을 저장해 이후 인터넷 없이 실행, 인터넷 연결 시 자동 업데이트']},
+  {v:'v3.1.2',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['iPhone screen support: safe areas (notch/home bar), full-height layout, browser pinch/double-tap zoom blocked so pinch changes the font size as in the app'],kor:['아이폰 화면 대응: 노치·홈 바 안전 영역, 전체 화면 높이, 브라우저 확대(핀치·두 번 탭) 차단으로 핀치 = 글자 크기 동일 동작']},
+  {v:'v3.1.3',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Automatic retry when the Church server returns a cached response for another origin (also applied to the Android app)'],kor:['교회 서버가 다른 출처용 캐시 응답을 돌려줄 때 자동 재요청 (안드로이드 앱에도 적용)']},
+  {v:'v3.1.4',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Web app: Church pages (hymns etc.) open in a Safari window so sheet music displays correctly; exit button hidden; share link points to the web address; “Add to Home Screen” guide shown in Safari'],kor:['웹 앱: 찬송가 등 교회 페이지를 사파리 창으로 열어 악보 정상 표시, 종료 버튼 숨김, 공유 링크를 웹 주소로, 사파리에서 ‘홈 화면에 추가’ 안내 표시']},
+  {v:'v3.1.5',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Installation & user guide (Korean/English) added — opens from the app menu, also on GitHub (README) and as PDF'],kor:['설치·사용 안내서(한·영) 추가 — 앱 메뉴에서 열람, GitHub(README)와 PDF로도 제공']},
+  {v:'v3.0.0',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Home: added a Library cover next to Guide to the Scriptures (drawn in-app, deep navy with gold rules, name in the app display language)'],kor:['홈 화면 경전 안내서 옆에 자료실 표지 추가 (앱 코드로 그린 진한 감청색·금줄 표지, 앱 표시 언어별 이름)']},
+  {v:'v3.0.1',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Library: cover and title images from the official site are shown in full without cropping'],kor:['자료실: 공식 사이트 표지·타이틀 이미지를 자르지 않고 전체 표시']},
+  {v:'v3.0.2',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Library: lists, contents and documents use the font selected in the app'],kor:['자료실: 목록·목차·문서 본문에 앱에서 선택한 글꼴 적용']},
+  {v:'v3.0.3',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Library: font size (top bar, pinch-zoom, settings) now applies to every Library screen'],kor:['자료실: 글자 크기 조정(상단 메뉴·핀치 줌·설정)을 자료실 모든 화면에 적용']},
+  {v:'v3.0.4',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Library colors: primary language deep navy, secondary language dark brown, link titles deep teal'],kor:['자료실 색 구분: 주언어 짙은 남색, 보조언어 진한 갈색, 링크 제목 짙은 청록']},
+  {v:'v3.0.5',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Scripture screens (chapters, headings, front matter, Guide to the Scriptures) use the same primary/secondary language colors'],kor:['경전 화면(장 본문·머릿글·표제지·경전 안내서)에도 주언어·보조언어 색 구분 적용']},
+  {v:'v3.0.6',d:'2026.10',g:'v3.0',rel:'v3.0.6',eng:['Version history now lists each change under its own version number (from v2.8) with GitHub release links'],kor:['버전 히스토리를 세부 항목별 버전으로 표시(v2.8부터)하고 GitHub 릴리스 링크 추가']},
+  {v:'v3.0.7',d:'2026.10',g:'v3.0',rel:'v3.0.7',eng:['Library cover redrawn in-app to the provided design: solid deep navy, two thin gold rules, name centered in spaced serif letters'],kor:['자료실 표지를 첨부 디자인대로 앱 코드로 다시 그림 (단색 짙은 감청색, 가는 금줄 2개, 가운데 자간 넓은 세리프 이름)']},
+  {v:'v2.17.0',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['Added the Church Library (online): categories, magazines (Liahona etc.), Come, Follow Me, books and manuals, general conference, music and videos, with cover and title images as on the official site'],kor:['교회 자료실(온라인) 추가: 분류·잡지(리아호나 등)·와서 나를 따르라·책과 교재·연차 대회·음악·영상, 표지·타이틀 이미지는 공식 사이트 그대로']},
+  {v:'v2.17.1',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['Documents in the Library show the web page layout as-is, paragraph by paragraph in the primary and secondary language, with footnotes and links (scripture links open in the app)'],kor:['자료실 문서는 웹 본문 구성 그대로 문단마다 주언어·보조언어로 표시하고 주석·링크도 그대로 사용(경전 링크는 앱 경전 화면으로 이동)']},
+  {v:'v2.17.2',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['Hymns open the official Church hymn page in the app (lyrics, PDF sheet music and audio, as on the web), in the hymnbook of the primary language'],kor:['찬송가는 주언어 찬송가집 기준으로 교회 공식 찬송가 페이지를 앱 안에 그대로 표시(가사·PDF 악보·음원)']},
+  {v:'v2.17.3',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['Language list expanded to all 154 languages supported by the official Church site'],kor:['언어 목록을 교회 공식 사이트가 지원하는 154개 언어 전체로 확대']},
+  {v:'v2.17.4',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['Chapter headings and introductions are now left-aligned so spacing no longer widens when zoomed'],kor:['장 머릿글·책 소개를 왼쪽 정렬로 변경하여 확대 시 글자 간격이 벌어지지 않도록 수정']},
+  {v:'v2.17.5',d:'2026.10',g:'v2.17',rel:'v2.17.0',eng:['App shell: full-screen video, external links open in the browser'],kor:['앱 기본 틀: 영상 전체화면 지원, 외부 링크는 브라우저로 열기']},
+  {v:'v2.16.0',d:'2026.09',g:'v2.16',rel:'v2.16.0',eng:['English verses: leading pilcrow (¶) and stray leading symbols are now trimmed for a clean verse start'],kor:['영문 절 시작의 필크로(¶) 및 불필요 앞 특수문자 제거로 깔끔한 본문 시작']},
+  {v:'v2.16.1',d:'2026.09',g:'v2.16',rel:'v2.16.0',eng:['Fixed 3-digit verse numbers (e.g. Psalm 119) overlapping the verse text — numbers now align cleanly'],kor:['3자리 절 번호(시편 119편 등)와 본문 글자 겹침 현상 해결 — 번호 정렬 안정화']},
+  {v:'v2.16.2',d:'2026.09',g:'v2.16',rel:'v2.16.0',eng:['Preserved official ChurchofJesusChrist.org spacing with normalized whitespace rendering'],kor:['교회 공식 사이트 기준 띄어쓰기 유지(공백 정규화 렌더링)']},
+  {v:'v2.15.0',d:'2026.06',g:'v2.15',rel:'v2.15.0',eng:['Chapter screen: tap the top-bar language button to pick primary & secondary languages, applied instantly'],kor:['장 화면 상단 언어 버튼에서 주언어·부언어를 선택해 즉시 적용']},
+  {v:'v2.15.1',d:'2026.06',g:'v2.15',rel:'v2.15.0',eng:['Scripture selection screen now shows book names in your primary language (English-only when primary is English)'],kor:['경전 선택 화면에서 책 이름을 주언어로 표시(주언어가 영어이면 영어만 표시)']},
+  {v:'v2.15.2',d:'2026.06',g:'v2.15',rel:'v2.15.0',eng:['Guide to the Scriptures content now supports pinch-to-zoom font resizing'],kor:['경전안내서 내용 화면에서 핀치 줌으로 글자 크기 조절 지원']},
+  {v:'v2.15.3',d:'2026.06',g:'v2.15',rel:'v2.15.0',eng:['Top-bar language & font-size controls now appear on all reading screens, and font size applies app-wide'],kor:['상단 언어·글자크기 메뉴를 모든 읽기 화면에 표시하고 글자 크기를 앱 전체에 적용']},
+  {v:'v2.14.0',d:'2026.06',g:'v2.14',rel:'v2.14.0',eng:['Old Testament & New Testament now support dual-language (secondary language) display, like the other scriptures'],kor:['구약전서·신약전서에서도 다른 경전과 동일하게 두 언어(부언어) 동시 표시 지원']},
+  {v:'v2.14.1',d:'2026.06',g:'v2.14',rel:'v2.14.0',eng:['Added a Technology Stack section to the About screen'],kor:['정보 화면에 기술 스택 정보 추가']},
+  {v:'v2.13.0',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Guide to the Scriptures: two-screen flow — pick a topic, then read it full-screen'],kor:['경전 안내서: 두 화면 흐름 — 주제를 먼저 선택, 전체 화면으로 읽기']},
+  {v:'v2.13.1',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Guide content shown paragraph-by-paragraph, primary then secondary language'],kor:['안내서 내용을 단락별로 주언어·부언어 표시']},
+  {v:'v2.13.2',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Guide to the Scriptures cover added next to Pearl of Great Price'],kor:['값진 진주 옆에 경전 안내서 표지 추가']},
+  {v:'v2.13.3',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Home scripture grid: name labels removed from under the cover images'],kor:['홈 경전 목록: 표지 아래 이름 글자 제거']},
+  {v:'v2.13.4',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Sidebar: banner image above Home; title shown on two lines'],kor:['슬라이드 메뉴: 홈 위에 배너 이미지, 제목 두 줄 표시']},
+  {v:'v2.13.5',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Note editor: color swatches arranged in two rows'],kor:['노트 작성: 색상 표시 2단(두 줄)으로 표시']},
+  {v:'v2.13.6',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Fixed pinch-zoom on the chapter screen (no more "undefined"; summary kept)'],kor:['장 화면 핀치줌 오류 수정(undefined 제거, 요약 유지)']},
+  {v:'v2.13.7',d:'2026.06',g:'v2.13',rel:'v2.13.0',eng:['Pinch-zoom now resizes the chapter summary and verses together'],kor:['핀치줌 시 요약과 절이 함께 확대/축소']},
+  {v:'v2.12.0',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Word/phrase-level highlight within a verse (verse menu + selection)'],kor:['절 안의 단어·문장 단위 형광 (절 메뉴·선택)']},
+  {v:'v2.12.1',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Text selection toolbar: web search & highlight added'],kor:['본문 선택 메뉴에 웹검색·형광 추가']},
+  {v:'v2.12.2',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Guide to the Scriptures added (bilingual split view)'],kor:['경전 안내서 추가 (이중언어 분할 화면)']},
+  {v:'v2.12.3',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Note color picker: 10 colors as box swatches'],kor:['노트 색상 10종 박스 선택']},
+  {v:'v2.12.4',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Pinch-zoom now also resizes chapter heading & summary'],kor:['핀치줌이 장 머리말·요약도 함께 확대']},
+  {v:'v2.12.5',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Chapter page: tighter margins, larger verse numbers'],kor:['장 페이지: 여백 축소·절 번호 확대']},
+  {v:'v2.12.6',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Book of Mormon front matter shown as cards'],kor:['몰몬경 표제지 등 박스로 표시']},
+  {v:'v2.12.7',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['Home & sidebar header redesigned with logo'],kor:['홈·슬라이드바 상단 로고 적용']},
+  {v:'v2.12.8',d:'2026.06',g:'v2.12',rel:'v2.12.0',eng:['App-share link updated'],kor:['앱 공유 링크 수정']},
+  {v:'v2.11.0',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Book preface & subtitle shown at the start of each book'],kor:['각 책 시작에 책 서문·부제 표시']},
+  {v:'v2.11.1',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Chapter heading and summary shown atop every chapter'],kor:['모든 장 상단에 장 머리말·요약 표시']},
+  {v:'v2.11.2',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Official Church audio playback per chapter (primary language)'],kor:['장별 교회 공식 음성 재생 (주언어)']},
+  {v:'v2.11.3',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['App display language limited to fully supported languages; instant full-UI switch'],kor:['앱 표시 언어를 완전 지원 언어로 제한 · 전체 UI 즉시 전환']},
+  {v:'v2.11.4',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Default UI language set to English'],kor:['기본 표시 언어 영어로 설정']},
+  {v:'v2.11.5',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Highlight color picker enlarged — 10 colors in two rows'],kor:['형광펜 색상 선택 확대 — 두 줄 10색']},
+  {v:'v2.11.6',d:'2026.06',g:'v2.11',rel:'v2.11.0',eng:['Font selector shown in a two-column layout'],kor:['글꼴 선택 2열 레이아웃']},
+  {v:'v2.9.0',d:'2026.06',g:'v2.9',eng:['Articles of Faith shown in full without verse numbers'],kor:['신앙개조 절번호 없이 전체 표시']},
+  {v:'v2.9.1',d:'2026.06',g:'v2.9',eng:['Official Declarations & introductions interleaved by language'],kor:['공식선언·소개 단락별 인터리빙 (주/추가 언어)']},
+  {v:'v2.9.2',d:'2026.06',g:'v2.9',eng:['Title page / introduction / witnesses as card layout'],kor:['표제지·소개·증언 박스 카드 레이아웃']},
+  {v:'v2.9.3',d:'2026.06',g:'v2.9',eng:['Settings: app language + appearance merged; scripture language separated'],kor:['설정: 앱 표시언어+외관 통합 / 경전 언어 분리']},
+  {v:'v2.9.4',d:'2026.06',g:'v2.9',eng:['Search runs on the app display language'],kor:['검색 앱 표시 언어 기반 동작']},
+  {v:'v2.9.5',d:'2026.06',g:'v2.9',eng:['Secondary language disabled for Old/New Testament'],kor:['구약·신약 추가언어 비활성화']},
+  {v:'v2.9.6',d:'2026.06',g:'v2.9',eng:['Highlights expanded to 10 colors'],kor:['형광펜 10색 확장']},
+  {v:'v2.8.0',d:'2026.06',g:'v2.8',eng:['Launcher icon applied'],kor:['런처 아이콘 정식 적용']},
+  {v:'v2.8.1',d:'2026.06',g:'v2.8',eng:['Screen transition fix for legacy WebView'],kor:['화면 전환 오류 수정 (구형 WebView 호환)']},
+  {v:'v2.8.2',d:'2026.06',g:'v2.8',eng:['Secondary-language loading stabilized (XHR)'],kor:['추가 언어 로드 안정화 (XHR)']},
+  {v:'v2.8.3',d:'2026.06',g:'v2.8',eng:['Share feature fixed'],kor:['공유하기 기능 정상화']},
+  {v:'v2.8.4',d:'2026.06',g:'v2.8',eng:['Copy toast fix'],kor:['텍스트 복사 토스트 수정']},
+  {v:'v2.7',d:'2026.06',eng:['App display language selection (Korean/English/Japanese)','Paragraph-level 1↔2 language interleaving','Simplified verse menu (4 buttons)','Bookmark/note icons at verse end','About / Share localized'],kor:['앱 표시 언어 선택 (한·영·일)','단락별 1↔2언어 인터리빙','절 메뉴 단순화 (4버튼)','북마크·노트 절 끝 아이콘','About·공유 다국어화']},
+  {v:'v2.6',d:'2026.06',eng:['Official Declarations without verse numbers','Three/Eight Witnesses bundled','Secondary-language HTML parsing fixed','Text selection & copy enabled','Version history page added'],kor:['공식선언 절번호 삭제','세·여덟 증인 증언 내장','추가언어 파싱 수정','본문 선택·복사 가능','버전 이력 페이지 추가']},
+  {v:'v2.5',d:'2026.06',eng:['Language cache persisted locally (LRU 150)','Supported languages 20 → 37','Bilingual title pages / introductions'],kor:['언어 캐시 영구 저장 (LRU 150)','지원 언어 20→37개','이중언어 표제지·소개']},
+  {v:'v2.0',d:'2026.01',eng:['Full SPA redesign','Live secondary-language API loading','Dual-language display','Notes & dark mode'],kor:['전체 SPA 재설계','추가 언어 API 실시간 로드','이중언어 동시 표시','노트·다크 모드']},
+  {v:'v1.0',d:'2025.10',eng:['Initial release','Korean/English offline bundle','OT/NT/BoM/D&C included'],kor:['최초 출시','한·영 오프라인 내장','구약·신약·몰몬경·교성 수록']}
 ];
 function buildAbout(){
   var ui=(S.st&&S.st.ui)||'kor';
@@ -294,9 +265,7 @@ function buildAbout(){
     ?'• HTML5 · CSS3 · Vanilla JavaScript（フレームワーク不使用）<br>• シングルページアプリ (SPA) · クライアントサイドレンダリング<br>• Android WebView ラッパー（ネイティブ APK）<br>• オフライン同梱の経典データ（事前読み込み）<br>• churchofjesuschrist.org コンテンツ API（オンライン補完）<br>• localStorage — 設定 · ブックマーク · メモ · マーカー · 履歴'
     :'• HTML5 · CSS3 · 바닐라 JavaScript (프레임워크 미사용)<br>• 단일 페이지 앱 (SPA) · 클라이언트 사이드 렌더링<br>• 안드로이드 WebView 래퍼 (네이티브 APK)<br>• 오프라인 내장 경전 데이터 (사전 로드)<br>• churchofjesuschrist.org 콘텐츠 API (온라인 보완)<br>• localStorage — 설정 · 북마크 · 노트 · 형광 · 기록';
 
-  var vh=VHIST.map(function(e){
-    return'<p style="font-size:11px;color:var(--fg2);line-height:1.7;margin-top:8px"><b>'+e.v+'</b> — '+e.d+'<br>'+L(e).map(function(x){return'• '+x;}).join('<br>')+'</p>';
-  }).join('');
+  var vh=(window.renderVHist?window.renderVHist(L):'');
 
   return'<div class="s-head"><span class="s-head-title">'+title+'</span></div>'+
     '<div class="about-wrap">'+
@@ -304,7 +273,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">'+t('app_title')+'</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 2.15.0</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.0</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
     '<div class="about-desc" style="text-align:left">'+

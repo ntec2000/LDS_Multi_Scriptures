@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
+const core=require('./web/assets/search-core.js');
+assert(core.matches('Faith, HOPE and charity',core.parse('faith hope')));
+assert(!core.matches('faith only',core.parse('faith hope')));
+assert(core.matches('receive eternal life',core.parse('"eternal life"')));
+assert(!core.matches('eternal wonderful life',core.parse('"eternal life"')));
+assert(core.reference('니파이전서 １：２–３',['니파이전서'],1,3));
+assert(!core.reference('니파이전서 1:2-3',['니파이후서'],1,3));
+const ctx={window:{},console,setTimeout};vm.createContext(ctx);vm.runInContext(fs.readFileSync(__dirname+'/web/assets/data.js','utf8'),ctx);
+const db=ctx.window.SCRIPTURE_DB,sections=ctx.window.SCRIPTURE_SECTIONS;
+assert(db&&sections.length);let count=0;for(const b of Object.values(db))for(const c of Object.values(b))for(const v of c.eng||[])if(core.matches(v,core.parse('the')))count++;
+assert(count>100);console.log('PASS: 7 search checks; real corpus matches:',count);

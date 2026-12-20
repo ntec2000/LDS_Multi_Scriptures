@@ -1,0 +1,18 @@
+param([Parameter(Mandatory=$true)][string]$SdkPath,[Parameter(Mandatory=$true)][string]$JavaPath,[Parameter(Mandatory=$true)][string]$GradlePath)
+$ErrorActionPreference='Stop'
+$project=Join-Path $env:TEMP ('lds-v330-'+[Guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory $project | Out-Null
+Copy-Item (Join-Path $PSScriptRoot 'android/*') $project -Recurse -Force
+$www=Join-Path $project 'app/src/main/assets/www'
+New-Item -ItemType Directory -Force $www | Out-Null
+Copy-Item (Join-Path $PSScriptRoot 'web/*') $www -Recurse -Force
+# Use an ASCII SDK path. Copy platforms/android-36 when its original path contains non-ASCII characters.
+if($SdkPath -match '[^\x00-\x7F]'){throw 'Use an ASCII SDK path (copy platform android-36; link build-tools/platform-tools/licenses if needed).'}
+[IO.File]::WriteAllText((Join-Path $project 'local.properties'),'sdk.dir='+$SdkPath.Replace('\','/'))
+$env:JAVA_HOME=$JavaPath
+$aapt=Join-Path $SdkPath 'build-tools/36.0.0/aapt2.exe'
+& $GradlePath -p $project "-Pandroid.aapt2FromMavenOverride=$aapt" assembleDebug --no-daemon --console plain
+if($LASTEXITCODE -ne 0){throw 'Android build failed'}
+$dist=Join-Path $PSScriptRoot 'dist';New-Item -ItemType Directory -Force $dist | Out-Null
+Copy-Item (Join-Path $project 'app/build/outputs/apk/debug/app-debug.apk') (Join-Path $dist 'lds-scripture-v3.3.0-preview.apk') -Force
+Write-Output $dist

@@ -568,7 +568,6 @@ function loadStaticPage(){
   if(!S.sp.uri)return;
   var l1=S.st.l1,l2=S.st.l2;
   var showL2=S.st.sl2&&l2&&l2!==l1;
-  var API='https://www.churchofjesuschrist.org/study/api/v3/language-pages/type/content?lang=';
   var area=document.getElementById('sp-body');
   var ff=getFontCss();
   var uri=S.sp.uri;
@@ -588,34 +587,12 @@ function loadStaticPage(){
     return;
   }
 
-  function fetchParas(lang){
-    return new Promise(function(resolve){
-      xhrJson(API+lang+'&uri='+encodeURIComponent(uri),function(d){
-        var body=(d&&d.content&&d.content.body)||'';
-        resolve(parseStaticParas(body));
-      },function(){resolve([]);});
-    });
-  }
+  var pages=window.LDS_FRONTMATTER||{};
+  var p1=pages[l1+'__'+uri]||[];
+  var p2=showL2?(pages[l2+'__'+uri]||[]):[];
+  if(area && p1.length) renderStaticArea(area,p1,p2,showL2&&p2.length>0,ff);
+  else if(area) area.innerHTML='<div class="empty"><p>'+eh(l1==='kor'?'저장된 소개가 없습니다. 공식 페이지에서 확인해 주세요.':'This introduction is available on the official site.')+'</p><a class="lds-official-link" target="_blank" rel="noopener noreferrer" href="'+eh(LDSReadingData.officialUrl(uri,l1))+'">'+eh(S.sp.title)+' ↗</a></div>';
 
-  var tasks=[fetchParas(l1)];
-  if(showL2)tasks.push(fetchParas(l2));
-
-  Promise.all(tasks).then(function(results){
-    var paras1=results[0]||[];
-    var paras2=showL2?(results[1]||[]):[];
-    if(!paras1.length){
-      var fallbackLang=(l1!=='kor'&&l1!=='eng')?'kor':((l2&&l2!=='kor'&&l2!=='eng')?'eng':'eng');
-      fetchParas(fallbackLang).then(function(pe){
-        if(area)renderStaticArea(area,pe,[],false,ff);
-      }).catch(function(){
-        if(area)area.innerHTML='<div class="empty"><div class="empty-icon">🌐</div>'+'<div class="empty-txt">'+t('need_net')+'</div></div>';
-      });
-      return;
-    }
-    if(area)renderStaticArea(area,paras1,paras2,showL2&&paras2.length>0,ff);
-  }).catch(function(){
-    if(area)area.innerHTML='<div class="empty"><div class="empty-icon">🌐</div><div class="empty-txt">'+t('need_net')+'</div></div>';
-  });
 }
 
 // Parse simple bundled HTML into paragraphs
@@ -717,12 +694,12 @@ function parseStaticContent(d){
   }catch(e){return null;}
 }
 function parasToHtml(paras,fs,italic){
-  var html='';
+  var html='';var _c=italic?'var(--c-l2)':'var(--c-l1)';
   paras.forEach(function(p){
-    if(p.tag==='h1')html+='<p style="font-weight:700;font-size:'+(fs+2)+'px;margin:0 0 14px;text-align:center;color:var(--fg)">'+eh(p.text)+'</p>';
-    else if(p.tag==='sub')html+='<p style="font-size:'+(fs-1)+'px;margin:0 0 10px;text-align:center;font-style:italic;color:var(--fg2)">'+eh(p.text)+'</p>';
-    else if(p.tag==='h2'||p.tag==='h3')html+='<p style="font-weight:700;font-size:'+fs+'px;margin:14px 0 6px;color:var(--fg)">'+eh(p.text)+'</p>';
-    else html+='<p style="font-size:'+fs+'px;margin:0 0 12px;text-indent:1em;line-height:1.85'+(italic?';font-style:italic;color:var(--fg2)':';color:var(--fg)')+'">'+eh(p.text)+'</p>';
+    if(p.tag==='h1')html+='<p style="font-weight:700;font-size:'+(fs+2)+'px;margin:0 0 14px;text-align:center;color:'+_c+'">'+eh(p.text)+'</p>';
+    else if(p.tag==='sub')html+='<p style="font-size:'+(fs-1)+'px;margin:0 0 10px;text-align:center;font-style:italic;color:'+_c+'">'+eh(p.text)+'</p>';
+    else if(p.tag==='h2'||p.tag==='h3')html+='<p style="font-weight:700;font-size:'+fs+'px;margin:14px 0 6px;color:'+_c+'">'+eh(p.text)+'</p>';
+    else html+='<p style="font-size:'+fs+'px;margin:0 0 12px;text-indent:1em;line-height:1.85'+(italic?';font-style:italic;color:var(--c-l2)':';color:var(--c-l1)')+'">'+eh(p.text)+'</p>';
   });
   return html;
 }
@@ -903,11 +880,11 @@ function buildCV(){
     var odMax=Math.max(l1.length,l2.length);
     for(var oi=0;oi<odMax;oi++){
       if(l1[oi]){
-        html+='<p style="font-size:'+S.st.fs+'px;line-height:1.85;color:var(--fg);margin:0 0 6px;text-indent:1em">'+eh(l1[oi])+'</p>';
+        html+='<p style="font-size:'+S.st.fs+'px;line-height:1.85;color:var(--c-l1);margin:0 0 6px;text-indent:1em">'+eh(l1[oi])+'</p>';
       }
       if(S.st.sl2&&!isBible&&l2[oi]){
         html+='<div style="border-left:3px solid var(--accent);padding:4px 0 4px 12px;margin:0 0 16px;background:var(--bg2);border-radius:0 6px 6px 0">';
-        html+='<p style="font-size:'+Math.max(12,S.st.fs-2)+'px;line-height:1.85;color:var(--fg2);font-style:italic;margin:0">'+eh(l2[oi])+'</p>';
+        html+='<p style="font-size:'+Math.max(12,S.st.fs-2)+'px;line-height:1.85;color:var(--c-l2);font-style:italic;margin:0">'+eh(l2[oi])+'</p>';
         html+='</div>';
       }else if(l1[oi]){
         html+='<div style="height:10px"></div>';
@@ -928,13 +905,16 @@ function buildCV(){
     var bmIcon=isBM?'<span title="bookmark" style="font-size:13px;margin-left:3px;opacity:.85">🔖</span>':'';
     var ntIcon=hasNote?'<span title="note" style="font-size:13px;margin-left:2px;opacity:.85;background:'+ndClr+';border-radius:2px;padding:0 2px">📝</span>':'';
     html+='<div class="vtexts" style="-webkit-user-select:text;user-select:text">';
-    if(l1[i]){
+  
+  if(l1[i]){
       var phL1=phlData&&phlData.l1;
       html+='<div class="vt1" style="font-size:'+S.st.fs+'px">'+(phL1?renderVersePHL(cleanVerse(l1[i]),phL1):eh(cleanVerse(l1[i])))+bmIcon+ntIcon+'</div>';
+    } // ✅ 닫는 중괄호 추가
     if(S.st.sl2&&!isBible&&l2[i]){
       var phL2=phlData&&phlData.l2;
-     html+='<div class="vt2" style="font-size:'+Math.max(12,S.st.fs-2)+'px">'+(phL2?renderVersePHL(cleanVerse(l2[i]),phL2):eh(cleanVerse(l2[i])))+'</div>';
+      html+='<div class="vt2" style="font-size:'+Math.max(12,S.st.fs-2)+'px">'+(phL2?renderVersePHL(cleanVerse(l2[i]),phL2):eh(cleanVerse(l2[i])))+'</div>';
     }
+
     html+='</div></div>';
   }
   } // end isOD else
@@ -1706,7 +1686,7 @@ function buildShare(){
   var copy_btn=ui==='eng'?'Copy Link':ui==='jpn'?'リンクをコピー':'링크 복사';
   var copied_msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
 
-  var DL_URL='https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v2.15.0/lds-scripture-v2.15.apk';
+  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
 
   return'<div class="s-head"><span class="s-head-title">'+title_str+'</span></div>'+
     '<div style="padding:30px 20px;text-align:center">'+
@@ -1726,7 +1706,7 @@ function buildShare(){
 }
 window.doShare=function(){
   var ui=S.st?S.st.ui||'kor':'kor';
-  var DL_URL='https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v2.15.0/lds-scripture-v2.15.apk';
+  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
   var appName='LDS 다국어 경전';
   var shareText=ui==='eng'
     ?'Try this multilingual LDS scriptures app!\n'+DL_URL
@@ -1744,7 +1724,7 @@ window.doShare=function(){
   }
 };
 window.copyDlLink=function(){
-  var url='https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v2.15.0/lds-scripture-v2.15.apk';
+  var url=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
   var ui=S.st?S.st.ui||'kor':'kor';
   var msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
   if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){showToast(msg);});}

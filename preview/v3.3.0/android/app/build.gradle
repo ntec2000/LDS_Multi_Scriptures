@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.lds.scripture'
+    compileSdk 36
+    androidResources { ignoreAssetsPattern "!.git:!.svn:!qa" }
+
+    defaultConfig {
+        applicationId "com.lds.scripture"
+        minSdk 23
+        targetSdk 36
+        versionCode 30300
+        versionName "3.3.0"
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(System.getenv("LDS_UPLOAD_KS") ?: "${rootDir}/upload.keystore")
+            storePassword System.getenv("LDS_UPLOAD_PW")
+            keyAlias System.getenv("LDS_UPLOAD_ALIAS")
+            keyPassword System.getenv("LDS_UPLOAD_PW")
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".preview"
+            versionNameSuffix "-preview"
+        }
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies { implementation 'androidx.core:core:1.16.0'; implementation 'androidx.webkit:webkit:1.12.1'; implementation 'com.google.mlkit:translate:17.0.3' }
