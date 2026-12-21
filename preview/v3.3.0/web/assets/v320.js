@@ -3,9 +3,9 @@
   'use strict';
   var SITE = 'https://www.churchofjesuschrist.org';
   var TEXT = {
-    kor: { library:'자료실', online:'인터넷으로 교회 공식 자료실을 엽니다. 열람 후 이 앱으로 돌아오세요.', offline:'현재 오프라인입니다. 인터넷에 연결한 뒤 아래 메뉴를 열어 주세요.', all:'공식 자료실 전체 보기', listen:'음성 듣기', loading:'음성 연결 중…', failed:'음성을 연결하지 못했습니다. 다시 누르거나 공식 페이지에서 확인하세요.', official:'공식 경전 페이지', missing:'이 언어의 머리말은 아직 저장되어 있지 않습니다.', unknown:'음성 지원 정보가 아직 없습니다. 공식 페이지에서 확인할 수 있습니다.', noaudio:'이 언어·장에는 등록된 공식 음원이 없습니다.' },
-    eng: { library:'Library', online:'Open the official Church library online. Return to this app after reading.', offline:'You are offline. Connect to the internet to open these pages.', all:'Open the complete library', listen:'Listen', loading:'Connecting audio…', failed:'Could not play audio. Try again or open the official page.', official:'Official scripture page', missing:'Headings for this language are not bundled yet.', unknown:'Audio availability has not been checked. See the official page.', noaudio:'No official audio is listed for this language and chapter.' },
-    jpn: { library:'ライブラリー', online:'教会公式ライブラリーをオンラインで開きます。閲覧後はアプリに戻ってください。', offline:'オフラインです。インターネット接続後に開いてください。', all:'公式ライブラリー全体', listen:'音声を聞く', loading:'音声に接続中…', failed:'音声を再生できません。再試行するか公式ページを開いてください。', official:'公式聖典ページ', missing:'この言語の見出しはまだ保存されていません。', unknown:'音声情報は未確認です。公式ページで確認してください。', noaudio:'この言語と章には公式音声が登録されていません。' }
+    kor: { library:'자료실', online:'인터넷으로 교회 공식 자료실을 엽니다. 열람 후 이 앱으로 돌아오세요.', offline:'현재 오프라인입니다. 인터넷에 연결한 뒤 아래 메뉴를 열어 주세요.', all:'공식 자료실 전체 보기', listen:'음성 듣기', loading:'음성 연결 중…', failed:'음성을 연결하지 못했습니다. 다시 눌러 주세요.', missing:'이 언어의 머리말은 아직 저장되어 있지 않습니다.', unknown:'음성 지원 정보가 아직 없습니다.', noaudio:'이 언어·장에는 등록된 공식 음원이 없습니다.' },
+    eng: { library:'Library', online:'Open the official Church library online. Return to this app after reading.', offline:'You are offline. Connect to the internet to open these pages.', all:'Open the complete library', listen:'Listen', loading:'Connecting audio…', failed:'Could not play audio. Try again.', missing:'Headings for this language are not bundled yet.', unknown:'Audio availability has not been checked.', noaudio:'No official audio is listed for this language and chapter.' },
+    jpn: { library:'ライブラリー', online:'教会公式ライブラリーをオンラインで開きます。閲覧後はアプリに戻ってください。', offline:'オフラインです。インターネット接続後に開いてください。', all:'公式ライブラリー全体', listen:'音声を聞く', loading:'音声に接続中…', failed:'音声を再生できません。もう一度お試しください。', missing:'この言語の見出しはまだ保存されていません。', unknown:'音声情報は未確認です。', noaudio:'この言語と章には公式音声が登録されていません。' }
   };
   function tx(k) { return (TEXT[S.st.ui] || TEXT.eng)[k]; }
   function esc(s) { return eh(String(s == null ? '' : s)); }
@@ -96,7 +96,6 @@
     setupAudio({audio:audio});
     var box=document.getElementById('audio-box'); if(!box)return;
     if(!audio.length) box.innerHTML='<p style="font-size:13px;color:var(--fg2)">'+esc(tx(m1?'noaudio':'unknown'))+'</p>';
-    box.insertAdjacentHTML('beforeend','<div style="font-size:13px;margin:0 0 14px">'+anchor(official(metaUri(S.book.id,S.ch)),tx('official'))+'</div>');
     var button=document.getElementById('aud-btn');if(button)button.setAttribute('aria-label',tx('listen'));
     var seek=document.getElementById('aud-seek');if(seek)seek.setAttribute('aria-label',S.st.ui==='kor'?'음성 재생 위치':'Audio position');
     var variant=box.querySelector && box.querySelector('select');if(variant)variant.setAttribute('aria-label',S.st.ui==='kor'?'음성 선택':'Audio voice');
