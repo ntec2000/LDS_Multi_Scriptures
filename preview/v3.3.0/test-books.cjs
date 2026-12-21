@@ -9,3 +9,12 @@ input.value='Skousen';input.oninput();assert.equal(result.children[1].children.l
 const panel=node();ctx.display(panel,'test',[['한글','English'],['둘','Two']]);
 assert.equal(panel.children[1].children[0].children[0].textContent,'한글');
 console.log('PASS library categories, author search, bilingual rendering');
+
+
+ctx.location.hash='#apocrypha';
+ctx.render();
+const covers=root.children.at(-1).children[0].children;
+assert.deepEqual(covers.map(b=>b.children[0].textContent),['야살의 책','에녹서']);
+covers[1].onclick();
+assert.equal(ctx.location.hash,'enoch');
+console.log('PASS apocrypha route and Enoch link');
