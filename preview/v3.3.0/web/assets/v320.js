@@ -164,24 +164,54 @@
       if(!path.startsWith('/study/scriptures/')){
         article.querySelectorAll('.paragraph-number,.para-number,.verse-number,[data-paragraph-number].number').forEach(n=>n.remove());
       }
-      article.querySelectorAll('script,style,sup.note-ref,a.note-ref').forEach(n=>n.remove());
+      article.querySelectorAll('script,style,sup.note-ref,a.note-ref,.footnotes,.study-notes').forEach(n=>n.remove());
       const tags='p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption,th,td';
       let i=0;
       for(const el of article.querySelectorAll(tags)){
-        if(el.closest('nav,.eden-breadcrumbs__li')||el.querySelector(tags))continue;
+        if(/^note[0-9]+[a-z]+_/.test(el.id)||el.closest('nav,.eden-breadcrumbs__li,aside.study-notes')||el.querySelector(tags))continue;
         const text=el.textContent.trim();
-        if(text) parts.set(el.id||('@'+lang+':'+i++),{text,heading:/^H[1-6]$/.test(el.tagName)});
+        if(text){
+          const heading=/^H[1-6]$/.test(el.tagName);
+          const title=el.tagName==='H1'&&el===article.querySelector('h1');
+          const id=title?'@title':el.id||('@'+lang+':'+i++);
+          parts.set(id,{text,heading});
+        }
       }
     }else{
       for(const a of root.querySelectorAll('a[href]')){
-        const key=pathOf(a.getAttribute('href'));
+        let address;try{address=new URL(a.getAttribute('href'),SITE)}catch(_){continue}
+        const key=path==='/study' && address.origin===SITE && address.pathname==='/notes'
+          ? '/notes' : pathOf(a.getAttribute('href'));
         if(!key||key===path||key==='/study'||path.startsWith(key+'/')||parts.has(key))continue;
-        const text=a.textContent.trim().replace(/\s+/g,' ');
+        const label=a.querySelector('[class$="_title"]');
+        const text=(label||a).textContent.trim().replace(/\s+/g,' ');
         if(text) parts.set(key,{text});
       }
     }
     if(!parts.size) throw Error('empty');
     return {doc:!!doc,parts,lang};
+  }
+  function coverLabels(card,category,pages,langs){
+    const label=card.querySelector('span');
+    const key=category[0]==='notes'?'/notes':'/study/'+category[0];
+    const labels=langs.map((lang,i)=>{
+      const local=({kor:1,eng:2,jpn:3})[lang];
+      const text=pages[i]?.parts.get(key)?.text || (local && category[local]);
+      if(!text)return null;
+      const line=node('span',text,lang);
+      line.style.display='block';
+      if(i)line.style.cssText+=';margin-top:.28em;font-weight:400';
+      return line;
+    }).filter(Boolean);
+    if(labels.length)label.replaceChildren(...labels);
+  }
+  async function localizeCovers(grid,token){
+    const langs=languages();
+    const cards=Array.from(grid.children);
+    cards.forEach((a,i)=>coverLabels(a,CATEGORIES[i],[],langs));
+    const pages=await Promise.all(langs.map(l=>readPage('/study',l).catch(()=>null)));
+    if(!grid.isConnected||token!==S._libTok)return;
+    cards.forEach((a,i)=>coverLabels(a,CATEGORIES[i],pages,langs));
   }
   async function displayPage(path,token,screen){
     const ko=S.st.ui==='kor';
@@ -255,9 +285,10 @@
         if(!path)return;
         a.classList.remove('lds-official-link');
         a.removeAttribute('target');
-        a.onclick=e=>{e.preventDefault();window.libGo('read',path,a.textContent)};
+        a.onclick=e=>{e.preventDefault();window.libGo('read',path,a.querySelector('span span')?.textContent||a.textContent)};
       });
-      sc.querySelector('#lds-network-note')?.remove();
+      sc.querySelector('footer')?.remove();
+      localizeCovers(sc.querySelector('.lds-library-grid'),S._libTok);
     }
     sc.scrollTop=0;
   };
