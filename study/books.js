@@ -41,6 +41,11 @@ function db(action,id,value){
  });
 }
 function catalog(){
+ if(location.hash==='#apocrypha'){
+ el(root,'h2',groups[1]);
+ el(root,'aside',t('개인 학습용 · 교회 공식 경전과 구분됩니다.','For personal study · Noncanonical'));
+ link(location.search||'books.html',t('전체 서재','All books'));
+ }
  const search=el(root,'input');search.type='search';search.placeholder=t('책 제목 또는 저자 검색','Search title or author');
  search.setAttribute('aria-label',search.placeholder);
  const result=el(root,'div');
@@ -48,9 +53,10 @@ function catalog(){
  const query=search.value.trim().toLowerCase();
  result.replaceChildren();
  groups.forEach((name,i)=>{
+ if(location.hash==='#apocrypha'&&i!==1)return;
  const rows=books.filter(b=>b[1]===i&&b.slice(2,5).join(' ').toLowerCase().includes(query));
  if(!rows.length)return;
- el(result,'h2',name);
+ if(location.hash!=='#apocrypha')el(result,'h2',name);
  const grid=el(result,'section');
  for(const [id,,ko,en,author] of rows){
  const btn=el(grid,'button'),cover=el(btn,'b',t(ko,en));cover.style.setProperty('--ink',['#193756','#65372e','#24524d'][i]);

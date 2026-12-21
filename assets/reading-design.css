@@ -24,3 +24,4 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .home-tools{padding-bottom:env(safe-area-inset-bottom);gap:12px}
 .home-tools a,.home-tools button{font-weight:600;line-height:1.55;word-break:keep-all}
 @media(hover:hover){.home-tools :is(a,button):hover,.home-resume:hover,.home-history:hover{background:var(--bg3)}}
+.home-apocrypha{display:block;padding:13px 16px;color:var(--fg);font-size:15px;font-weight:600;text-decoration:none;border-top:1px solid var(--border);background:var(--bg2)}
