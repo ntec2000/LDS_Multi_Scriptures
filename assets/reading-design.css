@@ -25,3 +25,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .home-tools a,.home-tools button{font-weight:600;line-height:1.55;word-break:keep-all}
 @media(hover:hover){.home-tools :is(a,button):hover,.home-resume:hover,.home-history:hover{background:var(--bg3)}}
 .home-apocrypha{display:block;padding:13px 16px;color:var(--fg);font-size:15px;font-weight:600;text-decoration:none;border-top:1px solid var(--border);background:var(--bg2)}
+#lib-doc{max-width:960px;margin:auto;padding:18px 16px calc(36px + env(safe-area-inset-bottom))}
+.lds-library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
+.lds-library-grid a{display:block;color:var(--fg);text-decoration:none;text-align:center;font-size:.86em;font-weight:600;line-height:1.4;overflow-wrap:anywhere;word-break:keep-all}
+.lds-library-grid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--bg2);border-radius:5px;box-shadow:0 2px 6px #13274024;margin-bottom:9px}
+#lib-doc footer{font-size:14px;color:var(--fg2);margin-top:26px;border-top:1px solid var(--border);padding-top:18px;line-height:1.6}
+#lib-doc footer a{display:inline-block;padding:12px 0;color:var(--primary2)}
+@media(min-width:520px){.lds-library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:750px){.lds-library-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}

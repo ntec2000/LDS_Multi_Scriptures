@@ -99,9 +99,9 @@
     ['scriptures','경전','Scriptures','聖典'],
     ['general-conference','연차 대회','General Conference','総大会'],
     ['come-follow-me','와서 나를 따르라','Come, Follow Me','わたしに従ってきなさい'],
-    ['music','음악 · 찬송가','Music & Hymns','音楽・賛美歌'],
+    ['music','음악','Music & Hymns','音楽・賛美歌'],
     ['handbooks-and-callings','지침서 및 부름','Handbooks and Callings','手引きと召し'],
-    ['magazines','잡지 · 리아호나','Magazines & Liahona','機関誌・リアホナ'],
+    ['magazines','잡지','Magazines & Liahona','機関誌・リアホナ'],
     ['books-and-lessons','교재 및 공과','Books and Lessons','書籍とレッスン'],
     ['manual/gospel-topics','주제 및 질문','Topics and Questions','トピックと質問'],
     ['church-history','교회 역사','Church History','教会歴史'],
@@ -112,7 +112,8 @@
     ['caring-for-those-in-need','도움이 필요한 사람을 돌봄','Caring for Those in Need','助けを必要とする人を世話する'],
     ['sharing-the-gospel','복음 나누기','Sharing the Gospel','福音を分かち合う'],
     ['temple-and-family-history','성전 및 가족 역사','Temple and Family History','神殿・家族歴史'],
-    ['archived-content','파일 저장소에 있는 자료','Archived Content','アーカイブ資料']
+    ['archived-content','파일 저장소에 있는 자료','Archived Content','アーカイブ資料'],
+    ['notes','노트','Notes','ノート']
   ];
   var renderBefore=window.renderScreen;
   window.renderScreen=function() {
@@ -121,9 +122,16 @@
     S._libTok=(S._libTok||0)+1;
     showTopBar(tx('library'));
     var sc=document.getElementById('screen'), i=S.st.ui==='kor'?1:S.st.ui==='jpn'?3:2;
-    sc.innerHTML='<main id="lib-doc" style="font-family:'+getFontCss()+';font-size:'+S.st.fs+'px"><header class="lds-library-hero"><span class="reading-eyebrow">GOSPEL LIBRARY · ONLINE</span><h1>'+esc(tx('library'))+'</h1>'+
-      '<p id="lds-network-note" role="status">'+esc(tx(navigator.onLine?'online':'offline'))+'</p>'+
-      anchor(official(''),tx('all'))+'</header><nav class="lds-library-grid" aria-label="'+esc(tx('library'))+'">'+CATEGORIES.map(function(c){return anchor(official('/'+c[0]),c[i]);}).join('')+'</nav></main>';
+    var tiles=CATEGORIES.map(function(c,index){
+      var url=c[0]==='notes'?SITE+'/notes?lang='+encodeURIComponent(S.st.l1):official('/'+c[0]);
+      var src=(window.libraryCovers||[])[index];
+      return '<a class="lds-official-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+
+        (src?'<img alt="" src="'+src+'">':'')+'<span>'+esc(c[i])+'</span></a>';
+    });
+    sc.innerHTML='<main id="lib-doc" style="font-size:'+S.st.fs+'px">'+
+      '<nav class="lds-library-grid" aria-label="'+esc(tx('library'))+'">'+tiles.join('')+'</nav>'+
+      '<footer><p id="lds-network-note" role="status">'+esc(tx(navigator.onLine?'online':'offline'))+'</p>'+
+      anchor(official(''),tx('all'))+'</footer></main>';
     sc.scrollTop=0;
   };
   window.libOpenWebUrl=function(url) {
@@ -139,5 +147,4 @@
     if(prevFs)prevFs.apply(this,arguments);
     if(S.nav==='cv'&&S.book){var db=window.LDS_CHAPTER_META||{};window.renderChHead(db[key(S.st.l1)],db[key(S.st.l2)],S.st.sl2&&S.st.l1!==S.st.l2);}
   };
-  var style=document.createElement('style');style.textContent='.lds-library-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px;margin-top:20px}.lds-library-grid a{display:block;padding:18px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg2);color:var(--fg);text-decoration:none;line-height:1.5}.lds-official-link{color:var(--c-link,var(--primary2));overflow-wrap:anywhere}.lds-official-link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}';document.head.appendChild(style);
 })();

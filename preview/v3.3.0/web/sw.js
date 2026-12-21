@@ -2,7 +2,7 @@
    - 앱 파일·내장 경전 데이터(한·영)를 첫 방문 때 저장 → 이후 인터넷 없이 실행
    - 화면 파일(index.html)은 인터넷이 있으면 항상 최신으로 받아 자동 업데이트
    - 교회 사이트 자료(자료실·다국어 경전·찬송가·영상)는 저장하지 않고 항상 실시간 */
-var VERSION = 'lds-web-v3.3.0-r16';
+var VERSION = 'lds-web-v3.3.0-r17';
 var FONT_CACHE = 'lds-fonts-v1';
 var CORE = [
   'study/books.html','study/books.js','study/books.css',
@@ -14,7 +14,7 @@ var CORE = [
   './', 'index.html', 'manifest.webmanifest',
   'assets/data.js', 'assets/hymns_override.js', 'assets/app.js',
   'assets/v211.js', 'assets/v212.js', 'assets/v217.js', 'assets/v300.js', 'assets/v310.js',
-  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/v320.js',
+  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/library-covers.js','assets/v320.js',
   'assets/frontmatter.js',
   'assets/reading-data.js', 'assets/reading-design.js', 'assets/reading-design.css',
   'assets/img/logo.png', 'assets/img/banner.jpg', 'assets/img/guide.jpg', 'assets/img/ot.jpg', 'assets/img/nt.jpg',

@@ -39,8 +39,8 @@ check('Unsupported Korean Bible audio does not show a player',()=>{
 check('Missing language never masquerades as no internet or known unavailable',()=>{
  ctx.S.st.l1='jpn';ctx.S.st.sl2=false;ctx.loadChapterMeta();assert(element('ch-head').innerHTML.includes('아직 저장'));assert(element('audio-box').innerHTML.includes('아직 없습니다'));assert.equal(network,0);
 });
-check('Library is immediately usable offline with 19 official categories',()=>{
- ctx.S.nav='lib';ctx.S.st.l1='kor';ctx.renderScreen();let h=element('screen').innerHTML;assert.equal((h.match(/class="lds-official-link"/g)||[]).length,20);assert(h.includes('현재 오프라인'));assert(h.includes('general-conference?lang=kor'));assert.equal(network,0);
+check('Library is immediately usable offline with 20 official categories',()=>{
+ vm.runInContext(fs.readFileSync(__dirname+'/web/assets/library-covers.js','utf8'),ctx);ctx.S.nav='lib';ctx.S.st.l1='kor';ctx.renderScreen();let h=element('screen').innerHTML;assert.equal((h.match(/class="lds-official-link"/g)||[]).length,21);assert.equal(h.split('data:image/jpeg;base64,').length,21);assert(h.includes('/notes?lang=kor'));assert(h.includes('현재 오프라인'));assert(h.includes('general-conference?lang=kor'));assert.equal(network,0);
 });
 check('All audio addresses are official HTTPS URLs; no audio bytes bundled',()=>{
  for(const items of Object.values(ctx.LDS_AUDIO_INDEX))for(const a of items){const u=new URL(a.url);assert.equal(u.protocol,'https:');assert(/(^|\.)(churchofjesuschrist\.org|ldscdn\.org)$/.test(u.hostname));}
