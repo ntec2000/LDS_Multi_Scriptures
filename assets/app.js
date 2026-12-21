@@ -174,23 +174,79 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 
 // ── Persistence ──
-function loadSt(){
+// Keep the original WebView origin, storage names and verse IDs across upgrades.
+var recordKeys=['hl','bm','nt','rc','st','phl'];
+var recordState=Object.create(null);
+function decodeRecord(field,raw){
+  if(!raw)return null;
   try{
-    var h=localStorage.getItem('lds_hl');if(h)S.hl=JSON.parse(h);
-    var b=localStorage.getItem('lds_bm');if(b)S.bm=JSON.parse(b);
-    var n=localStorage.getItem('lds_nt');if(n)S.nt=JSON.parse(n);
-    var r=localStorage.getItem('lds_rc');if(r)S.rc=JSON.parse(r);
-    var s=localStorage.getItem('lds_st');if(s)S.st=Object.assign({},S.st,JSON.parse(s));
-    var p=localStorage.getItem('lds_phl');if(p)S.phl=JSON.parse(p);
-    loadLC();
-  }catch(e){}
+    var value=JSON.parse(raw);
+    var list=field==='bm'||field==='rc';
+    if(!value||typeof value!=='object'||Array.isArray(value)!==list)return null;
+    if(list&&value.some(function(item){return !item||typeof item!=='object';}))return null;
+    return value;
+  }catch(e){return null;}
 }
-function savHL(){try{localStorage.setItem('lds_hl',JSON.stringify(S.hl));}catch(e){}}
-function savBM(){try{localStorage.setItem('lds_bm',JSON.stringify(S.bm));}catch(e){}}
-function savNT(){try{localStorage.setItem('lds_nt',JSON.stringify(S.nt));}catch(e){}}
-function savRC(){try{localStorage.setItem('lds_rc',JSON.stringify(S.rc));}catch(e){}}
-function savST(){try{localStorage.setItem('lds_st',JSON.stringify(S.st));}catch(e){}}
-function savPHL(){try{localStorage.setItem('lds_phl',JSON.stringify(S.phl));}catch(e){}}
+function mirrorRecord(key,raw){
+  try{
+    if(localStorage.getItem(key+'.copy')!==raw)localStorage.setItem(key+'.copy',raw);
+  }catch(e){
+    // The original takes priority over the redundant copy.
+    try{localStorage.removeItem(key+'.copy');}catch(ignore){}
+  }
+}
+function readRecord(field){
+  var key='lds_'+field;
+  var state=recordState[field]={saved:JSON.stringify(S[field]),blocked:true};
+  try{
+    var raw=localStorage.getItem(key),value=decodeRecord(field,raw);
+    if(!value){
+      var copy=localStorage.getItem(key+'.copy');
+      value=decodeRecord(field,copy);
+      if(!value){
+        state.blocked=raw!==null||copy!==null;
+        return;
+      }
+      raw=copy;
+    }
+    S[field]=field==='st'?Object.assign({},S.st,value):value;
+    state.saved=JSON.stringify(S[field]);
+    state.blocked=false;
+    if(localStorage.getItem(key)!==raw)localStorage.setItem(key,raw);
+    mirrorRecord(key,raw);
+  }catch(e){/* Keep all other categories readable. */}
+}
+function loadSt(){
+  recordKeys.forEach(readRecord);
+  loadLC();
+}
+function saveRecord(field){
+  var key='lds_'+field,state=recordState[field];
+  try{
+    if(state&&state.blocked)throw Error('Unreadable record');
+    var raw=JSON.stringify(S[field]);
+    try{localStorage.setItem(key,raw);}
+    catch(e){
+      if(e.name!=='QuotaExceededError')throw e;
+      localStorage.removeItem(LC_KEY);
+      localStorage.removeItem(key+'.copy');
+      localStorage.setItem(key,raw);
+    }
+    recordState[field]={saved:raw,blocked:false};
+    mirrorRecord(key,raw);
+    return true;
+  }catch(e){
+    if(state)S[field]=JSON.parse(state.saved);
+    showToast(S.st.ui==='kor'?'저장 실패 · 기기 저장 공간과 기존 기록을 확인하세요.':'Save failed. Check storage and existing records.');
+    return false;
+  }
+}
+function savHL(){return saveRecord('hl');}
+function savBM(){return saveRecord('bm');}
+function savNT(){return saveRecord('nt');}
+function savRC(){return saveRecord('rc');}
+function savST(){return saveRecord('st');}
+function savPHL(){return saveRecord('phl');}
 
 // ── Language cache persistence (localStorage, max 150 chapters, LRU eviction) ──
 var LC_KEY='lds_lc';var LC_MAX=150;
@@ -1061,7 +1117,7 @@ window.vpHL=function(){
 window.doHL=function(c){
   if(!S.pvk)return;
   if(c==='')delete S.hl[S.pvk];else S.hl[S.pvk]=c;
-  savHL();
+  if(!savHL())return;
   var el=document.getElementById('v'+S.pvn);
   if(el){
     var phlData=S.phl[S.pvk]||null;
@@ -1082,7 +1138,7 @@ window.vpBM=function(){
   var idx=S.bm.findIndex(function(x){return x.k===S.pvk;});
   if(idx>=0){S.bm.splice(idx,1);showToast(t('bm_removed'));}
   else{S.bm.push({k:S.pvk,bid:S.book?S.book.id:'',ch:S.ch,vn:S.pvn,bname:S.book?getBN(S.book).kor:'',sid:S.sid,ts:Date.now()});showToast(t('bm_added'));}
-  savBM();closeVP();
+  if(!savBM())return;closeVP();
   refreshVerseIcons(S.pvk,S.pvn);
 };
 function shareText(txt){
@@ -1216,7 +1272,7 @@ window.savePHL=function(){
   }else{
     S.phl[vk]={l1:l1,l2:l2};showToast(t('phl_saved'));
   }
-  savPHL();closePHL();
+  if(!savPHL())return;closePHL();
   // Re-render verse text
   var el=document.getElementById('v'+S.phlSel.vn);
   if(el){
@@ -1247,7 +1303,7 @@ window.saveNM=function(){
   var t=(document.getElementById('nm-ta')||{}).value||'';t=t.trim();
   if(t){S.nt[S.pvk]={text:t,c:S.nc,bid:S.book?S.book.id:'',ch:S.ch,vn:S.pvn,bname:S.book?getBN(S.book).kor:'',sid:S.sid,ts:Date.now()};}
   else{delete S.nt[S.pvk];}
-  savNT();closeNM();
+  if(!savNT())return;closeNM();
   showToast(t?'노트 저장됨':'노트 삭제됨');
   refreshVerseIcons(S.pvk,S.pvn);
 };
