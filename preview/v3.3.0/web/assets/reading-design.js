@@ -11,6 +11,7 @@ top+='<button class="home-resume" onclick="openRC(\''+eh(ea(r.k))+'\')"><span><s
 }else top+='<p class="home-recent-empty">'+(en()?'Your last-read scripture will appear here.':'경전을 읽으면 마지막으로 읽은 위치가 여기에 표시됩니다.')+'</p>';
 h=h.replace('<div class="sec-label">',top+'</section><div class="sec-label">');
 h+='<nav class="home-tools" aria-label="'+(en()?'Study menu':'학습 메뉴')+'"><a href="study/hub.html?lang='+(en()?'eng':'kor')+'">'+(en()?'Study resources · Reading plans':'경전 연구 · 읽기 계획')+' →</a>';
+h+='<a href="study/books.html?lang='+(en()?'eng':'kor')+'">'+(en()?'Study library · Books & Apocrypha':'학습 서재 · 후기 성도 개인 저서 · 외경 모음')+' →</a>';
 [['bookmarks','북마크','Bookmarks'],['notes','노트','Notes'],['highlights','형광펜','Highlights'],['about','도움말 · 업데이트','Help · Updates']].forEach(function(x){h+='<button onclick="navTo(\''+x[0]+'\')">'+x[en()?2:1]+'</button>';});
 return h+'</nav>';
 };
