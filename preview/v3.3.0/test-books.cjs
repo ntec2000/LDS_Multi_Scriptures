@@ -7,5 +7,5 @@ const [input,result]=root.children;
 assert.deepEqual(result.children.filter(x=>x.tagName==='section').map(x=>x.children.length),[13,2,1]);
 input.value='Skousen';input.oninput();assert.equal(result.children[1].children.length,3);
 const panel=node();ctx.display(panel,'test',[['한글','English'],['둘','Two']]);
-assert.equal(panel.children[1].children[0].textContent,'한글');
+assert.equal(panel.children[1].children[0].children[0].textContent,'한글');
 console.log('PASS library categories, author search, bilingual rendering');

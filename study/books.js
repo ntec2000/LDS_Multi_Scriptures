@@ -42,11 +42,13 @@ function db(action,id,value){
 }
 function catalog(){
  const search=el(root,'input');search.type='search';search.placeholder=t('책 제목 또는 저자 검색','Search title or author');
+ search.setAttribute('aria-label',search.placeholder);
  const result=el(root,'div');
  search.oninput=()=>{
+ const query=search.value.trim().toLowerCase();
  result.replaceChildren();
  groups.forEach((name,i)=>{
- const rows=books.filter(b=>b[1]===i&&b.slice(2,5).join(' ').toLowerCase().includes(search.value.trim().toLowerCase()));
+ const rows=books.filter(b=>b[1]===i&&b.slice(2,5).join(' ').toLowerCase().includes(query));
  if(!rows.length)return;
  el(result,'h2',name);
  const grid=el(result,'section');
@@ -63,14 +65,28 @@ function display(container,id,rows){
  const key='page-'+id;
  let pos=Math.min(rows.length-1,Math.max(0,parseInt(localStorage.getItem(key))||0));
  const select=el(container,'select');select.setAttribute('aria-label',t('읽기 위치','Reading position'));
- rows.forEach(([ko,en],i)=>select.add(new Option((i+1)+' · '+(t(ko,en)||ko||en).slice(0,38),i)));
+ const stride=Math.ceil(rows.length/200);
+ function fillPositions(){
+  select.replaceChildren();
+  for(let j=0;j<rows.length;j+=stride){
+   const n=j;
+   const [ko,en]=rows[n];
+   select.add(new Option((n+1)+' / '+rows.length+' · '+(t(ko,en)||ko||en).slice(0,38),n));
+  }
+ }
  const body=el(container,'article'),prev=el(container,'button',t('← 이전','← Previous')),next=el(container,'button',t('다음 →','Next →'));
  function show(i){
- pos=i;select.selectedIndex=i;localStorage.setItem(key,String(i));body.replaceChildren();
- for(const part of english?[...rows[i]].reverse():rows[i])if(part)el(body,'p',part);
+ pos=i;
+ if(!select.options?.length)fillPositions();
+ select.selectedIndex=Math.floor(i/stride);
+ if(stride>1)select.setAttribute('aria-label',t('읽기 위치 ','Reading position ')+(i+1));localStorage.setItem(key,String(i));body.replaceChildren();
+ for(const part of english?[...rows[i]].reverse():rows[i])if(part){
+  const group=el(body,'div');
+  for(const block of part.split(/(?:\r?\n){2,}/))if(block.trim())el(group,'p',block);
+ }
  prev.disabled=i===0;next.disabled=i===rows.length-1;
  }
- select.onchange=()=>show(select.selectedIndex);
+ select.onchange=()=>show(Number(select.value));
  prev.onclick=()=>{show(pos-1);select.scrollIntoView()};
  next.onclick=()=>{show(pos+1);select.scrollIntoView()};
  show(pos);
@@ -84,7 +100,7 @@ async function detail([id,g,ko,en,author,...ids]){
  if(id==='jasher')link('https://www.ccel.org/ccel/anonymous/jasher/home.html','CCEL · English');
  if(!ids.length&&g===0)link('https://books.google.com/books?q='+encodeURIComponent(en+' '+author),t('Google 도서에서 찾기','Search Google Books'));
  el(root,'aside',t('개인용 도서 JSON을 선택하면 이 기기에만 저장합니다.','Choose a personal book JSON to save on this device only.'));
- const input=el(root,'input');input.type='file';input.accept='application/json';
+ const input=el(root,'input');input.type='file';input.setAttribute('aria-label',t('개인 도서 가져오기','Import personal book'));input.accept='application/json';
  const status=el(root,'aside'),view=el(root,'div');
  status.setAttribute('role','status');
  const fail=()=>status.textContent=t('도서와 파일 형식, 저장 공간을 확인해 주세요.','Check the book, file format and storage.');
@@ -93,6 +109,7 @@ async function detail([id,g,ko,en,author,...ids]){
  input.disabled=false;
  input.onchange=async()=>{
  const file=input.files[0];if(!file)return;
+ status.textContent=t('도서를 읽고 있습니다…','Opening book…');
  input.disabled=true;
  try{
  if(file.size>32000000)throw Error();
