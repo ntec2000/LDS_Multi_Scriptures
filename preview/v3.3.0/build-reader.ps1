@@ -14,7 +14,7 @@ $env:JAVA_HOME=$JavaPath
 $aapt=Join-Path $SdkPath 'build-tools/36.0.0/aapt2.exe'
 
 $cfg=Join-Path $project 'app/build.gradle'
-$gradle=[IO.File]::ReadAllText($cfg).Replace('applicationId "com.lds.scripture"','applicationId "com.lds.scripture.reader"').Replace('versionCode 30307','versionCode 30310').Replace('versionName "3.3.0"','versionName "3.3.3"')
+$gradle=[IO.File]::ReadAllText($cfg).Replace('applicationId "com.lds.scripture"','applicationId "com.lds.scripture.reader"').Replace('versionCode 30307','versionCode 30311').Replace('versionName "3.3.0"','versionName "3.3.4"')
 if(!$gradle.Contains('applicationId "com.lds.scripture.reader"')){throw 'Unexpected app ID'}
 [IO.File]::WriteAllText($cfg,$gradle)
 $label=Join-Path $project 'app/src/main/res/values/strings.xml'
@@ -32,7 +32,7 @@ $certInfo= & "$JavaPath/bin/keytool.exe" -list -keystore $env:LDS_UPLOAD_KS -ali
 & $GradlePath -p $project "-Pandroid.aapt2FromMavenOverride=$aapt" assembleRelease --no-daemon --console plain
 if($LASTEXITCODE -ne 0){throw 'Android build failed'}
 $dist=Join-Path $PSScriptRoot 'dist';New-Item -ItemType Directory -Force $dist | Out-Null
-Copy-Item (Join-Path $project 'app/build/outputs/apk/release/app-release.apk') (Join-Path $dist 'lds-scripture-reader-v3.3.3.apk') -Force
+Copy-Item (Join-Path $project 'app/build/outputs/apk/release/app-release.apk') (Join-Path $dist 'lds-scripture-reader-v3.3.4.apk') -Force
 Write-Output $dist
 
 

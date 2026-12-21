@@ -12,3 +12,39 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-off
 #lib-doc footer a{display:inline-block;padding:12px 0;color:var(--primary2)}
 @media(min-width:520px){.lds-library-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:750px){.lds-library-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+.lib-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 10px;align-items:start}
+@media(min-width:600px){.lib-grid{grid-template-columns:repeat(4,1fr)}}
+.lib-card{cursor:pointer;display:flex;flex-direction:column;gap:6px;min-width:0}
+.lib-cover{width:100%;border-radius:8px;overflow:hidden;background:var(--bg2);border:1px solid var(--border);line-height:0}
+.lib-cover img{width:100%;height:auto;object-fit:contain;display:block}
+#lib-doc.lib-article{padding:12px 14px 40px;color:var(--c-l1,#1F2D4D);font-family:var(--lib-ff,inherit);font-size:var(--lib-fs,18px);line-height:1.7;text-align:left;word-break:keep-all;overflow-wrap:break-word;-webkit-user-select:text;user-select:text}
+#lib-doc.lib-article img{max-width:100%;height:auto;border-radius:6px}
+#lib-doc.lib-article img.headshot{width:96px;height:96px;object-fit:cover;border-radius:50%}
+#lib-doc.lib-article figure{margin:14px 0}#lib-doc.lib-article figcaption{font-size:.85em;color:var(--c-l1,#1F2D4D);margin-top:6px}
+#lib-doc.lib-article video{width:100%;height:auto;background:#000;border-radius:8px}
+#lib-doc.lib-article h1,#lib-doc.lib-article h2,#lib-doc.lib-article h3,#lib-doc.lib-article h4{line-height:1.35;margin:1.1em 0 .45em;color:var(--c-l1,#1F2D4D)}
+#lib-doc.lib-article h1{font-size:1.45em}#lib-doc.lib-article h2{font-size:1.25em}#lib-doc.lib-article h3{font-size:1.1em}
+#lib-doc.lib-article p{margin:0 0 .8em}#lib-doc.lib-article ul,#lib-doc.lib-article ol{padding-left:1.3em;margin:0 0 .8em}
+#lib-doc.lib-article li{margin:.25em 0}#lib-doc.lib-article a{color:var(--c-link,#2F5D62);font-weight:600;text-decoration:none}
+#lib-doc.lib-article a.note-ref{font-size:.75em;vertical-align:super;line-height:0;padding:0 1px}
+#lib-doc.lib-article .title-number{color:var(--c-l1,#1F2D4D);opacity:.75;font-size:.9em}#lib-doc.lib-article .kicker{color:var(--c-l1,#1F2D4D);font-size:1.03em;font-weight:500}
+#lib-doc.lib-article .intro,#lib-doc.lib-article .subtitle{color:var(--c-l1,#1F2D4D)}
+#lib-doc.lib-article .author-name{font-weight:700}#lib-doc.lib-article .author-role{color:var(--c-l1,#1F2D4D);font-size:.9em}
+#lib-doc.lib-article blockquote{margin:.6em 0 .9em;padding:.2em 0 .2em .9em;border-left:3px solid var(--accent);color:var(--c-l1,#1F2D4D)}
+#lib-doc.lib-article aside,#lib-doc.lib-article .for-teacher,#lib-doc.lib-article .aside{background:var(--bg2);border-radius:8px;padding:10px 12px;margin:12px 0}
+#lib-doc.lib-article table{border-collapse:collapse;max-width:100%}#lib-doc.lib-article td,#lib-doc.lib-article th{border:1px solid var(--border);padding:4px 6px}
+#lib-doc.lib-article .lib-l2{color:var(--c-l2,#6B3E1F);margin-top:-.45em}#lib-doc.lib-article .lib-l2 *{color:inherit}#lib-doc.lib-article .lib-l2 a{color:var(--c-link,#2F5D62)}
+#lib-doc.lib-article h1+.lib-l2,#lib-doc.lib-article h2+.lib-l2,#lib-doc.lib-article h3+.lib-l2,#lib-doc.lib-article h4+.lib-l2{font-weight:700;margin:0 0 .6em}
+#lib-doc.lib-article li .lib-l2{display:block;margin-top:.2em}
+#lib-doc .lib-card,#lib-doc .lib-toc-r{color:var(--c-link,#2F5D62);text-decoration:none;font-weight:600;line-height:1.4;font-size:.86em}
+#lib-doc .lib-toc-r{display:block;padding:12px 6px;border-bottom:1px solid var(--border)}
+#lib-doc .lib-toc-r:active{background:var(--bg2)}
+#lib-doc .lib-card{font-size:.74em}
+#lib-doc.lib-article .lib-l2{font-size:1em}
+#lib-doc.lib-article [dir=auto]{text-align:start}
+#lib-fn-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:300;display:flex;align-items:flex-end;justify-content:center}
+#lib-fn{background:var(--bg);color:var(--c-l1,#1F2D4D);font-family:var(--lib-ff,inherit);width:100%;max-width:640px;max-height:60vh;overflow:auto;border-radius:16px 16px 0 0;padding:16px 18px 22px;line-height:1.65;font-size:calc(var(--lib-fs,18px)*.86)}
+#lib-fn .h{display:flex;align-items:center;margin-bottom:8px;font-weight:700;color:var(--fg2);font-size:13px}
+#lib-fn .h span{flex:1}#lib-fn button{background:var(--bg2);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:4px 10px;font-size:12px}
+#lib-fn a{color:var(--c-link,#2F5D62);font-weight:600}
