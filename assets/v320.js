@@ -122,6 +122,112 @@
     ['archived-content','파일 저장소에 있는 자료','Archived Content','アーカイブ資料'],
     ['notes','노트','Notes','ノート']
   ];
+  // Keep official pages inert. Only copy text and validated study paths.
+  const inReader = window.location?.origin === 'https://appassets.androidplatform.net';
+  const studyPath = /^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/;
+  const languages = () => [...new Set([S.st.l1 || 'kor', S.st.l2 || 'eng'])];
+  function pathOf(href) {
+    try {
+      const u = new URL(href,SITE);
+      if (u.origin === SITE && studyPath.test(u.pathname)) return u.pathname;
+    } catch (_) {}
+  }
+  function node(tag,text,lang) {
+    const el=document.createElement(tag);
+    el.textContent=text;
+    el.dir='auto';
+    if(lang) el.lang=({kor:'ko',eng:'en',jpn:'ja',zhs:'zh-Hans',zho:'zh-Hant'})[lang]||lang;
+    return el;
+  }
+  function linkTo(path,title) {
+    const a=node('a',title);
+    a.href=SITE+path+'?lang='+encodeURIComponent(languages()[0]);
+    a.style.cssText='display:block;color:inherit;padding:.7em 0;border-bottom:1px solid var(--border)';
+    a.onclick=e=>{e.preventDefault();window.libGo('read',path,title)};
+    return a;
+  }
+  async function readPage(path,lang) {
+    const r=await fetch('/library-page?'+new URLSearchParams({path,lang}),{cache:'no-store'});
+    if(!r.ok) throw Error('unavailable');
+    const template=document.createElement('template');
+    template.innerHTML=await r.text();
+    const root=template.content.querySelector('main')||template.content;
+    root.querySelectorAll('.eden-breadcrumbs__li').forEach(el=>el.remove());
+    const article=root.querySelector('article');
+    const uri=article?.getAttribute('data-uri');
+    const doc=article && !uri?.endsWith('/_manifest') && article.querySelector('p[id],.body-block');
+    const parts=new Map();
+    if(doc){
+      if(uri && '/study'+uri!==path) throw Error('wrong document');
+      const expected=({kor:'ko',eng:'en',jpn:'ja'})[lang];
+      if(expected && article.lang && ![expected,lang].includes(article.lang.split('-')[0])) throw Error('wrong language');
+      if(!path.startsWith('/study/scriptures/')){
+        article.querySelectorAll('.paragraph-number,.para-number,.verse-number,[data-paragraph-number].number').forEach(n=>n.remove());
+      }
+      article.querySelectorAll('script,style,sup.note-ref,a.note-ref').forEach(n=>n.remove());
+      const tags='p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption,th,td';
+      let i=0;
+      for(const el of article.querySelectorAll(tags)){
+        if(el.closest('nav,.eden-breadcrumbs__li')||el.querySelector(tags))continue;
+        const text=el.textContent.trim();
+        if(text) parts.set(el.id||('@'+lang+':'+i++),{text,heading:/^H[1-6]$/.test(el.tagName)});
+      }
+    }else{
+      for(const a of root.querySelectorAll('a[href]')){
+        const key=pathOf(a.getAttribute('href'));
+        if(!key||key===path||key==='/study'||path.startsWith(key+'/')||parts.has(key))continue;
+        const text=a.textContent.trim().replace(/\s+/g,' ');
+        if(text) parts.set(key,{text});
+      }
+    }
+    if(!parts.size) throw Error('empty');
+    return {doc:!!doc,parts,lang};
+  }
+  async function displayPage(path,token,screen){
+    const ko=S.st.ui==='kor';
+    const box=node('main',ko?'자료를 불러오는 중…':'Loading…');
+    box.id='lib-doc';
+    box.style.cssText='line-height:1.7;overflow-wrap:anywhere;font-size:'+S.st.fs+'px';
+    screen.replaceChildren(box);
+    screen.scrollTop=0;
+    const langs=languages();
+    const pages=await Promise.all(langs.map(l=>readPage(path,l).catch(()=>null)));
+    if(S.nav!=='lib'||token!==S._libTok||!box.isConnected)return;
+    box.textContent='';
+    const main=pages[0]||pages[1];
+    const other=pages[0]&&pages[1]?.doc===main.doc?pages[1]:null;
+    if(!main || (langs.length>1&&!other)){
+      const notice=node('div',ko?'일부 자료를 불러오지 못했습니다. ':'Some material is unavailable. ');
+      const retry=node('button',ko?'다시 시도':'Retry');
+      retry.onclick=()=>window.renderScreen();
+      notice.append(retry);
+      box.append(notice);
+      if(!main)return;
+    }
+    const frag=document.createDocumentFragment();
+    for(const [key,p] of main.parts){
+      const row=main.doc?node(p.heading?'h3':'div',''):linkTo(key,'');
+      if(main.doc)row.style.margin='0 0 1em';
+      row.append(node('div',p.text,main.lang));
+      const pair=other?.parts.get(key);
+      if(pair){
+        const translation=node('div',pair.text,other.lang);
+        translation.style.cssText='color:var(--c-l2,#885736);margin-top:.25em;font-size:.94em';
+        row.append(translation);
+      }
+      frag.append(row);
+    }
+    if(main.doc&&other){
+      const rest=[...other.parts].filter(([id])=>!main.parts.has(id));
+      if(rest.length){
+        const details=node('details','');
+        details.append(node('summary',ko?'대응 문단이 없는 번역':'Unmatched paragraphs'));
+        rest.forEach(([,p])=>details.append(node('p',p.text,other.lang)));
+        frag.append(details);
+      }
+    }
+    box.append(frag);
+  }
   var renderBefore=window.renderScreen;
   window.renderScreen=function() {
     if(S.nav!=='lib') return renderBefore.apply(this,arguments);
@@ -129,6 +235,10 @@
     S._libTok=(S._libTok||0)+1;
     showTopBar(tx('library'));
     var sc=document.getElementById('screen'), i=S.st.ui==='kor'?1:S.st.ui==='jpn'?3:2;
+    if(inReader && S.sp?.uri?.startsWith('read:') && studyPath.test(S.sp.uri.slice(5))){
+      showTopBar(S.sp.title||tx('library'));
+      return displayPage(S.sp.uri.slice(5),S._libTok,sc);
+    }
     var tiles=CATEGORIES.map(function(c,index){
       var url=c[0]==='notes'?SITE+'/notes?lang='+encodeURIComponent(S.st.l1):official('/'+c[0]);
       var src=(window.libraryCovers||[])[index];
@@ -139,6 +249,16 @@
       '<nav class="lds-library-grid" aria-label="'+esc(tx('library'))+'">'+tiles.join('')+'</nav>'+
       '<footer><p id="lds-network-note" role="status">'+esc(tx(navigator.onLine?'online':'offline'))+'</p>'+
       anchor(official(''),tx('all'))+'</footer></main>';
+    if(inReader){
+      sc.querySelectorAll('a.lds-official-link').forEach(a=>{
+        const path=pathOf(a.href);
+        if(!path)return;
+        a.classList.remove('lds-official-link');
+        a.removeAttribute('target');
+        a.onclick=e=>{e.preventDefault();window.libGo('read',path,a.textContent)};
+      });
+      sc.querySelector('#lds-network-note')?.remove();
+    }
     sc.scrollTop=0;
   };
   window.libOpenWebUrl=function(url) {

@@ -149,6 +149,10 @@ public class MainActivity extends Activity {
 
     private class ShellClient extends WebViewClient {
         @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+            Uri uri = req.getUrl();
+            if ("https".equals(uri.getScheme()) && "appassets.androidplatform.net".equals(uri.getAuthority())
+                    && "/library-page".equals(uri.getPath()) && !req.isForMainFrame()
+                    && "GET".equals(req.getMethod())) return LibraryPages.read(uri);
             return assets.shouldInterceptRequest(req.getUrl());
         }
         @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {

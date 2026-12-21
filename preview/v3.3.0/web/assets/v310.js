@@ -90,7 +90,7 @@
   setTimeout(showA2HS, 1500);
 
   /* ── v3.1.1 오프라인 저장(서비스 워커) + 새 버전 자동 적용 ── */
-  if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
+  if(location.hostname!=='appassets.androidplatform.net' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
     var hadCtrl = !!navigator.serviceWorker.controller, reloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', function(){
       if(!hadCtrl){ hadCtrl = true; return; }
