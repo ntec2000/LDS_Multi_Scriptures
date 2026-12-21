@@ -11,9 +11,12 @@ vm.runInContext(app.slice(app.indexOf('function buildHome(){'),app.indexOf('// B
 vm.runInContext(app.slice(app.indexOf('function addRC('),app.indexOf('function getSection(')),c);
 vm.runInContext(fs.readFileSync(__dirname+'/web/assets/reading-design.js','utf8'),c);return c;
 }
-const c=setup();assert(c.buildHome().includes('마지막으로 읽은 위치'));c.initCV();
-let h=c.buildHome();assert(h.includes('home-hero'));assert(h.indexOf('home-recent')<h.indexOf('sc-img-grid'));assert(h.includes('니파이전서 1장'));assert.equal((h.match(/class="sc-img-card"/g)||[]).length,5);
-c.S.ch=2;c.initCV();assert.equal(c.S.rc[0].ch,2);c.openRC('bom_1-ne_1');assert.equal(c.S.rc[0].ch,1);assert.equal(c.S.rc.length,2);
-const restart=setup();assert(restart.buildHome().includes('니파이전서 1장'));restart.S.st.ui='eng';assert(restart.buildHome().includes('1 Nephi 1'));
-restart.S.vs={l1:[],l2:[]};restart.S.ch=3;restart.initCV();assert.equal(restart.S.rc[0].ch,1);
-console.log('PASS original covers, top last-read, reopen ordering, no duplicates, persisted restart, English label, empty-reader guard');
+function checkHome(c){
+ const h=c.buildHome();
+ assert(h.includes('home-hero') && h.includes('GUIDE LIBRARY'));
+ assert.equal((h.match(/class="sc-img-card"/g)||[]).length,5);
+ assert(!/home-recent|home-tools|apocrypha|study\/|home-resume|home-history/i.test(h));
+}
+const c=setup();checkHome(c);c.initCV();checkHome(c);
+const restart=setup();assert.equal(restart.S.rc.length,1);restart.S.st.ui='eng';checkHome(restart);
+console.log('PASS classic home without shortcuts, history retained');

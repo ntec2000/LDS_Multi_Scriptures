@@ -11,7 +11,7 @@ android {
         applicationId "com.lds.scripture"
         minSdk 23
         targetSdk 36
-        versionCode 30304
+        versionCode 30305
         versionName "3.3.0"
     }
 
@@ -27,7 +27,7 @@ android {
     buildTypes {
         debug {
             applicationIdSuffix ".preview"
-            versionNameSuffix "-preview.4"
+            versionNameSuffix "-preview.5"
         }
         release {
             minifyEnabled false

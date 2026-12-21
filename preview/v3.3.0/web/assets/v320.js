@@ -65,8 +65,16 @@
   window.toggleAudio = function() {
     if(!S._audUrl) return;
     var a=window.ensureAudioEl(), button=document.getElementById('aud-btn');
-    if(!a.paused){a.pause();if(button)button.textContent='▶';return;}
-    var generation=audioGeneration;
+    if(!a.paused){
+      audioGeneration++;
+      a.pause();
+      if(button)button.textContent='▶';
+      var pausedLabel=document.getElementById('aud-lbl');
+      if(pausedLabel)pausedLabel.textContent=tx('listen');
+      return;
+    }
+    if(a.error)a.removeAttribute('data-src');
+    var generation=++audioGeneration;
     if(a.getAttribute('data-src')!==S._audUrl){a.src=S._audUrl;a.setAttribute('data-src',S._audUrl);}
     var label=document.getElementById('aud-lbl');if(label)label.textContent=tx('loading');
     var play=a.play();
