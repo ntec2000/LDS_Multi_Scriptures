@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Values can be overridden on the command line, e.g.
+//   ./gradlew bundleRelease -PappVersionName=3.1.6 -PappVersionCode=30106
+// versionCode convention: MMmmpp (3.1.5 -> 30105). It must increase with every Play upload.
+def appVersionName = (project.findProperty('appVersionName') ?: '3.1.5').toString()
+def appVersionCode = (project.findProperty('appVersionCode') ?: '30105').toString().toInteger()
+// The Play package name is permanent once the app is published.
+def playApplicationId = (project.findProperty('playApplicationId') ?: 'io.github.ntec2000.scriptures').toString()
+
+// Upload key (never commit it). Set these environment variables, or the release build is left unsigned:
+//   LDS_UPLOAD_KS (path to .jks), LDS_UPLOAD_PW (store/key password), LDS_UPLOAD_ALIAS (key alias)
+def uploadKs = System.getenv('LDS_UPLOAD_KS') ?: "${rootDir}/upload.keystore"
+def hasUploadKey = file(uploadKs).exists() && System.getenv('LDS_UPLOAD_PW') && System.getenv('LDS_UPLOAD_ALIAS')
+
+android {
+    namespace 'com.lds.scripture'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId playApplicationId
+        minSdk 23
+        targetSdk 36
+        versionCode appVersionCode
+        versionName appVersionName
+    }
+
+    signingConfigs {
+        release {
+            if (hasUploadKey) {
+                storeFile file(uploadKs)
+                storePassword System.getenv('LDS_UPLOAD_PW')
+                keyAlias System.getenv('LDS_UPLOAD_ALIAS')
+                keyPassword System.getenv('LDS_UPLOAD_KEY_PW') ?: System.getenv('LDS_UPLOAD_PW')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (hasUploadKey) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
