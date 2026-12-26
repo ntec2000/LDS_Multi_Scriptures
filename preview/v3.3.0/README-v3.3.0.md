@@ -1,4 +1,4 @@
-# LDS 경전 3.3.0-preview.2
+# LDS 경전 Reader 3.3.4 (preview/v3.3.0 소스)
 
 현재 구현·검증·미완료 사항은 [작업 기록](RELEASE-REPORT.md)을 기준으로 합니다.
 전체 Scripture Central 번역 자료를 포함한 완성 출시본이 아닙니다.
