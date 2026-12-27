@@ -1,4 +1,4 @@
-# 기능 범위 / Feature scope (Reader 3.3.5)
+# 기능 범위 / Feature scope (Reader 3.3.8)
 
 | 기능 / Feature | 현재 범위 / Status |
 |---|---|
@@ -9,6 +9,7 @@
 | 읽기 도움 / Reading aids | 문단 번호·굵은 글씨·큰 글씨 / Paragraph numbers, bold, large text |
 | 검색 / Search | AND, phrase, reference, paging |
 | 교리 익히기 / Doctrinal mastery | 96 references, verse markers |
+| 성구 익히기 / Memorization | 과정별 목록·오늘 복습·플래시 카드·가리기 단계·복습 일정(1/3/7/14/30일), 진도는 기기 안에만 저장. 핵심 문구 미내장, 공식 100개 대조 확인 남음 / Course lists, due review, flash cards, hide-words steps, spaced review; on-device progress; key phrases not bundled |
 | 읽기 계획 / Reading plans | Personal chapter progress, backup |
 | 교회 자료실 / Library | Official Church materials, paired paragraphs in selected languages |
 | 하단 스터디 패널 / Study panel | Verse text, KnoWhy/Evidence slot, related resources |
