@@ -7,9 +7,9 @@
     if(!bridge)return Promise.reject(Error('기기 번역은 Android 앱에서 사용할 수 있습니다.'));
     return new Promise((resolve,reject)=>{const id=String(++serial);const timer=setTimeout(()=>{pending.delete(id);reject(Error('기기 번역 대기 시간이 초과되었습니다.'));},action==='prepare'?300000:60000);pending.set(id,{resolve,reject,timer});try{bridge.postMessage(JSON.stringify({id,action,text}));}catch(e){clearTimeout(timer);pending.delete(id);reject(Error('기기 번역 연결에 실패했습니다. 앱을 다시 열어 주세요.'));}});
   }
-  // Fixed glossary applies to entire-term inputs. Contextual terminology still needs human review.
-  const glossary={'prophet':'선지자','sermon on the mount':'산상 수훈','relief society':'상호부조회','endowment':'엔다우먼트','kolob':'콜롭','bountiful':'풍요','holy of holies':'지성소','book of mormon':'몰몬경','doctrine and covenants':'교리와 성약','pearl of great price':'값진 진주'};
-  async function translate(text){if(!text.trim())return '';const exact=glossary[text.trim().toLowerCase()];return exact||request('translate',text);}
+  // 고정 용어는 번역 규칙(translation-rules.js)을 따른다. 문맥 용어는 사람 검수가 필요하다.
+  const glossary=(window.TranslationRules&&TranslationRules.GLOSSARY)||{'prophet':'선지자','book of mormon':'몰몬경'};
+  async function translate(text){if(!text.trim())return '';const exact=glossary[text.trim().toLowerCase()];if(exact)return exact;const out=await request('translate',text);return window.TranslationRules?TranslationRules.applyTerminology(out):out;}
   let articleBusy=false;
   async function article(source,progress){
     if(!ready)throw Error('먼저 Wi-Fi에서 기기 번역 모델을 준비해 주세요.');

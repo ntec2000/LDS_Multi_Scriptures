@@ -331,19 +331,11 @@
     box.textContent='';
     const main=pages[0]||pages[1];
     let other=pages[0]&&pages[1]?.doc===main.doc?pages[1]:null;
-    let machineNote=false;
-    if(main&&main.doc&&langs.length>1&&!other&&window.LDSTranslateStore){
-      // 공식 번역이 한 언어만 있으면 실시간 번역해 함께 표시하고, 번역은 저장해 재사용한다.
-      const target=langs.find(l=>l!==main.lang);
-      const entries=[...main.parts.entries()];
-      const done=await LDSTranslateStore.translateParagraphs(entries.map(([,p])=>p.text),main.lang,target);
-      if(S.nav!=='lib'||token!==S._libTok||!box.isConnected)return;
-      const parts=new Map();
-      entries.forEach(([id],i)=>{if(done[i].translated)parts.set(id,{text:done[i].text,heading:entries[i][1].heading,el:null,machine:true});});
-      if(parts.size){other={doc:true,parts,lang:target,article:null,notes:new Map(),machine:true};machineNote=true;}
-    }
-    if(machineNote){
-      box.append(node('div',ko?'공식 번역이 없어 기기에서 번역해 함께 표시합니다. 번역은 저장되어 다음에는 그대로 씁니다.':'No official translation; shown with on-device translation, saved for reuse.'));
+    // 교회 공식 자료는 기계 번역하지 않는다. 교회가 이미 번역한
+    // 제1·제2 언어 페이지만 가져와 문단별로 함께 표시한다.
+    // 한 언어 공식 번역이 없으면 있는 공식 페이지만 보여 주고 그 사실을 알린다.
+    if(main&&main.doc&&langs.length>1&&!other){
+      box.append(node('div',ko?'이 자료의 공식 번역이 한 언어만 있어, 있는 공식 페이지만 표시합니다. 교회 자료는 기계 번역하지 않습니다.':'Only one official translation is available, so only that official page is shown. Church material is not machine-translated.'));
     }
     if(!main || (langs.length>1&&!other)){
       const notice=node('div',ko?'일부 자료를 불러오지 못했습니다. ':'Some material is unavailable. ');

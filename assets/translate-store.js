@@ -1,7 +1,8 @@
-/* 번역·저장 방식 (Reader 3.3.6)
+/* 번역·저장 방식 (Reader 3.3.7, 번역 규칙 적용)
    원칙:
    1. 교회 공식 번역이 있는 자료는 각 언어 페이지를 가져와 문단별로 함께 표시한다. (v320.js)
-   2. 한 언어만 있는 자료는 기기 안에서 실시간 번역해 제1·제2 언어로 표시한다.
+   2. Scripture Central KnoWhy·Evidence만 번역 규칙에 따라 기기에서 번역해 표시한다.
+   교회 공식 자료는 기계 번역하지 않고 이미 번역된 제1·제2 언어 페이지를 쓴다.
    3. 한 번 번역한 문단은 기기에 저장하고, 다음에는 저장된 번역을 그대로 쓴다. 다시 번역하지 않는다.
    번역 엔진: Android 앱의 기기 번역(ML Kit, StudyDevice) 우선, 없으면 브라우저 내장 번역(Translator).
    번역기가 없으면 원문만 보여 주고 그 사실을 알린다. 번역을 지어내지 않는다.
@@ -56,7 +57,11 @@
   }
   /* 문단 배열을 번역한다. 저장된 번역은 다시 번역하지 않는다.
      반환: [{text, translated, cached}] — translated=false면 원문 그대로다. */
-  async function translateParagraphs(texts, from, to) {
+  async function translateParagraphs(texts, from, to, options) {
+    // 교회 공식 자료는 기계 번역 금지: 원문 그대로 돌려준다.
+    if (options && options.sourceKind === 'church-official') {
+      return texts.map(function (t) { return { text: t, translated: false, cached: false, officialOnly: true }; });
+    }
     var store = load(), dirty = false, out = [];
     for (var i = 0; i < texts.length; i++) {
       var src = norm(texts[i]);
@@ -64,7 +69,9 @@
       var k = cacheKey(src, from, to), hit = store[k];
       if (hit && hit.t) { out.push({ text: hit.t, translated: true, cached: true }); continue; }
       try {
-        var t = norm(await runEngine(src, from, to));
+        var exact = (to === 'kor' && window.TranslationRules) ? TranslationRules.exactTerm(src) : null;
+        var t = norm(exact || await runEngine(src, from, to));
+        if (to === 'kor' && window.TranslationRules) t = TranslationRules.applyTerminology(t);
         if (!t) throw Error('empty');
         store[k] = { t: t, from: from, to: to, at: Date.now(), engine: engineName(), reviewed: false };
         dirty = true;

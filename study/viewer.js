@@ -9,7 +9,8 @@
   function read(key){return new Promise((resolve,reject)=>{const r=db.transaction('state').objectStore('state').get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
   function write(key,value){return new Promise((resolve,reject)=>{const t=db.transaction('state','readwrite');t.objectStore('state').put(value,key);t.oncomplete=resolve;t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error);});}
   async function fetchJSON(url){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('자료 서버에 연결하지 못했습니다.');const bytes=Number(r.headers.get('content-length'));if(bytes>25000000)throw Error('자료 파일이 너무 큽니다.');const raw=await r.text();if(raw.length>25000000)throw Error('자료 파일이 너무 큽니다.');return C.validate(JSON.parse(raw));}finally{clearTimeout(timer);}}
-  function bilingual(parent,en,ko,tag='p',path=''){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';if(!ko)e.classList.add('translation-fallback');if(path)k.dataset.translationPath=path;k.hidden=!ko;parent.append(k);parent.append(e);}
+  function displayOrder(){try{const st=JSON.parse(localStorage.getItem('lds_st')||'{}');return window.TranslationRules?TranslationRules.displayOrder(st.l1,st.sl2===false?null:st.l2):['kor','eng'];}catch(_){return ['kor','eng'];}}
+  function bilingual(parent,en,ko,tag='p',path=''){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';if(!ko)e.classList.add('translation-fallback');if(path)k.dataset.translationPath=path;k.hidden=!ko;const order=displayOrder();if(order[0]==='eng'){parent.append(e);parent.append(k);}else{parent.append(k);parent.append(e);}}
   function external(url,title){const a=node('a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
   function render(){
     if(document.body.dataset.researchEnabled==='false'){
@@ -24,7 +25,7 @@
   let readerVersion=0,translationQueue=Promise.resolve();
   function openArticle(a){
     const version=++readerVersion;
-    const out=$('reader-body');out.replaceChildren();const title=node('h2',a.titleKo||a.title);title.id='reader-title';out.append(node('p',`${a.series} #${a.number} · ${a.status==='reviewed'?'검수 번역':(a.titleKo?'참고용 자동 번역 · 공식 번역 아님':'영어 원문 · 미번역')}`,'badge'),title,node('p',a.title,'en'),external(a.url,'원문 보기'));
+    const out=$('reader-body');out.replaceChildren();const title=node('h2',a.titleKo||a.title);title.id='reader-title';out.append(node('p',`${a.series==='knowhy'?'KnoWhy':'Evidence'} #${a.number} · ${a.status==='reviewed'?'검수 번역':(a.titleKo?'참고용 자동 번역 · 공식 번역 아님':'영어 원문 · 미번역')}`,'badge'),node('p',a.title,'en'),title,external(a.url,'원문 보기'));if(a.titleKo)title.textContent='('+a.titleKo+')';
     title.dataset.translationPath='titleKo';
     if(ArticleTranslation.needsTranslation(a)){
       const message=node('p',StudyDevice.available?'자동 번역 준비 중 · 참고용이며 공식 번역이 아닙니다.':'이 환경에서는 기기 번역을 사용할 수 없어 영어 원문을 표시합니다.');message.setAttribute('role','status');out.append(message);
@@ -62,7 +63,8 @@
         for(const [rowIndex,row] of b.rows.entries()){const tr=node('tr','');for(const [cellIndex,cell] of row.entries()){const td=node(cell.header?'th':'td','');td.colSpan=cell.colspan||1;td.rowSpan=cell.rowspan||1;if(cell.header)td.scope=cell.scope==='row'?'row':'col';bilingual(td,cell.en,cell.ko,'p',translationPath+'.rows.'+rowIndex+'.'+cellIndex+'.ko');tr.append(td);}body.append(tr);}table.append(body);wrap.append(table);out.append(wrap);
       }else if(b.type==='image'){
         const f=node('figure',''),button=node('button',''),img=document.createElement('img');button.setAttribute('aria-label',b.altKo+' 확대');img.src=b.src;img.alt=b.altKo||b.altEn;img.loading='lazy';img.decoding='async';img.onerror=()=>{button.replaceChildren(node('span','그림을 불러오지 못했습니다. 원문 보기에서 확인하세요.'));button.disabled=true;};button.append(img);button.onclick=()=>{$('large-image').src=b.src;$('large-image').alt=img.alt;$('lightbox').showModal();};const cap=node('figcaption','');bilingual(cap,b.captionEn,b.captionKo,'p',translationPath+'.captionKo');cap.append(node('p',b.credit));f.append(button,cap);out.append(f);
-      }else bilingual(out,b.en,b.ko,b.type==='heading'?'h3':'p',translationPath+'.ko');
+      }else if(b.type==='heading'&&window.TranslationRules){const h=node('h3',TranslationRules.formatHeading(b.en,b.ko));h.dataset.translationPath=translationPath+'.ko';out.append(h);}
+      else{bilingual(out,b.en,b.ko,'p',translationPath+'.ko');if(b.type==='scripture'&&!b.ko)out.append(node('p','공식 한국어 경전 본문이 아직 연결되지 않아 인용을 번역하지 않았습니다.','badge'));}
     }
     if(!$('reader').open)$('reader').showModal();$('reader').scrollTop=0;
   }
