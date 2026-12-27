@@ -1,8 +1,15 @@
-# LDS 다국어 경전 3.3.0-preview.1
+# LDS 다국어 경전 Reader 3.3.4
 
-이번 안정화 작업과 남은 검증은 [작업 기록](RELEASE-REPORT.md), [기능 범위](FEATURES-ko-en.md), [업데이트 이력](CHANGELOG.md)에 기록했습니다. 최신 Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
+다국어로 읽을 수 있는 경전 앱입니다. 문단마다 **제1 언어가 위에, 제2 언어가 아래에** 표시되며 기본값은 한국어 위, 영어 아래입니다. 언어 설정에서 제1·제2 언어를 선택할 수 있고, 불러올 수 없는 언어는 기본 한국어·영어로 표시됩니다. 번역은 교회 공식 번역본과 교회 번역 지침을 따릅니다.
 
-KnoWhy/Evidence 전체 원문·번역과 신규 글 자동 수집은 아직 미연결이며 실제 Android 번역 실행 검증은 남았습니다. 정식 스토어 출시본이 아닙니다.
+- 한·영 경전·머리말 내장, 오프라인 읽기, 공식 음원 스트리밍
+- 한국어·영어 동시 검색, 교리 익히기 96개, 읽기 계획·진도·백업
+- 교회 자료실(라이브러리) 공식 자료 연결과 두 언어 문단 병행 표시
+- 하단 스터디 패널에서 구절 본문과 KnoWhy/Evidence·관련 자료 확인
+
+작업 기록은 [RELEASE-REPORT.md](RELEASE-REPORT.md), 기능 범위는 [FEATURES-ko-en.md](FEATURES-ko-en.md), 업데이트 이력은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
+
+KnoWhy/Evidence 전체 원문·검수 번역과 신규 글 자동 수집은 아직 진행 중이며, 실제 Android 기기 번역 검증과 정식 스토어 출시는 남았습니다.
 
 ---
 

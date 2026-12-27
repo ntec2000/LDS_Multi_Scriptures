@@ -9,7 +9,7 @@
   function read(key){return new Promise((resolve,reject)=>{const r=db.transaction('state').objectStore('state').get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
   function write(key,value){return new Promise((resolve,reject)=>{const t=db.transaction('state','readwrite');t.objectStore('state').put(value,key);t.oncomplete=resolve;t.onerror=()=>reject(t.error);t.onabort=()=>reject(t.error);});}
   async function fetchJSON(url){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);try{const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)throw Error('자료 서버에 연결하지 못했습니다.');const bytes=Number(r.headers.get('content-length'));if(bytes>25000000)throw Error('자료 파일이 너무 큽니다.');const raw=await r.text();if(raw.length>25000000)throw Error('자료 파일이 너무 큽니다.');return C.validate(JSON.parse(raw));}finally{clearTimeout(timer);}}
-  function bilingual(parent,en,ko,tag='p',path=''){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';if(!ko)e.classList.add('translation-fallback');parent.append(e);if(path)k.dataset.translationPath=path;k.hidden=!ko;parent.append(k);}
+  function bilingual(parent,en,ko,tag='p',path=''){const e=node(tag,en,'en'),k=node(tag,ko,'ko');e.lang='en';k.lang='ko';if(!ko)e.classList.add('translation-fallback');if(path)k.dataset.translationPath=path;k.hidden=!ko;parent.append(k);parent.append(e);}
   function external(url,title){const a=node('a',title);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
   function render(){
     if(document.body.dataset.researchEnabled==='false'){

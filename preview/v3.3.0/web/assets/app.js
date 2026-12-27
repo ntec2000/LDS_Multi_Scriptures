@@ -23,10 +23,10 @@ var UI_STRINGS={
     apply:'✓ 적용',theme:'테마',font:'글꼴',
     fontsize:'글자 크기 (12–50px)',brightness:'밝기',
     light:'밝게',dark:'어둡게',sepia:'세피아',
-    lang1:'기본 언어',lang2:'추가 언어',lang2_show:'추가 언어 표시',
+    lang1:'제1 언어',lang2:'제2 언어',lang2_show:'제2 언어 표시',
     ui_lang:'앱 표시 언어',
-    lang1_desc:'경전 절에 표시되는 주요 언어',
-    lang2_desc:'각 절 아래 이탤릭으로 표시되는 보조 언어',
+    lang1_desc:'문단 위에 먼저 표시되는 언어 (기본: 한국어)',
+    lang2_desc:'문단 아래에 표시되는 언어 (기본: 영어). 불러올 수 없으면 한국어·영어로 표시합니다',
     bible_no_l2:'⚠️ 추가언어는 구약·신약 성경에서 지원되지 않습니다',
     ch_note_write:'노트 작성',ch_note_ph:'노트를 입력하세요...',
     lang_loading:'언어 데이터 불러오는 중...',net_loading:'교회 공식 사이트 접속 중',
@@ -49,10 +49,10 @@ var UI_STRINGS={
     apply:'✓ Apply',theme:'Theme',font:'Font',
     fontsize:'Font Size (12–50px)',brightness:'Brightness',
     light:'Light',dark:'Dark',sepia:'Sepia',
-    lang1:'Primary Language',lang2:'Secondary Language',lang2_show:'Show Secondary',
+    lang1:'First Language',lang2:'Second Language',lang2_show:'Show Second Language',
     ui_lang:'App Display Language',
-    lang1_desc:'The main language shown on each verse',
-    lang2_desc:'Secondary language shown below each verse (italic)',
+    lang1_desc:'Shown first, on top of each paragraph (default: Korean)',
+    lang2_desc:'Shown below each paragraph (default: English). Falls back to Korean/English if unavailable',
     bible_no_l2:'⚠️ Secondary language is not supported for the Old/New Testament',
     ch_note_write:'Write Note',ch_note_ph:'Enter note...',
     lang_loading:'Loading language data...',net_loading:'Connecting to church site',
@@ -162,7 +162,7 @@ var S={
   hl:{},bm:[],nt:{},rc:[],phl:{},
   lc:{},lcOrder:[],
   pvk:null,pvn:null,nc:'y',
-  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'sys',theme:'light',br:1.0,ui:'eng',av:''},
+  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'sys',theme:'light',br:1.0,ui:'kor',av:''},
   srch:{q:'',res:null},
   sp:{uri:'',title:'',content:null},
   phlSel:{vk:null,vn:1,t1:'',t2:'',l1:{},l2:{},c:'y'}
@@ -218,6 +218,11 @@ function readRecord(field){
 }
 function loadSt(){
   recordKeys.forEach(readRecord);
+  // 알 수 없는 언어 코드는 기본 한국어·영어로 되돌린다.
+  var codes=(typeof LANGS!=='undefined'?LANGS:[{c:'kor'},{c:'eng'}]).map(function(x){return x.c;});
+  if(codes.indexOf(S.st.l1)<0)S.st.l1='kor';
+  if(codes.indexOf(S.st.l2)<0)S.st.l2='eng';
+  if(typeof UI_STRINGS!=='undefined'&&!UI_STRINGS[S.st.ui])S.st.ui='kor';
   loadLC();
 }
 function saveRecord(field){
@@ -793,8 +798,11 @@ function doLoadCD(bid,ch,cb){
   Promise.all(proms).then(function(){
     var v1=bv1||(S.lc[ck1])||[];
     var v2=bv2||(S.lc[ck2])||[];
+    // 선택한 언어를 불러올 수 없으면 기본 한국어·영어로 표시한다.
+    if(!v1.length&&l1!=='kor'&&l1!=='eng')v1=raw.kor||[];
+    if(S.st.sl2&&l2!==l1&&!v2.length&&l2!=='kor'&&l2!=='eng')v2=(l1==='eng'?(raw.kor||[]):(raw.eng||[]));
     cb(v1,v2);
-  }).catch(function(){cb(bv1||[],bv2||[]);});
+  }).catch(function(){cb(bv1||raw.kor||[],bv2||[]);});
 }
 
 function getRawChapter(bid,ch){
