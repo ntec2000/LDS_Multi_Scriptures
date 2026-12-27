@@ -1,6 +1,6 @@
 # Android 프로젝트 정리와 서명 AAB 빌드 절차
 
-- 작성일: 2026-12-28 (Reader 3.3.9)
+- 작성일: 2026-12-28 (Reader 3.3.10에서 동기화 스크립트 추가)
 - 대상: `preview/v3.3.0/android` (최신 main 기준으로 점검함)
 
 ## 점검 결과 (2026-12-28, main 기준)
@@ -14,7 +14,7 @@
 | versionCode / versionName | 30307 / "3.3.0"으로 웹 버전(3.3.8)과 어긋나 있었음 | 이번 배치에서 30309 / "3.3.9"로 맞춤. 디버그 접미사 `-preview.9` |
 | 서명 설정 | 환경변수 `LDS_UPLOAD_KS`, `LDS_UPLOAD_PW`, `LDS_UPLOAD_ALIAS`로만 받음 | 키 파일·비밀번호를 저장소에 넣지 않는 현재 방식 유지 |
 | 빌드 스크립트 | `preview/v3.3.0/build-android.ps1`은 디버그 APK(`assembleDebug`)만 만듦 | AAB는 아래 절차로 `bundleRelease` 실행 |
-| 웹 자산 복사 | 스크립트가 `preview/v3.3.0/web/` 복사본을 앱 자산으로 넣음 | ⚠️ `web/`은 옛 복사본이라 루트(`index.html`, `assets/`, `study/`)의 최신 기능이 빠질 수 있음. AAB 빌드 전에 루트 기준으로 동기화 필수 |
+| 웹 자산 복사 | 3.3.10부터 `sync-android-web.cjs`가 루트 자산을 `preview/v3.3.0/web/`로 동기화하고, 빌드 스크립트가 빌드 전에 동기화를 실행함 | `--check`로 어긋남 검사 가능. 옛 복사본이 그대로 들어갈 위험 제거 |
 
 ## ⚠️ 패키지 이름 `com.lds.scripture` 결정 필요 (Peter)
 
@@ -34,11 +34,11 @@
 업로드 키(keystore)와 비밀번호 — **Peter가 직접 만들고 보관한다.
 키와 비밀번호는 GitHub·채팅에 올리지 않는다.**
 
-1. 웹 자산을 루트 기준으로 동기화한다. `preview/v3.3.0/web/`에 루트의
-   `index.html`, `assets/`, `study/`, `sw.js`, `manifest.webmanifest`,
-   `icons/`, `install.html`을 최신으로 맞춘다. (자동 동기화 스크립트는
-   아직 없으므로, 동기화 후 성구 익히기·번역 저장 파일이 들어갔는지
-   확인한다.)
+1. 웹 자산을 루트 기준으로 동기화한다:
+   `node preview/v3.3.0/sync-android-web.cjs` (검사만 하려면 `--check`).
+   빌드 스크립트(`build-android.ps1`)도 빌드 전에 동기화를 실행한다.
+   `-Release`를 붙이면 디버그 APK 대신 서명 AAB(`bundleRelease`)를
+   만들어 `dist/`에 넣는다. 서명 환경변수가 없으면 중단한다.
 2. `preview/v3.3.0/android/app/build.gradle`에서 `versionCode`가 이전
    업로드보다 큰지, `versionName`이 출시 버전과 같은지 확인한다.
 3. 환경변수를 설정한다 (값은 Peter만 안다).
@@ -68,8 +68,7 @@
 
 ## 남은 정리 과제
 
-- `preview/v3.3.0/web/` 복사본을 루트에서 자동 동기화하는 스크립트 추가
-  (지금은 수동 동기화라 옛 자산이 들어갈 위험이 있다).
+- 실기기 확인은 docs/real-device-checklist.md 목록으로 진행한다.
 - Google Play PR #1은 옛 버전 기준이므로, 이 문서와
   `docs/play-store/` 자료를 기준으로 새로 작업하고 PR #1은 닫을지
   Peter가 결정한다.
