@@ -8,11 +8,11 @@ android {
     androidResources { ignoreAssetsPattern "!.git:!.svn:!qa" }
 
     defaultConfig {
-        applicationId "com.lds.scripture"
+        applicationId "com.lds.scripture" // DECISION NEEDED before first Play upload: see docs/android-release.md
         minSdk 23
         targetSdk 36
-        versionCode 30307
-        versionName "3.3.0"
+        versionCode 30309 // Reader 3.3.9; must increase for every Play upload
+        versionName "3.3.9"
     }
 
     signingConfigs {
@@ -27,7 +27,7 @@ android {
     buildTypes {
         debug {
             applicationIdSuffix ".preview"
-            versionNameSuffix "-preview.7"
+            versionNameSuffix "-preview.9"
         }
         release {
             minifyEnabled false

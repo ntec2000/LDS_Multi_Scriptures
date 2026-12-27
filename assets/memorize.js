@@ -1,6 +1,7 @@
-/* Scripture memorization practice (Reader 3.3.8, 2026-12-28)
+/* Scripture memorization practice (Reader 3.3.9, 2026-12-28)
  * Method follows docs/memorization.md: read aloud, hide words step by step,
- * first-letter hints, flash cards, and spaced review (1/3/7/14/30 days).
+ * first-letter hints, flash cards, cloze blanks, source quiz, matching,
+ * and spaced review (1/3/7/14/30 days).
  * No scripture text or key phrases are stored here. Practice uses only the
  * existing doctrinal-mastery references (assets/doctrinal-mastery.js) and
  * the official-language verse text already bundled with the reader.
@@ -69,6 +70,84 @@
     out.due = dueEntries(entries, progress, today).length;
     return out;
   }
+
+  /* ---------- practice generators (pure, seeded, testable) ---------- */
+  function seedHash(seed) {
+    var h = 2166136261, str = String(seed == null ? '' : seed);
+    for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return h >>> 0;
+  }
+  function rng(seed) {
+    var a = seedHash(seed) || 1;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function shuffleSeeded(list, seed) {
+    var out = (list || []).slice(), r = rng(seed);
+    for (var i = out.length - 1; i > 0; i--) {
+      var j = Math.floor(r() * (i + 1)), tmp = out[i]; out[i] = out[j]; out[j] = tmp;
+    }
+    return out;
+  }
+  // Forgiving answer check: spacing, punctuation and case do not matter.
+  function normalizeAnswer(text) {
+    return String(text == null ? '' : text).toLowerCase().replace(/[^\w\u3131-\uD79D]/g, '');
+  }
+  // Blank out evenly spaced words. Returns display text and the answers.
+  function makeCloze(text, seed) {
+    var words = String(text == null ? '' : text).split(/\s+/).filter(Boolean);
+    if (!words.length) return { display: '', answers: [], blanks: [] };
+    var count = Math.max(1, Math.min(6, Math.floor(words.length / 5)));
+    var candidates = words.map(function (w, i) { return i; })
+      .filter(function (i) { return normalizeAnswer(words[i]).length >= 2; });
+    if (!candidates.length) candidates = words.map(function (w, i) { return i; });
+    count = Math.min(count, candidates.length);
+    // One blank per segment so blanks spread across the passage.
+    var r = rng(seed), picked = [];
+    for (var k = 0; k < count; k++) {
+      var seg = candidates.slice(Math.floor(k * candidates.length / count),
+        Math.floor((k + 1) * candidates.length / count));
+      if (seg.length) picked.push(seg[Math.floor(r() * seg.length)]);
+    }
+    picked.sort(function (a, b) { return a - b; });
+    var answers = picked.map(function (i) { return words[i]; });
+    var display = words.map(function (w, i) {
+      var n = picked.indexOf(i);
+      return n >= 0 ? '____(' + (n + 1) + ')' : w;
+    }).join(' ');
+    return { display: display, answers: answers, blanks: picked };
+  }
+  function checkCloze(answers, inputs) {
+    var results = (answers || []).map(function (a, i) {
+      return normalizeAnswer(a) !== '' && normalizeAnswer(a) === normalizeAnswer((inputs || [])[i]);
+    });
+    var correct = results.filter(Boolean).length;
+    return { results: results, correct: correct, total: results.length,
+      all: results.length > 0 && correct === results.length };
+  }
+  // "Which reference is this passage?" — distractors prefer the same course.
+  function sourceQuiz(allEntries, entry, seed, count) {
+    var n = Math.max(2, count || 4), id = entryId(entry);
+    var others = (allEntries || []).filter(function (e) { return entryId(e) && entryId(e) !== id; });
+    var same = shuffleSeeded(others.filter(function (e) { return e.course === entry.course; }), seed);
+    var rest = shuffleSeeded(others.filter(function (e) { return e.course !== entry.course; }), seed);
+    var choices = shuffleSeeded([entry].concat(same.concat(rest).slice(0, n - 1)), String(seed) + ':order');
+    return { answerId: id, choiceIds: choices.map(entryId) };
+  }
+  // Matching round: left column in order, right column shuffled.
+  function matchRound(allEntries, seed, count) {
+    var n = Math.max(2, count || 4);
+    var picked = shuffleSeeded((allEntries || []).filter(function (e) { return entryId(e); }), seed).slice(0, n);
+    var pairIds = picked.map(entryId);
+    var shuffledIds = shuffleSeeded(pairIds, String(seed) + ':match');
+    if (pairIds.length > 1 && shuffledIds.join() === pairIds.join())
+      shuffledIds = shuffledIds.slice(1).concat(shuffledIds[0]);
+    return { pairIds: pairIds, shuffledIds: shuffledIds };
+  }
   function storage() {
     try { return root.localStorage || (typeof localStorage !== 'undefined' ? localStorage : null); }
     catch (e) { return null; }
@@ -96,6 +175,8 @@
   var api = { entryId: entryId, refText: refText, maskText: maskText, isoDay: isoDay,
     addDays: addDays, nextReview: nextReview, dueEntries: dueEntries, summary: summary,
     loadProgress: loadProgress, saveProgress: saveProgress, markResult: markResult,
+    shuffleSeeded: shuffleSeeded, normalizeAnswer: normalizeAnswer, makeCloze: makeCloze,
+    checkCloze: checkCloze, sourceQuiz: sourceQuiz, matchRound: matchRound,
     INTERVALS: INTERVALS, COURSES: COURSES, KEY: KEY };
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
   root.ScriptureMemorize = api;
@@ -127,13 +208,72 @@
   }
 
   var filter = 'due', current = null, level = 0, flipped = false, loaded = null, loading = false;
+  var mode = 'card', bigText = false, cloze = null, clozeResult = null;
+  var quiz = null, quizPicked = null, match = null;
+  function resetPractice() { cloze = null; clozeResult = null; quiz = null; quizPicked = null; }
+  function entryById(id) { return entries().filter(function (e) { return entryId(e) === id; })[0] || null; }
 
   root.memOpen = function () { if (root.closeSidebar) closeSidebar(); current = null; render(); };
   root.memFilter = function (f) { filter = f; current = null; render(); };
   root.memPick = function (id) {
-    current = entries().filter(function (e) { return entryId(e) === id; })[0] || null;
-    level = 0; flipped = false; loaded = null; render(); loadText();
+    current = entryById(id);
+    level = 0; flipped = mode !== 'card'; loaded = null; resetPractice(); render(); loadText();
   };
+  root.memMode = function (m) {
+    mode = m; resetPractice(); flipped = mode !== 'card';
+    if (mode === 'match') startMatch(); else render();
+    if (current && !loaded) loadText();
+  };
+  root.memBig = function () { bigText = !bigText; render(); };
+  root.memClozeCheck = function () {
+    if (!cloze || !current) return;
+    var inputs = cloze.answers.map(function (_, i) {
+      var el = document.getElementById('mem-cloze-' + i); return el ? el.value : '';
+    });
+    clozeResult = checkCloze(cloze.answers, inputs);
+    markResult(current, clozeResult.all);
+    render();
+  };
+  root.memQuizPick = function (id) {
+    if (!quiz || quizPicked || !current) return;
+    quizPicked = id;
+    markResult(current, id === quiz.answerId);
+    render();
+  };
+  root.memMatchLeft = function (id) { if (match && !match.done[id]) { match.sel = id; render(); } };
+  root.memMatchRight = function (id) {
+    if (!match || !match.sel || match.done[id]) return;
+    if (match.sel === id) {
+      match.done[id] = true;
+      if (!match.missed[id]) { var e = entryById(id); if (e) markResult(e, true); }
+      match.sel = null;
+    } else { match.missed[match.sel] = true; match.wrong = id; }
+    render();
+  };
+  function startMatch() {
+    var pool = visibleEntries().length >= 4 ? visibleEntries() : entries();
+    var round = matchRound(pool, 'match:' + Date.now(), 4);
+    match = { pairIds: round.pairIds, shuffledIds: round.shuffledIds,
+      texts: {}, done: {}, missed: {}, sel: null, wrong: null, loading: true };
+    render();
+    var queue = round.pairIds.slice();
+    (function next() {
+      if (!queue.length) { if (match) { match.loading = false; render(); } return; }
+      var e = entryById(queue.shift());
+      if (!e || !root.doLoadCD) { next(); return; }
+      doLoadCD(e.book, e.chapter, function (v1, v2) {
+        function pick(arr) {
+          var out = [];
+          e.ranges.forEach(function (r) {
+            for (var v = r[0]; v <= r[1]; v++) if (arr && arr[v - 1]) out.push(clean(arr[v - 1]));
+          });
+          return out.join(' ');
+        }
+        if (match) match.texts[entryId(e)] = { l1: pick(v1), l2: pick(v2) };
+        next();
+      });
+    })();
+  }
   root.memLevel = function (v) { level = Math.max(0, Math.min(3, Number(v) || 0)); flipped = true; render(); };
   root.memFlip = function () { flipped = !flipped; render(); };
   root.memMark = function (know) {
@@ -205,29 +345,112 @@
         COURSES.map(function (c) { return [c, courseName(c)]; })).map(function (f) {
           return '<button style="' + btn + (filter === f[0] ? ';font-weight:700;outline:2px solid var(--accent)' : '') +
             '" onclick="memFilter(\'' + f[0] + '\')">' + esc(f[1]) + '</button>';
-        }).join('') + '</div>';
-    if (current) {
+        }).join('') + '</div>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap" role="group" aria-label="' + L('연습 방식', 'Practice mode') + '">' +
+      [['card', L('플래시 카드', 'Flash card')], ['cloze', L('빈칸 채우기', 'Fill in blanks')],
+       ['quiz', L('출처 맞히기', 'Guess the reference')], ['match', L('짝 맞추기', 'Matching')]].map(function (m) {
+          return '<button style="' + btn + (mode === m[0] ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
+            '" aria-pressed="' + (mode === m[0]) + '" onclick="memMode(\'' + m[0] + '\')">' + esc(m[1]) + '</button>';
+        }).join('') +
+      '<button style="' + btn + (bigText ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
+      '" aria-pressed="' + bigText + '" onclick="memBig()">' + L('큰 글씨', 'Large text') + '</button></div>';
+    var fs1 = bigText ? 26 : 19, fs2 = bigText ? 21 : 16;
+    function passageHtml(l1, l2) {
+      var h = '';
+      if (l1) h += '<p style="margin:0;font-size:' + fs1 + 'px;line-height:1.8;font-weight:' + (bigText ? 700 : 400) + '">' + esc(l1) + '</p>';
+      if (l2) h += '<p style="margin:0;font-size:' + fs2 + 'px;line-height:1.8;opacity:.85">' + esc(l2) + '</p>';
+      return h;
+    }
+    if (mode === 'match' && match) {
+      var doneCount = Object.keys(match.done).length;
+      html += '<div style="border:2px solid var(--border);border-radius:14px;padding:16px;display:grid;gap:12px">' +
+        '<b style="font-size:' + fs2 + 'px">' + L('출처와 말씀을 짝 맞춰 보세요', 'Match each reference with its passage') +
+        ' (' + doneCount + '/' + match.pairIds.length + ')</b>';
+      if (match.loading) html += '<p>' + L('본문을 불러오는 중입니다…', 'Loading passages…') + '</p>';
+      else if (doneCount === match.pairIds.length)
+        html += '<p style="font-size:' + fs1 + 'px;font-weight:700">✓ ' + L('모두 맞혔어요!', 'All matched!') + '</p>' +
+          '<button style="' + btn + ';font-weight:700" onclick="memMode(\'match\')">' + L('새 짝 맞추기', 'New matching round') + '</button>';
+      else {
+        html += '<div style="display:grid;grid-template-columns:1fr 1.4fr;gap:10px;align-items:start"><div style="display:grid;gap:8px">' +
+          match.pairIds.map(function (id) {
+            var e = entryById(id);
+            return '<button style="' + btn + ';font-size:' + fs2 + 'px;text-align:left' +
+              (match.done[id] ? ';opacity:.55' : '') + (match.sel === id ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
+              '" ' + (match.done[id] ? 'disabled' : '') + ' onclick="memMatchLeft(\'' + esc(id) + '\')">' +
+              (match.done[id] ? '✓ ' : '') + esc(e ? refLabel(e) : id) + '</button>';
+          }).join('') + '</div><div style="display:grid;gap:8px">' +
+          match.shuffledIds.map(function (id) {
+            var t = match.texts[id] || {};
+            var snippet = (t.l1 || '').slice(0, 90) + ((t.l1 || '').length > 90 ? '…' : '');
+            var snippet2 = (t.l2 || '').slice(0, 90) + ((t.l2 || '').length > 90 ? '…' : '');
+            return '<button style="' + btn + ';text-align:left;line-height:1.6' +
+              (match.done[id] ? ';opacity:.55' : '') + (match.wrong === id ? ';outline:3px solid #c0392b' : '') +
+              '" ' + (match.done[id] ? 'disabled' : '') + ' onclick="memMatchRight(\'' + esc(id) + '\')">' +
+              '<span style="font-size:' + fs2 + 'px">' + esc(snippet || L('본문을 불러오지 못했습니다', 'Passage unavailable')) + '</span>' +
+              (snippet2 ? '<br><span style="opacity:.8">' + esc(snippet2) + '</span>' : '') + '</button>';
+          }).join('') + '</div></div>' +
+          '<p style="margin:0;font-size:14px;opacity:.8">' +
+          (match.sel ? L('이제 오른쪽에서 맞는 말씀을 고르세요.', 'Now choose the matching passage on the right.')
+                     : L('먼저 왼쪽 출처를 고르세요.', 'Choose a reference on the left first.')) + '</p>';
+      }
+      html += '</div>';
+    }
+    if (current && mode !== 'match') {
       var r = progress[entryId(current)];
-      html += '<div style="border:1px solid var(--border);border-radius:14px;padding:16px;display:grid;gap:12px">' +
+      var hideRef = mode === 'quiz' && !quizPicked;
+      html += '<div style="border:2px solid var(--border);border-radius:14px;padding:16px;display:grid;gap:12px">' +
         '<div style="font-size:13px;opacity:.75">' + esc(courseName(current.course)) + ' · ' + esc(statusLabel(r)) + '</div>' +
-        '<button style="' + btn + ';font-size:20px;font-weight:700;padding:18px" onclick="memFlip()">' +
-        esc(refLabel(current)) + '<br><span style="font-size:13px;font-weight:400;opacity:.75">' +
-        (flipped ? L('눌러서 출처만 보기', 'Tap to hide the text') : L('출처를 보고 말씀을 말해 본 뒤 눌러 확인하세요', 'Say the passage, then tap to check')) +
+        '<button style="' + btn + ';font-size:' + (bigText ? 26 : 20) + 'px;font-weight:700;padding:18px" onclick="memFlip()">' +
+        esc(hideRef ? L('이 말씀의 출처는 어디일까요?', 'Where is this passage from?') : refLabel(current)) +
+        '<br><span style="font-size:13px;font-weight:400;opacity:.75">' +
+        (mode === 'card'
+          ? (flipped ? L('눌러서 출처만 보기', 'Tap to hide the text') : L('출처를 보고 말씀을 말해 본 뒤 눌러 확인하세요', 'Say the passage, then tap to check'))
+          : L('제1 언어가 위에, 제2 언어가 아래에 나옵니다', 'First language on top, second language below')) +
         '</span></button>';
-      if (flipped) {
+      if (flipped || mode !== 'card') {
         if (!loaded) html += '<p>' + L('본문을 불러오는 중입니다…', 'Loading the passage…') + '</p>';
         else if (!loaded.l1 && !loaded.l2) html += '<p>' + L('이 성구의 본문을 불러오지 못했습니다. 본문에서 직접 열어 확인해 주세요.', 'Could not load this passage. Open it in the reader to check.') + '</p>';
-        else {
-          if (loaded.l1) html += '<p style="margin:0;font-size:19px;line-height:1.8">' + esc(maskText(loaded.l1, level)) + '</p>';
-          if (loaded.l2) html += '<p style="margin:0;font-size:16px;line-height:1.8;opacity:.8">' + esc(maskText(loaded.l2, level)) + '</p>';
+        else if (mode === 'cloze') {
+          if (!cloze) cloze = makeCloze(loaded.l1 || loaded.l2, entryId(current));
+          html += passageHtml(cloze.display, loaded.l1 ? loaded.l2 : '');
+          html += cloze.answers.map(function (a, i) {
+            var res = clozeResult ? clozeResult.results[i] : null;
+            return '<label style="display:grid;gap:4px;font-size:' + fs2 + 'px">' + L('빈칸', 'Blank') + ' ' + (i + 1) +
+              (res === null ? '' : res ? ' ✓' : ' ✗ ' + L('정답', 'Answer') + ': ' + esc(a)) +
+              '<input id="mem-cloze-' + i + '" type="text" autocomplete="off" style="font-size:' + fs1 +
+              'px;padding:12px;border:2px solid var(--border);border-radius:10px;background:var(--bg2);color:var(--fg)"></label>';
+          }).join('');
+          if (clozeResult) html += '<p style="margin:0;font-size:' + fs2 + 'px;font-weight:700">' +
+            (clozeResult.all ? '✓ ' + L('모두 맞혔어요!', 'All correct!')
+              : clozeResult.correct + '/' + clozeResult.total + ' ' + L('맞혔어요. 내일 다시 복습해요.', 'correct. Review again tomorrow.')) + '</p>';
+          else html += '<button style="' + btn + ';font-weight:700;font-size:' + fs2 + 'px" onclick="memClozeCheck()">' +
+            L('확인하기', 'Check answers') + '</button>';
+        } else if (mode === 'quiz') {
+          if (!quiz) quiz = sourceQuiz(all, current, entryId(current) + ':' + (r && r.count || 0));
+          html += passageHtml(loaded.l1, loaded.l2);
+          html += '<div style="display:grid;gap:8px">' + quiz.choiceIds.map(function (id) {
+            var e = entryById(id), mark = '';
+            if (quizPicked && id === quiz.answerId) mark = ';font-weight:700;outline:3px solid #1e8449';
+            else if (quizPicked === id) mark = ';outline:3px solid #c0392b';
+            return '<button style="' + btn + ';font-size:' + fs2 + 'px;text-align:left' + mark + '" ' +
+              (quizPicked ? 'disabled' : '') + ' onclick="memQuizPick(\'' + esc(id) + '\')">' +
+              esc(e ? refLabel(e) : id) + '</button>';
+          }).join('') + '</div>';
+          if (quizPicked) html += '<p style="margin:0;font-size:' + fs2 + 'px;font-weight:700">' +
+            (quizPicked === quiz.answerId ? '✓ ' + L('맞혔어요!', 'Correct!')
+              : '✗ ' + L('정답은', 'The answer is') + ' ' + esc(refLabel(current)) + L('입니다. 내일 다시 복습해요.', '. Review again tomorrow.')) + '</p>';
+        } else {
+          html += passageHtml(maskText(loaded.l1, level), maskText(loaded.l2, level));
+          html += '<label style="display:grid;gap:6px;font-size:14px">' +
+            L('가리기 단계', 'Hide words') + ': ' +
+            [L('전체 보기', 'Full text'), L('절반 가리기', 'Hide half'), L('첫 글자만', 'First letters'), L('모두 가리기', 'Hide all')][level] +
+            '<input type="range" min="0" max="3" step="1" value="' + level + '" onchange="memLevel(this.value)" aria-label="' + L('가리기 단계', 'Hide words') + '"></label>';
         }
-        html += '<label style="display:grid;gap:6px;font-size:14px">' +
-          L('가리기 단계', 'Hide words') + ': ' +
-          [L('전체 보기', 'Full text'), L('절반 가리기', 'Hide half'), L('첫 글자만', 'First letters'), L('모두 가리기', 'Hide all')][level] +
-          '<input type="range" min="0" max="3" step="1" value="' + level + '" onchange="memLevel(this.value)" aria-label="' + L('가리기 단계', 'Hide words') + '"></label>' +
-          '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
-          '<button style="' + btn + '" onclick="memMark(false)">↺ ' + L('다시 보기 (내일 복습)', 'Again (review tomorrow)') + '</button>' +
-          '<button style="' + btn + ';font-weight:700" onclick="memMark(true)">✓ ' + L('외웠어요', 'I know it') + '</button>' +
+        html += '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+          (mode === 'card'
+            ? '<button style="' + btn + '" onclick="memMark(false)">↺ ' + L('다시 보기 (내일 복습)', 'Again (review tomorrow)') + '</button>' +
+              '<button style="' + btn + ';font-weight:700" onclick="memMark(true)">✓ ' + L('외웠어요', 'I know it') + '</button>'
+            : '') +
           '<button style="' + btn + '" onclick="memRead()">' + L('본문에서 읽기', 'Read in context') + '</button></div>';
       }
       html += '</div>';
@@ -241,8 +464,8 @@
         '<div class="qi-sub">' + esc(courseName(e.course)) + ' · ' + esc(statusLabel(r)) + '</div></div></button>';
     });
     html += '<p style="font-size:12px;opacity:.7;margin:0">' +
-      L('교리 익히기 성구 출처 목록을 사용합니다. 핵심 문구는 넣지 않았으며, 본문은 앱에 있는 공식 언어 본문 그대로입니다. 공식 목록(100개)과의 대조와 핵심 문구 사용 범위는 확인이 남아 있습니다.',
-        'Uses the doctrinal mastery reference list. Key phrases are not included; the text is the bundled official-language text. Checking against the current official list and key-phrase permission is still pending.') +
+      L('교리 익히기 성구 출처 목록을 사용합니다. 핵심 문구는 넣지 않았으며, 본문은 앱에 있는 공식 언어 본문 그대로입니다. 공식 목록(100개)과의 대조 절차는 docs/doctrinal-mastery-reconciliation.md에 있으며, 핵심 문구 사용 범위는 확인이 남아 있습니다.',
+        'Uses the doctrinal mastery reference list. Key phrases are not included; the text is the bundled official-language text. See docs/doctrinal-mastery-reconciliation.md for the official-list check; key-phrase permission is still pending.') +
       ' <a href="' + esc((root.DoctrinalMastery && root.DoctrinalMastery.source) || '') + '?lang=' + (kor() ? 'kor' : 'eng') +
       '" target="_blank" rel="noopener noreferrer">' + L('공식 자료 열기 ↗', 'Open official material ↗') + '</a></p></div>';
     sc.innerHTML = html;

@@ -36,6 +36,9 @@ settings, and any language that cannot be loaded falls back to Korean and Englis
   Records stay on your device and can be exported to a file.
 • Search in Korean and English together, or jump straight to a book, chapter, and verse.
 • Doctrinal mastery passages, reading plans with progress, and a verse of the day.
+• Memorize passages with flash cards, hide-words steps, fill-in-the-blanks,
+  a guess-the-reference quiz, matching, and a spaced review schedule.
+  Your progress stays on your device.
 • Chapters with official audio can be played in the app (internet required).
 
 ■ Comfortable reading
@@ -55,9 +58,10 @@ Developer: Peter S. Choi / Sang-Mi Consulting Ltd.
 ## Release notes (first release, 500 characters max)
 
 ```
-First release of Multilingual Scriptures.
+First release of Multilingual Scriptures. (Reader 3.3.9)
 • Paragraph-by-paragraph reading in two languages (Korean and English by default)
 • Church library materials in both languages, study material translation with saving
+• Memorize passages: flash cards, fill-in-the-blanks, reference quiz, matching, review schedule
 • Bookmarks, highlights, notes, tags, notebooks, search, reading plans, verse of the day
 • No ads, no account — study records stay on your device.
 ```

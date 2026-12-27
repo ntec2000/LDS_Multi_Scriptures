@@ -1,6 +1,7 @@
 # 다국어 경전 — Google Play 출시 준비 자료
 
 Peter가 Play Console에 그대로 복사해 넣을 수 있게 정리한 자료입니다.
+기준 버전: Reader 3.3.9 (2026-12-28 최종 점검).
 최종 목표는 Google Play 스토어 출시이며, 이 폴더가 그 준비물 모음입니다.
 
 | 파일 | 내용 |
@@ -11,6 +12,7 @@ Peter가 Play Console에 그대로 복사해 넣을 수 있게 정리한 자료�
 | [screenshots-guide.md](screenshots-guide.md) | 스크린샷 찍는 방법과 권장 화면 8장 |
 | [privacy-and-data-safety.md](privacy-and-data-safety.md) | 개인정보처리방침 공개 URL과 데이터 보안 설문 답 |
 | [../privacy-policy.md](../privacy-policy.md) | 개인정보처리방침 본문 (공개 URL로 사용) |
+| [../android-release.md](../android-release.md) | Android 점검 결과, 서명 AAB 빌드 절차, 패키지 이름 결정 사항 |
 | [images/icon-512.svg](images/icon-512.svg) | 앱 아이콘 512×512 원본 |
 | [images/feature-graphic-1024x500.svg](images/feature-graphic-1024x500.svg) | 그래픽 이미지 1024×500 원본 |
 
@@ -44,7 +46,7 @@ Peter가 Play Console에 그대로 복사해 넣을 수 있게 정리한 자료�
 1. Play Console 개발자 계정 가입과 등록비 결제
 2. 업로드 키(keystore) 만들기와 비밀번호 보관 — 절대 GitHub에 올리지 않기
 3. 패키지 이름 확정 (위 주의 참고)
-4. 서명된 AAB 빌드와 업로드
+4. 서명된 AAB 빌드와 업로드 ([../android-release.md](../android-release.md) 절차 참고)
 5. 개인 계정이면 비공개 테스트 12명·14일 요건 채우기
 6. 실기기 스크린샷 찍기 ([screenshots-guide.md](screenshots-guide.md))
 
