@@ -37,3 +37,32 @@ assert.deepStrictEqual([s.total, s.started, s.memorized, s.due], [96, 2, 1, 1]);
 assert.strictEqual(s.byCourse.ot.total, 24);
 assert.strictEqual(s.byCourse.nt.memorized, 1);
 console.log('test-memorize: ok');
+
+// --- 3.3.9: 빈칸 채우기 ---
+const cloze = mem.makeCloze('alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu', 'seed1');
+assert.ok(cloze.answers.length >= 1 && cloze.answers.length <= 6);
+assert.ok(cloze.display.includes('____(1)'));
+assert.deepStrictEqual(mem.makeCloze('alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu', 'seed1'), cloze, '같은 seed면 같은 빈칸');
+assert.deepStrictEqual(mem.makeCloze('', 'x'), { display: '', answers: [], blanks: [] });
+const checked = mem.checkCloze(['Alpha,', '베타'], [' alpha ', '베타!']);
+assert.deepStrictEqual([checked.correct, checked.total, checked.all], [2, 2, true], '띄어쓰기·문장부호·대소문자 너그럽게');
+assert.strictEqual(mem.checkCloze(['alpha'], ['beta']).all, false);
+assert.strictEqual(mem.checkCloze([], []).all, false);
+
+// --- 3.3.9: 출처 맞히기 퀴즈 ---
+const quiz = mem.sourceQuiz(dm.entries, dm.entries[0], 'q1');
+assert.strictEqual(quiz.choiceIds.length, 4);
+assert.ok(quiz.choiceIds.includes(quiz.answerId));
+assert.strictEqual(new Set(quiz.choiceIds).size, 4, '보기 중복 없음');
+assert.deepStrictEqual(mem.sourceQuiz(dm.entries, dm.entries[0], 'q1'), quiz, '같은 seed면 같은 퀴즈');
+// 보기는 같은 과정(ot)에서 우선 뽑힌다
+const byId = Object.fromEntries(dm.entries.map(e => [mem.entryId(e), e]));
+assert.ok(quiz.choiceIds.every(id => byId[id].course === 'ot'));
+
+// --- 3.3.9: 짝 맞추기 ---
+const round = mem.matchRound(dm.entries, 'm1', 4);
+assert.strictEqual(round.pairIds.length, 4);
+assert.deepStrictEqual([...round.shuffledIds].sort(), [...round.pairIds].sort(), '같은 짝들의 순서만 다름');
+assert.notDeepStrictEqual(round.shuffledIds, round.pairIds, '오른쪽 순서는 섞여 있음');
+assert.deepStrictEqual(mem.matchRound(dm.entries, 'm1', 4), round);
+console.log('test-memorize 3.3.9 practice: ok');
