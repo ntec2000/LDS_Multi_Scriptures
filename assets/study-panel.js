@@ -25,6 +25,21 @@
     for(const a of (data.articles||[]))out.set(a.series+':'+a.number,a);
    }catch(e){/* 자료가 없으면 빈 상태로 표시한다 */}
   }
+  // 수집 자료(study/data/): 목록을 읽고 글 파일을 가져와 같은 모양으로 맞춘다.
+  // 검수 상태는 그대로 표시하며, 번역이 없는 글은 제목·출처만 연결한다.
+  try{const r=await fetch('study/data/index.json',{cache:'no-store'});
+   if(r.ok){const index=await r.json();
+    for(const entry of (index.articles||[])){
+     try{const fr=await fetch('study/data/'+entry.file,{cache:'no-store'});if(!fr.ok)continue;
+      const a=await fr.json();
+      out.set(a.kind+':'+a.number,{series:a.kind==='knowy'?'knowhy':'evidence',
+       number:a.number,title:a.sourceTitle,titleKo:a.titleKo||'',
+       references:(a.refs||[]),status:(a.translation||{}).status||'collected',
+       sourceUrl:a.sourceUrl});
+     }catch(e){/* 한 글이 깨져도 나머지는 표시한다 */}
+    }
+   }
+  }catch(e){/* 수집 목록이 없으면 빈 상태로 표시한다 */}
   return [...out.values()];
  }
  window.openStudyPanel=function(){

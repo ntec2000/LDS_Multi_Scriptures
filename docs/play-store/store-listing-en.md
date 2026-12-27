@@ -58,7 +58,7 @@ Developer: Peter S. Choi / Sang-Mi Consulting Ltd.
 ## Release notes (first release, 500 characters max)
 
 ```
-First release of Multilingual Scriptures. (Reader 3.3.9)
+First release of Multilingual Scriptures. (Reader 3.3.11)
 • Paragraph-by-paragraph reading in two languages (Korean and English by default)
 • Church library materials in both languages, study material translation with saving
 • Memorize passages: flash cards, fill-in-the-blanks, reference quiz, matching, review schedule

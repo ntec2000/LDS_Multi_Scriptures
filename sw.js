@@ -2,7 +2,7 @@
    - 앱 파일·내장 경전 데이터(한·영)를 첫 방문 때 저장 → 이후 인터넷 없이 실행
    - 화면 파일(index.html)은 인터넷이 있으면 항상 최신으로 받아 자동 업데이트
    - 교회 사이트 자료(자료실·다국어 경전·찬송가·영상)는 저장하지 않고 항상 실시간 */
-var VERSION = 'lds-web-v3.3.0-r26';
+var VERSION = 'lds-web-v3.3.0-r27';
 var FONT_CACHE = 'lds-fonts-v1';
 var CORE = [
   'study/books.html','study/books.js','study/books.css',
@@ -10,7 +10,7 @@ var CORE = [
   'study/hub.html','study/hub.css','study/hub-core.js','study/hub-data.js','study/hub-catalog.js','study/hub.js','assets/study-panel.js','assets/p0-study.js','assets/memorize.js','assets/knowy-pipeline.js','assets/translate-store.js',
   'assets/doctrinal-mastery.js',
   'assets/search-core.js','assets/search-update.js','assets/app-info.js','assets/search-info.css',
-  'study/index.html','study/study.css','study/device-translation.js','study/core.js','study/viewer.js','study/sources.js','study/bundled.json','study/privacy.html',
+  'study/data/index.json','study/index.html','study/study.css','study/device-translation.js','study/core.js','study/viewer.js','study/sources.js','study/bundled.json','study/privacy.html',
   './', 'index.html', 'manifest.webmanifest',
   'assets/data.js', 'assets/hymns_override.js', 'assets/app.js',
   'assets/v211.js', 'assets/v212.js', 'assets/v217.js', 'assets/v300.js', 'assets/v310.js',

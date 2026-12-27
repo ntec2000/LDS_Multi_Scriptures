@@ -1,4 +1,4 @@
-# LDS 다국어 경전 Reader 3.3.10
+# LDS 다국어 경전 Reader 3.3.11
 
 다국어로 읽을 수 있는 경전 앱입니다. 문단마다 **제1 언어가 위에, 제2 언어가 아래에** 표시되며 기본값은 한국어 위, 영어 아래입니다. 언어 설정에서 제1·제2 언어를 선택할 수 있고, 불러올 수 없는 언어는 기본 한국어·영어로 표시됩니다. 번역은 교회 공식 번역본과 교회 번역 지침을 따릅니다.
 
@@ -9,7 +9,7 @@
 
 작업 기록은 [RELEASE-REPORT.md](RELEASE-REPORT.md), 기능 범위는 [FEATURES-ko-en.md](FEATURES-ko-en.md), 업데이트 이력은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
 
-KnoWhy/Evidence는 수집·번역 파이프라인(스키마 검증·상태 전이·원문 변경 감지)까지 준비됐고, 실제 글 수집·검수 번역은 사용 범위 확인 후 진행합니다. 교리 익히기 공식 목록(100개) 대조 절차와 Android 서명 AAB·플레이 출시 준비는 docs/doctrinal-mastery-reconciliation.md, docs/android-release.md, docs/play-store/에 정리했으며, 실제 Android 기기 검증과 정식 스토어 출시는 남았습니다.
+교회 허가를 받았다고 Peter가 확인해(2026-12-28) KnoWhy·Evidence 수집 도구를 실행 단계로 올렸습니다(preview/v3.3.0/collect-knowy.cjs, 글 한 개씩 수집, 저장 번역 재사용, 바뀐 문단만 재번역, 검수 후에만 검수 완료 표시). 아직 수집·번역이 끝난 글은 없습니다. 교리 익히기 목록은 현재 공식 핵심 자료와 대조해 과정별 24개·총 96개가 정확히 맞습니다(docs/doctrinal-mastery-reconciliation.md). Android 서명 AAB·플레이 출시 준비는 docs/android-release.md, docs/play-store/에 정리했으며, 계정·업로드 키·패키지 이름 확정·실기기 검증·스크린샷은 남았습니다.
 
 ---
 
