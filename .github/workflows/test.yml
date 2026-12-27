@@ -17,5 +17,6 @@ jobs:
         with:
           node-version: "20"
       - name: Node 테스트 실행
+        working-directory: preview/v3.3.0
         run: |
-          for f in tests/*.cjs test-*.cjs; do [ -f "$f" ] && node "$f"; done
+          for f in test-*.cjs; do echo "== $f"; node "$f" || exit 1; done
