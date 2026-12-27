@@ -1,4 +1,4 @@
-# 기능 범위 / Feature scope (Reader 3.3.9)
+# 기능 범위 / Feature scope (Reader 3.3.10)
 
 | 기능 / Feature | 현재 범위 / Status |
 |---|---|
@@ -19,6 +19,6 @@
 | KnoWhy/Evidence corpus | Panel, data format, collection/translation rules and pipeline code ready (schema validation, collected→draft→reviewed transitions, source-change detection, official-Korean quotation flag; assets/knowy-pipeline.js); articles not bundled yet, collection pending permission check |
 | New article discovery | Not connected |
 | Podcasts, videos, extra research tools | Hidden / deferred |
-| Store release | Not published; play-store materials updated for 3.3.9 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
+| Store release | Not published; play-store materials updated for 3.3.10 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
 
 Detailed validation and remaining work: [RELEASE-REPORT.md](RELEASE-REPORT.md).
