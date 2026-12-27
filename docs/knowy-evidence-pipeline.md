@@ -1,7 +1,7 @@
 # KnoWhy·Evidence 수집·번역·저장 규칙
 
 - 작성일: 2026-12-28
-- 목적: Scripture Central 자료를 가져와 교회 공식 번역 지침에 맞게 번역하고,
+- 목적: Scripture Central 자료를 가져와 교회 자료 한국어 번역 규칙(docs/translation-rules.md)에 맞게 번역하고,
   한글 위·영어 아래 문단별로 표시한다. **자료를 지어내지 않는다.**
   수집·번역·검수가 끝나지 않은 글은 앱에서 "준비 중"으로 표시한다.
 
@@ -23,7 +23,7 @@
     "translatedAt": null,
     "reviewedAt": null,
     "reviewer": null,
-    "guideline": "교회 공식 번역 지침 (원본 위치를 여기에 기록)"
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52"
   },
   "paragraphs": [
     { "id": "p1", "eng": "원문 문단", "kor": "번역 문단" }
@@ -40,8 +40,8 @@
 
 1. Scripture Central에서 새 글을 확인한다. 이미 저장된 `sourceUrl`은 건너뛴다.
 2. 원문 문단을 그대로 저장한다. 원문을 고쳐 쓰지 않는다.
-3. 교회 공식 번역 지침의 용어집을 번역 규칙으로 고정해 번역한다.
-   지침 원본 위치는 저장소에서 확인해 위 `guideline` 칸에 기록한다.
+3. 번역 규칙의 용어집을 고정해 번역한다. 성구 인용은 직접 번역하지 않고
+   공식 한국어 경전 본문을 그대로 넣으며, 없으면 비워 두고 표시한다.
 4. 번역 결과를 `draft` 상태로 저장하고, 검수 후 `reviewed`로 바꾼다.
 5. 자료 파일이 갱신되면 앱이 새 자료를 가져와 자동 업데이트한다.
    자료 업데이트와 앱 버전 업데이트는 따로 관리한다.
