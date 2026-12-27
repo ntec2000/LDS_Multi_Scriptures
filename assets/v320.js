@@ -227,17 +227,29 @@
       const line=node(inside?'span':tag==='p'?'p':'div','',other.lang);
       line.className='lib-l2';
       if(inside){line.style.display='block';line.style.marginTop='.2em'}
-      for(const child of pair.el.childNodes)copy(child,line,true);
+      if(pair.el){for(const child of pair.el.childNodes)copy(child,line,true);}else line.textContent=pair.text;
       (inside?dest:target).append(line);
     }
     for(const child of main.article.childNodes)copy(child,frag,false);
     return usedOther;
   }
+  async function fetchPageHtml(path,lang){
+    // 1) Android 앱 내부 주소가 가로채는 경로. 2) 앱 다리. 3) 직접 접속(웹은 CORS로 막힐 수 있음).
+    try{
+      const r=await fetch('/library-page?'+new URLSearchParams({path,lang}),{cache:'no-store'});
+      if(r.ok)return await r.text();
+    }catch(e){}
+    if(window.Android&&Android.fetchLibraryPage){
+      const html=await Android.fetchLibraryPage(path,lang);
+      if(html)return html;
+    }
+    const r=await fetch(SITE+path+'?lang='+encodeURIComponent(lang),{cache:'no-store'});
+    if(!r.ok)throw Error('unavailable');
+    return await r.text();
+  }
   async function readPage(path,lang) {
-    const r=await fetch('/library-page?'+new URLSearchParams({path,lang}),{cache:'no-store'});
-    if(!r.ok) throw Error('unavailable');
     const template=document.createElement('template');
-    template.innerHTML=await r.text();
+    template.innerHTML=await fetchPageHtml(path,lang);
     const root=template.content.querySelector('main')||template.content;
     root.querySelectorAll('.eden-breadcrumbs__li').forEach(el=>el.remove());
     const article=root.querySelector('article');
@@ -318,7 +330,21 @@
     if(S.nav!=='lib'||token!==S._libTok||!box.isConnected)return;
     box.textContent='';
     const main=pages[0]||pages[1];
-    const other=pages[0]&&pages[1]?.doc===main.doc?pages[1]:null;
+    let other=pages[0]&&pages[1]?.doc===main.doc?pages[1]:null;
+    let machineNote=false;
+    if(main&&main.doc&&langs.length>1&&!other&&window.LDSTranslateStore){
+      // 공식 번역이 한 언어만 있으면 실시간 번역해 함께 표시하고, 번역은 저장해 재사용한다.
+      const target=langs.find(l=>l!==main.lang);
+      const entries=[...main.parts.entries()];
+      const done=await LDSTranslateStore.translateParagraphs(entries.map(([,p])=>p.text),main.lang,target);
+      if(S.nav!=='lib'||token!==S._libTok||!box.isConnected)return;
+      const parts=new Map();
+      entries.forEach(([id],i)=>{if(done[i].translated)parts.set(id,{text:done[i].text,heading:entries[i][1].heading,el:null,machine:true});});
+      if(parts.size){other={doc:true,parts,lang:target,article:null,notes:new Map(),machine:true};machineNote=true;}
+    }
+    if(machineNote){
+      box.append(node('div',ko?'공식 번역이 없어 기기에서 번역해 함께 표시합니다. 번역은 저장되어 다음에는 그대로 씁니다.':'No official translation; shown with on-device translation, saved for reuse.'));
+    }
     if(!main || (langs.length>1&&!other)){
       const notice=node('div',ko?'일부 자료를 불러오지 못했습니다. ':'Some material is unavailable. ');
       const retry=node('button',ko?'다시 시도':'Retry');
