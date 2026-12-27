@@ -1,4 +1,4 @@
-# 기능 범위 / Feature scope (Reader 3.3.10)
+# 기능 범위 / Feature scope (Reader 3.3.11)
 
 | 기능 / Feature | 현재 범위 / Status |
 |---|---|
@@ -9,16 +9,16 @@
 | 읽기 도움 / Reading aids | 문단 번호·굵은 글씨·큰 글씨 / Paragraph numbers, bold, large text |
 | 검색 / Search | AND, phrase, reference, paging |
 | 교리 익히기 / Doctrinal mastery | 96 references, verse markers |
-| 성구 익히기 / Memorization | 과정별 목록·오늘 복습·플래시 카드·가리기 단계·빈칸 채우기·출처 맞히기 퀴즈·짝 맞추기·큰 글씨·복습 일정(1/3/7/14/30일), 진도는 기기 안에만 저장. 핵심 문구 미내장, 공식 100개 대조 절차 문서화(docs/doctrinal-mastery-reconciliation.md), 허가 확인 남음 / Course lists, due review, flash cards, hide-words, cloze, source quiz, matching, large text, spaced review; on-device progress; key phrases not bundled |
+| 성구 익히기 / Memorization | 과정별 목록·오늘 복습·플래시 카드·가리기 단계·빈칸 채우기·출처 맞히기 퀴즈·짝 맞추기·큰 글씨·복습 일정(1/3/7/14/30일), 진도는 기기 안에만 저장. 핵심 문구 미내장, 현재 공식 핵심 자료(과정별 24개·총 96개)와 대조 완료 2026-12-28(docs/doctrinal-mastery-reconciliation.md) / Course lists, due review, flash cards, hide-words, cloze, source quiz, matching, large text, spaced review; on-device progress; key phrases not bundled; list reconciled with current official core document (24 per course, 96 total) |
 | 읽기 계획 / Reading plans | Personal chapter progress, backup |
 | 교회 자료실 / Library | Official Church materials, paired paragraphs in selected languages |
 | 하단 스터디 패널 / Study panel | Verse text, KnoWhy/Evidence slot, related resources |
 | 연구 자료 / Study resources | Bilingual links, personal passage mapping |
 | 자동 문단 번역 / Automatic paragraph translation | Android code implemented; mocked tests only |
 | 표·그림 / Tables & images | Structured viewer; no image OCR translation |
-| KnoWhy/Evidence corpus | Panel, data format, collection/translation rules and pipeline code ready (schema validation, collected→draft→reviewed transitions, source-change detection, official-Korean quotation flag; assets/knowy-pipeline.js); articles not bundled yet, collection pending permission check |
-| New article discovery | Not connected |
+| KnoWhy/Evidence corpus | Permission confirmed by Peter 2026-12-28; collector tool live (preview/v3.3.0/collect-knowy.cjs, one article at a time, stored translations reused, changed paragraphs only retranslated), collected index (study/data/index.json) linked to study panel; no articles collected/translated yet, human review required before reviewed status |
+| New article discovery | Collector checks one article at a time and skips stored sourceUrls; no bulk scraping |
 | Podcasts, videos, extra research tools | Hidden / deferred |
-| Store release | Not published; play-store materials updated for 3.3.10 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
+| Store release | Not published; play-store materials finalized for 3.3.11; church permission confirmed by Peter 2026-12-28 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
 
 Detailed validation and remaining work: [RELEASE-REPORT.md](RELEASE-REPORT.md).

@@ -1,7 +1,10 @@
 (function(root){
   'use strict';
   // References only; scripture text remains the existing official-language bundle.
-  // Official course list checked 2026-12-20. 24 passages per course.
+  // Official course list checked 2026-12-28 against the current Doctrinal
+  // Mastery Core Document: 24 passages per course, 96 total, exact match.
+  // (Older material listed 25 per course / 100 total; see
+  // docs/doctrinal-mastery-reconciliation.md.)
   var source='https://www.churchofjesuschrist.org/study/manual/doctrinal-mastery-core-document-2023/doctrinal-mastery-passages-and-key-phrases';
   var courses={
     ot:'moses 1:39;moses 7:18;abr 2:9-11;abr 3:22-23;gen 1:26-27;gen 2:24;gen 39:9;ex 20:3-17;josh 24:15;ps 24:3-4;prov 3:5-6;isa 1:18;isa 5:20;isa 29:13-14;isa 53:3-5;isa 58:6-7;isa 58:13-14;jer 1:4-5;ezek 3:16-17;ezek 37:15-17;dan 2:44-45;amos 3:7;mal 3:8-10;mal 4:5-6',
@@ -13,7 +16,7 @@
   Object.keys(courses).forEach(function(course){courses[course].split(';').forEach(function(ref){var m=ref.match(/^(\S+) (\d+):(.+)$/);entries.push({course:course,book:m[1],chapter:Number(m[2]),ranges:m[3].split(',').map(function(r){var n=r.split('-').map(Number);return[n[0],n[1]||n[0]];})});});});
   function contains(book,chapter,verse){return entries.some(function(e){return e.book===book&&e.chapter===Number(chapter)&&e.ranges.some(function(r){return verse>=r[0]&&verse<=r[1];});});}
   function decorate(html,book,chapter,lang){return html.replace(/(<div class="vi [\s\S]*?id="v(\d+)"[\s\S]*?<div class="vtexts"[^>]*>)/g,function(all,prefix,verse){if(!contains(book,chapter,Number(verse)))return all;var label=lang==='eng'?'Doctrinal Mastery':'교리 익히기';return prefix+'<a class="dm-badge" href="'+source+'?lang='+(lang==='eng'?'eng':'kor')+'" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"><span aria-hidden="true">◆</span> '+label+'</a>';});}
-  var api={entries:entries,contains:contains,decorate:decorate,source:source,checked:'2026-12-20'};
+  var api={entries:entries,contains:contains,decorate:decorate,source:source,checked:'2026-12-28'};
   if(typeof module==='object'&&module.exports)module.exports=api;
   else {root.DoctrinalMastery=api;var previous=root.buildCV;root.buildCV=function(){var html=previous.apply(this,arguments);return root.S&&S.book?decorate(html,S.book.id,S.ch,S.st.ui):html;};}
 })(typeof window==='object'?window:this);
