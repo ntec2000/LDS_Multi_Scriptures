@@ -3,8 +3,8 @@
   'use strict';
   var SITE = 'https://www.churchofjesuschrist.org';
   var TEXT = {
-    kor: { library:'자료실', online:'인터넷으로 교회 공식 자료실을 엽니다. 열람 후 이 앱으로 돌아오세요.', offline:'현재 오프라인입니다. 인터넷에 연결한 뒤 아래 메뉴를 열어 주세요.', all:'공식 자료실 전체 보기', listen:'음성 듣기', loading:'음성 연결 중…', failed:'음성을 연결하지 못했습니다. 다시 눌러 주세요.', missing:'이 언어의 머리말은 아직 저장되어 있지 않습니다.', unknown:'음성 지원 정보가 아직 없습니다.', noaudio:'이 언어·장에는 등록된 공식 음원이 없습니다.' },
-    eng: { library:'Library', online:'Open the official Church library online. Return to this app after reading.', offline:'You are offline. Connect to the internet to open these pages.', all:'Open the complete library', listen:'Listen', loading:'Connecting audio…', failed:'Could not play audio. Try again.', missing:'Headings for this language are not bundled yet.', unknown:'Audio availability has not been checked.', noaudio:'No official audio is listed for this language and chapter.' },
+    kor: { library:'자료실', online:'웹에서는 교회 공식 자료실이 한 언어로 열립니다. 단락별 한영 보기는 안드로이드 앱에서 됩니다. 열람 후 이 앱으로 돌아오세요.', offline:'현재 오프라인입니다. 인터넷에 연결한 뒤 아래 메뉴를 열어 주세요.', all:'공식 자료실 전체 보기', listen:'음성 듣기', loading:'음성 연결 중…', failed:'음성을 연결하지 못했습니다. 다시 눌러 주세요.', missing:'이 언어의 머리말은 아직 저장되어 있지 않습니다.', unknown:'음성 지원 정보가 아직 없습니다.', noaudio:'이 언어·장에는 등록된 공식 음원이 없습니다.' },
+    eng: { library:'Library', online:'On the web the official Church library opens in one language. Paragraph-by-paragraph bilingual reading works in the Android app. Return to this app after reading.', offline:'You are offline. Connect to the internet to open these pages.', all:'Open the complete library', listen:'Listen', loading:'Connecting audio…', failed:'Could not play audio. Try again.', missing:'Headings for this language are not bundled yet.', unknown:'Audio availability has not been checked.', noaudio:'No official audio is listed for this language and chapter.' },
     jpn: { library:'ライブラリー', online:'教会公式ライブラリーをオンラインで開きます。閲覧後はアプリに戻ってください。', offline:'オフラインです。インターネット接続後に開いてください。', all:'公式ライブラリー全体', listen:'音声を聞く', loading:'音声に接続中…', failed:'音声を再生できません。もう一度お試しください。', missing:'この言語の見出しはまだ保存されていません。', unknown:'音声情報は未確認です。', noaudio:'この言語と章には公式音声が登録されていません。' }
   };
   function tx(k) { return (TEXT[S.st.ui] || TEXT.eng)[k]; }
@@ -123,7 +123,7 @@
     ['notes','노트','Notes','ノート']
   ];
   // Keep official pages inert. Only copy text and validated study paths.
-  const inReader = window.location?.origin === 'https://appassets.androidplatform.net';
+  const inReader = window.location?.origin === 'https://appassets.androidplatform.net' || !!window.Android;
   const studyPath = /^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/;
   const languages = () => [...new Set([S.st.l1 || 'kor', S.st.l2 || 'eng'])];
   function pathOf(href) {
@@ -160,6 +160,9 @@
     const allowed=new Set('header section aside figure figcaption blockquote table thead tbody tfoot tr th td caption ul ol li dl dt dd h1 h2 h3 h4 h5 h6 p strong b i em u small br span sub sup div hr'.split(' '));
     const classes=new Set('title-number title intro subtitle kicker author-name author-role byline line for-teacher aside verse-number'.split(' '));
     const ids=new Map([...main.parts].map(([key,p])=>[p.el,key]));
+    const idxOf=new Map([...main.parts.values()].map(p=>[p.el,p.idx]));
+    const otherList=other?[...other.parts.entries()]:[];
+    const usedOther=new Set();
     function openNote(note,marker){
       window.libCloseFn?.();
       const bg=node('div',''), sheet=node('div',''), head=node('div','');
@@ -216,7 +219,9 @@
       for(const child of el.childNodes)copy(child,dest,secondary);
       if(secondary||!ids.has(el))return;
       dest.lang=node('span','',main.lang).lang;dest.dir='auto';
-      const pair=other?.parts.get(ids.get(el));
+      let pair=other?.parts.get(ids.get(el));
+      if(pair)usedOther.add(ids.get(el));
+      if(!pair&&other){const cand=otherList[idxOf.get(el)];if(cand&&!usedOther.has(cand[0])){pair=cand[1];usedOther.add(cand[0]);}}
       if(!pair)return;
       const inside=['li','dt','dd','td','th','figcaption'].includes(tag);
       const line=node(inside?'span':tag==='p'?'p':'div','',other.lang);
@@ -226,6 +231,7 @@
       (inside?dest:target).append(line);
     }
     for(const child of main.article.childNodes)copy(child,frag,false);
+    return usedOther;
   }
   async function readPage(path,lang) {
     const r=await fetch('/library-page?'+new URLSearchParams({path,lang}),{cache:'no-store'});
@@ -253,15 +259,15 @@
       }
       article.querySelectorAll('nav,footer,.inlineFootnotes,script,style,.footnotes,.study-notes').forEach(n=>n.remove());
       const tags='p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption,th,td';
-      let i=0;
+      let i=0; const seq={};
       for(const el of article.querySelectorAll(tags)){
         if(/^note[0-9]+[a-z]+_/.test(el.id)||el.closest('nav,.eden-breadcrumbs__li,aside.study-notes')||el.querySelector(tags))continue;
         const text=el.textContent.trim();
         if(text){
           const heading=/^H[1-6]$/.test(el.tagName);
           const title=el.tagName==='H1'&&el===article.querySelector('h1');
-          const id=title?'@title':el.id||('@'+lang+':'+i++);
-          parts.set(id,{text,heading,el});
+          const id=title?'@title':el.id||('@seq:'+el.tagName+':'+(seq[el.tagName]=(seq[el.tagName]||0)+1));
+          parts.set(id,{text,heading,el,idx:i++});
         }
       }
     }else{
@@ -326,7 +332,7 @@
     box.style.setProperty('--lib-fs',S.st.fs+'px');
     if(main.doc){
       box.className='lib-article';
-      renderOriginal(main,other,frag);
+      var usedOther=renderOriginal(main,other,frag);
     }else{
       const grid=[...main.parts.values()].some(p=>p.src);
       const list=node('div','');
@@ -352,7 +358,7 @@
       }
     }
     if(main.doc&&other){
-      const rest=[...other.parts].filter(([id])=>!main.parts.has(id));
+      const rest=[...other.parts].filter(([id])=>!main.parts.has(id)&&!(usedOther&&usedOther.has(id)));
       if(rest.length){
         const details=node('details','');
         details.append(node('summary',ko?'대응 문단이 없는 번역':'Unmatched paragraphs'));
@@ -374,16 +380,18 @@
       showTopBar(S.sp.title||tx('library'));
       return displayPage(S.sp.uri.slice(5),S._libTok,sc);
     }
+    var j=S.st.l2==='kor'?1:S.st.l2==='jpn'?3:2;
     var tiles=CATEGORIES.map(function(c,index){
       var url=c[0]==='notes'?SITE+'/notes?lang='+encodeURIComponent(S.st.l1):official('/'+c[0]);
       var src=(window.libraryCovers||[])[index];
+      var sub=(!inReader&&j!==i)?'<span style="display:block;font-weight:400;font-size:.9em;opacity:.75">'+esc(c[j])+'</span>':'';
       return '<a class="lds-official-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+
-        (src?'<img alt="" src="'+src+'">':'')+'<span>'+esc(c[i])+'</span></a>';
+        (src?'<img alt="" src="'+src+'">':'')+'<span>'+esc(c[i])+sub+'</span></a>';
     });
     sc.innerHTML='<main id="lib-doc" style="font-size:'+S.st.fs+'px">'+
       '<nav class="lds-library-grid" aria-label="'+esc(tx('library'))+'">'+tiles.join('')+'</nav>'+
       '<footer><p id="lds-network-note" role="status">'+esc(tx(navigator.onLine?'online':'offline'))+'</p>'+
-      anchor(official(''),tx('all'))+'</footer></main>';
+      anchor(official(''),tx('all'))+(S.st.l2&&S.st.l2!==S.st.l1?' '+anchor(official('',S.st.l2),tx('all')+' ('+esc(S.st.l2)+')'):'')+'</footer></main>';
     if(inReader){
       sc.querySelectorAll('a.lds-official-link').forEach(a=>{
         const path=pathOf(a.href);
