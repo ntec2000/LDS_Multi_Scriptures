@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.3)
+   3.1.5 기준 최종본 수정 (v3.2.4)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -19,6 +19,7 @@
       webNote: '이 자료는 아직 저장되어 있지 않아 웹에서 앱 안에 문단별 두 언어로 불러오지 못했습니다(CORS 제한). 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
       fallbackLang: '설정한 언어의 자료를 불러오지 못해, 그 자리에 한국어·영어 저장 자료로 표시합니다.',
+      storedList: '이 자료는 앱에 저장된 상위 목록으로 표시합니다. 목록에서 자료를 눌러 보세요.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
       noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
       guide: '경전 안내서',
@@ -27,6 +28,7 @@
       webNote: 'This material is not stored yet, so on the web it cannot be loaded inside the app in two languages paragraph by paragraph (CORS limit). Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
       fallbackLang: 'The set language could not be loaded, so stored Korean/English material is shown in its place.',
+      storedList: 'Showing the stored list for this section. Tap an item to open it.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
       noAudio: 'No official audio is listed for this language and chapter.',
       guide: 'Guide to the Scriptures',
@@ -35,6 +37,7 @@
       webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
       oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
       fallbackLang: '設定した言語の資料を読み込めなかったため、その位置に韓国語・英語の保存資料を表示します。',
+      storedList: '保存された一覧を表示しています。項目をタップしてください。',
       noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
       noAudio: 'この言語と章には公式音声が登録されていません。',
       guide: '聖典ガイド',
@@ -172,8 +175,7 @@
     ['caring-for-those-in-need', '도움이 필요한 사람을 돌봄', 'Caring for Those in Need', '助けを必要とする人を世話する'],
     ['sharing-the-gospel', '복음 나누기', 'Sharing the Gospel', '福音を分かち合う'],
     ['temple-and-family-history', '성전 및 가족 역사', 'Temple and Family History', '神殿・家族歴史'],
-    ['archived-content', '파일 저장소에 있는 자료', 'Archived Content', 'アーカイブ資料'],
-    ['notes', '노트', 'Notes', 'ノート']
+    ['archived-content', '파일 저장소에 있는 자료', 'Archived Content', 'アーカイブ資料']
   ];
   function catLabel(c, lang) { return c[lang === 'kor' ? 1 : lang === 'jpn' ? 3 : 2]; }
   function studyPathOf(href) {
@@ -390,8 +392,9 @@
         if (img) box.innerHTML = '<img loading="lazy" decoding="async" alt="" src="' + esc(img) + '">';
       });
     }).catch(function () {
-      /* 저장 자료도 직접 읽기도 실패하면 빈 화면 대신 안내와 공식 링크를
-         보여 준다(링크는 이미 아래에 있음). */
+      /* 웹에서만 안내를 덧붙인다. 앱에서는 분류 목록이 이미 화면에 있으므로
+         CORS 안내를 보여 주지 않는다. */
+      if (!isWebEnv()) return;
       var note = document.createElement('p');
       note.style.cssText = 'line-height:1.7;margin:14px 2px';
       note.textContent = tx('webNote');
@@ -408,7 +411,19 @@
   window.ldsFinalLibPath = function (path, title) {
     if (window.libGo) libGo('read', path, title || '');
   };
-  function displayPage(path, tok, screen, stillHere) {
+  /* 내장 자료에 있는 가장 가까운 상위 경로. 앱에서 내장 범위 밖 자료를
+     눌러도 링크 안내로 떨어지지 않고 저장된 목록이 열리게 한다. */
+  function storedAncestor(path) {
+    var data = window.LDS_LIBRARY_DATA || {};
+    var p = path;
+    while (p && p !== '/') {
+      if (data[storedSlug(p)]) return p;
+      p = p.replace(/\/[^/]+$/, '');
+    }
+    return data[storedSlug('/study')] ? '/study' : null;
+  }
+  window.ldsStoredAncestor = storedAncestor;
+  function displayPage(path, tok, screen, stillHere, notice) {
     var pair = langs();
     screen.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
     loadPagePair(path, pair).then(function (slots) {
@@ -419,6 +434,14 @@
       var main = pages[0] || pages[1];
       var other = (pages[0] && pages[1] && pages[1].doc === main.doc) ? pages[1] : null;
       if (!main) {
+        /* 앱 안에서는 CORS 안내·링크만 있는 화면을 절대 보여 주지 않는다.
+           내장 자료의 상위 목록으로 돌아가 목록·본문이 열리게 한다. */
+        if (!isWebEnv()) {
+          var anc = storedAncestor(path);
+          if (anc && anc !== path) { displayPage(anc, tok, screen, stillHere, tx('storedList')); return; }
+          renderLibHome(screen);
+          return;
+        }
         screen.innerHTML = '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('webNote')) + '</p>' +
           officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) +
           '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button></div>';
@@ -426,6 +449,7 @@
       }
       var fs = (S.st && S.st.fs) || 16;
       var h = '<div id="lib-doc" style="font-size:' + fs + 'px">';
+      if (notice) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(notice) + '</p>';
       if (fellBack) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('fallbackLang')) + '</p>';
       if (!other) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
       if (main.doc) {
