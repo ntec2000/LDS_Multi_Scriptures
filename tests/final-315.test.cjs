@@ -73,6 +73,9 @@ check('library does not rely only on window.Android',
 /* 안내서: 옛 API 빈 오류 화면 대신 공식 페이지 직접 열기 */
 check('guide override opens official page', finalJs.includes("window.loadGuide = function") &&
   finalJs.includes('/study/scriptures/gs'));
+check('install guide built in', finalJs.includes('installGuideHtml') && finalJs.includes('설치·사용 안내'));
+check('pinch zoom on all screens', finalJs.includes('pinchAll') && finalJs.includes('ldsApplyScreenZoom'));
+check('static page old api replaced', finalJs.includes('window.loadStaticPage = function'));
 check('bottom bar has no exit X button', !index.includes('onclick="exitApp()"'));
 check('guide note korean', finalJs.includes('경전 안내서는 교회 공식 사이트'));
 check('final js has no empty guide error', !finalJs.includes('sel_hl_fail'));
