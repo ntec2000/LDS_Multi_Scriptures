@@ -128,4 +128,5 @@
 
 - 자료실: 설치 확인용 APK 셸(preview)에는 `window.Android` 다리가 없어 웹으로 판정돼 CORS 안내문이 나왔다. 앱 주소(`appassets.androidplatform.net`)·`file:`로도 앱을 판정하고, 가로채기 경로와 맞는 루트 절대 경로 `/library-page`로 요청하도록 고쳤다. 안내 문구는 제1 언어를 따른다.
 - 경전 안내서: 옛 교회 API가 막혀 빈 오류 화면(`Could not find a verse to highlight`)이 나왔다. 자료실과 같은 직접 읽기로 공식 페이지(`/study/scriptures/gs`)를 문단별 두 언어로 열도록 교체했다.
+- 하단 바 X 닫기 버튼 제거(3.1.5와 같이 메뉴·뒤로·홈 세 개).
 - 버전 3.1.7(versionCode 30107). 새 APK 재빌드가 필요하다.
