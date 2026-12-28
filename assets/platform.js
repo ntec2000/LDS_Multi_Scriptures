@@ -1,4 +1,4 @@
-/* Reader 3.3.12 — one codebase for Android app, web (PWA) and desktop.
+/* Reader 3.3.13 — one codebase for Android app, web (PWA) and desktop.
  * Detects the running platform, enables the wide layout on large
  * screens, captures the PWA install prompt, and adds desktop
  * keyboard shortcuts. No scripture or study data is changed here:
@@ -92,7 +92,7 @@
     });
   }
   var api = {
-    version: '3.3.12',
+    version: '3.3.13',
     platform: platform,
     detect: detect,
     installApp: installApp,

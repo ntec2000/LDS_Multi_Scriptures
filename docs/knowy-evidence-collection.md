@@ -1,6 +1,6 @@
 # KnoWhy·Evidence 수집 실행
 
-- 작성일: 2026-12-28 (Reader 3.3.11)
+- 작성일: 2026-12-28 (Reader 3.3.13에서 첫 수집 대상 확정)
 - 규칙: docs/translation-rules.md, docs/knowy-evidence-pipeline.md
 - 허가: Peter가 교회 자료 사용 허가를 다 받았다고 확인했습니다(2026-12-28).
   그래서 수집 준비를 실행 단계로 올렸습니다.
@@ -40,10 +40,33 @@ node preview/v3.3.0/collect-knowy.cjs --kind knowy --number <번호> \
 5. 자료 파일이 갱신되면 앱이 새 자료를 가져옵니다. 자료 업데이트와
    앱 버전 업데이트는 따로 관리하고, 실패하면 이전 자료를 씁니다.
 
+## 첫 수집 대상 (Reader 3.3.13)
+
+- KnoWhy #22 — 원문 제목과 출처 주소, 연결 구절(니파이일서 18장 25절,
+  19장 1절)을 확인해 `study/data/index.json`의 수집 대기(targets)에
+  저장했습니다. 제목 초벌 번역(검수 전)만 함께 저장했고 본문은 아직
+  저장하지 않았습니다.
+- Scripture Central은 교회와 별도 기관입니다. 교회 허가와 별개로,
+  이 기관 자료의 재배포·번역 범위를 허가 문서에서 확인한 뒤 본문을
+  수집합니다. 확인이 끝나면 아래 명령으로 한 글만 수집합니다.
+
+```bash
+node preview/v3.3.0/collect-knowy.cjs --kind knowy --number 22 \
+  --url https://scripturecentral.org/knowhy/what-kind-of-ore-did-nephi-use-to-make-the-plates \
+  --refs 1-ne.18.25,1-ne.19.1
+```
+
+- 수집 도구는 뉴스레터 안내와 추가 자료(Further Reading) 목록을 본문으로
+  수집하지 않고, 각주는 `footnote` 표시를 붙여 보존합니다.
+- 수집된 글은 하단 스터디 패널에서 문단 고유 번호(책.장.절)로 연결되며,
+  번역 상태와 원문 링크가 함께 표시됩니다. 같은 장의 다른 절에는
+  연결되지 않습니다.
+
 ## 현재 상태
 
 - 수집 도구·목록 연결·테스트 완료 (Reader 3.3.11).
 - 번역·검수 대기열 보고 추가 (Reader 3.3.12): `node preview/v3.3.0/translation-queue.cjs`
-- 아직 수집·번역이 끝난 글은 없습니다. `study/data/index.json`은 빈 목록입니다.
+  수집 대기 글 수도 함께 셉니다.
+- 아직 본문 수집·번역이 끝난 글은 없습니다. 수집 대기 1개(KnoWhy #22)입니다.
 - 검수 담당자와 검수 주기는 Peter가 정하면 됩니다. 그 전에는 어떤 글도
   `reviewed`로 올리지 않습니다.

@@ -1,5 +1,5 @@
 'use strict';
-/* Reader 3.3.12: app/web/desktop platform detection and shortcuts. */
+/* Reader 3.3.13: app/web/desktop platform detection and shortcuts. */
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
@@ -7,7 +7,7 @@ const root = path.resolve(__dirname, '..', '..');
 const platform = require(path.join(root, 'assets', 'platform.js'));
 const desktop = require(path.join(root, 'desktop', 'main.cjs'));
 
-assert.strictEqual(platform.version, '3.3.12');
+assert.strictEqual(platform.version, '3.3.13');
 assert.strictEqual(platform.detect({ electron: true }), 'desktop');
 assert.strictEqual(platform.detect({ userAgent: 'Mozilla Electron/33.0' }), 'desktop');
 assert.strictEqual(platform.detect({ androidBridge: true }), 'android-app');
@@ -31,7 +31,7 @@ assert.strictEqual(desktop.isExternal('file:///index.html'), false);
 assert.ok(fs.existsSync(path.join(desktop.resolveWebRoot(null), 'index.html')));
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'desktop', 'package.json'), 'utf8'));
-assert.strictEqual(pkg.version, '3.3.12');
+assert.strictEqual(pkg.version, '3.3.13');
 assert.strictEqual(pkg.main, 'main.cjs');
 
 const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');

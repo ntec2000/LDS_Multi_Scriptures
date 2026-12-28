@@ -75,4 +75,10 @@ assert.ok(pipe.validateArticle(tampered).errors.some(e => e.code === 'source-has
 assert.strictEqual(pipe.statusLabel(sample('collected')), '준비 중');
 assert.ok(pipe.statusLabel(sample('draft')).includes('검수 전'));
 assert.ok(pipe.statusLabel(sample('reviewed')).includes('검수 완료'));
+// 수집 refs(문단 고유 번호·범위·이름 표기)와 구절 연결
+assert.strictEqual(pipe.refMatches(['1-ne.19.1'], '1-ne', 19, 1, []), true);
+assert.strictEqual(pipe.refMatches(['1-ne.19.1'], '1-ne', 19, 2, []), false, '같은 장 다른 절은 연결 안 함');
+assert.strictEqual(pipe.refMatches(['1-ne.19.5-6'], '1-ne', 19, 6, []), true);
+assert.strictEqual(pipe.refMatches(['1 Nephi 19:1'], '1-ne', 19, 1, ['니파이일서', '1 Nephi']), true);
+assert.strictEqual(pipe.refMatches(['1 Nephi 19:10'], '1-ne', 19, 1, ['1 Nephi']), false);
 console.log('test-knowy-pipeline: ok');

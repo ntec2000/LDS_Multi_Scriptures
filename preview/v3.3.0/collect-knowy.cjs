@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* KnoWhy·Evidence 수집 도구 (Reader 3.3.11, 2026-12-28)
+/* KnoWhy·Evidence 수집 도구 (Reader 3.3.13, 2026-12-28)
  *
  * Peter가 교회 허가를 받았다고 확인해(2026-12-28) 수집 준비를 실행 단계로
  * 올렸다. 이 도구는 글 한 개씩만 수집한다. 사이트에 부담을 주지 않도록
@@ -56,14 +56,24 @@ function parseHtml(html) {
   const sourceTitle = textOf(h1 ? h1[1] : (titleTag ? titleTag[1] : ''));
   const paragraphs = [];
   const blockRe = /<(p|h2|h3|blockquote|li)\b[^>]*>([\s\S]*?)<\/\1>/gi;
-  let m;
+  let m, skip = false, footnotes = false;
   while ((m = blockRe.exec(body)) !== null) {
     const tag = m[1].toLowerCase();
     const text = textOf(m[2]);
     if (!text || text === sourceTitle) continue;
+    const head = text.replace(/[:：]$/, '');
+    // 뉴스레터 안내와 추가 자료 목록은 글 본문이 아니므로 수집하지 않는다.
+    // 각주는 번역 규칙대로 보존하되 footnote 표시를 붙인다.
+    if (/^never miss a knowhy$/i.test(head)) { skip = true; continue; }
+    if (/^further reading$/i.test(head)) { skip = true; continue; }
+    if (/^footnotes$/i.test(head)) { skip = false; footnotes = true; continue; }
+    if (/^additional details$/i.test(head)) break;
+    if (skip && /^(the know|the why|abstract|conclusion)$/i.test(head)) skip = false;
+    if (skip) continue;
     const p = { id: 'p' + (paragraphs.length + 1), eng: text, kor: '' };
     if (tag === 'h2' || tag === 'h3') p.heading = true;
     if (tag === 'blockquote') p.quote = true;
+    if (footnotes) p.footnote = true;
     paragraphs.push(p);
   }
   return { sourceTitle, paragraphs };

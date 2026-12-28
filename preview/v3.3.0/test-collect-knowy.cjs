@@ -57,4 +57,15 @@ assert.throws(() => collect.parseArgs(['--kind', 'knowy', '--number', '1',
   '--url', 'https://example.com/x']));
 assert.throws(() => collect.parseArgs(['--kind', 'other', '--number', '1',
   '--url', 'https://scripturecentral.org/x']));
+// 뉴스레터·추가 자료는 빼고 각주는 표시해 보존한다
+const noisy = collect.parseHtml('<h1>Placeholder Title</h1>' +
+  '<h2>The Know</h2><p>Body placeholder.</p>' +
+  '<h2>Never miss a KnoWhy</h2><p>Newsletter placeholder.</p>' +
+  '<h2>The Why</h2><p>Why placeholder.</p>' +
+  '<p>Further Reading</p><p>Bibliography placeholder.</p>' +
+  '<p>Footnotes</p><li>Footnote placeholder.</li>' +
+  '<h2>Additional Details</h2><p>Metadata placeholder.</p>');
+assert.deepStrictEqual(noisy.paragraphs.map(x => x.eng),
+  ['The Know', 'Body placeholder.', 'The Why', 'Why placeholder.', 'Footnote placeholder.']);
+assert.strictEqual(noisy.paragraphs[4].footnote, true);
 console.log('test-collect-knowy: ok');
