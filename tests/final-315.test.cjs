@@ -87,13 +87,13 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.1 final', read('assets/v211.js').includes('3.2.1 (3.1.5 기준 최종본)'));
-check('android version 3.2.1/30201',
-  read('android/app/build.gradle').includes("'3.2.1'") &&
-  read('android/app/build.gradle').includes("'30201'"));
+check('about version 3.2.2 final', read('assets/v211.js').includes('3.2.2 (3.1.5 기준 최종본)'));
+check('android version 3.2.2/30202',
+  read('android/app/build.gradle').includes("'3.2.2'") &&
+  read('android/app/build.gradle').includes("'30202'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.1, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.2, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -108,7 +108,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.1', read('sw.js').includes('lds-web-v3.2.1-final315'));
+check('sw version 3.2.2', read('sw.js').includes('lds-web-v3.2.2-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -138,7 +138,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.1'"));
+  desktopPreload.includes("version: '3.2.2'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -189,10 +189,10 @@ check('v3.2.0 test final record',
 async function runLibraryExecutionChecks() {
   const guideJson = JSON.parse(read('library-data/study__scriptures__gs.json'));
   const jesusJson = JSON.parse(read('library-data/study__jesus-christ.json'));
-  function makeCtx(fetchImpl) {
+  function makeCtx(fetchImpl, st) {
     const win = {
       location: { hostname: 'appassets.androidplatform.net', protocol: 'https:' },
-      S: { st: { l1: 'kor', l2: 'eng', fs: 18 }, nav: 'lib' },
+      S: { st: Object.assign({ l1: 'kor', l2: 'eng', fs: 18 }, st || {}), nav: 'lib' },
       addEventListener() {}
     };
     const doc = {
@@ -205,7 +205,7 @@ async function runLibraryExecutionChecks() {
       documentElement: { style: { setProperty() {} } },
       body: { contains() { return true; } }
     };
-    const ctx = { window: win, document: doc, fetch: fetchImpl, console, URL, Promise, setTimeout };
+    const ctx = { window: win, S: win.S, document: doc, fetch: fetchImpl, console, URL, Promise, setTimeout };
     ctx.globalThis = ctx;
     vm.createContext(ctx);
     vm.runInContext(finalJs, ctx);
@@ -237,6 +237,38 @@ async function runLibraryExecutionChecks() {
   try { await win2.ldsLoadLibraryPage('/study/scriptures/gs', 'kor'); }
   catch (e) { rejected = true; }
   check('exec: empty direct page is not treated as success', rejected);
+  /* 3) 제1·제2 언어 순서: 영어 위·한국어 아래 설정이면 그 순서로 열려야 한다 */
+  const win3 = makeCtx(function (url) {
+    if (String(url).indexOf('/library-page') >= 0) return Promise.reject(new Error('direct failed'));
+    if (String(url).indexOf('study__scriptures__gs.json') >= 0)
+      return Promise.resolve({ ok: true, json: () => Promise.resolve(guideJson) });
+    return Promise.resolve({ ok: false, json: () => Promise.reject(new Error('404')) });
+  }, { l1: 'eng', l2: 'kor' });
+  const pair3 = await win3.ldsLoadLibraryPair('/study/scriptures/gs', win3.ldsFinalLangs());
+  check('exec: first/second language order eng above kor',
+    pair3[0].lang === 'eng' && pair3[1].lang === 'kor' &&
+    pair3[0].page.parts[pair3[0].page.order[0]].text.includes('Guide to the Scriptures') &&
+    pair3[1].page.parts[pair3[1].page.order[0]].text.includes('경전 안내서'));
+  /* 4) 설정 언어가 저장 자료에 없으면 그 자리에 한국어·영어 저장 자료로 대체, 순서 유지 */
+  const win4 = makeCtx(function (url) {
+    if (String(url).indexOf('/library-page') >= 0) return Promise.reject(new Error('direct failed'));
+    if (String(url).indexOf('study__scriptures__gs.json') >= 0)
+      return Promise.resolve({ ok: true, json: () => Promise.resolve(guideJson) });
+    return Promise.resolve({ ok: false, json: () => Promise.reject(new Error('404')) });
+  }, { l1: 'jpn', l2: 'kor' });
+  const pair4 = await win4.ldsLoadLibraryPair('/study/scriptures/gs', win4.ldsFinalLangs());
+  check('exec: unavailable first language falls back in its slot',
+    pair4[0].fallback === true && pair4[0].lang === 'eng' && pair4[1].lang === 'kor');
+  const win5 = makeCtx(function (url) {
+    if (String(url).indexOf('/library-page') >= 0) return Promise.reject(new Error('direct failed'));
+    if (String(url).indexOf('study__scriptures__gs.json') >= 0)
+      return Promise.resolve({ ok: true, json: () => Promise.resolve(guideJson) });
+    return Promise.resolve({ ok: false, json: () => Promise.reject(new Error('404')) });
+  }, { l1: 'spa', l2: 'fra' });
+  const pair5 = await win5.ldsLoadLibraryPair('/study/scriptures/gs', win5.ldsFinalLangs());
+  check('exec: both set languages unavailable falls back kor above eng',
+    pair5[0].lang === 'kor' && pair5[1].lang === 'eng' &&
+    pair5[0].fallback === true && pair5[1].fallback === true);
 }
 runLibraryExecutionChecks().then(function () {
   if (failed) { console.error(failed + ' checks failed'); process.exit(1); }

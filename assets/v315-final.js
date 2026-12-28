@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.1)
+   3.1.5 기준 최종본 수정 (v3.2.2)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -18,6 +18,7 @@
     kor: { lib: '자료실', loading: '교회 공식 사이트에서 불러오는 중...', retry: '다시 시도',
       webNote: '이 자료는 아직 저장되어 있지 않아 웹에서 앱 안에 문단별 두 언어로 불러오지 못했습니다(CORS 제한). 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
+      fallbackLang: '설정한 언어의 자료를 불러오지 못해, 그 자리에 한국어·영어 저장 자료로 표시합니다.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
       noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
       guide: '경전 안내서',
@@ -25,6 +26,7 @@
     eng: { lib: 'Library', loading: 'Loading from the official Church site...', retry: 'Retry',
       webNote: 'This material is not stored yet, so on the web it cannot be loaded inside the app in two languages paragraph by paragraph (CORS limit). Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
+      fallbackLang: 'The set language could not be loaded, so stored Korean/English material is shown in its place.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
       noAudio: 'No official audio is listed for this language and chapter.',
       guide: 'Guide to the Scriptures',
@@ -32,6 +34,7 @@
     jpn: { lib: 'ライブラリー', loading: '教会公式サイトから読み込み中...', retry: '再試行',
       webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
       oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
+      fallbackLang: '設定した言語の資料を読み込めなかったため、その位置に韓国語・英語の保存資料を表示します。',
       noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
       noAudio: 'この言語と章には公式音声が登録されていません。',
       guide: '聖典ガイド',
@@ -267,6 +270,36 @@
     });
   }
   window.ldsLoadLibraryPage = loadPage;
+  /* 제1·제2 언어 자리별로 불러온다. 설정 언어를 못 불러오면 그 자리에
+     한국어·영어 저장 자료를 대신 넣되, 자리의 순서는 설정 순서를 지킨다.
+     이미 표시 중인 언어와 겹치지 않는 저장 언어를 고른다. */
+  function loadPageSlot(path, lang, excludeLang) {
+    return loadPage(path, lang).then(function (page) {
+      return { page: page, lang: lang, fallback: false };
+    }).catch(function () {
+      var cands = ['kor', 'eng'].filter(function (c) {
+        return c !== lang && c !== excludeLang;
+      });
+      function tryNext(i) {
+        if (i >= cands.length) return Promise.resolve(null);
+        return fetchStoredPage(path, cands[i]).then(function (page) {
+          if (!usablePage(page, path)) throw new Error('stored-empty');
+          return { page: page, lang: cands[i], fallback: true };
+        }).catch(function () { return tryNext(i + 1); });
+      }
+      return tryNext(0);
+    });
+  }
+  window.ldsLoadLibrarySlot = loadPageSlot;
+  /* 제1 자리부터 차례로 불러와 대체 언어가 서로 겹치지 않게 한다 */
+  function loadPagePair(path, pair) {
+    return loadPageSlot(path, pair[0], pair[1]).then(function (first) {
+      return loadPageSlot(path, pair[1], first && first.lang).then(function (second) {
+        return [first, second];
+      });
+    });
+  }
+  window.ldsLoadLibraryPair = loadPagePair;
   function imgUrlOf(a) {
     var img = a.querySelector && a.querySelector('img');
     if (!img) return '';
@@ -340,7 +373,9 @@
     h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
     screen.innerHTML = h;
     /* 공식 자료실 첫 화면에서 표지 그림 주소를 읽어 각 카드에 넣는다 */
-    loadPage('/study', pair[0]).then(function (page) {
+    loadPageSlot('/study', pair[0], null).then(function (slot) {
+      var page = slot && slot.page;
+      if (!page) throw new Error('unavailable');
       var cards = page.cards || {};
       screen.querySelectorAll('[data-lib-cover]').forEach(function (box) {
         var img = cards[box.getAttribute('data-lib-cover')];
@@ -368,9 +403,10 @@
   function displayPage(path, tok, screen, stillHere) {
     var pair = langs();
     screen.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
-    Promise.all(pair.map(function (lang) {
-      return loadPage(path, lang).catch(function () { return null; });
-    })).then(function (pages) {
+    loadPagePair(path, pair).then(function (slots) {
+      var pages = slots.map(function (slot) { return slot && slot.page; });
+      var actual = slots.map(function (slot) { return slot && slot.lang; });
+      var fellBack = slots.some(function (slot) { return slot && slot.fallback; });
       if (stillHere ? !stillHere() : (!window.S || S.nav !== 'lib' || S._libTok !== tok)) return;
       var main = pages[0] || pages[1];
       var other = (pages[0] && pages[1] && pages[1].doc === main.doc) ? pages[1] : null;
@@ -382,15 +418,16 @@
       }
       var fs = (S.st && S.st.fs) || 16;
       var h = '<div id="lib-doc" style="font-size:' + fs + 'px">';
+      if (fellBack) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('fallbackLang')) + '</p>';
       if (!other) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
       if (main.doc) {
         main.order.forEach(function (id) {
           var p = main.parts[id];
           var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
-          h += '<' + tag + ' lang="' + esc(pair[0] === 'kor' ? 'ko' : pair[0] === 'eng' ? 'en' : pair[0]) + '">' + esc(p.text) + '</' + tag + '>';
+          h += '<' + tag + ' lang="' + esc((actual[0] || actual[1]) === 'kor' ? 'ko' : (actual[0] || actual[1]) === 'eng' ? 'en' : (actual[0] || actual[1])) + '">' + esc(p.text) + '</' + tag + '>';
           var q = other && other.parts[id];
           if (q && q.text !== p.text) {
-            h += '<p class="lib-l2" lang="' + esc(pair[1] === 'kor' ? 'ko' : pair[1] === 'eng' ? 'en' : pair[1]) + '">' + esc(q.text) + '</p>';
+            h += '<p class="lib-l2" lang="' + esc(actual[1] === 'kor' ? 'ko' : actual[1] === 'eng' ? 'en' : actual[1]) + '">' + esc(q.text) + '</p>';
           }
         });
       } else {
