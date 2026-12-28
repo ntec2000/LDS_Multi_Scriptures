@@ -56,6 +56,22 @@ assert.equal(json.records.length, 2);
 const text = P0.exportText(state);
 assert.ok(text.includes('[1-ne.1.1]') && text.includes('시작이 중요하다') && text.includes('#'.length ? '신앙' : ''));
 
+
+// Import merges an exported file without replacing existing records.
+const imported = P0.importJSON(state, P0.allMeta(), P0.exportJSON({
+  bm: [{ k: 'alma__32__21', bid: 'alma', bname: '앨마서', ch: 32, vn: 21 }],
+  hl: { '1-ne__1__1': 'g' },
+  nt: { '1-ne__1__1': { text: '덮어쓰면 안 됨' }, 'alma__32__21': { text: '신앙' } }
+}, { '1-ne__1__1': { tags: ['소망'], notebook: '다른 공책' } }));
+assert.equal(imported.imported, 2);
+assert.equal(imported.state.nt['1-ne__1__1'].text, '시작이 중요하다');
+assert.equal(imported.state.hl['1-ne__1__1'], 'y');
+assert.equal(imported.state.nt['alma__32__21'].text, '신앙');
+assert.deepEqual(imported.meta['1-ne__1__1'].tags, ['신앙', '소망']);
+assert.equal(imported.meta['1-ne__1__1'].notebook, '몰몬경');
+assert.equal(P0.importJSON(state, {}, '{"format":"other","version":1,"records":[]}'), null);
+assert.equal(P0.importJSON(state, {}, 'not json'), null);
+
 // Reading-aid preferences persist.
 assert.deepEqual(P0.prefs(), { showPara: false, bold: false, large: false });
 P0.setPref('showPara', true);
@@ -75,4 +91,4 @@ assert.equal(rootJs, webJs);
 for (const html of ['../../index.html', 'web/index.html']) {
   assert.ok(fs.readFileSync(path.join(__dirname, html), 'utf8').includes('assets/p0-study.js'), html);
 }
-console.log('PASS p0 study: paragraph IDs, tags/notebooks, export, prefs, today passage');
+console.log('PASS p0 study: paragraph IDs, tags/notebooks, export/import, prefs, today passage');
