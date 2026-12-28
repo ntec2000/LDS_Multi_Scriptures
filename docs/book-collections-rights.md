@@ -2,7 +2,8 @@
 
 Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 서적」에 넣고,
 야살서와 잘 알려진 외경을 번역해 「외경」으로 넣고, 조셉 스미스역 성경을
-「조셉 스미스역 성경」으로 넣는다. 표지는 메인 책 표지와 같은 모양으로 만든다.
+「조셉 스미스역 성경」으로 넣고, 「사해 두루마리 사본」을 추가한다.
+표지는 메인 책 표지와 같은 모양으로 만든다.
 
 ## 먼저 확인한 권리 (허가 없는 본문은 넣지 않음)
 
@@ -21,6 +22,8 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 | 몰몬 교리 (Mormon Doctrine, 브루스 알 맥콩키) | 1958년 Bookcraft 초판, 1966년 개정판 © Deseret Book Company. 저작권 보호 중. 교회 공식 발행물이 아니며 일부 해석은 개인 견해로 구분 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
 | 조셉 스미스: 거친 돌이 구르다 (Joseph Smith: Rough Stone Rolling, 부시먼) | 2005년 Alfred A. Knopf 출판. 저작권 보호 중. 외부 학계·역사학 관점의 전기 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
 
+| 사해 두루마리 사본 (쿰란 사본 10종) | 고대 사본 자체는 저작권 대상이 아님. 그러나 현대 판독·복원에는 저작권이 인정된 판례가 있음(Qimron v. Shanks, 이스라엘 대법원 2000 — 4QMMT 복원 판독). 현대 번역·비평본(DJD 등)도 각 권리자 저작물. 사본 사진은 이스라엘 고대유물청(Leon Levy 디지털 도서관)·이스라엘 박물관 이용 조건상 사전 서면 허가 없이 복제·배포 불가 | 표지와 사본 목록·상태·원본 출처 링크만 수록. 사진·판독·번역은 복사하지 않음. 이사야·시편 등 성경 본문은 경전의 공식 한국어로 읽음 |
+
 출처:
 
 - 야살서 1840: https://archive.org/details/AncientBookOfJasher.1stEd
@@ -29,6 +32,10 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 - 교회 한국어 번역·다운로드 (Peter 제공, 경전 PDF/EPUB/오디오 안내이며 위 다섯 권 본문 다운로드는 확인되지 않음): https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/languages/korean?lang=eng
 - 『예수 그리스도』 한국어 상점: https://store.churchofjesuschrist.org/kor/en/top-cat/gospel-study/study-aids/5637160381.c
 - 『기이한 업적』 한국어판 도서관 기록: http://sponge.mokwon.ac.kr/Search/Detail/33543
+- 사해 두루마리 디지털 도서관 (이스라엘 고대유물청): https://www.deadseascrolls.org.il
+- 이스라엘 고대유물청 이용 조건 (사전 서면 허가 없이 복제·배포 불가): https://iaa-dss.appspot.com/terms
+- 이스라엘 박물관 디지털 사해 두루마리 이용 조건: http://dss.collections.imj.org.il/terms
+- 복원 판독 저작권 판례 개요: https://www.chronicle.com/article/israels-supreme-court-rules-that-reconstruction-of-an-ancient-text-can-be-copyrighted/
 - 『저승에서의 삶』 서지 기록: https://openlibrary.org/books/OL8846879M/The_Life_Beyond
 - 『몰몬 교리』 개요: https://en.wikipedia.org/wiki/Mormon_Doctrine_(book)
 - 『조셉 스미스: 거친 돌이 구르다』 개요: https://en.wikipedia.org/wiki/Joseph_Smith:_Rough_Stone_Rolling
@@ -53,4 +60,8 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 4. 조셉 스미스역: 1867년 본문 확보 후, 정경화 발췌를 제외한 부분부터 장별 진행.
 5. 탈매지·프랫·스펜서 4권: 공개 영역 판본 확정 후 문단별 번역·검수.
 6. 『기이한 업적』·『저승에서의 삶』·『몰몬 교리』·『조셉 스미스: 거친 돌이 구르다』: 권리자 허가 확인 (Peter 결정) 전에는 본문 미수록.
-7. 검수 담당자 결정 후에만 reviewed 표시.
+7. 사해 두루마리: 이스라엘 고대유물청·이스라엘 박물관에 사진 이용 허가를,
+   판독·번역 권리자에게 본문 이용 허가를 서면으로 요청하거나(Peter 결정),
+   권리가 확인된 판독본을 바탕으로 히브리어·아람어 검수자를 정해 자체
+   문단별 번역·검수 후에만 수록. 검수 없는 기계 번역본은 수록하지 않음.
+8. 검수 담당자 결정 후에만 reviewed 표시.

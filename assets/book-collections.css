@@ -2,7 +2,7 @@
    extra-features covers (deep cloth colour, thin gold rules, serif
    title), drawn in code. No copied cover artwork. */
 #book-collections{padding:12px 12px 2px}
-.bc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .bc-cover{
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
   min-height:148px;padding:18px 10px 14px;cursor:pointer;text-align:center;
@@ -13,6 +13,7 @@
 .bc-navy{border:1px solid #0a2a57;background:linear-gradient(160deg,#0d2c5c 0%,#081d41 55%,#061633 100%)}
 .bc-burgundy{border:1px solid #4a0f1c;background:linear-gradient(160deg,#5c1224 0%,#410c1a 55%,#300812 100%)}
 .bc-brown{border:1px solid #3d2410;background:linear-gradient(160deg,#54331a 0%,#3d2410 55%,#2b190a 100%)}
+.bc-olive{border:1px solid #2e3316;background:linear-gradient(160deg,#4a5224 0%,#333a18 55%,#232812 100%)}
 .bc-rule{display:block;width:min(180px,80%);height:1.8px;background:linear-gradient(90deg,transparent,#c5a462,transparent)}
 .bc-title{
   font-family:'Noto Serif KR','Nanum Myeongjo','Gowun Batang',Georgia,serif;
