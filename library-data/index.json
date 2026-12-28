@@ -1,0 +1,257 @@
+{
+ "collectedAt": "2026-12-29",
+ "items": {
+  "/study": {
+   "file": "study.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 20
+   }
+  },
+  "/study/scriptures/gs": {
+   "file": "study__scriptures__gs.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 967,
+    "eng": 984
+   }
+  },
+  "/study/jesus-christ": {
+   "file": "study__jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 11
+   }
+  },
+  "/study/scriptures": {
+   "file": "study__scriptures.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 16
+   }
+  },
+  "/study/general-conference": {
+   "file": "study__general-conference.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 12
+   }
+  },
+  "/study/come-follow-me": {
+   "file": "study__come-follow-me.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/music": {
+   "file": "study__music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 12
+   }
+  },
+  "/study/handbooks-and-callings": {
+   "file": "study__handbooks-and-callings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/magazines": {
+   "file": "study__magazines.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 8
+   }
+  },
+  "/study/books-and-lessons": {
+   "file": "study__books-and-lessons.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics": {
+   "file": "study__manual__gospel-topics.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 255,
+    "eng": 298
+   }
+  },
+  "/study/church-history": {
+   "file": "study__church-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 11
+   }
+  },
+  "/study/videos-and-images": {
+   "file": "study__videos-and-images.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 17
+   }
+  },
+  "/study/life-help": {
+   "file": "study__life-help.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 28
+   }
+  },
+  "/study/children": {
+   "file": "study__children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 15
+   }
+  },
+  "/study/youth": {
+   "file": "study__youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/adults": {
+   "file": "study__adults.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 8
+   }
+  },
+  "/study/caring-for-those-in-need": {
+   "file": "study__caring-for-those-in-need.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 10
+   }
+  },
+  "/study/sharing-the-gospel": {
+   "file": "study__sharing-the-gospel.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 12
+   }
+  },
+  "/study/temple-and-family-history": {
+   "file": "study__temple-and-family-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/archived-content": {
+   "file": "study__archived-content.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 12,
+    "eng": 12
+   }
+  }
+ }
+}

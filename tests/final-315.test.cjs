@@ -87,13 +87,13 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.1.9 final', read('assets/v211.js').includes('3.1.9 (3.1.5 기준 최종본)'));
-check('android version 3.1.9/30109',
-  read('android/app/build.gradle').includes("'3.1.9'") &&
-  read('android/app/build.gradle').includes("'30109'"));
+check('about version 3.2.0 final', read('assets/v211.js').includes('3.2.0 (3.1.5 기준 최종본)'));
+check('android version 3.2.0/30200',
+  read('android/app/build.gradle').includes("'3.2.0'") &&
+  read('android/app/build.gradle').includes("'30200'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.1.9, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.0, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -108,14 +108,14 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.1.9', read('sw.js').includes('lds-web-v3.1.9-final315'));
+check('sw version 3.2.0', read('sw.js').includes('lds-web-v3.2.0-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
   finalJs.includes("capture: true") && !finalJs.includes("handled[S.nav]"));
 check('pinch zoom applies lib font var', finalJs.includes("setProperty('--lib-fs'"));
 check('library covers official image links', finalJs.includes('data-lib-cover') &&
-  finalJs.includes('assets.churchofjesuschrist.org') && finalJs.includes("fetchPageHtml('/study'"));
+  finalJs.includes('assets.churchofjesuschrist.org') && finalJs.includes("loadPage('/study'"));
 check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "' + esc(catLabel(c, pair[0])) + '</div>' +"));
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
@@ -137,7 +137,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.1.9'"));
+  desktopPreload.includes("version: '3.2.0'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -145,6 +145,44 @@ check('web lib home failure note', finalJs.includes("note.textContent = tx('webN
 check('ctrl wheel font size', finalJs.includes("addEventListener('wheel'") && finalJs.includes('e.ctrlKey'));
 check('relay server code prepared', exists('relay/worker.js') && exists('relay/README.md'));
 check('audit doc platforms', exists('docs/final-audit-platforms.md'));
+
+
+/* v3.2.0 GitHub 저장 자료 중계: 웹 자료실·안내서가 저장 자료를 읽는다 */
+check('library stored data index exists', exists('library-data/index.json'));
+check('library collect tool exists', exists('tools/collect-library.cjs'));
+check('library relay doc exists', exists('docs/library-github-relay.md'));
+const libIndex = JSON.parse(read('library-data/index.json'));
+const libPaths = Object.keys(libIndex.items || {});
+check('library stored 21 paths', libPaths.length === 21);
+check('library stored guide and home',
+  libPaths.includes('/study/scriptures/gs') && libPaths.includes('/study'));
+check('library stored major categories',
+  ['/study/jesus-christ','/study/scriptures','/study/general-conference',
+   '/study/come-follow-me','/study/music','/study/magazines',
+   '/study/manual/gospel-topics','/study/temple-and-family-history']
+   .every(p => libPaths.includes(p)));
+check('library stored kor and eng', libPaths.every(p =>
+  libIndex.items[p].langs.includes('kor') && libIndex.items[p].langs.includes('eng')));
+const guideData = JSON.parse(read('library-data/study__scriptures__gs.json'));
+check('guide stored with source and date',
+  guideData.sources.kor.includes('churchofjesuschrist.org/study/scriptures/gs') &&
+  guideData.sources.eng.includes('lang=eng') && !!guideData.collectedAt);
+check('guide stored paragraphs kor/eng',
+  guideData.pages.kor.order.length > 100 && guideData.pages.eng.order.length > 100);
+const studyData = JSON.parse(read('library-data/study.json'));
+check('library home stored official covers',
+  Object.keys(studyData.pages.kor.cards).length >= 15);
+check('final js reads stored library data',
+  finalJs.includes("fetch('library-data/'") && finalJs.includes('fetchStoredPage'));
+check('web stored first, app direct first',
+  finalJs.includes('isWebEnv() ? stored : direct') &&
+  finalJs.includes('isWebEnv() ? direct : stored'));
+check('collect tool manual only scope',
+  read('tools/collect-library.cjs').includes('수동 실행 전용') &&
+  read('tools/collect-library.cjs').includes('/study/scriptures/gs'));
+check('v3.2.0 test final record',
+  read('README.md').includes('현재 기능 기준 테스트·최종 버전') &&
+  read('CHANGELOG.md').includes('이후 업그레이드가'));
 
 if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
 console.log('All final-315 checks passed');
