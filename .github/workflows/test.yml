@@ -3,20 +3,43 @@ name: 경전 테스트
 "on":
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: scripture-tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
+    name: ${{ matrix.suite }} 테스트
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - suite: 현재 앱
+            directory: .
+            pattern: tests/*.cjs
+          - suite: 미리보기
+            directory: preview/v3.3.0
+            pattern: test-*.cjs
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
       - name: Node 테스트 실행
-        working-directory: preview/v3.3.0
+        working-directory: ${{ matrix.directory }}
+        shell: bash
         run: |
-          for f in test-*.cjs; do echo "== $f"; node "$f" || exit 1; done
+          shopt -s failglob
+          for f in ${{ matrix.pattern }}; do
+            echo "== $f"
+            node "$f"
+          done
