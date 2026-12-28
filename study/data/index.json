@@ -1,7 +1,36 @@
 {
-  "generatedAt": "2026-12-28",
-  "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다.",
-  "articles": [],
+  "generatedAt": "2026-12-29",
+  "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다. 최종본 앱 화면에는 아직 넣지 않습니다.",
+  "articles": [
+    {
+      "id": "knowy-1",
+      "kind": "knowy",
+      "number": 1,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-does-it-mean-be-martyr-1",
+      "sourceTitle": "What Does It Mean to Be a Martyr?",
+      "titleKo": "(순교자가 된다는 것은 무엇을 의미하는가?)",
+      "refs": [
+        "ether.12.37",
+        "ether.12.39"
+      ],
+      "status": "draft",
+      "file": "knowy-1.json"
+    },
+    {
+      "id": "evidence-1",
+      "kind": "evidence",
+      "number": 1,
+      "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-joseph-smith-s-education",
+      "sourceTitle": "Book of Mormon Evidence: Joseph Smith's Education",
+      "titleKo": "(조셉 스미스의 교육)",
+      "refs": [
+        "2-ne.27.19",
+        "2-ne.27.20"
+      ],
+      "status": "draft",
+      "file": "evidence-1.json"
+    }
+  ],
   "targets": [
     {
       "id": "knowy-22",
@@ -16,7 +45,7 @@
         "1-ne.19.1"
       ],
       "status": "awaiting-collection",
-      "note": "제목 초벌 번역만 저장했습니다. 본문 수집·문단별 번역은 Scripture Central 자료 재배포·번역 범위를 허가 문서에서 확인하고 검수 담당자를 정한 뒤 한 글씩 진행합니다."
+      "note": "제목 초벌 번역만 저장했습니다. 본문 수집·문단별 번역은 순서대로 한 글씩 진행합니다."
     }
   ]
 }
