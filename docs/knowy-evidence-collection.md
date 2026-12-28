@@ -43,6 +43,7 @@ node preview/v3.3.0/collect-knowy.cjs --kind knowy --number <번호> \
 ## 현재 상태
 
 - 수집 도구·목록 연결·테스트 완료 (Reader 3.3.11).
+- 번역·검수 대기열 보고 추가 (Reader 3.3.12): `node preview/v3.3.0/translation-queue.cjs`
 - 아직 수집·번역이 끝난 글은 없습니다. `study/data/index.json`은 빈 목록입니다.
 - 검수 담당자와 검수 주기는 Peter가 정하면 됩니다. 그 전에는 어떤 글도
   `reviewed`로 올리지 않습니다.

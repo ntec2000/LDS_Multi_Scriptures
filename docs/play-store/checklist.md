@@ -1,7 +1,7 @@
 # Google Play 출시 체크리스트 — 다국어 경전
 
 순서대로 체크하세요. 최종 목표는 Google Play 스토어 출시입니다.
-기준 버전: Reader 3.3.11 (2026-12-28 최종 점검).
+기준 버전: Reader 3.3.12 (2026-12-28 최종 점검).
 
 ## 0. 먼저 결정할 것 (법적 확인)
 
@@ -39,6 +39,7 @@
 
 - [ ] 한국어 제목·짧은 설명·자세한 설명 붙여 넣기 ([store-listing-ko.md](store-listing-ko.md))
 - [ ] 영어 등록 정보 추가 ([store-listing-en.md](store-listing-en.md))
+- [x] 앱 아이콘·그래픽 SVG 원본 준비 (docs/play-store/images/)
 - [ ] 앱 아이콘 512×512 업로드 ([images/icon-512.svg](images/icon-512.svg) → PNG 변환,
       또는 기존 `icons/icon-512.png`)
 - [ ] 그래픽 이미지 1024×500 업로드 ([images/feature-graphic-1024x500.svg](images/feature-graphic-1024x500.svg) → PNG 변환)
@@ -51,9 +52,9 @@
 - [x] Android 프로젝트를 최신 main 기준으로 점검하고 서명 AAB 절차 문서화
       (docs/android-release.md. 기존 Google Play PR #1은
       옛 v3.1.5 기준이라 이 자료 기준으로 재작업하고 닫을지 결정)
-- [ ] AAB 빌드 전 웹 자산을 루트 기준으로 동기화 (preview/v3.3.0/web/은 옛 복사본)
+- [x] AAB 빌드 전 웹 자산 동기화 스크립트와 출시 전 점검 도구 준비 (sync-android-web.cjs, release-preflight.cjs)
 - [ ] 업로드 키(keystore) 만들고 비밀번호 안전한 곳에 보관 (GitHub에 올리지 않기)
-- [x] `versionCode`/`versionName`을 출시 버전으로 맞춤 (현재 30311 / 3.3.11). 업로드할 때마다 versionCode를 올릴 것
+- [x] `versionCode`/`versionName`을 출시 버전으로 맞춤 (현재 30312 / 3.3.12). 업로드할 때마다 versionCode를 올릴 것
 - [ ] targetSdk가 Play 최신 요구 수준인지 확인 (현재 compile/target 36)
 - [ ] 서명된 AAB 빌드 후 비공개 테스트 트랙에 업로드
 - [ ] 출시 노트 입력 ([store-listing-ko.md](store-listing-ko.md))
