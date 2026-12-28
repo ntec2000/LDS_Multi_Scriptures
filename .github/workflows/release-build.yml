@@ -22,6 +22,17 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: '22' }
       - run: for f in tests/*.cjs; do echo "== $f"; node "$f" || exit 1; done
+      - name: 교회 사이트가 외부 요청에 어떻게 답하는지 기록
+        continue-on-error: true
+        run: |
+          U='https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027?lang=kor'
+          for UA in 'curl/8' 'Mozilla/5.0 (Linux; Android) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36'; do
+            echo "== $UA"
+            curl -sS -m 30 -o /tmp/p.html -D /tmp/h -A "$UA" -H 'Origin: https://ntec2000.github.io' "$U"
+            grep -iE '^HTTP|^access-control|^x-frame|^content-security|^location|^server|^cross-origin' /tmp/h | cut -c1-300
+            wc -c < /tmp/p.html
+          done
+          curl -sS -m 30 https://www.churchofjesuschrist.org/robots.txt | head -60
 
   android:
     runs-on: ubuntu-latest

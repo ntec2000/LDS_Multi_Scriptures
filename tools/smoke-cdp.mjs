@@ -58,6 +58,29 @@ await open('4-노래책차례', '/study/manual/childrens-songbook', 20);
 await open('5-연차대회차례', '/study/general-conference/2025/10', 10);
 await open('6-연차대회말씀', '/study/general-conference/2025/10/19oaks', 10);
 await open('7-복음주제', '/study/manual/gospel-topics/faith-in-jesus-christ', 5);
+/* 자료실에서 실제로 눌러 들어간다: 와서 나를 따르라 → 2027 신약전서 → 공과 */
+const state = () => run(`(()=>{const d=document.getElementById('lib-doc');if(!d)return null;
+  return {uri:S.sp&&S.sp.uri,retry:!!d.querySelector('.lib-btn'),rows:d.querySelectorAll('.lib-toc-r,.lib-card').length,
+  two:d.querySelectorAll('.lib-l2').length,first:[...d.querySelectorAll('p,h1,h2')].slice(0,6).map(e=>(e.lang||'')+':'+e.innerText.slice(0,60)),
+  items:[...d.querySelectorAll('.lib-toc-r,.lib-card')].slice(0,12).map(e=>e.innerText.replace(/\\s+/g,' ').slice(0,70))}})()`);
+async function tap(sel, text, n = 0) {
+  const before = await run('S.sp&&S.sp.uri');
+  const hit = await run(`(()=>{const e=[...document.querySelectorAll(${JSON.stringify(sel)})].filter(x=>x.innerText.includes(${JSON.stringify(text)}))[${n}];if(!e)return false;e.click();return true})()`);
+  if (!hit) return { missing: text, now: await state() };
+  for (let i = 0; i < 40; i++) {
+    await sleep(1000);
+    const v = await state();
+    if (v && v.uri !== before) return v;
+  }
+  return null;
+}
+await run('openLibrary()'); await sleep(2500);
+const cfm = await tap('.lib-card', '와서 나를 따르라');
+check('8-와서나를따르라', !!cfm && !cfm.retry && cfm.rows >= 3, cfm); await shot('8-와서나를따르라');
+const manual = await tap('.lib-card,.lib-toc-r', '2027 신약전서');
+check('9-교재차례', !!manual && !manual.retry && manual.rows >= 20, manual); await shot('9-교재차례');
+const lesson = await tap('.lib-card,.lib-toc-r', '', 8);
+check('10-공과본문', !!lesson && !lesson.retry && lesson.two >= 10 && /^ko:/.test(lesson.first[0]), lesson); await shot('10-공과본문');
 fs.writeFileSync(`${out}/result.json`, JSON.stringify(results, null, 1));
 ws.close();
 process.exit(failed ? 1 : 0);
