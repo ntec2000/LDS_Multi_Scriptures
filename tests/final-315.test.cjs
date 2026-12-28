@@ -87,15 +87,15 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.4 final', read('assets/v211.js').includes('3.2.4 (3.1.5 기준 최종본)'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.4') &&
+check('about version 3.2.5 final', read('assets/v211.js').includes('3.2.5 (3.1.5 기준 최종본)'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.5') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.4/30204',
-  read('android/app/build.gradle').includes("'3.2.4'") &&
-  read('android/app/build.gradle').includes("'30204'"));
+check('android version 3.2.5/30205',
+  read('android/app/build.gradle').includes("'3.2.5'") &&
+  read('android/app/build.gradle').includes("'30205'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.4, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.5, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.4', read('sw.js').includes('lds-web-v3.2.4-final315'));
+check('sw version 3.2.5', read('sw.js').includes('lds-web-v3.2.5-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -122,7 +122,7 @@ check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "'
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
 check('body detection not article-only', finalJs.includes('longText >= 2'));
-check('bottom bar slim like 3.1.5 38px icons centered', index.includes('--nav-h:38px') &&
+check('bottom bar 3.1.5 height 52px icons centered', index.includes('--nav-h:52px') &&
   index.includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
   !index.includes('safe-area-inset-bottom), 10px'));
 const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');
@@ -140,7 +140,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.4'"));
+  desktopPreload.includes("version: '3.2.5'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -151,9 +151,17 @@ const v310 = read('assets/v310.js');
 check('app detected by appassets/file without bridge',
   v310.includes("location.hostname === 'appassets.androidplatform.net'") &&
   v310.includes("location.protocol === 'file:'"));
-check('bottom bar no safe-area space',
-  !v310.includes('height:calc(var(--nav-h) + env(safe-area-inset-bottom))') &&
-  v310.includes('#bottom-bar{height:var(--nav-h);padding-bottom:0}'));
+check('bottom bar safe-area space only on iPhone',
+  (v310.match(/#bottom-bar\{/g) || []).length === 1 && v310.includes("(IS_IOS ? '#bottom-bar{"));
+check('old service worker removed in app before web-only return',
+  v310.indexOf('unregister') > 0 && v310.indexOf('unregister') < v310.indexOf('if(!IS_WEB) return;'));
+check('page parser keeps nav contents and article header',
+  finalJs.includes("'nav.manifest'") && !finalJs.includes("'nav,header,footer"));
+/* 기본 글꼴: 프리텐다드 내장, 사용자가 고른 글꼴 우선 */
+const appJs = read('assets/app.js');
+check('pretendard bundled and default',
+  exists('assets/fonts/Pretendard-Regular.woff2') && exists('assets/fonts/Pretendard-Bold.woff2') &&
+  exists('assets/fonts/Pretendard-LICENSE.txt') && appJs.includes("ff:'pre'"));
 check('library notes category removed (not stored)', !finalJs.includes("['notes', '노트'"));
 check('app never shows CORS note, falls back to stored list',
   finalJs.includes('storedAncestor') && finalJs.includes('앱 안에서는 CORS 안내') &&
@@ -245,8 +253,8 @@ async function runLibraryExecutionChecks() {
   });
   const guide = await win1.ldsLoadLibraryPage('/study/scriptures/gs', 'kor');
   check('exec: guide opens stored paragraphs when direct fails',
-    guide.doc === true && guide.order.length > 100 &&
-    guide.parts[guide.order[0]].text.includes('경전 안내서'));
+    guide.doc === false && guide.order.length > 900 &&
+    guide.parts['/study/scriptures/gs/poor'].text.includes('가난한 자'));
   const cat = await win1.ldsLoadLibraryPage('/study/jesus-christ', 'kor');
   check('exec: library category opens stored list when direct fails',
     cat.doc === false && cat.order.filter(p => p !== '/study/jesus-christ').length >= 2);
@@ -270,8 +278,8 @@ async function runLibraryExecutionChecks() {
   const pair3 = await win3.ldsLoadLibraryPair('/study/scriptures/gs', win3.ldsFinalLangs());
   check('exec: first/second language order eng above kor',
     pair3[0].lang === 'eng' && pair3[1].lang === 'kor' &&
-    pair3[0].page.parts[pair3[0].page.order[0]].text.includes('Guide to the Scriptures') &&
-    pair3[1].page.parts[pair3[1].page.order[0]].text.includes('경전 안내서'));
+    pair3[0].page.parts['/study/scriptures/gs/poor'].text === 'Poor' &&
+    pair3[1].page.parts['/study/scriptures/gs/poor'].text.includes('가난한 자'));
   /* 4) 설정 언어가 저장 자료에 없으면 그 자리에 한국어·영어 저장 자료로 대체, 순서 유지 */
   const win4 = makeCtx(function (url) {
     if (String(url).indexOf('/library-page') >= 0) return Promise.reject(new Error('direct failed'));
@@ -299,8 +307,17 @@ async function runLibraryExecutionChecks() {
   const g6 = await win6.ldsLoadLibraryPair('/study/scriptures/gs', win6.ldsFinalLangs());
   check('exec: guide opens from embedded data with fetch blocked',
     g6[0].lang === 'kor' && g6[1].lang === 'eng' &&
-    g6[0].page.doc === true && g6[0].page.order.length > 100 &&
-    g6[0].page.parts[g6[0].page.order[0]].text.includes('경전 안내서'));
+    g6[0].page.doc === false && g6[0].page.order.length > 900 &&
+    g6[0].page.order.filter(p => g6[1].page.parts[p]).length > 900);
+  /* 문단 짝짓기: id가 같으면 id로, 한쪽에만 있는 문단도 버리지 않는다 */
+  const pg = ids => ({ order: ids, parts: Object.fromEntries(ids.map(i => [i, { text: i, tag: 'p' }])) });
+  const j = x => JSON.stringify(x);
+  check('exec: paragraphs pair by id and keep extras',
+    j(win6.ldsPairParagraphs(pg(['t', 'p1', 'p3']), pg(['t', 'p1', 'p2', 'p3', 'p4']))) ===
+    j([['t', 't'], ['p1', 'p1'], [null, 'p2'], ['p3', 'p3'], [null, 'p4']]));
+  check('exec: paragraphs pair by order when ids differ',
+    j(win6.ldsPairParagraphs(pg(['a', 'b']), pg(['x', 'y', 'z']))) ===
+    j([['a', 'x'], ['b', 'y'], [null, 'z']]));
   const home6 = await win6.ldsLoadLibraryPage('/study', 'kor');
   check('exec: library home opens from embedded data with fetch blocked',
     home6.order.filter(p => p !== '/study').length >= 10 &&
