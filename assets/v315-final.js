@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.1.6)
+   3.1.5 기준 최종본 수정 (v3.1.7)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -18,20 +18,26 @@
       webNote: '웹에서는 브라우저 보안 제한(CORS)으로 교회 페이지를 앱 안에 문단별 두 언어로 불러오지 못했습니다. 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
-      noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.' },
+      noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
+      guide: '경전 안내서', guideOpen: '경전 안내서 열기',
+      guideNote: '경전 안내서는 교회 공식 사이트 페이지를 직접 읽어 제1 언어 위·제2 언어 아래로 표시합니다. 아래 버튼을 누르세요.' },
     eng: { lib: 'Library', loading: 'Loading from the official Church site...', retry: 'Retry',
       webNote: 'On the web, browser security (CORS) prevents loading Church pages inside the app in two languages paragraph by paragraph. Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
-      noAudio: 'No official audio is listed for this language and chapter.' },
+      noAudio: 'No official audio is listed for this language and chapter.',
+      guide: 'Guide to the Scriptures', guideOpen: 'Open Guide to the Scriptures',
+      guideNote: 'The Guide is read directly from the official Church site and shown with the first language above the second. Tap the button below.' },
     jpn: { lib: 'ライブラリー', loading: '教会公式サイトから読み込み中...', retry: '再試行',
       webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
       oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
       noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
-      noAudio: 'この言語と章には公式音声が登録されていません。' }
+      noAudio: 'この言語と章には公式音声が登録されていません。',
+      guide: '聖典ガイド', guideOpen: '聖典ガイドを開く',
+      guideNote: '聖典ガイドは教会公式サイトを直接読み、第一言語を上、第二言語を下に表示します。下のボタンを押してください。' }
   };
   function ui() { return (window.S && S.st && S.st.ui) || 'kor'; }
-  function tx(k) { return (TXT[ui()] || TXT.eng)[k] || TXT.eng[k] || k; }
+  function tx(k) { var l1 = langs()[0]; return (TXT[l1] && TXT[l1][k]) || (TXT[ui()] || TXT.eng)[k] || TXT.eng[k] || k; }
   function esc(s) { return window.eh ? eh(String(s == null ? '' : s)) : String(s == null ? '' : s); }
   /* 기본 한글 위·영어 아래. 설정한 제1·제2 언어를 따르고,
      두 언어가 같으면 한글·영어 쌍으로 돌아간다. */
@@ -176,9 +182,14 @@
   }
   function fetchPageHtml(path, lang) {
     var direct = SITE + path + '?lang=' + encodeURIComponent(lang);
-    if (window.Android) {
-      /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다 */
-      return fetch('library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
+    var inApp = !!window.Android ||
+      (window.location && (window.location.hostname === 'appassets.androidplatform.net' ||
+        window.location.protocol === 'file:'));
+    if (inApp) {
+      /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다.
+         셸마다 window.Android 다리가 없을 수 있어 앱 주소로도 판정하고,
+         가로채기 경로와 맞도록 루트 절대 경로로 요청한다. */
+      return fetch('/library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
         { cache: 'no-store' }).then(function (r) {
           if (!r.ok) throw new Error('unavailable');
           return r.text();
@@ -312,6 +323,24 @@
   window.openLibrary = function () {
     if (window.closeSidebar) closeSidebar();
     if (window.libGo) libGo('col', '/', tx('lib'));
+  };
+  /* 경전 안내서: 옛 교회 API가 막혀 빈 오류 화면이 나오던 것을 교체.
+     자료실과 같은 직접 읽기로 공식 페이지를 문단별 두 언어로 연다. */
+  function guideHtml() {
+    var pair = langs();
+    return '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('guideNote')) + '</p>' +
+      '<button class="lib-btn" onclick="ldsFinalLibPath(\'/study/scriptures/gs\',\'' + esc(tx('guide')) + '\')">' +
+      esc(tx('guideOpen')) + '</button>' +
+      officialLink('/study/scriptures/gs', pair[0], tx('guide')) +
+      officialLink('/study/scriptures/gs', pair[1], tx('guide')) + '</div>';
+  }
+  window.loadGuide = function () {
+    var el = document.getElementById('guide-list');
+    if (el) el.innerHTML = guideHtml();
+  };
+  window.loadGuideTopic = function () {
+    var area = document.getElementById('guide-topic-body');
+    if (area) area.innerHTML = guideHtml();
   };
   window.libOpenWebUrl = function (url) {
     var p = studyPathOf(url);
