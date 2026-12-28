@@ -412,6 +412,13 @@
       scr.style.zoom = String(((S.st && S.st.fs) || 18) / 18);
     }
     window.ldsApplyScreenZoom = applyZoom;
+    var prevRenderAll = window.renderScreen;
+    window.renderScreen = function () {
+      var r = prevRenderAll.apply(this, arguments);
+      applyZoom();
+      return r;
+    };
+    try { renderScreen = window.renderScreen; } catch (e) {}
     document.addEventListener('touchstart', function (e) {
       if (window.S && !handled[S.nav] && e.touches.length === 2) { d0 = dist(e.touches); acc = 0; }
     }, { passive: true });
