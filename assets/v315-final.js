@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.5)
+   3.1.5 기준 최종본 수정 (v3.2.6)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -19,7 +19,7 @@
       webNote: '이 자료는 아직 저장되어 있지 않아 웹에서 앱 안에 문단별 두 언어로 불러오지 못했습니다(CORS 제한). 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
       fallbackLang: '설정한 언어의 자료를 불러오지 못해, 그 자리에 한국어·영어 저장 자료로 표시합니다.',
-      storedList: '이 자료는 앱에 저장된 상위 목록으로 표시합니다. 목록에서 자료를 눌러 보세요.',
+      storedList: '이 자료의 본문을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요. 아래는 앱에 저장된 목록입니다.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
       noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
       guide: '경전 안내서',
@@ -28,7 +28,7 @@
       webNote: 'This material is not stored yet, so on the web it cannot be loaded inside the app in two languages paragraph by paragraph (CORS limit). Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
       fallbackLang: 'The set language could not be loaded, so stored Korean/English material is shown in its place.',
-      storedList: 'Showing the stored list for this section. Tap an item to open it.',
+      storedList: 'This item could not be loaded. Check your internet connection and try again. Below is the list stored in the app.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
       noAudio: 'No official audio is listed for this language and chapter.',
       guide: 'Guide to the Scriptures',
@@ -37,7 +37,7 @@
       webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
       oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
       fallbackLang: '設定した言語の資料を読み込めなかったため、その位置に韓国語・英語の保存資料を表示します。',
-      storedList: '保存された一覧を表示しています。項目をタップしてください。',
+      storedList: '本文を読み込めませんでした。インターネット接続を確認して、もう一度お試しください。下は保存された一覧です。',
       noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
       noAudio: 'この言語と章には公式音声が登録されていません。',
       guide: '聖典ガイド',
@@ -107,7 +107,19 @@
     var pair = langs();
     var m1 = bundledMeta(pair[0], S.book.id, S.ch);
     var m2 = bundledMeta(pair[1], S.book.id, S.ch);
-    window.renderChHead(m1, m2, true);
+    var two = S.st.sl2 !== false, bid = S.book.id, ch = S.ch;
+    window.renderChHead(m1, m2, two);
+    /* 한국어·영어 밖의 언어는 말머리도 공식 장 페이지에서 읽는다 */
+    if (!m1 || (two && !m2)) {
+      Promise.all([m1 || readChapter(pair[0], bid, ch), two ? (m2 || readChapter(pair[1], bid, ch)) : null].map(function (x) {
+        return Promise.resolve(x).catch(function () { return null; });
+      })).then(function (m) {
+        var now = langs();
+        if (S.nav === 'cv' && S.book && S.book.id === bid && S.ch === ch && now[0] === pair[0] && now[1] === pair[1] && (m[0] || m[1])) {
+          window.renderChHead(m[0], m[1], S.st.sl2 !== false);
+        }
+      });
+    }
     var audio = bundledAudio(pair[0], S.book.id, S.ch);
     if (window.setupAudio) setupAudio({ audio: audio });
     var bar = document.getElementById('audio-box');
@@ -154,6 +166,51 @@
     }
     if (oldToggle) oldToggle();
   };
+
+  /* ── 경전 본문: 한국어·영어는 앱에 저장된 본문, 그 밖의 언어는 교회 공식 장 페이지 ──
+     옛 코드는 교회 API만 불렀다. 앱·데스크탑은 자료실과 같은 직접 읽기로 장 페이지를
+     읽고, 웹이나 직접 읽기 실패 때만 옛 API를 시도한다. */
+  function chapterPath(bid, ch) {
+    var tail = bid === 'od/1' || bid === 'od/2' ? bid : bid + '/' + ch;
+    return '/study/scriptures/' + getSecURI(bid) + '/' + tail;
+  }
+  function parseChapter(html) {
+    var tpl = document.createElement('template');
+    tpl.innerHTML = html;
+    var root = tpl.content.querySelector('article[data-uri]') || tpl.content.querySelector('main');
+    if (!root) return { verses: [], headers: [] };
+    root.querySelectorAll('script,style,nav,footer,rt,rp,sup,.verse-number,.study-notes,.inlineFootnotes').forEach(function (n) { n.remove(); });
+    var verses = [], headers = [];
+    root.querySelectorAll('p.verse,p[id],h1,h2').forEach(function (el) {
+      var text = cleanText(el), m = /^p(\d+)$/.exec(el.id || '');
+      if (!text) return;
+      if (m) verses[+m[1] - 1] = text;
+      else if (!verses.length) headers.push({ id: el.id || '', tag: el.tagName.toLowerCase(), text: text });
+    });
+    for (var i = 0; i < verses.length; i++) if (!verses[i]) verses[i] = '';
+    return { verses: verses, headers: headers };
+  }
+  window.ldsParseChapter = parseChapter;
+  var chapterCache = {};
+  function readChapter(lang, bid, ch) {
+    var key = metaKey(lang, bid, ch);
+    if (!chapterCache[key]) {
+      chapterCache[key] = fetchPageHtml(chapterPath(bid, ch), lang).then(function (html) {
+        var c = parseChapter(html);
+        if (!c.verses.length) throw new Error('empty');
+        return c;
+      });
+      chapterCache[key].catch(function () { delete chapterCache[key]; });
+    }
+    return chapterCache[key];
+  }
+  var apiFetchLang = window.fetchLang;
+  window.fetchLang = function (lang, bid, ch) {
+    var viaApi = function () { return apiFetchLang ? apiFetchLang(lang, bid, ch) : []; };
+    if (isWebEnv() && !window.LDS_LIBRARY_RELAY) return Promise.resolve(viaApi());
+    return readChapter(lang, bid, ch).then(function (c) { return c.verses; }).catch(viaApi);
+  };
+  try { fetchLang = window.fetchLang; } catch (e) {}
 
   /* ── 자료실: 교회 페이지 직접 읽기 ── */
   var CATEGORIES = [
@@ -203,8 +260,21 @@
       /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다.
          셸마다 window.Android 다리가 없을 수 있어 앱 주소로도 판정하고,
          가로채기 경로와 맞도록 루트 절대 경로로 요청한다. */
-      return fetch('/library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
-        { cache: 'no-store' }).then(function (r) {
+      var local = '/library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang);
+      /* file: 주소에서는 fetch가 지원되지 않아 XHR로 읽는다 */
+      if (window.location.protocol === 'file:') {
+        return new Promise(function (resolve, reject) {
+          var x = new XMLHttpRequest();
+          x.open('GET', local);
+          x.onload = function () {
+            if ((x.status === 200 || x.status === 0) && x.responseText) resolve(x.responseText);
+            else reject(new Error('unavailable'));
+          };
+          x.onerror = function () { reject(new Error('unavailable')); };
+          x.send();
+        });
+      }
+      return fetch(local, { cache: 'no-store' }).then(function (r) {
           if (!r.ok) throw new Error('unavailable');
           return r.text();
         });
@@ -267,7 +337,16 @@
   /* 저장 자료를 먼저 쓴다(웹·앱·데스크탑 공통). 저장 자료가 없거나 비어 있을 때만
      교회 사이트를 직접 읽고, 직접 읽은 내용도 비어 있으면 실패로 본다.
      공식 링크 안내는 둘 다 없을 때만 나온다. */
+  var pageCache = {};
   function loadPage(path, lang) {
+    var key = lang + ' ' + path;
+    if (!pageCache[key]) {
+      pageCache[key] = readPage(path, lang);
+      pageCache[key].catch(function () { delete pageCache[key]; });
+    }
+    return pageCache[key];
+  }
+  function readPage(path, lang) {
     return fetchStoredPage(path, lang).then(function (page) {
       if (usablePage(page, path)) return page;
       throw new Error('stored-empty');
@@ -303,6 +382,12 @@
   window.ldsLoadLibrarySlot = loadPageSlot;
   /* 제1 자리부터 차례로 불러와 대체 언어가 서로 겹치지 않게 한다 */
   function loadPagePair(path, pair) {
+    /* 제2 언어를 꺼 두면 제1 언어만 읽는다 */
+    if (window.S && S.st && S.st.sl2 === false) {
+      return loadPageSlot(path, pair[0], null).then(function (first) { return [first, null]; });
+    }
+    /* 두 언어를 동시에 읽기 시작해 기다리는 시간을 줄인다 */
+    loadPage(path, pair[1]).catch(function () {});
     return loadPageSlot(path, pair[0], pair[1]).then(function (first) {
       return loadPageSlot(path, pair[1], first && first.lang).then(function (second) {
         return [first, second];
@@ -324,12 +409,22 @@
     } catch (e) {}
     return '';
   }
+  /* 교회 페이지 해석.
+     주의: 교회 사이트는 책 차례를 <nav class="manifest">, 안내서 항목을
+     <nav class="index">, 제목을 <article> 안 <header>에 넣는다. nav·header를
+     통째로 지우면 차례와 본문이 사라져 "자료 없음·링크만" 화면이 되므로,
+     이동 경로(breadcrumbs)와 각주·도구만 지운다. */
+  var BLOCKS = 'p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption';
+  function cleanText(el) { return (el.textContent || '').replace(/\s+/g, ' ').trim(); }
   function parsePage(html, lang) {
     var tpl = document.createElement('template');
     tpl.innerHTML = html;
-    var root = tpl.content.querySelector('main') || tpl.content;
+    var main = tpl.content.querySelector('main') || tpl.content;
+    var article = main.querySelector('article[data-content-type][data-uri]');
+    var root = article || main;
     var parts = {}, order = [], links = [], cards = {};
-    root.querySelectorAll('nav,header,footer,script,style,form,iframe,svg,.inlineFootnotes,.study-notes')
+    root.querySelectorAll('nav[data-testid="breadcrumbs"],nav[aria-label],script,style,noscript,form,iframe,svg,.inlineFootnotes,.study-notes,a.note-ref,sup.marker' +
+      (article ? '' : ',header,footer'))
       .forEach(function (n) { n.remove(); });
     /* 공식 표지 카드: 교회 페이지의 그림 주소를 그대로 링크로 쓴다(복사 저장 없음) */
     root.querySelectorAll('a[href]').forEach(function (a) {
@@ -337,13 +432,30 @@
       var img = imgUrlOf(a);
       if (p && img && !cards[p]) cards[p] = img;
     });
+    function listOf(scope) {
+      parts = {}; links = [];
+      var sec = '';
+      scope.querySelectorAll('.title,a[href]').forEach(function (el) {
+        if (el.tagName !== 'A') { if (!el.closest('a')) sec = cleanText(el); return; }
+        var p = studyPathOf(el.getAttribute('href') || '');
+        var text = cleanText(el.querySelector('[class*="body__title"],.title') || el) || cleanText(el);
+        if (!p || !text || parts[p]) return;
+        parts[p] = { text: text, img: cards[p] || '', idx: links.length };
+        if (sec) { parts[p].sec = sec; sec = ''; }
+        links.push(p);
+      });
+      return { doc: false, parts: parts, order: links, cards: cards, lang: lang };
+    }
+    /* 책·대회·안내서의 차례: 눌러서 들어갈 수 있는 목록 */
+    var manifest = root.querySelector('nav.manifest');
+    if (manifest) return listOf(manifest);
     /* 본문 판정: article 안쪽만이 아니라 main 전체의 문단을 모은다.
        옛 판정은 article+p[id]가 없으면 링크 목록으로 떨어져 본문이 안 나왔다. */
     var seq = {}, i = 0, longText = 0;
-    root.querySelectorAll('p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption').forEach(function (el) {
-      if (el.querySelector('p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption')) return;
+    root.querySelectorAll(BLOCKS).forEach(function (el) {
+      if (el.querySelector(BLOCKS)) return;
       if (el.closest && el.closest('a')) return;
-      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      var text = cleanText(el);
       if (!text) return;
       if (text.length >= 40) longText++;
       var id = el.id || ('@seq:' + el.tagName + ':' + (seq[el.tagName] = (seq[el.tagName] || 0) + 1));
@@ -351,19 +463,36 @@
       parts[id] = { text: text, tag: el.tagName.toLowerCase(), idx: i++ };
       order.push(id);
     });
-    if (longText >= 2 || order.length >= 6) {
+    if ((article && order.length >= 2) || longText >= 2 || order.length >= 6) {
       return { doc: true, parts: parts, order: order, cards: cards, lang: lang };
     }
-    parts = {};
-    root.querySelectorAll('a[href]').forEach(function (a) {
-      var p = studyPathOf(a.getAttribute('href') || '');
-      var text = (a.textContent || '').replace(/\s+/g, ' ').trim();
-      if (!p || !text || parts[p]) return;
-      parts[p] = { text: text, img: cards[p] || '', idx: links.length };
-      links.push(p);
-    });
-    return { doc: false, parts: parts, order: links, cards: cards, lang: lang };
+    return listOf(root);
   }
+  window.ldsParseLibraryPage = parsePage;
+  /* 두 언어 문단 짝짓기. 교회 페이지는 언어가 달라도 문단 id(p1, title1…)가 같다.
+     id가 절반 이상 맞으면 id로, 아니면 순서로 짝짓는다. 한쪽에만 있는 문단도
+     버리지 않고 제자리에 넣는다. 결과: [제1 언어 id|null, 제2 언어 id|null] */
+  function pairParagraphs(a, b) {
+    var rows = [], shared = a.order.filter(function (id) { return b.parts[id]; }).length;
+    if (shared * 2 < Math.min(a.order.length, b.order.length)) {
+      for (var n = 0; n < Math.max(a.order.length, b.order.length); n++) {
+        rows.push([a.order[n] || null, b.order[n] || null]);
+      }
+      return rows;
+    }
+    var j = 0;
+    a.order.forEach(function (id) {
+      if (b.parts[id]) {
+        var at = b.order.indexOf(id);
+        for (; j < at; j++) if (!a.parts[b.order[j]]) rows.push([null, b.order[j]]);
+        if (j === at) j++;
+      }
+      rows.push([id, b.parts[id] ? id : null]);
+    });
+    for (; j < b.order.length; j++) if (!a.parts[b.order[j]]) rows.push([null, b.order[j]]);
+    return rows;
+  }
+  window.ldsPairParagraphs = pairParagraphs;
   function officialLink(path, lang, label) {
     return '<a class="lib-official" href="' + esc(SITE + path + '?lang=' + encodeURIComponent(lang)) +
       '" target="_blank" rel="noopener noreferrer">' +
@@ -378,7 +507,7 @@
       h += '<div class="lib-card" onclick="ldsFinalLibOpen(' + i + ')">' +
         '<div class="lib-cover" data-lib-cover="' + esc(catPath(c)) + '">' +
         '<div class="lib-cover-fallback">' + esc(catLabel(c, pair[0])) + '</div></div>' +
-        '<div class="lib-ttl">' + esc(catLabel(c, pair[0])) + '</div></div>';
+        '<div class="lib-ttl" data-lib-title="' + esc(catPath(c)) + '">' + esc(catLabel(c, pair[0])) + '</div></div>';
     });
     h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
     screen.innerHTML = h;
@@ -387,6 +516,13 @@
       var page = slot && slot.page;
       if (!page) throw new Error('unavailable');
       var cards = page.cards || {};
+      /* 저장된 이름이 없는 언어는 공식 자료실의 그 언어 이름으로 바꾼다 */
+      if (!slot.fallback && !/^(kor|eng|jpn)$/.test(pair[0])) {
+        screen.querySelectorAll('[data-lib-title]').forEach(function (el) {
+          var part = page.parts[el.getAttribute('data-lib-title')];
+          if (part && part.text) el.textContent = part.text;
+        });
+      }
       screen.querySelectorAll('[data-lib-cover]').forEach(function (box) {
         var img = cards[box.getAttribute('data-lib-cover')];
         if (img) box.innerHTML = '<img loading="lazy" decoding="async" alt="" src="' + esc(img) + '">';
@@ -449,22 +585,33 @@
       }
       var fs = (S.st && S.st.fs) || 16;
       var h = '<div id="lib-doc" style="font-size:' + fs + 'px">';
-      if (notice) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(notice) + '</p>';
+      if (notice) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(notice) + '</p>' +
+        '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button>';
       if (fellBack) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('fallbackLang')) + '</p>';
-      if (!other) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
+      if (!other && S.st.sl2 !== false) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
       if (main.doc) {
-        main.order.forEach(function (id) {
-          var p = main.parts[id];
-          var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
-          h += '<' + tag + ' lang="' + esc((actual[0] || actual[1]) === 'kor' ? 'ko' : (actual[0] || actual[1]) === 'eng' ? 'en' : (actual[0] || actual[1])) + '">' + esc(p.text) + '</' + tag + '>';
-          var q = other && other.parts[id];
-          if (q && q.text !== p.text) {
-            h += '<p class="lib-l2" lang="' + esc(actual[1] === 'kor' ? 'ko' : actual[1] === 'eng' ? 'en' : actual[1]) + '">' + esc(q.text) + '</p>';
+        var code = function (l) { return l === 'kor' ? 'ko' : l === 'eng' ? 'en' : l; };
+        var mainLang = code(pages[0] ? actual[0] : actual[1]), otherLang = code(actual[1]);
+        var rows = other ? pairParagraphs(main, other) : main.order.map(function (id) { return [id, null]; });
+        rows.forEach(function (row) {
+          var p = row[0] && main.parts[row[0]], q = row[1] && other.parts[row[1]];
+          if (p) {
+            var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
+            h += '<' + tag + ' lang="' + esc(mainLang) + '">' + esc(p.text) + '</' + tag + '>';
+          }
+          if (q && !(p && q.text === p.text)) {
+            h += '<p class="lib-l2" lang="' + esc(otherLang) + '"' + (p ? '' : ' style="margin-top:0"') + '>' + esc(q.text) + '</p>';
           }
         });
       } else {
         var withImg = main.order.filter(function (p) { return p !== path && main.parts[p].img; });
-        if (withImg.length >= 3) {
+        var secondTitle = function (p) {
+          var q = other && other.parts[p];
+          return q && q.text !== main.parts[p].text
+            ? '<span style="display:block;color:var(--c-l2,#6B3E1F);font-weight:400;font-size:.9em;margin-top:3px">' + esc(q.text) + '</span>' : '';
+        };
+        var sectioned = main.order.some(function (p) { return main.parts[p].sec; });
+        if (withImg.length >= 3 && !sectioned) {
           h += '<div class="lib-grid">';
           main.order.forEach(function (p) {
             if (p === path) return;
@@ -472,29 +619,50 @@
               '<div class="lib-cover">' + (main.parts[p].img
                 ? '<img loading="lazy" decoding="async" alt="" src="' + esc(main.parts[p].img) + '">'
                 : '<div class="lib-cover-fallback">' + esc(main.parts[p].text) + '</div>') + '</div>' +
-              '<div class="lib-ttl">' + esc(main.parts[p].text) + '</div></div>';
+              '<div class="lib-ttl">' + esc(main.parts[p].text) + secondTitle(p) + '</div></div>';
           });
           h += '</div>';
         } else {
           h += '<div class="lib-toc">';
           main.order.forEach(function (p) {
             if (p === path) return;
-            var q = other && other.parts[p];
+            if (main.parts[p].sec) h += '<div class="lib-toc-h">' + esc(main.parts[p].sec) + '</div>';
             h += '<div class="lib-toc-r" onclick="ldsFinalLibPath(\'' + esc(p) + '\')"><span>' + esc(main.parts[p].text) +
-              (q && q.text !== main.parts[p].text
-                ? '<span style="display:block;color:var(--c-l2,#6B3E1F);font-weight:400;font-size:.9em;margin-top:3px">' + esc(q.text) + '</span>'
-                : '') + '</span><b>›</b></div>';
+              secondTitle(p) + '</span><b>›</b></div>';
           });
           h += '</div>';
         }
       }
       h += officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) + '</div>';
       screen.innerHTML = h;
+      if (window.ldsApplyScreenZoom) window.ldsApplyScreenZoom();
       screen.scrollTop = 0;
     });
   }
   var prevRender = window.renderScreen;
+  /* 제2 언어 켜기·끄기를 자료실·안내서에도 바로 적용 */
+  var prevToggleL2 = window.toggleLang2;
+  window.toggleLang2 = function () {
+    var r = prevToggleL2 && prevToggleL2.apply(this, arguments);
+    if (window.S && S.nav !== 'cv' && document.getElementById('lib-doc')) window.renderScreen();
+    return r;
+  };
   window.renderScreen = function () {
+    /* 설정에서 언어를 바꾸면 읽던 장의 본문이 비워진다. 돌아왔을 때 새 언어로 다시 읽는다. */
+    if (window.S && S.nav === 'cv' && S.book && !(S.vs.l1 || []).length && !(S.vs.l2 || []).length && !S._cvReload) {
+      S._cvReload = true;
+      var self = this, args = arguments, bid = S.book.id, ch = S.ch;
+      var box = document.getElementById('screen');
+      if (box) box.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
+      doLoadCD(bid, ch, function (v1, v2) {
+        if (S.nav === 'cv' && S.book && S.book.id === bid && S.ch === ch) {
+          S.vs = { l1: v1, l2: v2 };
+          window.renderScreen.apply(self, args);
+        }
+        S._cvReload = false;
+      });
+      return;
+    }
     if (!window.S || S.nav !== 'lib') return prevRender.apply(this, arguments);
     var uri = (S.sp && S.sp.uri) || 'col:/';
     if (/^web:/.test(uri)) {
@@ -599,8 +767,8 @@
       document.documentElement.style.setProperty('--lib-fs', fs + 'px');
       var doc = document.getElementById('lib-doc');
       if (doc) doc.style.fontSize = fs + 'px';
-      /* 본문(cv)은 절 글자 크기를 직접 바꾸고, 나머지 화면은 화면 전체 배율로 키운다 */
-      scr.style.zoom = S.nav === 'cv' ? '' : String(fs / 18);
+      /* 본문(cv)과 자료실 본문(lib-doc)은 글자 크기를 직접 바꾸고(배율까지 걸면 두 번 커진다), 나머지 화면은 화면 전체 배율로 키운다 */
+      scr.style.zoom = (S.nav === 'cv' || doc) ? '' : String(fs / 18);
     }
     window.ldsApplyScreenZoom = applyZoom;
     var prevRenderAll = window.renderScreen;
