@@ -7,7 +7,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ENTRIES = ['index.html', 'assets', 'study', 'sw.js', 'manifest.webmanifest', 'icons', 'install.html'];
+const ENTRIES = ['index.html', 'assets', 'library-data', 'study', 'sw.js', 'manifest.webmanifest', 'icons', 'install.html'];
 const SKIP = new Set(['qa', '.git']);
 
 function walk(dir, base, out) {

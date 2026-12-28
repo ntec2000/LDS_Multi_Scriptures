@@ -238,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.2.3',d:'2026.12',g:'v3.1',eng:['Guide and Library stored data is now built into the app as a script, so it opens without file fetching; the service worker no longer runs inside the app','Bottom bar made as slim as 3.1.5 with icons centered'],kor:['경전 안내서·자료실 저장 자료를 앱에 스크립트로 내장해 파일 불러오기 없이 바로 열림, 앱 안에서는 서비스 워커를 쓰지 않음','하단 바를 3.1.5처럼 얇게 하고 아이콘을 가운데로 맞춤']},
   {v:'v3.2.2',d:'2026.12',g:'v3.1',eng:['Guide and Library follow the first and second language settings; if a set language cannot be loaded, stored Korean/English material takes its place in the same order'],kor:['경전 안내서·자료실이 제1 언어 위·제2 언어 아래 설정을 따름, 설정 언어를 불러오지 못하면 그 자리에 한국어·영어 저장 자료를 같은 순서로 표시']},
   {v:'v3.2.1',d:'2026.12',g:'v3.1',eng:['Guide and Library read the pre-stored official data first, so the text opens inside the app in Korean above English; official links only when nothing is stored','Slimmer bottom bar: safe-area space capped so no empty gap sits under the icons'],kor:['경전 안내서·자료실이 저장 자료를 먼저 읽어 앱 안에서 한국어 위·영어 아래로 바로 열림, 공식 링크는 저장 자료가 없을 때만 보조','하단 바를 얇게 하고 안전 영역 여백을 제한해 아이콘 아래 빈 공간 제거']},
   {v:'v3.2.0',d:'2026.12',g:'v3.1',eng:['Current-feature test and final version; further upgrades planned','Web Library and Guide now read official pages pre-stored on GitHub, so they open in two languages on the web too','App and desktop keep reading the official site directly, with stored data as fallback'],kor:['현재 기능 기준 테스트·최종 버전, 이후 업그레이드 예정','웹 자료실·경전 안내서가 GitHub에 미리 저장한 공식 자료를 읽어 웹에서도 두 언어로 열림','앱·데스크탑은 공식 사이트 직접 읽기를 먼저 쓰고 저장 자료는 보조로 사용']},
@@ -358,7 +359,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">'+t('app_title')+'</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.2 (3.1.5 기준 최종본)</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.3 (3.1.5 기준 최종본)</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
     '<div class="about-desc" style="text-align:left">'+
