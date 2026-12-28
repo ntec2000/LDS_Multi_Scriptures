@@ -1,0 +1,110 @@
+{
+  "id": "knowy-1",
+  "kind": "knowy",
+  "number": 1,
+  "sourceUrl": "https://scripturecentral.org/knowhy/what-does-it-mean-be-martyr-1",
+  "sourceTitle": "What Does It Mean to Be a Martyr?",
+  "titleKo": "(순교자가 된다는 것은 무엇을 의미하는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "ether.12.37",
+    "ether.12.39"
+  ],
+  "collectedAt": "2026-12-29",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-29",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true
+    },
+    {
+      "id": "p2",
+      "eng": "On June 24, 1844, the Prophet Joseph Smith, his brother Hyrum, and a company of associates left the city of Nauvoo, Illinois and rode for the town of Carthage, the county seat, to comply with a legal complaint that he and others appear yet again before a county court.1",
+      "kor": "1844년 6월 24일, 선지자 조셉 스미스(Joseph Smith)와 그의 형 하이럼(Hyrum), 그리고 동행한 일행은 일리노이주 나부(Nauvoo)를 떠나 카운티 소재지인 카테지(Carthage)로 말을 타고 갔다. 그와 다른 사람들이 다시 카운티 법정에 출두해야 한다는 법적 고소에 응하기 위해서였다.1"
+    },
+    {
+      "id": "p3",
+      "eng": "Joseph was well aware that he was facing impending martyrdom. “I am going like a lamb to the slaughter,” Joseph reportedly said, “but I am calm as a summer’s morning.”2 Just hours before his murder, the Prophet penned a message to his wife Emma. “I am very much resigned to my lot, knowing I am justified and have done the best that could be done.”3",
+      "kor": "조셉은 임박한 순교를 마주하고 있음을 잘 알고 있었다. 조셉은 “나는 도살장으로 가는 양과 같이 가노라. 그러나 나는 여름 아침처럼 평온하도다”라고 말했다고 전해진다.2 살해되기 불과 몇 시간 전, 선지자는 아내 엠마(Emma)에게 글을 남겼다. “나는 내 운명에 매우 순응하고 있소. 내가 의롭고, 할 수 있는 최선을 다했음을 알기 때문이오.”3"
+    },
+    {
+      "id": "p4",
+      "eng": "Joseph, Hyrum and two members of the Quorum of the Twelve, Willard Richards and John Taylor, sweltered in the steaming June heat awaiting trial on a trumped up charge of treason. Shortly after five o’clock pm on June 27, an armed mob rushed the jailhouse. Within minutes, Joseph and Hyrum were dead while John Taylor was left grievously wounded. Willard Richards miraculously suffered no wounds from the attack.4",
+      "kor": "조셉과 하이럼, 그리고 십이사도 정원회의 두 회원인 윌라드 리차즈(Willard Richards)와 존 테일러(John Taylor)는 조작된 반역 혐의로 재판을 기다리며 찌는 듯한 6월의 더위 속에서 고통받았다. 6월 27일 오후 5시가 조금 지난 뒤, 무장한 폭도들이 감옥으로 돌진했다. 몇 분 만에 조셉과 하이럼은 사망했고, 존 테일러는 중상을 입은 채 남았다. 윌라드 리차즈는 기적적으로 그 공격에서 아무 상처도 입지 않았다.4"
+    },
+    {
+      "id": "p5",
+      "eng": "Not long before the martyrdom, Hyrum read a “paragraph near the close of the fifth chapter of Ether, in the Book of Mormon.”5 Moroni, an ancient American prophet, wrote the passage Hyrum read (now Ether 12:36–38) some 1500 years before, and yet his words were unforeseeably a propos on that fateful day.",
+      "kor": "순교 얼마 전, 하이럼은 “몰몬경 이더서 다섯째 장의 끝부분에 가까운 한 문단”을 읽었다.5 고대 아메리카 선지자 모로나이(Moroni)는 하이럼이 읽은 구절(현재 이더서 12장 36절에서 38절)을 약 1,500년 전에 기록했는데, 그의 말씀은 그 운명의 날에 예기치 않게 딱 들어맞았다."
+    },
+    {
+      "id": "p6",
+      "eng": "And it came to pass that I prayed unto the Lord that he would give unto the Gentiles grace, that they might have charity. And it came to pass that the Lord said unto me, If they have not charity, it mattereth not unto thee, thou hast been faithful; wherefore thy garments shall be made clean. And because thou hast seen thy weakness, thou shalt be made strong, even unto the sitting down in the place which I have prepared in the mansions of my Father. And now I, Moroni, bid farewell unto the Gentiles, yea, and also unto my brethren whom I love, until we shall meet before the judgment seat of Christ, where all men shall know that my garments are not spotted with your blood.6",
+      "kor": "이에 이렇게 되었나니 내가 주께 기도하여, 주께서 이방인들에게 은혜를 베푸사 그들로 사랑을 갖게 해 주시기를 간구하였느니라. 이에 이렇게 되었나니 주께서 내게 이르시되, 그들이 사랑을 갖지 아니할지라도 네게는 상관이 없나니, 너는 충실하였도다. 그런즉 네 옷이 정결하게 될 것이요, 또 네가 네 연약함을 알았은즉 네가 강하게 되어, 내가 내 아버지의 거처에 예비한 처소에 앉기에 이르리라 하셨느니라. 또 이제 나 모로나이는 이방인들에게 작별을 고하며, 그뿐 아니라 또한 내 사랑하는 나의 형제들에게도 작별을 고하나니, 곧 우리가 그리스도의 심판대 앞에서 만날 때까지라, 거기서 나의 옷이 너희의 피로 더렵혀지지 아니하였음을 만인이 알게 되리로다.6",
+      "quote": true,
+      "officialKorean": true,
+      "quoteRef": "ether.12.36-38",
+      "quoteNote": "교회 공식 한국어 경전 본문(이더서 12장 36절에서 38절)을 그대로 옮겼습니다."
+    },
+    {
+      "id": "p7",
+      "eng": "In their last moments, Joseph and Hyrum took solace in these very words and testified of the truthfulness of the Book of Mormon. As Dan Jones, a fellow inmate released the morning of the attack, recalled in 1855, “Joseph bore a powerful testimony to the guards of the divine authenticity of the Book of Mormon.”7",
+      "kor": "마지막 순간에 조셉과 하이럼은 바로 이 말씀에서 위안을 얻었고, 몰몬경의 참됨을 간증했다. 공격이 있던 날 아침에 석방된 동료 수감자 댄 존스(Dan Jones)가 1855년에 회상했듯이, “조셉은 경비병들에게 몰몬경의 신성한 진정성에 대해 강력한 간증을 했다.”7"
+    },
+    {
+      "id": "p8",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true
+    },
+    {
+      "id": "p9",
+      "eng": "“Against the Christian Door” by Andrew Knaupp. Visit LDSComicbooks.com for more work by Andrew Knaupp",
+      "kor": "앤드루 크나우프(Andrew Knaupp)의 “기독교인의 문에 맞서”. 앤드루 크나우프의 다른 작품은 LDSComicbooks.com을 방문하십시오.",
+      "caption": true
+    },
+    {
+      "id": "p10",
+      "eng": "The Prophet Joseph Smith and his brother Hyrum were martyrs for and of the Book of Mormon in all senses of the word. Today the term \"martyr\" has come to primarily mean one who willingly suffers or dies for their religious beliefs. But, the word's origin is Greek and literally meant a “witness.”8 “There is nothing accidental just as there is nothing devised in a martyr’s end,” wrote the Latter-day Saint scholar Hugh Nibley. “He assumes the obligation to be a witness, knowing full well what that dangerous duty entails. The Prophet who was put to death [in 1844] was a true martyr and a true prophet in the strictest and holiest sense of the word.”9",
+      "kor": "선지자 조셉 스미스와 그의 형 하이럼은 그 단어의 모든 의미에서 몰몬경을 위한, 그리고 몰몬경의 순교자였다. 오늘날 “순교자”라는 말은 주로 종교적 신념을 위해 기꺼이 고통받거나 죽는 사람을 뜻하게 되었다. 그러나 그 단어의 어원은 그리스어이며, 문자 그대로 “증인”을 뜻했다.8 후기 성도 학자 휴 니블리(Hugh Nibley)는 “순교자의 죽음에는 우연한 것도, 꾸며진 것도 없다”라고 썼다. “그는 그 위험한 의무가 무엇을 수반하는지 충분히 알면서 증인이 될 의무를 받아들인다. [1844년에] 처형된 선지자는 그 단어의 가장 엄격하고 거룩한 의미에서 참된 순교자이자 참된 선지자였다.”9"
+    },
+    {
+      "id": "p11",
+      "eng": "According to scholar Robert C. Patch, “The basic idea [of a martyr] relates to establishing facts or assertions that concern matters beyond the experience of the listeners. The meaning has reference to objective events or to personal testimonies. However, the usual scriptural use carries the additional meaning of revelation by the Holy Spirit, which would empower a witness to bear inspired testimony of religious truths.”10",
+      "kor": "학자 로버트 시 패치(Robert C. Patch)에 따르면, “[순교자의] 기본 개념은 듣는 사람들의 경험을 넘어서는 일에 관한 사실이나 주장을 확립하는 것과 관련이 있다. 그 의미는 객관적인 사건이나 개인적인 간증을 가리킨다. 그러나 일반적인 경전상의 용법은 성신의 계시라는 추가적인 의미를 지니며, 그 계시는 증인이 종교적 진리에 대해 영감받은 간증을 할 수 있게 한다.”10"
+    },
+    {
+      "id": "p12",
+      "eng": "Joseph and Hyrum assuredly suffered death to seal their testimonies. Their deaths show their utmost sincerity as well as their fellowship with the ancient prophets, who also stood as martyrs for truth. Anciently, God sometimes required his prophets to risk their lives (including Abraham, Elijah, Jeremiah, Daniel, Lehi, Alma, and Amulek) or even give their lives (such as Urijah, Abinadi, Stephen, and Peter). The same is true in the latter-days, and Joseph and Hyrum stand as the preeminent examples of this.",
+      "kor": "조셉과 하이럼은 분명히 자신들의 간증을 인봉하기 위해 죽음을 겪었다. 그들의 죽음은 지극한 진실함을 보여 줄 뿐 아니라, 진리를 위해 순교자로 섰던 고대 선지자들과의 동료 의식도 보여 준다. 고대에 하나님께서는 때때로 선지자들에게 목숨을 걸도록 요구하셨고(아브라함, 엘리야, 예레미야, 다니엘, 리하이, 앨마, 앰율레크 포함), 심지어 목숨을 바치도록 요구하시기도 했다(우리야, 아빈아다이, 스데반, 베드로 등). 후기에도 마찬가지이며, 조셉과 하이럼은 그 가장 뛰어난 본보기로 서 있다."
+    },
+    {
+      "id": "p13",
+      "eng": "With no guile or hypocrisy, Joseph the martyr could declare as his life was about to be taken, “I have a conscience void of offence, towards God, and towards all men.”11 His testimony of the Book of Mormon, repeatedly born throughout his life, was unequivocally confirmed through his death.",
+      "kor": "교활함이나 위선 없이, 순교자 조셉은 목숨을 빼앗기기 직전에 “나는 하나님과 모든 사람에 대하여 거리낌 없는 양심을 가지고 있도다”라고 선언할 수 있었다.11 평생 반복해서 전해진 몰몬경에 대한 그의 간증은 그의 죽음을 통해 분명히 확인되었다."
+    }
+  ],
+  "footnotesNote": "각주 원문은 출처 보존을 위해 영어로 저장했고, 한국어 번역은 검수 때 확정합니다.",
+  "footnotes": [
+    "1. The Prophet had been ordered to stand trial for inciting a riot after the Nauvoo City Council (under Joseph’s direction) approved the suppression and destruction of a dissident and (in the mind of the council) libelous newspaper–––the Nauvoo Expositor. The charges were trumped up to treason after the riot case was postponed until September, forcing the Prophet to stay at Carthage to await trial, as treason was a nonbailable offense. See Joseph I. Bentley, “Martyrdom of Joseph and Hyrum Smith,” in The Encyclopedia of Mormonism, ed. Daniel H. Ludlow (New York: Macmillan, 1992), 1:860–62; Richard Lyman Bushman, Joseph Smith: Rough Stone Rolling (New York: Vintage Books, 2007), 539–550; “Legal Chronology of Joseph Smith,” in Sustaining the Law: Joseph Smith’s Legal Encounters, ed. Gordan A. Madsen, Jeffrey N. Walker, and John W. Welch (Provo, UT: BYU Studies, 2014), 511.",
+    "2. The Doctrine and Covenants of the Church of Jesus Christ of Latter Day Saints; Carefully Selected from the Revelations of God. By Joseph Smith, President of Said Church (2nd ed. Nauvoo, IL: John Taylor, 1844), 444–45 (=Doctrine and Covenants 135:4).",
+    "3. See “To Emma Smith, June 27, 1844,” in Personal Writings of Joseph Smith, ed. Dean C. Jessee, rev ed. (Salt Lake City, UT: Deseret Book, 2002), 611.",
+    "4. “Two Minutes in Jail,” Times and Seasons 5, no. 14 (1 August, 1844): 598–99. Joseph L. and David W. Lyon have conducted a thorough forensic investigation into the martyrdom that has yielded illuminating results. See Joseph L. Lyon and David W. Lyon, “Physical Evidence at Carthage Jail and What it Reveals about the Assassination of Joseph and Hyrum Smith,” BYU Studies 47, no. 4 (2008): 5–50. See also the discussion of the historical accounts of the martyrdom in Mark Lyman Staker, “John Taylor’s June 27, 1854, Account of the Martyrdom,” BYU Studies 50, no. 3 (2011): 25–36.",
+    "5. The Doctrine and Covenants of the Church of Jesus Christ of Latter Day Saints, 445 (=Doctrine and Covenants 135:4).",
+    "6. The Book of Mormon: An Account Written by the Hand of Mormon upon Plates Taken from the Plates of Nephi (Liverpool, England: Brigham Young, Heber C. Kimball, and Parley P. Pratt; printed by J. Tompkins, 1841), 610 (=Ether 12:36–38).",
+    "7. Dan Jones to Thomas Bullock, 20 January 1855. See Ronald D. Dennis, ed. and trans., “The Martyrdom of Joseph and Hyrum Smith.” BYU Studies 24, no. 1 (Winter 1984): 101. This excerpt from Jones’ letter would appear in History of the Church of Jesus Christ of Latter-day Saints, ed. B. H. Roberts (Salt Lake City, UT: Deseret Book Company, 1948), 6:600.",
+    "8. Liddell and Scott’s Greek–English Lexicon (Oxford: Claredon Press, 1891), 426.",
+    "9. Hugh Nibley, The World and the Prophets (Provo, UT: FARMS, 1987), 181.",
+    "10. Robert C. Patch, “Martyrs,” in The Encyclopedia of Mormonism, 1:862.",
+    "11. The Doctrine and Covenants of the Church of Jesus Christ of Latter Day Saints, 445 (=Doctrine and Covenants 135:4)."
+  ]
+}
