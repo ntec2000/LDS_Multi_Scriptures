@@ -7,6 +7,6 @@
 const { contextBridge, ipcRenderer } = require('electron');
 contextBridge.exposeInMainWorld('LDSDesktop', Object.freeze({
   platform: process.platform,
-  version: '3.2.0',
+  version: '3.2.1',
   fetchLibraryPage: (path, lang) => ipcRenderer.invoke('lds:library-page', path, lang)
 }));

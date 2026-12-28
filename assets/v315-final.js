@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.0)
+   3.1.5 기준 최종본 수정 (v3.2.1)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -243,15 +243,28 @@
     return !(window.location && (window.location.hostname === 'appassets.androidplatform.net' ||
       window.location.protocol === 'file:'));
   }
-  /* 웹은 저장 자료 먼저, 앱·데스크탑은 직접 읽기 먼저. 실패하면 다른 쪽으로 넘어간다. */
+  /* 내용이 실제로 있는 페이지인지 판정한다. 직접 읽기가 성공해도
+     본문·목록이 비어 있으면(링크만 남는 화면) 실패로 보고 저장 자료로 넘어간다. */
+  function usablePage(page, path) {
+    if (!page || !page.order || !page.parts) return false;
+    if (page.doc) return page.order.length >= 2;
+    return page.order.filter(function (p) { return p !== path && p !== '/study'; }).length >= 2;
+  }
+  window.ldsUsableLibraryPage = usablePage;
+  /* 저장 자료를 먼저 쓴다(웹·앱·데스크탑 공통). 저장 자료가 없거나 비어 있을 때만
+     교회 사이트를 직접 읽고, 직접 읽은 내용도 비어 있으면 실패로 본다.
+     공식 링크 안내는 둘 다 없을 때만 나온다. */
   function loadPage(path, lang) {
-    var stored = function () { return fetchStoredPage(path, lang); };
-    var direct = function () {
-      return fetchPageHtml(path, lang).then(function (html) { return parsePage(html, lang); });
-    };
-    var first = isWebEnv() ? stored : direct;
-    var second = isWebEnv() ? direct : stored;
-    return first().catch(second);
+    return fetchStoredPage(path, lang).then(function (page) {
+      if (usablePage(page, path)) return page;
+      throw new Error('stored-empty');
+    }).catch(function () {
+      return fetchPageHtml(path, lang).then(function (html) {
+        var page = parsePage(html, lang);
+        if (!usablePage(page, path)) throw new Error('direct-empty');
+        return page;
+      });
+    });
   }
   window.ldsLoadLibraryPage = loadPage;
   function imgUrlOf(a) {
