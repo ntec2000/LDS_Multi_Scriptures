@@ -1,5 +1,5 @@
 'use strict';
-/* LDS 다국어 경전 — desktop shell (Reader 3.3.12).
+/* LDS 다국어 경전 — desktop shell (final 3.1.9).
  * Loads the same repository-root web app the Android app and the
  * website use, so scripture text, language order and study records
  * behave identically on every platform. External links (church
@@ -23,7 +23,23 @@ function isExternal(url) {
 }
 
 if (require.main === module || process.versions.electron) {
-  const { app, BrowserWindow, Menu, shell } = require('electron');
+  const { app, BrowserWindow, Menu, shell, ipcMain } = require('electron');
+  /* 자료실·경전 안내서: 메인 프로세스가 교회 공식 페이지를 직접 읽는다.
+     경로는 /study... 또는 /notes만, 언어는 허용 목록만 받는다. */
+  ipcMain.handle('lds:library-page', async (event, path, lang) => {
+    if (typeof path !== 'string' ||
+        !(/^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/.test(path) || path === '/notes')) return null;
+    if (!/^[a-z]{3}$/.test(lang || '')) return null;
+    try {
+      const res = await fetch('https://www.churchofjesuschrist.org' + path +
+        '?lang=' + encodeURIComponent(lang), {
+        headers: { 'User-Agent': 'Mozilla/5.0 (LDS Multi Scriptures desktop)' },
+        redirect: 'follow'
+      });
+      if (!res.ok || !/^https:\/\/www\.churchofjesuschrist\.org\//.test(res.url)) return null;
+      return await res.text();
+    } catch (e) { return null; }
+  });
   const stateFile = () => path.join(app.getPath('userData'), 'window-state.json');
   function loadState() {
     try { return JSON.parse(fs.readFileSync(stateFile(), 'utf8')); }
