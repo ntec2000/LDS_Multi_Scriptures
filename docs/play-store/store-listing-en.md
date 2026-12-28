@@ -30,7 +30,7 @@ Each paragraph shows your first language on top and your second language below. 
 
 • Church library materials open with Korean on top and English below, paragraph by paragraph, or in the first and second languages you set. If an official translation exists in only one language, only that official page is shown.
 
-• The Guide to the Scriptures and hymns are also available in the app.
+• Hymns are also available in the app.
 
 ■ Listen and study
 
