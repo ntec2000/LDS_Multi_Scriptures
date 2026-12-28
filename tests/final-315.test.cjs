@@ -115,7 +115,7 @@ check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌
   finalJs.includes("capture: true") && !finalJs.includes("handled[S.nav]"));
 check('pinch zoom applies lib font var', finalJs.includes("setProperty('--lib-fs'"));
 check('library covers official image links', finalJs.includes('data-lib-cover') &&
-  finalJs.includes('assets.churchofjesuschrist.org') && finalJs.includes("loadPage('/study'"));
+  finalJs.includes('assets.churchofjesuschrist.org') && finalJs.includes("loadPageSlot('/study'"));
 check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "' + esc(catLabel(c, pair[0])) + '</div>' +"));
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
