@@ -4,5 +4,5 @@
 const { contextBridge } = require('electron');
 contextBridge.exposeInMainWorld('LDSDesktop', Object.freeze({
   platform: process.platform,
-  version: '3.3.12'
+  version: '3.3.13'
 }));

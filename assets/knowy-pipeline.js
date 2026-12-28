@@ -1,5 +1,5 @@
-/* KnoWhy·Evidence 수집→번역(draft)→검수(reviewed)→저장·재사용 파이프라인 준비
- * (Reader 3.3.9, 2026-12-28) — docs/knowy-evidence-pipeline.md 참조.
+/* KnoWhy·Evidence 수집→번역(draft)→검수(reviewed)→저장·재사용 파이프라인
+ * (Reader 3.3.13, 2026-12-28) — docs/knowy-evidence-pipeline.md 참조.
  *
  * 실제 글 수집·번역은 사용 범위(허가) 확인 전이라 하지 않는다. 이 모듈은
  * 자료 파일이 들어올 때 쓸 스키마 검증, 상태 전이, 원문 변경 감지만 제공한다.
@@ -144,9 +144,31 @@
       reviewed: '검수 완료 번역' }[status] || '준비 중';
   }
 
+  /* 수집 글의 refs가 지금 구절과 맞는지 본다. refs 형식은 문단 고유 번호
+     (책.장.절, 예: 1-ne.19.1)와 범위(1-ne.19.5-6)가 기본이고, 옛 자료의
+     이름 표기(예: 1 Nephi 19:1)도 함께 받는다. 장만 같은 다른 절은
+     맞지 않는다. */
+  function refMatches(refs, book, chapter, verse, names) {
+    chapter = Number(chapter); verse = Number(verse);
+    if (!book || !(chapter > 0) || !(verse > 0)) return false;
+    return (refs || []).some(function (ref) {
+      ref = norm(ref);
+      var m = /^(.+)\.(\d+)\.(\d+)(?:-(\d+))?$/.exec(ref);
+      if (m) return m[1] === String(book) && Number(m[2]) === chapter &&
+        verse >= Number(m[3]) && verse <= Number(m[4] || m[3]);
+      return (names || []).some(function (name) {
+        if (!name || ref.indexOf(name + ' ') !== 0) return false;
+        var n = /^(\d+):(\d+)(?:-(\d+))?$/.exec(ref.slice(name.length + 1));
+        return !!n && Number(n[1]) === chapter &&
+          verse >= Number(n[2]) && verse <= Number(n[3] || n[2]);
+      });
+    });
+  }
+
   var api = { STATUSES: STATUSES, KINDS: KINDS, sourceHash: sourceHash,
     validateArticle: validateArticle, transitionStatus: transitionStatus,
-    detectSourceChange: detectSourceChange, statusLabel: statusLabel };
+    detectSourceChange: detectSourceChange, statusLabel: statusLabel,
+    refMatches: refMatches };
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
   root.KnowyPipeline = api;
 })(typeof window === 'object' ? window : this);

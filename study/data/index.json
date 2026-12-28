@@ -1,1 +1,22 @@
-{"articles":[],"generatedAt":"2026-12-28","note":"KnoWhy·Evidence 수집 목록. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다."}
+{
+  "generatedAt": "2026-12-28",
+  "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다.",
+  "articles": [],
+  "targets": [
+    {
+      "id": "knowy-22",
+      "kind": "knowy",
+      "number": 22,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-kind-of-ore-did-nephi-use-to-make-the-plates",
+      "sourceTitle": "What Kind of Ore did Nephi Use to Make the Plates?",
+      "titleKo": "니파이는 판을 만드는 데 어떤 종류의 광석을 사용했는가?",
+      "titleKoStatus": "draft",
+      "refs": [
+        "1-ne.18.25",
+        "1-ne.19.1"
+      ],
+      "status": "awaiting-collection",
+      "note": "제목 초벌 번역만 저장했습니다. 본문 수집·문단별 번역은 Scripture Central 자료 재배포·번역 범위를 허가 문서에서 확인하고 검수 담당자를 정한 뒤 한 글씩 진행합니다."
+    }
+  ]
+}

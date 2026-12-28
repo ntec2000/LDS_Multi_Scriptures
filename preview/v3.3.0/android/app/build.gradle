@@ -11,8 +11,8 @@ android {
         applicationId "com.lds.scripture" // DECISION NEEDED before first Play upload: see docs/android-release.md
         minSdk 23
         targetSdk 36
-        versionCode 30312 // Reader 3.3.12; must increase for every Play upload
-        versionName "3.3.12"
+        versionCode 30313 // Reader 3.3.13; must increase for every Play upload
+        versionName "3.3.13"
     }
 
     signingConfigs {

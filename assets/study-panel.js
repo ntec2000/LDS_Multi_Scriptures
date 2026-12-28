@@ -64,7 +64,9 @@
   const refKo=bn.kor+' '+ch+':'+verse,refEn=bn.eng+' '+ch+':'+verse;
   loadArticles().then(articles=>{
    knowhyBox.replaceChildren();
-   const matched=articles.filter(a=>(a.references||[]).some(r=>r===refKo||r===refEn||r.startsWith(bn.kor+' '+ch+':')||r.startsWith(bn.eng+' '+ch+':')));
+   const matched=articles.filter(a=>window.KnowyPipeline&&window.KnowyPipeline.refMatches
+    ?window.KnowyPipeline.refMatches(a.references,book,ch,verse,[bn.kor,bn.eng])
+    :(a.references||[]).some(r=>r===refKo||r===refEn||r===book+'.'+ch+'.'+verse));
    if(!articles.length){
     knowhyBox.append(node('p',en?'No translated KnoWhy/Evidence articles are bundled yet. Collection and reviewed translation are still in progress.':'아직 번역된 KnoWhy/Evidence 자료가 들어 있지 않습니다. 자료 수집과 검수 번역이 진행 중입니다.'));
    }else if(!matched.length){
@@ -74,6 +76,10 @@
     const link=node('a',(a.series==='knowhy'?'KnoWhy':'Evidence')+' #'+a.number+' · '+(a.titleKo||a.title));
     link.href='study/index.html?q='+encodeURIComponent(refKo);
     knowhyBox.append(link,node('p',a.title));
+    if(a.status&&window.KnowyPipeline)knowhyBox.append(node('p',
+     window.KnowyPipeline.statusLabel({translation:{status:a.status}},en?'eng':'kor')));
+    if(a.sourceUrl){const src=node('a',en?'Original article ↗':'원문 보기 ↗');
+     src.href=a.sourceUrl;src.target='_blank';src.rel='noopener noreferrer';knowhyBox.append(src);}
    }
    const browse=node('a',en?'Browse KnoWhy / Evidence →':'KnoWhy / Evidence 자료 보기 →');
    browse.href='study/index.html?q='+encodeURIComponent(refKo);
