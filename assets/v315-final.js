@@ -182,15 +182,33 @@
   }
   function fetchPageHtml(path, lang) {
     var direct = SITE + path + '?lang=' + encodeURIComponent(lang);
+    /* 데스크탑(Electron)은 메인 프로세스가 교회 페이지를 읽어 준다(CORS 없음).
+       file: 주소만으로 안드로이드로 판정하면 데스크탑에서 /library-page 요청이 실패한다. */
+    if (window.LDSDesktop && window.LDSDesktop.fetchLibraryPage) {
+      return window.LDSDesktop.fetchLibraryPage(path, lang).then(function (html) {
+        if (!html) throw new Error('unavailable');
+        return html;
+      });
+    }
     var inApp = !!window.Android ||
       (window.location && (window.location.hostname === 'appassets.androidplatform.net' ||
-        window.location.protocol === 'file:'));
+        (window.location.protocol === 'file:' && !window.LDSDesktop)));
     if (inApp) {
       /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다.
          셸마다 window.Android 다리가 없을 수 있어 앱 주소로도 판정하고,
          가로채기 경로와 맞도록 루트 절대 경로로 요청한다. */
       return fetch('/library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
         { cache: 'no-store' }).then(function (r) {
+          if (!r.ok) throw new Error('unavailable');
+          return r.text();
+        });
+    }
+    /* 웹 중계 서버가 설정돼 있으면 중계로 읽는다(배포 결정은 Peter 몫, relay/ 참고).
+       설정이 없으면 교회 사이트 직접 읽기 → CORS로 막히면 안내+공식 링크. */
+    var relay = window.LDS_LIBRARY_RELAY || '';
+    if (relay) {
+      return fetch(relay.replace(/\/$/, '') + '/?path=' + encodeURIComponent(path) +
+        '&lang=' + encodeURIComponent(lang), { cache: 'no-store' }).then(function (r) {
           if (!r.ok) throw new Error('unavailable');
           return r.text();
         });
@@ -280,7 +298,15 @@
         var img = cards[box.getAttribute('data-lib-cover')];
         if (img) box.innerHTML = '<img loading="lazy" decoding="async" alt="" src="' + esc(img) + '">';
       });
-    }).catch(function () {});
+    }).catch(function () {
+      /* 웹에서는 CORS로 표지·본문을 앱 안에 불러오지 못할 수 있다.
+         빈 화면 대신 안내와 공식 링크를 보여 준다(링크는 이미 아래에 있음). */
+      var note = document.createElement('p');
+      note.style.cssText = 'line-height:1.7;margin:14px 2px';
+      note.textContent = tx('webNote');
+      var wrap = screen.querySelector('.lib-wrap');
+      if (wrap) wrap.appendChild(note);
+    });
   }
   window.ldsFinalLibOpen = function (i) {
     var c = CATEGORIES[i];
@@ -491,6 +517,15 @@
       }
     }, { passive: false, capture: true });
     document.addEventListener('touchend', function (e) { if (e.touches.length < 2) d0 = 0; }, { passive: true, capture: true });
+    /* 데스크탑·웹: Ctrl+마우스 휠로도 글자 크기 조절 */
+    document.addEventListener('wheel', function (e) {
+      if (!e.ctrlKey || !window.S) return;
+      e.preventDefault();
+      S.st.fs = Math.max(12, Math.min(50, (S.st.fs || 18) + (e.deltaY < 0 ? 1 : -1)));
+      if (window.savST) savST();
+      if (window.applyFsDOM) applyFsDOM();
+      applyZoom();
+    }, { passive: false, capture: true });
     document.addEventListener('touchcancel', function () { d0 = 0; }, { passive: true, capture: true });
   })();
   window.libOpenWebUrl = function (url) {

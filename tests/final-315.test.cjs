@@ -130,5 +130,21 @@ check('android shell follows church redirects', libraryPages.includes('getHeader
 check('shell allows notes path', previewPages.includes('"/notes".equals(path)'));
 check('audit doc 319', exists('docs/final-audit-319.md'));
 
+/* 웹·앱·데스크탑 표시 점검 */
+const desktopMain = read('desktop/main.cjs');
+const desktopPreload = read('desktop/preload.cjs');
+check('desktop shell loads final root assets', desktopMain.includes("path.join(resolveWebRoot(app), 'index.html')"));
+check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
+  desktopMain.includes('www.churchofjesuschrist.org'));
+check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
+  desktopPreload.includes("version: '3.1.9'"));
+check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
+  finalJs.includes("!window.LDSDesktop"));
+check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
+check('web lib home failure note', finalJs.includes("note.textContent = tx('webNote')"));
+check('ctrl wheel font size', finalJs.includes("addEventListener('wheel'") && finalJs.includes('e.ctrlKey'));
+check('relay server code prepared', exists('relay/worker.js') && exists('relay/README.md'));
+check('audit doc platforms', exists('docs/final-audit-platforms.md'));
+
 if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
 console.log('All final-315 checks passed');
