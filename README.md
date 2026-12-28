@@ -7,6 +7,8 @@
 - 교회 자료실(라이브러리) 공식 자료 연결과 두 언어 문단 병행 표시
 - 하단 스터디 패널에서 구절 본문과 KnoWhy/Evidence·관련 자료 확인
 
+앱(Android)·웹(PWA)·데스크탑(Windows/macOS/Linux) 버전이 같은 코드로 동작합니다. 자세한 내용은 [docs/versions-app-web-desktop.md](docs/versions-app-web-desktop.md)를 보세요.
+
 작업 기록은 [RELEASE-REPORT.md](RELEASE-REPORT.md), 기능 범위는 [FEATURES-ko-en.md](FEATURES-ko-en.md), 업데이트 이력은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
 
 교회 허가를 받았다고 Peter가 확인해(2026-12-28) KnoWhy·Evidence 수집 도구를 실행 단계로 올렸습니다(preview/v3.3.0/collect-knowy.cjs, 글 한 개씩 수집, 저장 번역 재사용, 바뀐 문단만 재번역, 검수 후에만 검수 완료 표시). 아직 수집·번역이 끝난 글은 없습니다. 교리 익히기 목록은 현재 공식 핵심 자료와 대조해 과정별 24개·총 96개가 정확히 맞습니다(docs/doctrinal-mastery-reconciliation.md). Android 서명 AAB·플레이 출시 준비는 docs/android-release.md, docs/play-store/에 정리했으며, 계정·업로드 키·패키지 이름 확정·실기기 검증·스크린샷은 남았습니다.

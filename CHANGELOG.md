@@ -6,6 +6,10 @@
 - KnoWhy·Evidence 번역·검수 대기열(preview/v3.3.0/translation-queue.cjs): 수집된 글의 미번역 문단, 공식 한국어 본문이 필요한 인용 문단, 검수 대기를 셉니다. 현재 수집된 글은 0개이며 자료를 지어내지 않습니다.
 - 스토어 이미지 원본 docs/play-store/images/icon-512.svg, feature-graphic-1024x500.svg를 추가했습니다(체크리스트가 가리키던 파일). PNG 변환 후 업로드합니다.
 - 버전을 3.3.12(versionCode 30312)로 올렸습니다. Play Console 계정 신원 확인 심사, 패키지 이름 확정, 업로드 키, 서명 AAB 업로드, 비공개 테스트, 실기기 스크린샷은 Peter 몫입니다.
+- 앱·웹·데스크탑 버전 완성: 세 버전이 저장소 루트의 같은 웹 코드를 씁니다. 본문 표시 규칙(제1 언어 위, 제2 언어 아래)과 번역 규칙, 기기 안 기록 형식이 같습니다(docs/versions-app-web-desktop.md).
+- 웹: 넓은 화면(900px 이상)에서 옆 메뉴 고정, 읽기 폭 880px 제한, 카드·장 그리드 확장, 키보드 포커스 표시(assets/platform.css). Chrome/Edge 설치(PWA) 프롬프트를 잡아 설치할 수 있게 했습니다(assets/platform.js).
+- 데스크탑: desktop/ Electron 껍데기 추가(Windows/macOS/Linux). 외부 링크는 기본 브라우저로 열고, 창 크기를 기억하며, 확대·전체 화면 메뉴가 있습니다. 설치 파일은 `npm run dist`로 만듭니다. 코드 서명은 Peter 계정이 필요해 남았습니다.
+- 단축키: Ctrl/⌘+K 또는 / 검색, Ctrl/⌘+H 홈, Ctrl/⌘+, 설정, Esc 메뉴 닫기.
 
 ## Reader 3.3.11 — 2026-12-28
 - 교회 허가 확인: Peter가 교회 자료 사용 허가를 다 받았다고 확인해(2026-12-28), 허가 확인을 기다리던 작업을 바로 진행했습니다.
