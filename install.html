@@ -1,1 +1,277 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LDS 경전 사용 안내</title><link rel="stylesheet" href="assets/reading-design.css"><style>body{margin:0;font-family:system-ui,sans-serif;color:var(--fg);background:var(--bg);line-height:1.8}main{max-width:720px;margin:auto;padding:32px 24px}h1,h2{font-family:var(--reading-serif)}section{margin:28px 0}a{color:var(--primary2)}</style><main><a href="index.html">← 경전 앱으로 돌아가기</a><h1>LDS 경전 사용 안내</h1><p>v3.2.0 · 말씀을 가까이, 두 언어를 함께.</p><section><h2>경전 읽기</h2><p>홈에서 경전, 책, 장을 차례로 선택하세요. 한·영 본문과 공식 머리말이 함께 표시됩니다. 상단 언어 버튼과 A− / A+로 읽기 환경을 조절할 수 있습니다.</p></section><section><h2>인터넷 없이 읽기</h2><p>처음 온라인으로 앱을 열어 파일 저장을 마친 뒤에는 한·영 본문·머리말·소개를 오프라인으로 읽을 수 있습니다. Safari 공유 메뉴의 ‘홈 화면에 추가’로 앱처럼 사용할 수 있습니다.</p></section><section><h2>음성 듣기</h2><p>선택한 언어와 장에 공식 음원이 등록되어 있을 때 듣기 버튼이 표시됩니다. 누르면 인터넷으로 음원을 연결합니다. 지원되지 않는 장에는 안내가 표시됩니다. 연결에 실패하면 공식 경전 페이지에서 확인할 수 있습니다.</p></section><section><h2>공식 자료실</h2><p>자료실의 분류를 누르면 교회 공식 사이트가 새 창 또는 외부 브라우저로 열립니다. 최신 연차 대회, 교재, 잡지, 음악과 영상을 볼 수 있습니다. 열람을 마치면 앱으로 돌아오세요.</p></section><section><h2>기록 보관</h2><p>북마크·노트·형광펜·설정은 사용 중인 브라우저 또는 앱에 저장됩니다. 브라우저의 사이트 데이터 삭제나 앱 삭제 전에 기록을 확인하세요. Preview APK는 기존 앱과 별도 설치되며 기존 기록을 자동으로 가져오지 않습니다.</p></section><section lang="en"><h2>Quick guide</h2><p>Select a scripture, book, and chapter. Korean and English text and headings are bundled. After the first online cache installation, reading works offline. Tap Listen to stream supported audio. Library categories open the official Church website. Additional scripture languages are available on the official site. Preview APK installs separately from the existing app.</p></section></main></html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>LDS 다국어 경전 — 설치·사용 안내 / Install & User Guide</title>
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<style>
+:root{--navy:#081D41;--blue:#1a3a6b;--gold:#C5A462;--l1:#1F2D4D;--l2:#6B3E1F;--link:#2F5D62;--bg:#fff;--bg2:#f4f5f8;--bd:#dfe2ea}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--l1);background:var(--bg);line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
+header{background:var(--navy);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 16px;text-align:center}
+header .rule{height:1px;background:var(--gold);margin:8px auto;max-width:300px}
+header h1{margin:0;font-size:20px;letter-spacing:1px;color:#F1DDA5;font-weight:700}
+header p{margin:6px 0 0;font-size:12.5px;opacity:.85}
+.tabs{display:flex;position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--bd)}
+.tabs button{flex:1;padding:12px 6px;border:none;background:#fff;font-size:15px;font-weight:700;color:#777;border-bottom:3px solid transparent}
+.tabs button.on{color:var(--blue);border-bottom-color:var(--gold)}
+main{max-width:760px;margin:0 auto;padding:6px 16px calc(40px + env(safe-area-inset-bottom))}
+h2{font-size:18px;color:var(--blue);margin:26px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
+h3{font-size:15.5px;color:var(--l1);margin:18px 0 6px}
+p,li{font-size:15px}
+ol,ul{padding-left:1.35em;margin:6px 0 10px}
+li{margin:5px 0}
+a{color:var(--link);font-weight:600;text-decoration:none}
+.box{background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
+.url{display:block;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:10px 12px;font-size:15px;word-break:break-all;margin:8px 0}
+.note{border-left:4px solid var(--gold);background:#fbf7ee;padding:9px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:14px;color:var(--l2)}
+.warn{border-left:4px solid #b4572f;background:#fbf1ec;padding:9px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:14px;color:#6b2e14}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
+th,td{border:1px solid var(--bd);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:var(--bg2);color:var(--blue)}
+.k{display:inline-block;border:1px solid var(--bd);background:#fff;border-radius:6px;padding:0 6px;font-weight:700;font-size:13.5px}
+.lang{display:none}.lang.on{display:block}
+footer{text-align:center;font-size:12px;color:#888;padding:18px 0 6px}
+@media print{.tabs{display:none}.lang{display:block!important;page-break-before:always}.lang:first-of-type{page-break-before:auto}header{padding-top:18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="rule"></div>
+  <h1>LDS 다국어 경전 · Multilingual Scriptures</h1>
+  <div class="rule"></div>
+  <p>설치·사용 안내서 / Installation &amp; User Guide — v3.1.5</p>
+</header>
+<div class="tabs" role="tablist">
+  <button id="t-ko" class="on" onclick="setLang('ko')">한국어</button>
+  <button id="t-en" onclick="setLang('en')">English</button>
+</div>
+<main>
+
+<!-- ======================= 한국어 ======================= -->
+<section id="ko" class="lang on" lang="ko">
+  <h2>1. 앱 소개</h2>
+  <p>LDS 다국어 경전은 예수 그리스도 후기성도 교회의 경전을 <b>교회 공식 번역본</b>으로, 두 언어를 함께 읽을 수 있는 앱입니다. 교회 공식 사이트의 <b>자료실</b>(와서 나를 따르라, 리아호나 등 잡지, 교재, 연차 대회, 찬송가, 영상)도 앱 안에서 볼 수 있습니다.</p>
+  <table>
+    <tr><th>기기</th><th>설치 방식</th><th>받는 곳</th></tr>
+    <tr><td>아이폰·아이패드</td><td>웹 앱 (사파리 ‘홈 화면에 추가’)</td><td><a href="https://ntec2000.github.io/LDS_Multi_Scriptures/">ntec2000.github.io/LDS_Multi_Scriptures</a></td></tr>
+    <tr><td>안드로이드</td><td>설치 파일(APK)</td><td><a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">GitHub 최신 릴리스</a></td></tr>
+    <tr><td>PC (크롬·엣지)</td><td>웹 앱 (주소창의 설치 아이콘) 또는 브라우저에서 바로 사용</td><td>위 웹 주소와 동일</td></tr>
+  </table>
+  <div class="note">앱스토어·플레이 스토어에는 등록되어 있지 않습니다. 위 주소에서만 받으실 수 있습니다.</div>
+
+  <h2>2. 아이폰·아이패드 설치</h2>
+  <span class="url">https://ntec2000.github.io/LDS_Multi_Scriptures/</span>
+  <ol>
+    <li>아이폰에서 <b>사파리(Safari)</b>를 열고 위 주소로 들어갑니다. (카카오톡 등에서 링크를 받은 경우 오른쪽 아래 메뉴의 <b>‘Safari로 열기’</b>를 누르십시오.)</li>
+    <li>화면이 모두 열릴 때까지 기다립니다. 처음 한 번은 내장 경전 데이터(약 14MB)를 저장하므로 <b>와이파이</b> 연결을 권장합니다.</li>
+    <li>사파리 아래쪽(아이패드는 위쪽)의 <b>공유 버튼</b> <span class="k">⬆︎</span>을 누릅니다.</li>
+    <li>목록을 아래로 내려 <b>‘홈 화면에 추가’</b>를 누릅니다.</li>
+    <li>이름(‘LDS 경전’)을 확인하고 오른쪽 위 <b>‘추가’</b>를 누릅니다.</li>
+    <li>홈 화면에 생긴 <b>LDS 경전 아이콘</b>으로 실행합니다. 주소창 없이 앱처럼 전체 화면으로 열립니다.</li>
+  </ol>
+  <div class="note">아이폰 iOS 16.4 이상에서는 크롬 등 다른 브라우저의 공유 메뉴에서도 ‘홈 화면에 추가’가 가능합니다. 가장 안정적인 것은 사파리입니다.</div>
+  <h3>아이폰 사용 시 알아두실 점</h3>
+  <ul>
+    <li><b>오프라인:</b> 한 번 실행한 뒤에는 한국어·영어 경전을 인터넷 없이 읽을 수 있습니다. 자료실·다른 언어 경전·찬송가·영상은 인터넷이 필요합니다.</li>
+    <li><b>업데이트:</b> 인터넷에 연결된 상태로 실행하면 자동으로 최신 버전이 적용됩니다. 별도 설치가 필요 없습니다.</li>
+    <li><b>저장 자료:</b> 북마크·노트·형광펜·설정은 그 아이폰 안에만 저장됩니다. <b>홈 화면 아이콘을 삭제하면 함께 지워집니다.</b></li>
+    <li><b>종료:</b> 웹 앱은 앱 안에서 종료할 수 없어 종료(✕) 버튼이 없습니다. 홈 화면으로 나가면 됩니다.</li>
+    <li><b>찬송가:</b> 찬송가 페이지를 열 때 교회 사이트의 쿠키 동의 창이 나타날 수 있습니다. 동의하면 악보를 볼 수 있습니다.</li>
+    <li><b>음성 듣기:</b> 화면을 끄거나 다른 앱으로 전환하면 재생이 멈출 수 있습니다.</li>
+  </ul>
+
+  <h2>3. 안드로이드 설치·업데이트</h2>
+  <ol>
+    <li>휴대폰에서 <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">GitHub 최신 릴리스</a>를 엽니다.</li>
+    <li><b>Assets</b>에서 <b>lds-scripture-v(버전).apk</b> 파일을 눌러 내려받습니다.</li>
+    <li>다운로드 완료 알림 또는 ‘파일’ 앱에서 APK를 누릅니다.</li>
+    <li>‘출처를 알 수 없는 앱’ 안내가 나오면 <b>설정 → 이 출처 허용</b>을 켜고 돌아와 <b>설치</b>를 누릅니다.</li>
+    <li>이미 설치되어 있으면 <b>업데이트</b>로 덮어쓰기 설치됩니다. 북마크·노트·형광펜·설정은 그대로 유지됩니다.</li>
+  </ol>
+  <div class="note">이전 버전도 GitHub 릴리스 목록에 모두 보존되어 있습니다.</div>
+
+  <h2>4. PC에서 사용</h2>
+  <ol>
+    <li>크롬 또는 엣지에서 웹 주소를 엽니다.</li>
+    <li>주소창 오른쪽의 <b>설치 아이콘</b>(⊕ 또는 컴퓨터 모양)을 누르면 앱처럼 설치됩니다. 설치하지 않고 브라우저에서 바로 써도 됩니다.</li>
+  </ol>
+
+  <h2>5. 기본 사용법</h2>
+  <h3>경전 읽기</h3>
+  <ul>
+    <li>홈 화면에서 경전 표지(구약·신약·몰몬경·교리와 성약·값진 진주)를 눌러 책 → 장을 선택합니다.</li>
+    <li>장 화면에서 좌우로 밀면 이전·다음 장으로 이동합니다.</li>
+    <li>주언어는 <span style="color:var(--l1);font-weight:700">짙은 남색</span>, 보조언어는 <span style="color:var(--l2);font-weight:700">진한 갈색</span>으로 표시됩니다.</li>
+    <li>절을 누르면 형광펜·노트·북마크·공유 메뉴가 나옵니다.</li>
+  </ul>
+  <h3>언어</h3>
+  <ul>
+    <li>상단 메뉴의 언어 버튼(예: KOR|ENG)을 눌러 주언어·보조언어를 바꿉니다. 교회 공식 사이트가 지원하는 154개 언어를 고를 수 있습니다.</li>
+    <li>한국어·영어는 앱에 내장되어 있고, 다른 언어는 교회 공식 사이트에서 불러옵니다.</li>
+  </ul>
+  <h3>글꼴·글자 크기·테마</h3>
+  <ul>
+    <li>두 손가락으로 벌리거나 오므리면 글자 크기가 바뀝니다(핀치 줌). 상단 메뉴의 A−/A+로도 조정할 수 있습니다.</li>
+    <li>메뉴 → 설정에서 글꼴(9종), 밝게·어둡게·세피아 테마, 밝기를 바꿉니다.</li>
+  </ul>
+  <h3>자료실</h3>
+  <ul>
+    <li>홈 화면의 <b>자료실</b> 표지(또는 메뉴 → 자료실)를 누릅니다.</li>
+    <li>분류 → 항목 → 목차 → 문서 순서로 이동합니다. 문서는 문단마다 주언어·보조언어로 표시됩니다.</li>
+    <li>본문의 경전 링크를 누르면 앱의 경전 화면 해당 절로 이동합니다. 주석 번호를 누르면 주석이 표시됩니다.</li>
+    <li>찬송가는 주언어 찬송가집의 교회 공식 페이지가 열리며, ‘PDF Sheet Music’을 누르면 악보가 표시됩니다.</li>
+  </ul>
+  <h3>그 밖의 기능</h3>
+  <ul>
+    <li>검색, 경전 안내서, 기록(최근 읽은 장), 북마크·노트·형광펜 목록, 앱 공유</li>
+    <li>메뉴 → 정보에서 버전과 개발 히스토리(버전별 GitHub 링크)를 볼 수 있습니다.</li>
+  </ul>
+
+  <h2>6. 문제 해결</h2>
+  <table>
+    <tr><th>증상</th><th>해결 방법</th></tr>
+    <tr><td>‘인터넷 연결이 필요합니다’</td><td>자료실·다른 언어·찬송가·영상은 인터넷이 필요합니다. 연결 후 ‘다시 시도’를 누르십시오.</td></tr>
+    <tr><td>아이폰에서 새 버전이 반영되지 않음</td><td>인터넷에 연결된 상태로 앱을 완전히 닫았다가(앱 전환 화면에서 위로 밀기) 다시 여십시오.</td></tr>
+    <tr><td>아이폰에서 ‘홈 화면에 추가’가 보이지 않음</td><td>사파리에서 열었는지 확인하고, 공유 목록을 아래로 끝까지 내려 보십시오.</td></tr>
+    <tr><td>안드로이드 설치가 막힘</td><td>설정 → 보안(또는 앱) → ‘출처를 알 수 없는 앱 설치’에서 사용 중인 브라우저·파일 앱을 허용하십시오.</td></tr>
+    <tr><td>찬송가 악보가 가려짐</td><td>교회 사이트의 쿠키 동의 창에서 동의를 누르십시오.</td></tr>
+  </table>
+
+  <h2>7. 정보</h2>
+  <ul>
+    <li>경전·자료 출처: churchofjesuschrist.org (예수 그리스도 후기성도 교회 공식 사이트)</li>
+    <li>버전 기록·내려받기: <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases">GitHub 릴리스</a></li>
+    <li>문의: <a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></li>
+  </ul>
+</section>
+
+<!-- ======================= English ======================= -->
+<section id="en" class="lang" lang="en">
+  <h2>1. About the app</h2>
+  <p>LDS Multilingual Scriptures lets you read the scriptures of The Church of Jesus Christ of Latter-day Saints in <b>official Church translations</b>, two languages side by side. The Church’s <b>Gospel Library</b> (Come, Follow Me, Liahona and other magazines, manuals, general conference, hymns and videos) is also available inside the app.</p>
+  <table>
+    <tr><th>Device</th><th>Install type</th><th>Where</th></tr>
+    <tr><td>iPhone / iPad</td><td>Web app (Safari “Add to Home Screen”)</td><td><a href="https://ntec2000.github.io/LDS_Multi_Scriptures/">ntec2000.github.io/LDS_Multi_Scriptures</a></td></tr>
+    <tr><td>Android</td><td>Install file (APK)</td><td><a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">Latest GitHub release</a></td></tr>
+    <tr><td>PC (Chrome / Edge)</td><td>Web app (install icon in the address bar) or use directly in the browser</td><td>Same web address</td></tr>
+  </table>
+  <div class="note">The app is not listed on the App Store or Google Play. Please download it only from the addresses above.</div>
+
+  <h2>2. Install on iPhone / iPad</h2>
+  <span class="url">https://ntec2000.github.io/LDS_Multi_Scriptures/</span>
+  <ol>
+    <li>Open <b>Safari</b> on your iPhone and go to the address above. (If you received the link in a messaging app, choose <b>“Open in Safari”</b> from its menu.)</li>
+    <li>Wait until the page has fully loaded. The first visit saves the built-in scripture data (about 14 MB), so <b>Wi-Fi</b> is recommended.</li>
+    <li>Tap the <b>Share</b> button <span class="k">⬆︎</span> at the bottom of Safari (top on iPad).</li>
+    <li>Scroll down and tap <b>“Add to Home Screen”</b>.</li>
+    <li>Check the name (“LDS 경전”) and tap <b>“Add”</b> in the top-right corner.</li>
+    <li>Launch it from the new <b>LDS icon</b> on your Home Screen. It opens full-screen like an app, without the address bar.</li>
+  </ol>
+  <div class="note">On iOS 16.4 or later, “Add to Home Screen” is also available from the share menu of other browsers such as Chrome. Safari is the most reliable.</div>
+  <h3>Good to know on iPhone</h3>
+  <ul>
+    <li><b>Offline:</b> after the first launch, Korean and English scriptures can be read without internet. The Library, other languages, hymns and videos need internet.</li>
+    <li><b>Updates:</b> the latest version is applied automatically when the app is opened online. No reinstall is needed.</li>
+    <li><b>Your data:</b> bookmarks, notes, highlights and settings are stored only on that iPhone. <b>Deleting the Home Screen icon also deletes them.</b></li>
+    <li><b>Closing:</b> a web app cannot close itself, so there is no exit (✕) button. Just go back to the Home Screen.</li>
+    <li><b>Hymns:</b> a cookie consent banner from the Church site may appear when a hymn page opens. Accept it to view the sheet music.</li>
+    <li><b>Audio:</b> playback may stop when the screen turns off or you switch apps.</li>
+  </ul>
+
+  <h2>3. Install / update on Android</h2>
+  <ol>
+    <li>On your phone, open the <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">latest GitHub release</a>.</li>
+    <li>Under <b>Assets</b>, tap <b>lds-scripture-v(version).apk</b> to download it.</li>
+    <li>Tap the APK from the download notification or the Files app.</li>
+    <li>If “Install unknown apps” appears, open <b>Settings → Allow from this source</b>, go back and tap <b>Install</b>.</li>
+    <li>If the app is already installed, it is <b>updated</b> in place. Bookmarks, notes, highlights and settings are kept.</li>
+  </ol>
+  <div class="note">All previous versions remain available in the GitHub release list.</div>
+
+  <h2>4. Use on a PC</h2>
+  <ol>
+    <li>Open the web address in Chrome or Edge.</li>
+    <li>Click the <b>install icon</b> at the right of the address bar to install it like an app, or simply use it in the browser.</li>
+  </ol>
+
+  <h2>5. Basic use</h2>
+  <h3>Reading scriptures</h3>
+  <ul>
+    <li>On the home screen, tap a scripture cover (Old Testament, New Testament, Book of Mormon, Doctrine and Covenants, Pearl of Great Price), then a book and a chapter.</li>
+    <li>Swipe left or right on a chapter to move to the previous or next chapter.</li>
+    <li>The primary language is shown in <span style="color:var(--l1);font-weight:700">deep navy</span>, the secondary language in <span style="color:var(--l2);font-weight:700">dark brown</span>.</li>
+    <li>Tap a verse for highlight, note, bookmark and share.</li>
+  </ul>
+  <h3>Languages</h3>
+  <ul>
+    <li>Tap the language button in the top bar (e.g. KOR|ENG) to change the primary and secondary languages. All 154 languages supported by the official Church site are available.</li>
+    <li>Korean and English are built in; other languages are loaded from the official Church site.</li>
+  </ul>
+  <h3>Font, size and theme</h3>
+  <ul>
+    <li>Pinch with two fingers to change the text size, or use A−/A+ in the top bar.</li>
+    <li>Menu → Settings: font (9 choices), light / dark / sepia theme, brightness.</li>
+  </ul>
+  <h3>Library</h3>
+  <ul>
+    <li>Tap the <b>Library</b> cover on the home screen (or Menu → Library).</li>
+    <li>Browse category → item → contents → document. Documents show each paragraph in the primary and secondary language.</li>
+    <li>Scripture links in the text open the verse in the app’s scripture reader. Tap a footnote number to see the footnote.</li>
+    <li>Hymns open the official Church hymn page of your primary language; tap “PDF Sheet Music” to see the score.</li>
+  </ul>
+  <h3>Other features</h3>
+  <ul>
+    <li>Search, Guide to the Scriptures, history (recently read), bookmark / note / highlight lists, share app</li>
+    <li>Menu → About shows the version and development history (with GitHub links for each version).</li>
+  </ul>
+
+  <h2>6. Troubleshooting</h2>
+  <table>
+    <tr><th>Problem</th><th>What to do</th></tr>
+    <tr><td>“Internet connection required”</td><td>The Library, other languages, hymns and videos need internet. Connect and tap “Retry”.</td></tr>
+    <tr><td>New version not shown on iPhone</td><td>While online, close the app completely (swipe it up in the app switcher) and open it again.</td></tr>
+    <tr><td>“Add to Home Screen” is missing</td><td>Make sure the page is open in Safari and scroll to the bottom of the share list.</td></tr>
+    <tr><td>Android blocks the install</td><td>Settings → Security (or Apps) → “Install unknown apps”: allow the browser or Files app you use.</td></tr>
+    <tr><td>Sheet music is covered</td><td>Accept the cookie consent banner of the Church site.</td></tr>
+  </table>
+
+  <h2>7. Information</h2>
+  <ul>
+    <li>Scripture and content source: churchofjesuschrist.org (official site of The Church of Jesus Christ of Latter-day Saints)</li>
+    <li>Version history and downloads: <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases">GitHub releases</a></li>
+    <li>Contact: <a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></li>
+  </ul>
+</section>
+
+<footer>LDS 다국어 경전 · LDS Multilingual Scriptures — v3.1.5</footer>
+</main>
+<script>
+function setLang(l){
+  document.getElementById('ko').classList.toggle('on', l === 'ko');
+  document.getElementById('en').classList.toggle('on', l === 'en');
+  document.getElementById('t-ko').classList.toggle('on', l === 'ko');
+  document.getElementById('t-en').classList.toggle('on', l === 'en');
+  document.documentElement.lang = l;
+  try{ window.scrollTo(0, 0); }catch(e){}
+}
+(function(){
+  var q = (location.search || '') + (location.hash || '');
+  var m = q.match(/lang=(en|ko|eng|kor)/);
+  if(m){ setLang(/en/.test(m[1]) ? 'en' : 'ko'); return; }
+  if(/^en/i.test(navigator.language || '') && !/^ko/i.test(navigator.language || '')) setLang('en');
+})();
+// 링크: 앱(안드로이드) 안에서는 외부 브라우저로 열기
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href^="http"]'); if(!a) return;
+  try{
+    var P = window.parent;
+    if(P && P !== window && P.Android && P.Android.openUrl){ e.preventDefault(); P.Android.openUrl(a.href); return; }
+  }catch(err){}
+  if(window.parent && window.parent !== window){ e.preventDefault(); window.open(a.href, '_blank'); }
+});
+</script>
+</body>
+</html>

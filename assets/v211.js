@@ -56,6 +56,15 @@ Object.assign(UI_STRINGS.jpn,{
   ver_label:'バージョン'
 });
 
+// ── meta cache (chapter headings/summaries + audio) ──
+S.mc=S.mc||{};
+function savMC(){try{
+  var keys=Object.keys(S.mc);
+  if(keys.length>200){for(var i=0;i<keys.length-200;i++)delete S.mc[keys[i]];}
+  localStorage.setItem('lds_mc',JSON.stringify(S.mc));
+}catch(e){}}
+try{var _mc=localStorage.getItem('lds_mc');if(_mc)S.mc=JSON.parse(_mc);}catch(e){}
+
 function metaUri(bid,ch){
   var sec=getSecURI(bid);
   if(bid==='od/1')return'/scriptures/dc-testament/od/1';
@@ -63,6 +72,61 @@ function metaUri(bid,ch){
   if(bid==='dc')return'/scriptures/dc-testament/dc/'+ch;
   return'/scriptures/'+sec+'/'+bid+'/'+ch;
 }
+function metaById(wrap,id){
+  var els=wrap.querySelectorAll('[id]');
+  for(var i=0;i<els.length;i++){if(els[i].getAttribute('id')===id)return els[i].textContent.trim();}
+  return'';
+}
+function parseMeta(d){
+  var m={sub:'',intro:'',title:'',sum:'',audio:[]};
+  try{
+    var body=(d.content&&d.content.body)||'';
+    if(body){
+      var wrap=document.createElement('div');wrap.innerHTML=body;
+      wrap.querySelectorAll('sup,.verse-number,rt,script,style').forEach(function(e){e.remove();});
+      m.sub=metaById(wrap,'subtitle1');
+      m.intro=metaById(wrap,'intro1');
+      m.title=metaById(wrap,'title_number1');
+      m.sum=metaById(wrap,'study_summary1');
+    }
+    var au=(d.meta&&d.meta.audio)||[];
+    if(au&&au.length){m.audio=au.map(function(a){return{url:a.mediaUrl,variant:a.variant||'audio'};}).filter(function(a){return a.url;});}
+  }catch(e){}
+  return m;
+}
+function fetchMeta(lang,bid,ch){
+  var ck=lang+'__'+bid+'__'+ch;
+  if(S.mc[ck])return Promise.resolve(S.mc[ck]);
+  var url='https://www.churchofjesuschrist.org/study/api/v3/language-pages/type/content?lang='+lang+'&uri='+encodeURIComponent(metaUri(bid,ch));
+  return new Promise(function(resolve,reject){
+    xhrJson(url,function(d){var m=parseMeta(d);S.mc[ck]=m;savMC();resolve(m);},function(){reject();});
+  });
+}
+
+// ── render chapter heading / book front matter ──
+function renderChHead(m1,m2,showL2){
+  var box=document.getElementById('ch-head');if(!box||!m1)return;
+  var fs=S.st.fs;
+  var isFirst=(parseInt(S.ch)===1)||(S.book&&(S.book.chapter_count||1)===1);
+  var h='';
+  if(isFirst&&(m1.sub||m1.intro)){
+    h+='<div style="padding:4px 2px 12px;border-bottom:1px solid var(--border);margin-bottom:14px">';
+    if(m1.sub)h+='<div style="font-size:'+(fs+2)+'px;font-weight:700;color:var(--primary2);text-align:center;margin-bottom:'+((showL2&&m2&&m2.sub)?'2px':'10px')+'">'+eh(m1.sub)+'</div>';
+    if(showL2&&m2&&m2.sub)h+='<div style="font-size:'+fs+'px;font-style:italic;color:var(--c-l2);text-align:center;margin-bottom:10px">'+eh(m2.sub)+'</div>';
+    if(m1.intro)h+='<div style="font-size:'+Math.max(12,fs-2)+'px;line-height:1.7;color:var(--c-l1);text-align:left">'+eh(m1.intro)+'</div>';
+    if(showL2&&m2&&m2.intro)h+='<div style="font-size:'+Math.max(11,fs-3)+'px;line-height:1.65;color:var(--c-l2);font-style:italic;text-align:left;margin-top:7px">'+eh(m2.intro)+'</div>';
+    h+='</div>';
+  }
+  if(m1.title||m1.sum){
+    h+='<div style="padding:0 2px 14px;margin-bottom:8px;border-bottom:1px solid var(--border)">';
+    if(m1.title)h+='<div style="font-size:'+(fs+1)+'px;font-weight:700;color:var(--c-l1);text-align:center;margin-bottom:6px">'+eh(m1.title)+'</div>';
+    if(m1.sum)h+='<div style="font-size:'+Math.max(12,fs-2)+'px;line-height:1.6;color:var(--c-l1);text-align:left">'+eh(m1.sum)+'</div>';
+    if(showL2&&m2&&m2.sum)h+='<div style="font-size:'+Math.max(11,fs-3)+'px;line-height:1.55;color:var(--c-l2);font-style:italic;text-align:left;margin-top:5px">'+eh(m2.sum)+'</div>';
+    h+='</div>';
+  }
+  box.innerHTML=h;
+}
+
 // ── official audio player ──
 function audioVarLabel(v){
   if(v==='female')return t('audio_female');
@@ -126,6 +190,20 @@ function setupAudio(m1){
     vsel+'</div>';
 }
 
+// ── orchestrator: load meta for current chapter (online) ──
+function loadChapterMeta(){
+  if(!S.book)return;
+  var bid=S.book.id,ch=S.ch,l1=S.st.l1,l2=S.st.l2;
+  var isBible=false;
+  var showL2=S.st.sl2&&!isBible&&l2!==l1;
+  fetchMeta(l1,bid,ch).then(function(m1){
+    setupAudio(m1);
+    if(showL2){
+      fetchMeta(l2,bid,ch).then(function(m2){renderChHead(m1,m2,true);}).catch(function(){renderChHead(m1,null,false);});
+    }else{renderChHead(m1,null,false);}
+  }).catch(function(){});
+}
+
 // ── Font selector: two columns ──
 function buildFontRows(){
   return'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0">'+
@@ -160,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.1.6',d:'2026.12',g:'v3.1',eng:['Final version rebuilt from v3.1.5: later extra features removed','Chapter headings/introductions and the chapter audio list are stored in the app (Korean/English) instead of being fetched through the blocked Church API link','Library pages are read directly from the Church site and shown paragraph by paragraph, Korean above English by default and in the configured first/second languages'],kor:['3.1.5 기준으로 다시 만든 최종본: 이후 추가 기능 제거','장 말머리·서두·요약과 장별 음성 목록을 막힌 교회 API 링크로 가져오지 않고 앱에 미리 저장(한·영)','자료실은 교회 사이트 페이지를 직접 읽어 기본 한글 위·영어 아래, 설정한 제1·제2 언어로 문단별 표시']},
   {v:'v3.1.0',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['iPhone/iPad web app published on GitHub Pages — install with Safari “Add to Home Screen” (no App Store); same features as the Android app'],kor:['아이폰·아이패드용 웹 앱 GitHub Pages 공개 — 사파리 ‘홈 화면에 추가’로 설치(앱스토어 불필요), 안드로이드 앱과 같은 기능']},
   {v:'v3.1.1',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Offline storage: app files and bundled Korean/English scriptures are saved on first visit; the web app updates itself automatically when online'],kor:['오프라인 저장: 첫 실행 때 앱 파일과 내장 한·영 경전을 저장해 이후 인터넷 없이 실행, 인터넷 연결 시 자동 업데이트']},
   {v:'v3.1.2',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['iPhone screen support: safe areas (notch/home bar), full-height layout, browser pinch/double-tap zoom blocked so pinch changes the font size as in the app'],kor:['아이폰 화면 대응: 노치·홈 바 안전 영역, 전체 화면 높이, 브라우저 확대(핀치·두 번 탭) 차단으로 핀치 = 글자 크기 동일 동작']},
@@ -273,7 +352,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">'+t('app_title')+'</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.0</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.1.6 (3.1.5 기준 최종본)</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
     '<div class="about-desc" style="text-align:left">'+
