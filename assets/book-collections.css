@@ -1,0 +1,49 @@
+/* Book collections: same book-cover language as the scripture and
+   extra-features covers (deep cloth colour, thin gold rules, serif
+   title), drawn in code. No copied cover artwork. */
+#book-collections{padding:12px 12px 2px}
+.bc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.bc-cover{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  min-height:148px;padding:18px 10px 14px;cursor:pointer;text-align:center;
+  color:#e8d9ae;border-radius:8px 14px 14px 8px;font-family:inherit;
+  box-shadow:0 8px 22px rgba(8,29,65,.35),inset 4px 0 8px rgba(0,0,0,.35),inset 0 0 0 1px rgba(197,164,98,.35);
+}
+.bc-cover:active{filter:brightness(1.12)}
+.bc-navy{border:1px solid #0a2a57;background:linear-gradient(160deg,#0d2c5c 0%,#081d41 55%,#061633 100%)}
+.bc-burgundy{border:1px solid #4a0f1c;background:linear-gradient(160deg,#5c1224 0%,#410c1a 55%,#300812 100%)}
+.bc-brown{border:1px solid #3d2410;background:linear-gradient(160deg,#54331a 0%,#3d2410 55%,#2b190a 100%)}
+.bc-rule{display:block;width:min(180px,80%);height:1.8px;background:linear-gradient(90deg,transparent,#c5a462,transparent)}
+.bc-title{
+  font-family:'Noto Serif KR','Nanum Myeongjo','Gowun Batang',Georgia,serif;
+  font-size:17px;font-weight:700;line-height:1.45;letter-spacing:.12em;color:#d8bc7d;word-break:keep-all;
+}
+.bc-sub{font-size:11.5px;line-height:1.5;color:rgba(232,217,174,.82);word-break:keep-all}
+#bc-overlay{
+  position:fixed;inset:0;z-index:500;overflow-y:auto;
+  background:rgba(0,0,0,.55);padding:18px 12px;
+}
+.bc-sheet{
+  position:relative;max-width:760px;margin:0 auto;padding:26px 22px 30px;
+  background:var(--bg);color:var(--fg);border-radius:16px;
+}
+.bc-close{
+  position:absolute;top:12px;right:12px;width:38px;height:38px;cursor:pointer;
+  border:1px solid var(--border);border-radius:50%;background:var(--bg2);color:var(--fg);font-size:16px;
+}
+.bc-sheet-title{
+  font-family:'Noto Serif KR','Nanum Myeongjo',Georgia,serif;
+  font-size:24px;text-align:center;margin:4px 40px 18px;word-break:keep-all;
+}
+.bc-book{padding:16px 2px;border-top:1px solid var(--border)}
+.bc-book h3{font-size:18px;line-height:1.45;word-break:keep-all}
+.bc-author{margin-top:4px;font-size:13px;color:var(--fg2)}
+.bc-status{margin-top:8px;font-size:13px;font-weight:700;color:var(--primary2)}
+.bc-rights,.bc-titles{margin-top:8px;font-size:13.5px;line-height:1.65;color:var(--fg2);word-break:keep-all}
+.bc-para{margin-top:14px}
+.bc-ko{font-size:16px;line-height:1.75}
+.bc-en{margin-top:4px;font-size:14px;line-height:1.65;color:var(--fg2)}
+@media (max-width:560px){
+  .bc-grid{grid-template-columns:1fr}
+  .bc-cover{min-height:104px}
+}
