@@ -129,7 +129,7 @@ function T(k){ try{return window.t?window.t(k):k;}catch(e){return k;} }
 (function(){
   var GS_API='https://www.churchofjesuschrist.org/study/api/v3/language-pages/type/content?lang=';
   var GS_IDX='/scriptures/gs';
-  var LOC={kor:'ko',eng:'en',jpn:'ja',cht:'zh-Hant',chs:'zh-Hans',spa:'es',por:'pt',fra:'fr',deu:'de',rus:'ru'};
+  var LOC={kor:'ko',eng:'en',jpn:'ja',zho:'zh-Hant',zhs:'zh-Hans',cht:'zh-Hant',chs:'zh-Hans',spa:'es',por:'pt',fra:'fr',deu:'de',rus:'ru'};
   function localeOf(l){ return LOC[l]||'en'; }
   function st(){ return (window.S&&window.S.st)||{}; }
   function l1(){ return st().l1||'kor'; }

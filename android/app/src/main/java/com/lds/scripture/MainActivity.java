@@ -21,6 +21,7 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
@@ -146,6 +147,17 @@ public class MainActivity extends Activity {
     }
 
     private class ShellClient extends WebViewClient {
+        @Override
+        public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+            Uri u = req.getUrl();
+            // 자료실: 앱 화면(file://)의 library-page 요청을 가로채 교회 페이지를 직접 읽어 돌려준다.
+            if (u != null && u.getPath() != null && u.getPath().endsWith("/library-page")
+                    && !req.isForMainFrame() && "GET".equals(req.getMethod())) {
+                return LibraryPages.read(u);
+            }
+            return null;
+        }
+
         @Override
         public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
             Uri u = req.getUrl();
