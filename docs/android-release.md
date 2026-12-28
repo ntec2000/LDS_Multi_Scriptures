@@ -1,76 +1,82 @@
-# Android 프로젝트 정리와 서명 AAB 빌드 절차
+# Android 서명 AAB 빌드 절차 — 최종본 v3.1.6
 
-- 작성일: 2026-12-28 (Reader 3.3.10에서 동기화 스크립트 추가)
-- 대상: `preview/v3.3.0/android` (최신 main 기준으로 점검함)
+- 작성일: 2026-12-28 (최종본 v3.1.6 기준으로 전면 갱신)
+- 최종 앱: 3.1.5 기준으로 다시 만든 v3.1.6 (PR #28 머지 완료)
+- 앱 실제 기능과 제한: [final-315.md](final-315.md),
+  출시 순서 전체: [play-store/checklist.md](play-store/checklist.md)
 
-## 점검 결과 (2026-12-28, main 기준)
+## 현재 상태 (2026-12-28, main 기준)
 
 | 항목 | 현재 상태 | 조치 |
 |---|---|---|
-| 패키지 이름(applicationId) | `com.lds.scripture`, 디버그는 `.preview` 접미사 | ⚠️ 아래 결정 사항 참고. 이번 배치에서는 바꾸지 않음 |
-| namespace | `com.lds.scripture` | 패키지 이름 결정과 함께 확정 |
+| 버전 | versionName 3.1.6 / versionCode 30106 (`android/app/build.gradle`) | 기존 앱 갱신이면 기존 versionCode보다 큰지 Console에서 확인 |
+| 패키지 이름(applicationId) | `android/` 기본값 `io.github.ntec2000.scriptures`, 코드 namespace와 옛 3.1.5 APK는 `com.lds.scripture` | ⚠️ 아래 결정 사항. 첫 업로드 전에 확정 |
 | compileSdk / targetSdk | 36 / 36 | Play 최신 요구 수준인지 업로드 직전 재확인 |
 | minSdk | 23 | 유지 |
-| versionCode / versionName | 30307 / "3.3.0"으로 웹 버전(3.3.8)과 어긋나 있었음 | 이번 배치에서 30309 / "3.3.9"로 맞춤. 디버그 접미사 `-preview.9` |
-| 서명 설정 | 환경변수 `LDS_UPLOAD_KS`, `LDS_UPLOAD_PW`, `LDS_UPLOAD_ALIAS`로만 받음 | 키 파일·비밀번호를 저장소에 넣지 않는 현재 방식 유지 |
-| 빌드 스크립트 | `preview/v3.3.0/build-android.ps1`은 디버그 APK(`assembleDebug`)만 만듦 | AAB는 아래 절차로 `bundleRelease` 실행 |
-| 웹 자산 복사 | 3.3.10부터 `sync-android-web.cjs`가 루트 자산을 `preview/v3.3.0/web/`로 동기화하고, 빌드 스크립트가 빌드 전에 동기화를 실행함 | `--check`로 어긋남 검사 가능. 옛 복사본이 그대로 들어갈 위험 제거 |
+| 서명 설정 | 환경변수 `LDS_UPLOAD_KS`, `LDS_UPLOAD_PW`, `LDS_UPLOAD_ALIAS` (필요하면 `LDS_UPLOAD_KEY_PW`)로만 받음 | 키 파일·비밀번호를 저장소에 넣지 않기 |
+| 빌드 프로젝트 | `android/`에는 `app/build.gradle`과 Java 파일 2개만 있음. 매니페스트·Gradle 래퍼·설정 파일·웹 자산 묶음이 없어 **지금 바로 서명 AAB를 만들 수 없음** | 아래 1번부터 완성·검증 필요 |
+| 옛 preview 프로젝트 | `preview/v3.3.0/android`는 이후 기능이 들어간 옛 코드 기준 | 최종본 출시에는 쓰지 않음. 최종본 웹 자산이 들어가는지 확인 없이 재사용 금지 |
 
-## ⚠️ 패키지 이름 `com.lds.scripture` 결정 필요 (Peter)
+## ⚠️ 패키지 이름 결정 필요 (Peter, 첫 업로드 전)
 
-- Play에 처음 올린 뒤에는 패키지 이름을 바꿀 수 없다.
-- `com.lds.scripture`는 교회 공식 앱으로 오해받을 수 있고, "LDS"는
-  교회의 상표로 안내되는 이름이다.
-- 기존 Google Play PR #1(옛 v3.1.5 기준, 재작업 필요)에서는
-  `io.github.ntec2000.scriptures`를 제안했었다.
-- **첫 업로드 전에** 유지할지 바꿀지, 교회 허가 범위에 스토어 배포와
-  이 이름 사용이 포함되는지 확인하고 확정해야 한다. 바꾸기로 하면
-  `applicationId`와 `namespace`를 함께 바꾸고, 기존 설치본과는 별도
-  앱이 된다는 점을 감안한다.
+- Play에 처음 올린 뒤에는 패키지 이름을 바꿀 수 없습니다.
+- 후보가 두 개입니다.
+  - `io.github.ntec2000.scriptures` — 최종본 `android/` 기본값.
+    교회 공식 앱으로 오해받을 가능성이 낮습니다.
+  - `com.lds.scripture` — 옛 3.1.5 APK가 쓰던 이름. "LDS"는 교회의
+    상표로 안내되는 이름이라 공식 앱으로 오해받을 수 있습니다.
+- 먼저 Play Console에서 기존 제거 앱 LDS_Scriptures(한영경전)의 패키지
+  이름을 확인하세요. 그 앱을 갱신하려면 같은 패키지 이름이어야 하고,
+  새 앱으로 올리면 새 패키지 이름을 확정해야 합니다.
+- 교회 허가 범위에 Play 스토어 배포와 이름 사용이 포함되는지도 함께
+  확인하세요.
+- 바꾸기로 하면 `applicationId`를 확정값으로 고정하고, 기존 설치본과는
+  별도 앱이 된다는 점을 감안하세요. namespace는 코드 패키지라
+  applicationId와 달라도 되지만, 혼동을 줄이려면 함께 정리하세요.
 
 ## 서명 AAB 빌드 절차 (출시 후보 만들 때)
 
-준비물: JDK 17, Android SDK 36, Gradle(프로젝트 설정 기준),
-업로드 키(keystore)와 비밀번호 — **Peter가 직접 만들고 보관한다.
-키와 비밀번호는 GitHub·채팅에 올리지 않는다.**
+준비물: JDK 17, Android SDK 36, 업로드 키(keystore)와 비밀번호 —
+**Peter가 직접 만들고 보관합니다. 키와 비밀번호는 GitHub·채팅에
+올리지 않습니다.**
 
-1. 웹 자산을 루트 기준으로 동기화한다:
-   `node preview/v3.3.0/sync-android-web.cjs` (검사만 하려면 `--check`).
-   빌드 스크립트(`build-android.ps1`)도 빌드 전에 동기화를 실행한다.
-   `-Release`를 붙이면 디버그 APK 대신 서명 AAB(`bundleRelease`)를
-   만들어 `dist/`에 넣는다. 서명 환경변수가 없으면 중단한다.
-2. `preview/v3.3.0/android/app/build.gradle`에서 `versionCode`가 이전
-   업로드보다 큰지, `versionName`이 출시 버전과 같은지 확인한다.
-3. 환경변수를 설정한다 (값은 Peter만 안다).
+1. 안드로이드 빌드 프로젝트를 최종본 기준으로 완성합니다.
+   - 매니페스트(인터넷 권한, 앱 이름·아이콘), Gradle 래퍼와 설정 파일,
+     최종본 웹 자산(index.html과 assets/) 묶음을 `android/`에 갖춥니다.
+   - 이후 기능 파일이 앱 묶음에 들어가지 않는지 확인합니다.
+     최종 앱 화면은 3.1.5 기준 파일만 불러와야 합니다.
+   - 자료실 직접 읽기 다리(`LibraryPages`, `MainActivity`)가 최종본
+     화면과 연결되는지 확인합니다.
+2. `android/app/build.gradle`에서 패키지 이름 확정값, versionCode가
+   이전 업로드보다 큰지, versionName이 3.1.6인지 확인합니다.
+3. 환경변수를 설정합니다 (값은 Peter만 압니다).
    - `LDS_UPLOAD_KS`: 업로드 키 파일 경로
    - `LDS_UPLOAD_PW`: 키 저장소/키 비밀번호
    - `LDS_UPLOAD_ALIAS`: 키 별칭
-4. Android 프로젝트 폴더에서 릴리스 번들을 빌드한다.
+   - `LDS_UPLOAD_KEY_PW`: 키 비밀번호가 다를 때만
+4. Android 프로젝트 폴더에서 릴리스 번들을 빌드합니다.
+
    ```
-   gradle bundleRelease --no-daemon
+   ./gradlew bundleRelease --no-daemon
    ```
+
    결과물: `app/build/outputs/bundle/release/app-release.aab`
-5. AAB를 실기기에 설치해 확인한다(내부 테스트 트랙 업로드 권장):
-   한영 문단 표시, 제1·제2 언어 변경, 자료실 두 언어 표시, 기기 번역과
-   번역 저장 재사용, 성구 익히기(카드·빈칸·퀴즈·짝 맞추기), 공부 기록,
-   검색, 음원, 오프라인 읽기, 큰 글씨·어두운 테마.
-6. Play Console 비공개 테스트 트랙에 올리고 출시 노트를 입력한다
+5. AAB를 실기기에 설치해 확인합니다 (내부 테스트 트랙 업로드 권장):
+   한영 문단 표시, 제1·제2 언어 변경, 장 말머리·서두 오프라인 표시,
+   음성 재생과 캐시 재생, 자료실 한글 위·영어 아래 표시, 검색,
+   북마크·형광펜·노트, 읽은 기록, 찬송가, 글꼴·테마·핀치 줌, 뒤로가기.
+6. 실기기 스크린샷을 [play-store/screenshots-guide.md](play-store/screenshots-guide.md)
+   목록·순서대로 찍습니다.
+7. Play Console 비공개 테스트 트랙에 올리고 출시 노트를 입력합니다
    ([play-store/store-listing-ko.md](play-store/store-listing-ko.md)).
-   전체 순서는 [play-store/checklist.md](play-store/checklist.md)를 따른다.
+   전체 순서는 [play-store/checklist.md](play-store/checklist.md)를 따릅니다.
 
 ## Peter가 직접 해야 하는 것
 
-- [ ] 패키지 이름 확정 (위 결정 사항)
-- [ ] 교회 허가 범위에 Play 스토어 배포가 포함되는지 확인
-- [ ] Play Console 개발자 계정 가입
+- [ ] Play Console 신원 확인 심사 결과 확인, 통과 후 전화번호 확인
+      (비사업자 선언은 완료)
+- [ ] 패키지 이름 확정과 기존 제거 앱 갱신/새 앱 여부 결정
+- [ ] 교회 허가 문서 보관과 허가 범위 확인
 - [ ] 업로드 키 만들기와 비밀번호 보관 (GitHub에 올리지 않기)
 - [ ] 서명 AAB 빌드와 업로드, 실기기 확인과 스크린샷
-
-## 남은 정리 과제
-
-- 실기기 확인은 docs/real-device-checklist.md 목록으로 진행한다.
-- Google Play PR #1은 옛 버전 기준이므로, 이 문서와
-  `docs/play-store/` 자료를 기준으로 새로 작업하고 PR #1은 닫을지
-  Peter가 결정한다.
-- 웹 중계 서버(라이브러리 두 언어 표시)와 계정 동기화는 결정 사항이라
-  구현하지 않았다.
+- [ ] 비공개 테스트 요건(테스터 12명·14일) 채우기
