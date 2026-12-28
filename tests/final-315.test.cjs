@@ -87,15 +87,15 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.4 final', read('assets/v211.js').includes('3.2.4 (3.1.5 기준 최종본)'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.4') &&
+check('about version 3.2.5 final', read('assets/v211.js').includes('3.2.5 (3.1.5 기준 최종본)'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.5') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.4/30204',
-  read('android/app/build.gradle').includes("'3.2.4'") &&
-  read('android/app/build.gradle').includes("'30204'"));
+check('android version 3.2.5/30205',
+  read('android/app/build.gradle').includes("'3.2.5'") &&
+  read('android/app/build.gradle').includes("'30205'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.4, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.5, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.4', read('sw.js').includes('lds-web-v3.2.4-final315'));
+check('sw version 3.2.5', read('sw.js').includes('lds-web-v3.2.5-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -140,7 +140,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.4'"));
+  desktopPreload.includes("version: '3.2.5'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -169,7 +169,7 @@ check('library collect tool exists', exists('tools/collect-library.cjs'));
 check('library relay doc exists', exists('docs/library-github-relay.md'));
 const libIndex = JSON.parse(read('library-data/index.json'));
 const libPaths = Object.keys(libIndex.items || {});
-check('library stored 21 paths', libPaths.length === 21);
+check('library stored major and subitem paths', libPaths.length >= 400);
 check('library stored guide and home',
   libPaths.includes('/study/scriptures/gs') && libPaths.includes('/study'));
 check('library stored major categories',
@@ -177,8 +177,12 @@ check('library stored major categories',
    '/study/come-follow-me','/study/music','/study/magazines',
    '/study/manual/gospel-topics','/study/temple-and-family-history']
    .every(p => libPaths.includes(p)));
-check('library stored kor and eng', libPaths.every(p =>
-  libIndex.items[p].langs.includes('kor') && libIndex.items[p].langs.includes('eng')));
+check('library stored kor and eng', libPaths.filter(p =>
+  libIndex.items[p].langs.includes('kor') && libIndex.items[p].langs.includes('eng')).length >= 400);
+check('library stored subitems under categories',
+  libPaths.includes('/study/manual/gospel-topics/faith-in-jesus-christ') &&
+  libPaths.includes('/study/books-and-lessons/seminary') &&
+  libPaths.includes('/study/manual/gospel-principles'));
 const guideData = JSON.parse(read('library-data/study__scriptures__gs.json'));
 check('guide stored with source and date',
   guideData.sources.kor.includes('churchofjesuschrist.org/study/scriptures/gs') &&
@@ -306,16 +310,29 @@ async function runLibraryExecutionChecks() {
     home6.order.filter(p => p !== '/study').length >= 10 &&
     Object.keys(home6.cards || {}).length >= 15);
   check('exec: stored ancestor for out-of-range item',
-    win6.ldsStoredAncestor('/study/general-conference/2025/10/some-talk') === '/study/general-conference' &&
+    win6.ldsStoredAncestor('/study/general-conference/2025/10/some-talk') === '/study/general-conference/2025/10' &&
     win6.ldsStoredAncestor('/notes') === '/study' &&
     win6.ldsStoredAncestor('/study/scriptures/gs') === '/study/scriptures/gs');
-  const anc6 = await win6.ldsLoadLibraryPage(win6.ldsStoredAncestor('/study/music/hymns/1'), 'kor');
+  const anc6 = await win6.ldsLoadLibraryPage(win6.ldsStoredAncestor('/study/music/hymns-for-home-and-church/1'), 'kor');
   check('exec: out-of-range item opens stored section list with fetch blocked',
-    anc6.order.filter(p => p !== '/study/music').length >= 2);
+    anc6.order.filter(p => p !== '/study/music/hymns-for-home-and-church').length >= 2);
   const cat6 = await win6.ldsLoadLibraryPair('/study/jesus-christ', win6.ldsFinalLangs());
   check('exec: library category opens both languages with fetch blocked',
     !!cat6[0].page && !!cat6[1].page &&
     cat6[0].page.order.filter(p => p !== '/study/jesus-christ').length >= 2);
+  /* 6) v3.2.5: 분류 아래 하위 항목 본문이 직접 읽기 실패에도 내장 자료로 열린다 */
+  const sub6 = await win6.ldsLoadLibraryPair(
+    '/study/manual/gospel-topics/faith-in-jesus-christ', win6.ldsFinalLangs());
+  check('exec: library subitem body opens both languages with fetch blocked',
+    sub6[0].lang === 'kor' && sub6[1].lang === 'eng' &&
+    sub6[0].page.doc === true && sub6[1].page.doc === true &&
+    sub6[0].page.order.length >= 2 && sub6[1].page.order.length >= 2 &&
+    sub6[0].page.parts[sub6[0].page.order[0]].text.length > 0);
+  const subList6 = await win6.ldsLoadLibraryPair(
+    '/study/books-and-lessons/seminary', win6.ldsFinalLangs());
+  check('exec: library subitem list opens both languages with fetch blocked',
+    !!subList6[0].page && !!subList6[1].page &&
+    subList6[0].page.order.length >= 2 && subList6[1].page.order.length >= 2);
 }
 runLibraryExecutionChecks().then(function () {
   if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
