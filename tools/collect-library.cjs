@@ -102,6 +102,25 @@ function parsePage(html, lang) {
     if (p && img && !cards[p]) cards[p] = img;
   }
 
+  /* 책·안내서 차례(<nav class="manifest">)는 본문 문단이 아니라 눌러 들어가는 목록이다.
+     문단으로 저장하면 가나다순·ABC순이 순서대로 짝지어져 두 언어가 어긋난다. */
+  const nav = root.match(/<nav class="manifest">([\s\S]*?)<\/nav>/i);
+  if (nav) {
+    const list = {}, paths = [];
+    let sec = '';
+    for (const m of nav[1].matchAll(/<p class="title">([\s\S]*?)<\/p>|<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+      if (m[1] !== undefined) { sec = textOf(m[1]); continue; }
+      const p = studyPathOf(decodeEntities(m[2]));
+      const title = m[3].match(/body__title">([\s\S]*?)<\/div>/i);
+      const text = textOf((title ? title[1] : m[3]).replace(/<!--[\s\S]*?-->/g, ''));
+      if (!p || !text || list[p]) continue;
+      list[p] = { text, img: cards[p] || '', idx: paths.length };
+      if (sec) { list[p].sec = sec; sec = ''; }
+      paths.push(p);
+    }
+    return { doc: false, parts: list, order: paths, cards, lang };
+  }
+
   const parts = {}, order = [], seq = {};
   let i = 0, longText = 0;
   const blockRe = /<(p|h1|h2|h3|h4|h5|h6|li|dt|dd|figcaption)\b([^>]*)>([\s\S]*?)<\/\1>/gi;

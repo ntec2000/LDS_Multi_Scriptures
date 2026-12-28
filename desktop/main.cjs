@@ -29,7 +29,7 @@ if (require.main === module || process.versions.electron) {
   ipcMain.handle('lds:library-page', async (event, path, lang) => {
     if (typeof path !== 'string' ||
         !(/^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/.test(path) || path === '/notes')) return null;
-    if (!/^[a-z]{3}$/.test(lang || '')) return null;
+    if (!/^[a-zA-Z-]{2,24}$/.test(lang || '')) return null;
     try {
       const res = await fetch('https://www.churchofjesuschrist.org' + path +
         '?lang=' + encodeURIComponent(lang), {

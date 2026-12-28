@@ -76,7 +76,9 @@ public class MainActivity extends Activity {
         cm.setAcceptCookie(true);
         cm.setAcceptThirdPartyCookies(wv, true);
 
-        WebView.setWebContentsDebuggingEnabled(false);
+        // 검사용(debug) 빌드에서만 원격 검사를 허용한다. 출시(release) 빌드는 항상 꺼진다.
+        WebView.setWebContentsDebuggingEnabled(
+                (getApplicationInfo().flags & android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0);
 
         wv.setWebViewClient(new ShellClient());
         wv.setWebChromeClient(new ShellChrome());

@@ -99,6 +99,14 @@
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addGuideItem); else addGuideItem();
   setTimeout(addGuideItem, 700);
 
+  /* 앱(WebView)에서는 서비스 워커를 쓰지 않는다. 옛 버전이 등록해 둔 워커가
+     옛 화면을 계속 내주지 않도록 해제한다. (아래 웹 전용 구간보다 먼저 실행해야 한다) */
+  if(IS_APP && 'serviceWorker' in navigator && navigator.serviceWorker.getRegistrations){
+    navigator.serviceWorker.getRegistrations().then(function(regs){
+      regs.forEach(function(r){ r.unregister(); });
+    }).catch(function(){});
+  }
+
   if(!IS_WEB) return;   // ── 이하 웹 앱(아이폰·아이패드·PC 브라우저) 전용 ──
 
   /* ── v3.1.2 화면 대응 ── */
@@ -107,7 +115,8 @@
       'html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}' +
       'html,body{height:100%;overscroll-behavior:none}' +
       '@supports (height:100dvh){body,#app{height:100dvh}}' +
-      '#bottom-bar{height:var(--nav-h);padding-bottom:0}' +
+      /* 아이폰만 홈 표시줄만큼 여백을 둔다. 안드로이드는 시스템이 이미 띄워 준다 */
+      (IS_IOS ? '#bottom-bar{height:calc(var(--nav-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}' : '') +
       '#sidebar{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}' +
       '#top-bar,.s-head,.home-hero{padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}' +
       '#lds-a2hs{position:fixed;left:10px;right:10px;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 10px);z-index:400;' +
@@ -187,15 +196,7 @@
   setTimeout(showA2HS, 1500);
 
   /* ── v3.1.1 오프라인 저장(서비스 워커) + 새 버전 자동 적용 ── */
-  /* 앱(WebView)에서는 서비스 워커를 쓰지 않는다. 앱 내부 가상 주소
-     (appassets) 요청을 가로채 자료실 저장 자료·직접 읽기가 막혔다(실기기 확인).
-     이미 등록된 워커가 있으면 해제한다. 웹에서만 오프라인 저장을 쓴다. */
   var inAppEnv = location.hostname === 'appassets.androidplatform.net' || location.protocol === 'file:';
-  if('serviceWorker' in navigator && inAppEnv){
-    navigator.serviceWorker.getRegistrations().then(function(regs){
-      regs.forEach(function(r){ r.unregister(); });
-    }).catch(function(){});
-  }
   if('serviceWorker' in navigator && !inAppEnv && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
     var hadCtrl = !!navigator.serviceWorker.controller, reloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', function(){

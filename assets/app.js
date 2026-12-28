@@ -137,9 +137,10 @@ var LANGS=[
   {c:'ara',n:'العربية'},{c:'cat',n:'Català'},{c:'ceb',n:'Cebuano'}
 ];
 
-// ── Fonts (9 options including Google Fonts) ──
+// ── Fonts (첫 번째가 기본값, 10 options including Google Fonts) ──
 var FONTS=[
-  {id:'sys', n:'기본 (System)',    sample:'가나다 Abc', css:'-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'},
+  {id:'pre', n:'프리텐다드 (기본)', sample:'가나다 Abc', css:'Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif'},
+  {id:'sys', n:'기기 글꼴 (System)',    sample:'가나다 Abc', css:'-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'},
   {id:'nng', n:'나눔고딕',         sample:'가나다 Abc', css:'"Nanum Gothic","나눔고딕","Malgun Gothic",sans-serif'},
   {id:'nnm', n:'나눔명조',         sample:'가나다 Abc', css:'"Nanum Myeongjo","나눔명조",Georgia,serif'},
   {id:'nsr', n:'노토 세리프 KR',   sample:'가나다 Abc', css:'"Noto Serif KR","Noto Serif",serif'},
@@ -162,7 +163,7 @@ var S={
   hl:{},bm:[],nt:{},rc:[],phl:{},
   lc:{},lcOrder:[],
   pvk:null,pvn:null,nc:'y',
-  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'sys',theme:'light',br:1.0,ui:'eng',av:''},
+  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'pre',theme:'light',br:1.0,ui:'eng',av:''},
   srch:{q:'',res:null},
   sp:{uri:'',title:'',content:null},
   phlSel:{vk:null,vn:1,t1:'',t2:'',l1:{},l2:{},c:'y'}
@@ -170,7 +171,7 @@ var S={
 
 // ── Init ──
 document.addEventListener('DOMContentLoaded',function(){
-  loadSt();applyTheme();applyUI();renderScreen();
+  loadSt();applyFont();applyTheme();applyUI();renderScreen();
 });
 
 // ── Persistence ──
@@ -181,6 +182,8 @@ function loadSt(){
     var n=localStorage.getItem('lds_nt');if(n)S.nt=JSON.parse(n);
     var r=localStorage.getItem('lds_rc');if(r)S.rc=JSON.parse(r);
     var s=localStorage.getItem('lds_st');if(s)S.st=Object.assign({},S.st,JSON.parse(s));
+    // 옛 기본값 'sys'는 사용자가 고른 것이 아니므로 새 기본 글꼴로 바꾼다
+    if(S.st.ff==='sys'&&!S.st.ffSet)S.st.ff='pre';
     var p=localStorage.getItem('lds_phl');if(p)S.phl=JSON.parse(p);
     loadLC();
   }catch(e){}
@@ -1463,7 +1466,7 @@ window.setUI=function(v){
   S.st.ui=v;savST();applyUI();renderScreen();
 };
 window.setThm=function(t,btn){S.st.theme=t;savST();applyTheme();document.querySelectorAll('.thm-btn').forEach(function(b){b.classList.remove('on');});if(btn)btn.classList.add('on');};
-window.setFF=function(id,btn){S.st.ff=id;savST();document.querySelectorAll('.font-btn').forEach(function(b){b.classList.remove('on');});if(btn)btn.classList.add('on');};
+window.setFF=function(id,btn){S.st.ff=id;S.st.ffSet=true;savST();applyFont();document.querySelectorAll('.font-btn').forEach(function(b){b.classList.remove('on');});if(btn)btn.classList.add('on');};
 window.liveFs=function(v){S.st.fs=parseInt(v);var e=document.getElementById('fs-val');if(e)e.textContent=v;applyFsDOM();};
 window.savFs=function(v){S.st.fs=parseInt(v);savST();};
 window.liveBr=function(v){S.st.br=parseFloat(v);applyTheme();};
@@ -1584,7 +1587,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">버전 3.2.4</div>'+
+    '<div class="about-ver">버전 3.2.5</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+
@@ -1774,6 +1777,11 @@ function addRC(sid,book,ch){
   savRC();
 }
 function getSection(sid){return(window.SCRIPTURE_SECTIONS||[]).find(function(s){return s.id===sid;});}
+// 고른 글꼴을 앱 전체에 적용
+function applyFont(){
+  var r=document.documentElement.style,css=getFontCss();
+  r.setProperty('--app-ff',css);r.setProperty('--lib-ff',css);
+}
 function getFontCss(){var f=FONTS.find(function(x){return x.id===S.st.ff;});return f?f.css:FONTS[0].css;}
 function eh(s){if(s==null)return'';return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function ea(s){if(s==null)return'';return String(s).replace(/\\/g,'\\\\').replace(/'/g,"\\'");}
