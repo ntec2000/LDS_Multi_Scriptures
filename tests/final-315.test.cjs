@@ -77,7 +77,7 @@ check('install guide built in', finalJs.includes('installGuideHtml') && finalJs.
 check('pinch zoom on all screens', finalJs.includes('pinchAll') && finalJs.includes('ldsApplyScreenZoom'));
 check('static page old api replaced', finalJs.includes('window.loadStaticPage = function'));
 check('bottom bar has no exit X button', !index.includes('onclick="exitApp()"'));
-check('guide note korean', finalJs.includes('경전 안내서는 교회 공식 사이트'));
+check('guide title korean', finalJs.includes("guide: '경전 안내서'"));
 check('final js has no empty guide error', !finalJs.includes('sel_hl_fail'));
 check('library web CORS note', finalJs.includes('CORS'));
 const mainActivity = read('android/app/src/main/java/com/lds/scripture/MainActivity.java');
@@ -87,13 +87,13 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.1.8 final', read('assets/v211.js').includes('3.1.8 (3.1.5 기준 최종본)'));
-check('android version 3.1.8/30108',
-  read('android/app/build.gradle').includes("'3.1.8'") &&
-  read('android/app/build.gradle').includes("'30108'"));
+check('about version 3.1.9 final', read('assets/v211.js').includes('3.1.9 (3.1.5 기준 최종본)'));
+check('android version 3.1.9/30109',
+  read('android/app/build.gradle').includes("'3.1.9'") &&
+  read('android/app/build.gradle').includes("'30109'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.1.8, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.1.9, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -108,7 +108,27 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.1.8', read('sw.js').includes('lds-web-v3.1.8-final315'));
+check('sw version 3.1.9', read('sw.js').includes('lds-web-v3.1.9-final315'));
+
+/* v3.1.9 실기기 지적 수정 */
+check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
+  finalJs.includes("capture: true") && !finalJs.includes("handled[S.nav]"));
+check('pinch zoom applies lib font var', finalJs.includes("setProperty('--lib-fs'"));
+check('library covers official image links', finalJs.includes('data-lib-cover') &&
+  finalJs.includes('assets.churchofjesuschrist.org') && finalJs.includes("fetchPageHtml('/study'"));
+check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "' + esc(catLabel(c, pair[0])) + '</div>' +"));
+check('guide opens body directly', finalJs.includes('openGuideInto') &&
+  !finalJs.includes('guideOpen'));
+check('body detection not article-only', finalJs.includes('longText >= 2'));
+check('bottom bar slim 50px icons lowered', index.includes('--nav-h:50px') &&
+  index.includes('align-items:flex-end') && index.includes('padding:0 0 7px'));
+const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');
+check('preview shell follows church redirects', previewPages.includes('getHeaderField("Location")') &&
+  previewPages.includes('GZIPInputStream') && previewPages.includes('User-Agent'));
+check('android shell follows church redirects', libraryPages.includes('getHeaderField("Location")') &&
+  libraryPages.includes('GZIPInputStream'));
+check('shell allows notes path', previewPages.includes('"/notes".equals(path)'));
+check('audit doc 319', exists('docs/final-audit-319.md'));
 
 if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
 console.log('All final-315 checks passed');

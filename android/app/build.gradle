@@ -3,10 +3,10 @@ plugins {
 }
 
 // Values can be overridden on the command line, e.g.
-//   ./gradlew bundleRelease -PappVersionName=3.1.8 -PappVersionCode=30108
+//   ./gradlew bundleRelease -PappVersionName=3.1.9 -PappVersionCode=30109
 // versionCode convention: MMmmpp (3.1.5 -> 30105). It must increase with every Play upload.
-def appVersionName = (project.findProperty('appVersionName') ?: '3.1.8').toString()
-def appVersionCode = (project.findProperty('appVersionCode') ?: '30108').toString().toInteger()
+def appVersionName = (project.findProperty('appVersionName') ?: '3.1.9').toString()
+def appVersionCode = (project.findProperty('appVersionCode') ?: '30109').toString().toInteger()
 // The Play package name is permanent once the app is published.
 def playApplicationId = (project.findProperty('playApplicationId') ?: 'io.github.ntec2000.scriptures').toString()
 
