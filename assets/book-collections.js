@@ -1,7 +1,7 @@
 /* Book collections (2026-12-28, Peter's direction)
- * Three book-cover collections beside the extra-features cover:
+ * Four book-cover collections beside the extra-features cover:
  * books by Latter-day Saint authors, the Apocrypha (incl. Jasher),
- * and the Joseph Smith Translation. Covers are drawn in code in the
+ * the Joseph Smith Translation, and the Dead Sea Scrolls. Covers are drawn in code in the
  * same navy/gold book language as the other covers; no cover artwork
  * is copied from the internet.
  *
@@ -13,7 +13,15 @@
  * docs/translation-rules.md: Korean paragraph above, English below,
  * scripture quotations in the Church's official Korean text exactly,
  * machine translation draft-only, human review before "reviewed".
- * Nothing is fabricated: empty paragraphs mean not yet collected. */
+ * Nothing is fabricated: empty paragraphs mean not yet collected.
+ * Dead Sea Scrolls: the ancient manuscripts themselves are not under
+ * copyright, but modern decipherments/reconstructions (Qimron v.
+ * Shanks, Israel Supreme Court 2000), translations, critical
+ * editions and manuscript photographs (Israel Antiquities Authority /
+ * Israel Museum terms) carry their own rights. Until a licence or a
+ * reviewed own translation from a rights-cleared transcription is
+ * recorded, the scrolls carry catalogue entries and source links
+ * only: no photographs, transcriptions or translations are copied. */
 (function (root) {
   'use strict';
 
@@ -61,6 +69,26 @@
       tone: 'brown',
       books: [
         { id: 'jst-bible', ko: '조셉 스미스역 성경 (영감역)', en: 'Joseph Smith Translation (Inspired Version)', author: 'Joseph Smith, 1830–1833', status: 'translation-pending', rights: '1867년 영감역 초판은 저작권이 만료되어 공개 영역. 현대 편집본·교회 사이트의 편집 본문은 복사하지 않음. 이미 정경화된 발췌(모세서, 조셉 스미스—마태)는 값진 진주에 공식 한국어로 있으므로 중복 수집하지 않음.', source: 'https://en.wikipedia.org/wiki/Joseph_Smith_Translation', paragraphs: [] }
+      ]
+    },
+    {
+      id: 'dead-sea-scrolls',
+      ko: '사해 두루마리 사본',
+      en: 'Dead Sea Scrolls',
+      subKo: '쿰란 동굴 사본 모음 · 문단별 한영',
+      subEn: 'Qumran cave manuscripts · paragraph Korean/English',
+      tone: 'olive',
+      books: [
+        { id: 'great-isaiah-scroll', ko: '이사야 두루마리 (1QIsaᵃ)', en: 'Great Isaiah Scroll (1QIsaᵃ)', author: '쿰란 1번 동굴 · 히브리어 · 이사야 66장 전체가 거의 온전히 남은 사본', status: 'permission-pending', rights: '고대 사본 자체는 저작권 대상이 아니나, 사본 사진(이스라엘 박물관·이스라엘 고대유물청)과 현대 판독·번역은 별도 권리가 있어 복사하지 않음. 이사야 본문은 경전 이사야에서 공식 한국어로 읽을 수 있음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'community-rule', ko: '공동체 규칙 (1QS)', en: 'Community Rule (1QS)', author: '쿰란 1번 동굴 · 히브리어 · 공동체 생활 규칙과 찬송', status: 'permission-pending', rights: '현대 판독·복원·번역(예: Qimron 판독)은 권리자 권리가 있어 허가 전에는 본문·번역을 넣지 않음. 원본 사진은 출처 링크에서 봄.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'war-scroll', ko: '전쟁 두루마리 (1QM)', en: 'War Scroll (1QM)', author: '쿰란 1번 동굴 · 히브리어 · 빛의 아들들과 어둠의 아들들의 전쟁', status: 'permission-pending', rights: '현대 판독·복원·번역과 사본 사진은 별도 권리가 있어 허가 전에는 본문·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'thanksgiving-hymns', ko: '감사 찬송 (1QHᵃ)', en: 'Thanksgiving Hymns (1QHᵃ)', author: '쿰란 1번 동굴 · 히브리어 · 찬송 모음', status: 'permission-pending', rights: '현대 판독·복원·번역과 사본 사진은 별도 권리가 있어 허가 전에는 본문·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'habakkuk-pesher', ko: '하박국 주석 (1QpHab)', en: 'Habakkuk Pesher (1QpHab)', author: '쿰란 1번 동굴 · 히브리어 · 하박국 1–2장 주석', status: 'permission-pending', rights: '하박국 인용은 공식 한국어를 따르되, 주석 부분의 현대 판독·번역은 권리가 있어 허가 전에는 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'damascus-document', ko: '다마스쿠스 문서 (CD)', en: 'Damascus Document (CD)', author: '카이로 사본과 쿰란 단편 · 히브리어 · 언약 공동체 규칙', status: 'permission-pending', rights: '현대 판독·복원·번역과 사본 사진은 별도 권리가 있어 허가 전에는 본문·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'temple-scroll', ko: '성전 두루마리 (11Q19)', en: 'Temple Scroll (11Q19)', author: '쿰란 11번 동굴 · 히브리어 · 성전과 율법 규정', status: 'permission-pending', rights: '현대 판독·복원·번역과 사본 사진은 별도 권리가 있어 허가 전에는 본문·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'psalms-scroll', ko: '시편 두루마리 (11QPsᵃ)', en: 'Psalms Scroll (11QPsᵃ)', author: '쿰란 11번 동굴 · 히브리어 · 시편과 비정경 찬송', status: 'permission-pending', rights: '시편 본문은 경전 시편에서 공식 한국어로 읽을 수 있음. 비정경 찬송의 현대 판독·번역과 사본 사진은 별도 권리가 있어 허가 전에는 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'copper-scroll', ko: '구리 두루마리 (3Q15)', en: 'Copper Scroll (3Q15)', author: '쿰란 3번 동굴 · 히브리어 · 구리판에 새긴 보물 목록', status: 'permission-pending', rights: '현대 판독·복원·번역과 사본 사진은 별도 권리가 있어 허가 전에는 본문·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] },
+        { id: 'mmt', ko: '율법 행실에 관한 문서 (4QMMT)', en: 'Miqsat Maʿase ha-Torah (4QMMT)', author: '쿰란 4번 동굴 단편 · 히브리어 · 율법 논쟁 서한', status: 'permission-pending', rights: '복원 판독에 저작권이 인정된 판례(Qimron v. Shanks, 이스라엘 대법원 2000)가 있는 문서라, 권리자 허가 전에는 판독·번역을 넣지 않음.', source: 'https://www.deadseascrolls.org.il', paragraphs: [] }
       ]
     }
   ];

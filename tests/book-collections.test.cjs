@@ -3,11 +3,12 @@ const { COLLECTIONS } = require('../assets/book-collections.js');
 
 assert.deepStrictEqual(
   COLLECTIONS.map((c) => c.id),
-  ['lds-authors', 'apocrypha', 'jst'],
-  'three collections in order'
+  ['lds-authors', 'apocrypha', 'jst', 'dead-sea-scrolls'],
+  'four collections in order'
 );
 assert.strictEqual(COLLECTIONS[0].ko, '후기성도 저자의 서적');
 assert.strictEqual(COLLECTIONS[2].ko, '조셉 스미스역 성경');
+assert.strictEqual(COLLECTIONS[3].ko, '사해 두루마리 사본');
 
 for (const collection of COLLECTIONS) {
   assert.ok(collection.books.length > 0, collection.id + ' has books');
@@ -50,3 +51,16 @@ for (const id of ['the-life-beyond', 'mormon-doctrine', 'rough-stone-rolling']) 
 }
 
 console.log('book-collections tests passed');
+
+const scrolls = COLLECTIONS[3].books;
+assert.strictEqual(scrolls.length, 10, 'ten major scrolls catalogued');
+for (const id of ['great-isaiah-scroll', 'community-rule', 'war-scroll', 'thanksgiving-hymns', 'habakkuk-pesher', 'damascus-document', 'temple-scroll', 'psalms-scroll', 'copper-scroll', 'mmt']) {
+  const b = scrolls.find((x) => x.id === id);
+  assert.ok(b, id + ' in Dead Sea Scrolls collection');
+  // Ancient manuscripts are not under copyright, but modern
+  // decipherments/reconstructions, translations and photographs are:
+  // no text or photo may be carried before a recorded licence.
+  assert.strictEqual(b.status, 'permission-pending', id);
+  assert.strictEqual(b.paragraphs.length, 0, id + ' no text before licence');
+  assert.ok(b.source, id + ' links to the manuscript source instead of copying it');
+}
