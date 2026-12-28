@@ -64,7 +64,21 @@ check('final js caches audio', finalJs.includes('lds-audio-v1'));
 
 /* 자료실 기본 한글·영어, 제1·제2 언어 */
 check('library default kor/eng fallback', finalJs.includes("st.l1 || 'kor'") && finalJs.includes("'eng'"));
-check('library direct page fetch', finalJs.includes('library-page?path='));
+check('library direct page fetch', finalJs.includes('/library-page?path='));
+/* 실기기 오류 회귀: 셸에 window.Android가 없어도 앱 주소로 판정해야 한다 */
+check('library detects app by appassets host', finalJs.includes('appassets.androidplatform.net'));
+check('library detects app by file protocol', finalJs.includes("window.location.protocol === 'file:'"));
+check('library does not rely only on window.Android',
+  !/if \(window\.Android\) \{\s*\/\* 안드로이드 앱 내부 다리/.test(finalJs));
+/* 안내서: 옛 API 빈 오류 화면 대신 공식 페이지 직접 열기 */
+check('guide override opens official page', finalJs.includes("window.loadGuide = function") &&
+  finalJs.includes('/study/scriptures/gs'));
+check('install guide built in', finalJs.includes('installGuideHtml') && finalJs.includes('설치·사용 안내'));
+check('pinch zoom on all screens', finalJs.includes('pinchAll') && finalJs.includes('ldsApplyScreenZoom'));
+check('static page old api replaced', finalJs.includes('window.loadStaticPage = function'));
+check('bottom bar has no exit X button', !index.includes('onclick="exitApp()"'));
+check('guide note korean', finalJs.includes('경전 안내서는 교회 공식 사이트'));
+check('final js has no empty guide error', !finalJs.includes('sel_hl_fail'));
 check('library web CORS note', finalJs.includes('CORS'));
 const mainActivity = read('android/app/src/main/java/com/lds/scripture/MainActivity.java');
 check('android library bridge', mainActivity.includes('/library-page') && mainActivity.includes('LibraryPages.read'));
@@ -73,13 +87,13 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.1.6 final', read('assets/v211.js').includes('3.1.6 (3.1.5 기준 최종본)'));
-check('android version 3.1.6/30106',
-  read('android/app/build.gradle').includes("'3.1.6'") &&
-  read('android/app/build.gradle').includes("'30106'"));
+check('about version 3.1.7 final', read('assets/v211.js').includes('3.1.7 (3.1.5 기준 최종본)'));
+check('android version 3.1.7/30107',
+  read('android/app/build.gradle').includes("'3.1.7'") &&
+  read('android/app/build.gradle').includes("'30107'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.1.6, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.1.7, 3.1.5 기준 재구성)'));
 
 if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
 console.log('All final-315 checks passed');

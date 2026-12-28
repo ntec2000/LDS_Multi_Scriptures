@@ -238,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.1.7',d:'2026.12',g:'v3.1',eng:['Fixed Library pages in the Android app so they open inside the app paragraph by paragraph in the first/second languages','Guide to the Scriptures no longer shows an empty error screen; it opens the official page directly'],kor:['안드로이드 앱에서 자료실이 앱 안에서 제1·제2 언어 문단별로 열리도록 수정','경전 안내서의 빈 오류 화면을 없애고 공식 페이지를 직접 열도록 수정']},
   {v:'v3.1.6',d:'2026.12',g:'v3.1',eng:['Final version rebuilt from v3.1.5: later extra features removed','Chapter headings/introductions and the chapter audio list are stored in the app (Korean/English) instead of being fetched through the blocked Church API link','Library pages are read directly from the Church site and shown paragraph by paragraph, Korean above English by default and in the configured first/second languages'],kor:['3.1.5 기준으로 다시 만든 최종본: 이후 추가 기능 제거','장 말머리·서두·요약과 장별 음성 목록을 막힌 교회 API 링크로 가져오지 않고 앱에 미리 저장(한·영)','자료실은 교회 사이트 페이지를 직접 읽어 기본 한글 위·영어 아래, 설정한 제1·제2 언어로 문단별 표시']},
   {v:'v3.1.0',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['iPhone/iPad web app published on GitHub Pages — install with Safari “Add to Home Screen” (no App Store); same features as the Android app'],kor:['아이폰·아이패드용 웹 앱 GitHub Pages 공개 — 사파리 ‘홈 화면에 추가’로 설치(앱스토어 불필요), 안드로이드 앱과 같은 기능']},
   {v:'v3.1.1',d:'2026.10',g:'v3.1',rel:'v3.1.5',eng:['Offline storage: app files and bundled Korean/English scriptures are saved on first visit; the web app updates itself automatically when online'],kor:['오프라인 저장: 첫 실행 때 앱 파일과 내장 한·영 경전을 저장해 이후 인터넷 없이 실행, 인터넷 연결 시 자동 업데이트']},
@@ -352,7 +353,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">'+t('app_title')+'</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.1.6 (3.1.5 기준 최종본)</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.1.7 (3.1.5 기준 최종본)</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
     '<div class="about-desc" style="text-align:left">'+

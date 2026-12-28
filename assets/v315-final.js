@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.1.6)
+   3.1.5 기준 최종본 수정 (v3.1.7)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -18,20 +18,29 @@
       webNote: '웹에서는 브라우저 보안 제한(CORS)으로 교회 페이지를 앱 안에 문단별 두 언어로 불러오지 못했습니다. 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
-      noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.' },
+      noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
+      guide: '경전 안내서', guideOpen: '경전 안내서 열기',
+      installGuide: '설치·사용 안내',
+      guideNote: '경전 안내서는 교회 공식 사이트 페이지를 직접 읽어 제1 언어 위·제2 언어 아래로 표시합니다. 아래 버튼을 누르세요.' },
     eng: { lib: 'Library', loading: 'Loading from the official Church site...', retry: 'Retry',
       webNote: 'On the web, browser security (CORS) prevents loading Church pages inside the app in two languages paragraph by paragraph. Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
-      noAudio: 'No official audio is listed for this language and chapter.' },
+      noAudio: 'No official audio is listed for this language and chapter.',
+      guide: 'Guide to the Scriptures', guideOpen: 'Open Guide to the Scriptures',
+      installGuide: 'Install & User Guide',
+      guideNote: 'The Guide is read directly from the official Church site and shown with the first language above the second. Tap the button below.' },
     jpn: { lib: 'ライブラリー', loading: '教会公式サイトから読み込み中...', retry: '再試行',
       webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
       oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
       noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
-      noAudio: 'この言語と章には公式音声が登録されていません。' }
+      noAudio: 'この言語と章には公式音声が登録されていません。',
+      guide: '聖典ガイド', guideOpen: '聖典ガイドを開く',
+      installGuide: 'インストール・使い方',
+      guideNote: '聖典ガイドは教会公式サイトを直接読み、第一言語を上、第二言語を下に表示します。下のボタンを押してください。' }
   };
   function ui() { return (window.S && S.st && S.st.ui) || 'kor'; }
-  function tx(k) { return (TXT[ui()] || TXT.eng)[k] || TXT.eng[k] || k; }
+  function tx(k) { var l1 = langs()[0]; return (TXT[l1] && TXT[l1][k]) || (TXT[ui()] || TXT.eng)[k] || TXT.eng[k] || k; }
   function esc(s) { return window.eh ? eh(String(s == null ? '' : s)) : String(s == null ? '' : s); }
   /* 기본 한글 위·영어 아래. 설정한 제1·제2 언어를 따르고,
      두 언어가 같으면 한글·영어 쌍으로 돌아간다. */
@@ -176,9 +185,14 @@
   }
   function fetchPageHtml(path, lang) {
     var direct = SITE + path + '?lang=' + encodeURIComponent(lang);
-    if (window.Android) {
-      /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다 */
-      return fetch('library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
+    var inApp = !!window.Android ||
+      (window.location && (window.location.hostname === 'appassets.androidplatform.net' ||
+        window.location.protocol === 'file:'));
+    if (inApp) {
+      /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다.
+         셸마다 window.Android 다리가 없을 수 있어 앱 주소로도 판정하고,
+         가로채기 경로와 맞도록 루트 절대 경로로 요청한다. */
+      return fetch('/library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
         { cache: 'no-store' }).then(function (r) {
           if (!r.ok) throw new Error('unavailable');
           return r.text();
@@ -296,7 +310,17 @@
   window.renderScreen = function () {
     if (!window.S || S.nav !== 'lib') return prevRender.apply(this, arguments);
     var uri = (S.sp && S.sp.uri) || 'col:/';
-    if (/^web:/.test(uri)) return prevRender.apply(this, arguments); /* 설치 안내 등 */
+    if (/^web:/.test(uri)) {
+      /* 설치 안내: APK 자산에 install.html이 빠져 오류 화면이 나오던 것을
+         앱 안에 내장한 안내로 표시한다. */
+      if (uri.indexOf('install.html') >= 0) {
+        var scr = document.getElementById('screen');
+        if (window.showTopBar) showTopBar(tx('installGuide'));
+        if (scr) { scr.innerHTML = installGuideHtml(); scr.scrollTop = 0; }
+        return;
+      }
+      return prevRender.apply(this, arguments);
+    }
     if (window.stopAudio) stopAudio();
     if (window.libCloseFn) libCloseFn();
     S._libTok = (S._libTok || 0) + 1;
@@ -313,6 +337,105 @@
     if (window.closeSidebar) closeSidebar();
     if (window.libGo) libGo('col', '/', tx('lib'));
   };
+  /* 경전 안내서: 옛 교회 API가 막혀 빈 오류 화면이 나오던 것을 교체.
+     자료실과 같은 직접 읽기로 공식 페이지를 문단별 두 언어로 연다. */
+  function guideHtml() {
+    var pair = langs();
+    return '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('guideNote')) + '</p>' +
+      '<button class="lib-btn" onclick="ldsFinalLibPath(\'/study/scriptures/gs\',\'' + esc(tx('guide')) + '\')">' +
+      esc(tx('guideOpen')) + '</button>' +
+      officialLink('/study/scriptures/gs', pair[0], tx('guide')) +
+      officialLink('/study/scriptures/gs', pair[1], tx('guide')) + '</div>';
+  }
+  window.loadGuide = function () {
+    var el = document.getElementById('guide-list');
+    if (el) el.innerHTML = guideHtml();
+  };
+  window.loadGuideTopic = function () {
+    var area = document.getElementById('guide-topic-body');
+    if (area) area.innerHTML = guideHtml();
+  };
+
+  /* 설치·사용 안내 내장본 (외부 파일 없이 앱 안에서 열림) */
+  function installGuideHtml() {
+    var kor = langs()[0] === 'kor';
+    var rows = kor ? [
+      ['설치', '다운로드한 APK 파일을 눌러 설치하세요. 안전 경고가 나오면 설치를 허용하세요.'],
+      ['경전 읽기', '홈에서 경전을 고르고 책과 장을 누르세요. 기본은 한국어 위·영어 아래로 문단별 표시됩니다.'],
+      ['언어 설정', '메뉴의 언어 설정에서 제1 언어와 제2 언어를 바꿀 수 있습니다.'],
+      ['글자 크기', '두 손가락으로 오므리고 펴면 모든 화면에서 글자 크기가 바뀝니다. 상단 A-·A+ 버튼도 쓸 수 있습니다.'],
+      ['음성 듣기', '장 화면의 재생 버튼을 누르세요. 처음 들을 때는 인터넷이 필요하고, 한 번 들은 음성은 기기에 저장됩니다.'],
+      ['자료실', '메뉴의 자료실에서 교회 공식 자료를 제1 언어 위·제2 언어 아래로 볼 수 있습니다.'],
+      ['기록', '북마크·노트·형광펜·기록은 이 기기에만 저장됩니다.']
+    ] : [
+      ['Install', 'Tap the downloaded APK file to install. Allow installation if a safety warning appears.'],
+      ['Reading', 'Choose a book of scripture on Home, then a book and chapter. By default Korean is shown above English, paragraph by paragraph.'],
+      ['Languages', 'Change the first and second languages in Language settings in the menu.'],
+      ['Font size', 'Pinch with two fingers on any screen to change the font size, or use the A- and A+ buttons at the top.'],
+      ['Audio', 'Tap play on a chapter screen. The first listen needs internet; audio you have heard is stored on the device.'],
+      ['Library', 'Open Library in the menu to read official Church materials with the first language above the second.'],
+      ['Records', 'Bookmarks, notes, highlights and history are stored only on this device.']
+    ];
+    var h = '<div class="lib-wrap" style="line-height:1.7">';
+    rows.forEach(function (r) {
+      h += '<h3 style="margin:18px 0 6px">' + esc(r[0]) + '</h3><p style="margin:0">' + esc(r[1]) + '</p>';
+    });
+    return h + '</div>';
+  }
+
+  /* 소개·정적 페이지 등 옛 API 페이지: 빈 화면 대신 공식 페이지 직접 열기 */
+  var prevLoadStatic = window.loadStaticPage;
+  window.loadStaticPage = function () {
+    var uri = (window.S && S.sp && S.sp.uri) || '';
+    if (!uri || uri.indexOf('bundled:') === 0) {
+      if (prevLoadStatic) return prevLoadStatic.apply(this, arguments);
+      return;
+    }
+    var area = document.getElementById('sp-body');
+    if (!area) return;
+    var path = uri.charAt(0) === '/' ? '/study' + uri : '/study/' + uri;
+    var pair = langs();
+    area.innerHTML = '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('guideNote')) + '</p>' +
+      '<button class="lib-btn" onclick="ldsFinalLibPath(\'' + esc(path) + '\')">' + esc(tx('guideOpen')) + '</button>' +
+      officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) + '</div>';
+  };
+
+  /* 모든 화면 핀치 줌: 본문·자료실·안내서 외 화면(정보 등)에서도 글자 크기 조절 */
+  (function pinchAll() {
+    var handled = { cv: 1, lib: 1, 'guide-topic': 1, 'static-page': 1 };
+    var d0 = 0, acc = 0;
+    function dist(t) { var x = t[0].clientX - t[1].clientX, y = t[0].clientY - t[1].clientY; return Math.sqrt(x * x + y * y); }
+    function applyZoom() {
+      var scr = document.getElementById('screen');
+      if (!scr || !window.S) return;
+      if (handled[S.nav]) { scr.style.zoom = ''; return; }
+      scr.style.zoom = String(((S.st && S.st.fs) || 18) / 18);
+    }
+    window.ldsApplyScreenZoom = applyZoom;
+    var prevRenderAll = window.renderScreen;
+    window.renderScreen = function () {
+      var r = prevRenderAll.apply(this, arguments);
+      applyZoom();
+      return r;
+    };
+    try { renderScreen = window.renderScreen; } catch (e) {}
+    document.addEventListener('touchstart', function (e) {
+      if (window.S && !handled[S.nav] && e.touches.length === 2) { d0 = dist(e.touches); acc = 0; }
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      if (!window.S || handled[S.nav] || e.touches.length !== 2 || !d0) return;
+      var diff = dist(e.touches) - d0 - acc;
+      if (Math.abs(diff) >= 38) {
+        var step = diff > 0 ? 1 : -1; acc += step * 38;
+        S.st.fs = Math.max(12, Math.min(50, (S.st.fs || 18) + step));
+        if (window.savST) savST();
+        if (window.applyFsDOM) applyFsDOM();
+        applyZoom();
+      }
+      if (e.cancelable) e.preventDefault();
+    }, { passive: false });
+    document.addEventListener('touchend', function (e) { if (e.touches.length < 2) d0 = 0; }, { passive: true });
+  })();
   window.libOpenWebUrl = function (url) {
     var p = studyPathOf(url);
     if (p) { window.ldsFinalLibPath(p === '/study' ? '/study' : p, ''); return; }
