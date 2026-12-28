@@ -185,6 +185,9 @@ async function main() {
       l + ':' + (pg.doc ? 'doc' : 'list') + '/' + pg.order.length).join(' '));
   }
   fs.writeFileSync(indexPath, JSON.stringify(index, null, 1));
+  /* 앱 내장본(assets/library-data.js)도 함께 갱신한다 */
+  require('child_process').execFileSync(process.execPath,
+    [path.join(__dirname, 'build-library-bundle.cjs')], { stdio: 'inherit' });
   console.log('수집 완료: ' + ok + '개 경로, 실패 ' + failed + '건, 자료 크기 ' +
     Math.round(bytes / 1024) + 'KB, 수집일 ' + collectedAt);
   if (failed && !ok) process.exit(1);

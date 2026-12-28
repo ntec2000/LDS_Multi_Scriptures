@@ -182,7 +182,16 @@
   setTimeout(showA2HS, 1500);
 
   /* ── v3.1.1 오프라인 저장(서비스 워커) + 새 버전 자동 적용 ── */
-  if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
+  /* 앱(WebView)에서는 서비스 워커를 쓰지 않는다. 앱 내부 가상 주소
+     (appassets) 요청을 가로채 자료실 저장 자료·직접 읽기가 막혔다(실기기 확인).
+     이미 등록된 워커가 있으면 해제한다. 웹에서만 오프라인 저장을 쓴다. */
+  var inAppEnv = location.hostname === 'appassets.androidplatform.net' || location.protocol === 'file:';
+  if('serviceWorker' in navigator && inAppEnv){
+    navigator.serviceWorker.getRegistrations().then(function(regs){
+      regs.forEach(function(r){ r.unregister(); });
+    }).catch(function(){});
+  }
+  if('serviceWorker' in navigator && !inAppEnv && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
     var hadCtrl = !!navigator.serviceWorker.controller, reloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', function(){
       if(!hadCtrl){ hadCtrl = true; return; }

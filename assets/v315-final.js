@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.2)
+   3.1.5 기준 최종본 수정 (v3.2.3)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -229,6 +229,14 @@
   var storedCache = {};
   function storedSlug(path) { return path.replace(/^\//, '').replace(/\//g, '__') || 'study'; }
   function fetchStoredPage(path, lang) {
+    /* 내장본을 먼저 쓴다. 앱(WebView)에서는 fetch 파일 읽기가 막히거나
+       서비스 워커에 가로채여 저장 자료가 안 열리는 일이 있었다(실기기 확인).
+       스크립트로 내장한 자료는 fetch 없이 바로 읽힌다. */
+    var embedded = window.LDS_LIBRARY_DATA && window.LDS_LIBRARY_DATA[storedSlug(path)];
+    if (embedded) {
+      var ep = embedded.pages && embedded.pages[lang];
+      return ep ? Promise.resolve(ep) : Promise.reject(new Error('unavailable'));
+    }
     if (!storedCache[path]) {
       storedCache[path] = fetch('library-data/' + storedSlug(path) + '.json')
         .then(function (r) { if (!r.ok) throw new Error('unavailable'); return r.json(); })

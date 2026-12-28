@@ -27,7 +27,7 @@ body{
   --bg:#fbfaf7;--bg2:#ffffff;--bg3:#eef1f6;
   --fg:#17233b;--fg2:#4c5a73;--fg3:#7c8aa0;
   --primary:#10294f;--primary2:#1d4e89;--accent:#b98a3e;--gold:#c9a25a;
-  --border:#dde3ec;--nav-h:46px;--top-h:52px;
+  --border:#dde3ec;--nav-h:38px;--top-h:52px;
   --shadow-sm:0 1px 3px rgba(16,41,79,.08),0 4px 14px rgba(16,41,79,.06);
   --shadow-md:0 6px 20px rgba(16,41,79,.16);
   --bar:linear-gradient(180deg,#16345f 0%,#10294f 55%,#0c2140 100%);
@@ -69,8 +69,7 @@ body.sepia{
 }
 
 #bottom-bar{
-  display:flex;align-items:center;height:calc(var(--nav-h) + min(env(safe-area-inset-bottom), 10px));
-  padding-bottom:min(env(safe-area-inset-bottom), 10px);
+  display:flex;align-items:center;height:var(--nav-h);
   background:var(--bar);z-index:20;flex-shrink:0;
   border-top:1px solid rgba(201,162,90,.55);
   box-shadow:0 -3px 14px rgba(12,33,64,.28);
@@ -81,7 +80,7 @@ body.sepia{
   display:flex;align-items:center;justify-content:center;padding:0;
   transition:color .15s,transform .1s;
 }
-.bbar-btn svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.bbar-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .bbar-btn::before{
   content:'';position:absolute;bottom:3px;width:52px;height:34px;border-radius:999px;
   background:rgba(255,255,255,0);transition:background .15s;
@@ -573,6 +572,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 <script src="./assets/v310.js"></script>
 <script src="./assets/chapter-meta.js"></script>
 <script src="./assets/audio-index.js"></script>
+<script src="./assets/library-data.js"></script>
 <script src="./assets/v315-final.js"></script>
 </body>
 </html>
