@@ -28,4 +28,18 @@ const jasher = COLLECTIONS[1].books.find((b) => b.id === 'jasher');
 assert.strictEqual(jasher.chapters, 91);
 const apocrypha = COLLECTIONS[1].books.find((b) => b.id === 'kjv-apocrypha');
 assert.strictEqual(apocrypha.titles.length, 15);
+
+const authorIds = COLLECTIONS[0].books.map((b) => b.id);
+for (const id of ['jesus-the-christ', 'articles-of-faith', 'marvelous-work', 'key-to-the-science-of-theology', 'spencer-letters']) {
+  assert.ok(authorIds.includes(id), id + ' in Latter-day Saint authors collection');
+}
+const marvelous = COLLECTIONS[0].books.find((b) => b.id === 'marvelous-work');
+assert.strictEqual(marvelous.status, 'permission-pending');
+assert.strictEqual(marvelous.paragraphs.length, 0);
+for (const id of ['jesus-the-christ', 'articles-of-faith', 'key-to-the-science-of-theology', 'spencer-letters']) {
+  const b = COLLECTIONS[0].books.find((x) => x.id === id);
+  assert.strictEqual(b.status, 'translation-pending', id);
+  assert.strictEqual(b.paragraphs.length, 0, id + ' no body before translation review');
+}
+
 console.log('book-collections tests passed');
