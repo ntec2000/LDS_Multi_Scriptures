@@ -42,4 +42,11 @@ for (const id of ['jesus-the-christ', 'articles-of-faith', 'key-to-the-science-o
   assert.strictEqual(b.paragraphs.length, 0, id + ' no body before translation review');
 }
 
+for (const id of ['the-life-beyond', 'mormon-doctrine', 'rough-stone-rolling']) {
+  assert.ok(authorIds.includes(id), id + ' in Latter-day Saint authors collection');
+  const b = COLLECTIONS[0].books.find((x) => x.id === id);
+  assert.strictEqual(b.status, 'permission-pending', id);
+  assert.strictEqual(b.paragraphs.length, 0, id + ' no body before permission');
+}
+
 console.log('book-collections tests passed');
