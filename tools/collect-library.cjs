@@ -8,8 +8,7 @@
      node tools/collect-library.cjs /study/scriptures/gs   특정 경로만 갱신
 
    범위: 경전 안내서, 자료실 주요 분류와 그 분류 목록이 링크하는 하위 항목.
-   교회 사이트 전체를 긁지 않는다. 하위 항목은 한 번에 많이 긁지 않고
-   동시 4개씩 배치로 수집한다.
+   교회 사이트 전체를 긁지 않는다. 하위 항목은 동시 4개씩 배치로 수집한다.
    각 자료에는 출처 주소와 수집 날짜를 함께 저장한다. */
 'use strict';
 const fs = require('fs');
@@ -103,6 +102,25 @@ function parsePage(html, lang) {
     const p = studyPathOf(decodeEntities(m[1]));
     const img = imgUrlOf(m[2]);
     if (p && img && !cards[p]) cards[p] = img;
+  }
+
+  /* 책·안내서 차례(<nav class="manifest">)는 본문 문단이 아니라 눌러 들어가는 목록이다.
+     문단으로 저장하면 가나다순·ABC순이 순서대로 짝지어져 두 언어가 어긋난다. */
+  const nav = root.match(/<nav class="manifest">([\s\S]*?)<\/nav>/i);
+  if (nav) {
+    const list = {}, paths = [];
+    let sec = '';
+    for (const m of nav[1].matchAll(/<p class="title">([\s\S]*?)<\/p>|<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+      if (m[1] !== undefined) { sec = textOf(m[1]); continue; }
+      const p = studyPathOf(decodeEntities(m[2]));
+      const title = m[3].match(/body__title">([\s\S]*?)<\/div>/i);
+      const text = textOf((title ? title[1] : m[3]).replace(/<!--[\s\S]*?-->/g, ''));
+      if (!p || !text || list[p]) continue;
+      list[p] = { text, img: cards[p] || '', idx: paths.length };
+      if (sec) { list[p].sec = sec; sec = ''; }
+      paths.push(p);
+    }
+    return { doc: false, parts: list, order: paths, cards, lang };
   }
 
   const parts = {}, order = [], seq = {};

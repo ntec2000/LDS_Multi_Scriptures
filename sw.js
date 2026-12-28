@@ -2,13 +2,14 @@
    - 앱 파일·내장 경전 데이터(한·영)를 첫 방문 때 저장 → 이후 인터넷 없이 실행
    - 화면 파일(index.html)은 인터넷이 있으면 항상 최신으로 받아 자동 업데이트
    - 교회 사이트 자료(자료실·찬송가·영상)는 항상 실시간으로 읽고, 말머리·음성 목록은 앱에 미리 저장 */
-var VERSION = 'lds-web-v3.2.5-final315';
+var VERSION = 'lds-web-v3.2.6-final315';
 var FONT_CACHE = 'lds-fonts-v1';
 var CORE = [
   './', 'index.html', 'manifest.webmanifest',
   'assets/data.js', 'assets/hymns_override.js', 'assets/app.js',
   'assets/v211.js', 'assets/v212.js', 'assets/v217.js', 'assets/v300.js', 'assets/v310.js',
-  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/library-data.js', 'assets/v315-final.js',
+  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/library-data.js', 'assets/library-data-2.js', 'assets/library-data-3.js', 'assets/library-data-4.js', 'assets/v315-final.js',
+  'assets/fonts/Pretendard-Regular.woff2', 'assets/fonts/Pretendard-Bold.woff2',
   'assets/img/logo.png', 'assets/img/banner.jpg', 'assets/img/guide.jpg', 'assets/img/ot.jpg', 'assets/img/nt.jpg',
   'assets/img/bom.jpg', 'assets/img/dc.jpg', 'assets/img/pgp.jpg', 'assets/img/hymns.jpg', 'assets/img/newhymns.jpg',
   'assets/img/primary.jpg', 'assets/img/wallpaper.png',
