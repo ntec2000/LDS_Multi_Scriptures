@@ -1,0 +1,28 @@
+/* Reader 3.3.12 — wide-screen layout for web and desktop.
+   The phone layout is untouched below 900px. On wide screens the
+   sidebar stays visible, reading text keeps a comfortable column,
+   and grids use the extra width instead of stretching lines. */
+@media (min-width: 900px) {
+  body { user-select: text; }
+  #app { padding-left: 290px; }
+  #sidebar { left: 0; box-shadow: 2px 0 18px rgba(0,0,0,.18); }
+  #sb-overlay { display: none !important; }
+  .sb-close { display: none; }
+  #screen > * { max-width: 880px; margin-left: auto; margin-right: auto; }
+  #screen > .home-hero, #screen > .s-head { max-width: none; }
+  .home-hero > *, .s-head > * { max-width: 880px; }
+  .sc-grid { grid-template-columns: repeat(4, 1fr); }
+  .ch-grid { grid-template-columns: repeat(10, 1fr); }
+  .sb-item:hover, .bl-row:hover, .q-item:hover, .sc-card:hover { filter: brightness(1.04); }
+  .bbar-btn:hover, .tbtn:hover { background: rgba(255,255,255,.22); }
+  #bottom-bar { max-width: 880px; margin: 0 auto; width: 100%; border-radius: 14px 14px 0 0; }
+  #top-bar { padding-left: 18px; padding-right: 18px; }
+  ::-webkit-scrollbar { width: 12px; height: 12px; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; border: 3px solid var(--bg); }
+}
+@media (min-width: 1400px) {
+  #screen > * { max-width: 980px; }
+  .sc-grid { grid-template-columns: repeat(5, 1fr); }
+}
+/* Visible keyboard focus for desktop use. */
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
