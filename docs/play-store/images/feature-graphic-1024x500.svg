@@ -1,14 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
-  <rect width="1024" height="500" fill="#1a3a6b"/>
-  <g transform="translate(90 82)">
-    <path d="M150 70C116 44 72 34 22 38v244c50-4 94 6 128 32 34-26 78-36 128-32V38c-50-4-94 6-128 32z" fill="#ffffff"/>
-    <path d="M150 70v244" stroke="#1a3a6b" stroke-width="9"/>
-    <g stroke="#8fb3e8" stroke-width="13" stroke-linecap="round">
-      <path d="M54 106h66M54 146h66M54 186h50"/>
-      <path d="M180 106h66M180 146h66M180 186h50"/>
-    </g>
-  </g>
-  <text x="470" y="205" font-family="sans-serif" font-size="72" font-weight="700" fill="#ffffff">다국어 경전</text>
-  <text x="472" y="282" font-family="sans-serif" font-size="38" fill="#cfe1f7">제1 언어와 제2 언어를 문단마다 함께</text>
-  <text x="472" y="340" font-family="sans-serif" font-size="32" fill="#8fb3e8">한국어 위 · English below</text>
+<rect width="1024" height="500" fill="#1f3a5f"/>
+<text x="72" y="190" font-family="sans-serif" font-size="76" font-weight="bold" fill="#ffffff">다국어 경전</text>
+<text x="72" y="270" font-family="sans-serif" font-size="40" fill="#cfe0f2">한국어 위, 영어 아래 · 문단별 병행 읽기</text>
+<text x="72" y="340" font-family="sans-serif" font-size="32" fill="#cfe0f2">Multilingual Scriptures — paragraph by paragraph</text>
+<g fill="#f7f2e7"><rect x="700" y="110" width="250" height="280" rx="18"/></g>
+<g stroke="#8aa0b8" stroke-width="10" stroke-linecap="round">
+<path d="M736 170h178M736 220h178M736 270h120M736 330h178"/></g>
 </svg>

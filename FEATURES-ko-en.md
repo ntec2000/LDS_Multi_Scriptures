@@ -1,4 +1,4 @@
-# 기능 범위 / Feature scope (Reader 3.3.11)
+# 기능 범위 / Feature scope (Reader 3.3.12)
 
 | 기능 / Feature | 현재 범위 / Status |
 |---|---|
@@ -19,6 +19,6 @@
 | KnoWhy/Evidence corpus | Permission confirmed by Peter 2026-12-28; collector tool live (preview/v3.3.0/collect-knowy.cjs, one article at a time, stored translations reused, changed paragraphs only retranslated), collected index (study/data/index.json) linked to study panel; no articles collected/translated yet, human review required before reviewed status |
 | New article discovery | Collector checks one article at a time and skips stored sourceUrls; no bulk scraping |
 | Podcasts, videos, extra research tools | Hidden / deferred |
-| Store release | Not published; play-store materials finalized for 3.3.11; church permission confirmed by Peter 2026-12-28 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
+| Store release | Not published; play-store materials finalized for 3.3.12; church permission confirmed by Peter 2026-12-28 (docs/play-store), signed AAB procedure in docs/android-release.md; account/signing/package-name decisions remain with Peter |
 
 Detailed validation and remaining work: [RELEASE-REPORT.md](RELEASE-REPORT.md).
