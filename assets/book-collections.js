@@ -1,0 +1,142 @@
+/* Book collections (2026-12-28, Peter's direction)
+ * Three book-cover collections beside the extra-features cover:
+ * books by Latter-day Saint authors, the Apocrypha (incl. Jasher),
+ * and the Joseph Smith Translation. Covers are drawn in code in the
+ * same navy/gold book language as the other covers; no cover artwork
+ * is copied from the internet.
+ *
+ * Rights gate: a book whose body text is still under copyright and
+ * has no recorded permission carries NO paragraphs here, only its
+ * catalogue entry and status. Public-domain sources (1840 Jasher,
+ * KJV Apocrypha, 1867 Inspired Version) are recorded with their
+ * source so translation can proceed chapter by chapter under
+ * docs/translation-rules.md: Korean paragraph above, English below,
+ * scripture quotations in the Church's official Korean text exactly,
+ * machine translation draft-only, human review before "reviewed".
+ * Nothing is fabricated: empty paragraphs mean not yet collected. */
+(function (root) {
+  'use strict';
+
+  var COLLECTIONS = [
+    {
+      id: 'lds-authors',
+      ko: '후기성도 저자의 서적',
+      en: 'Books by Latter-day Saint Authors',
+      subKo: '저자별 서적 모음 · 문단별 한영',
+      subEn: 'Collected works · paragraph Korean/English',
+      tone: 'navy',
+      books: [
+        { id: 'skousen-first-2000', ko: '처음 2,000년 — 아담에서 아브라함까지', en: 'The First 2,000 Years: From Adam to Abraham', author: 'W. Cleon Skousen', status: 'permission-pending', rights: '© W. Cleon Skousen / Verity Publishing. 첨부 파일에서 저작권 표시를 확인함. 출판사 서면 허가 전에는 본문·번역을 넣지 않음.', paragraphs: [] },
+        { id: 'skousen-third-1000', ko: '세 번째 천 년 — 아브라함에서 다윗까지', en: 'The Third Thousand Years: From Abraham to David', author: 'W. Cleon Skousen', status: 'permission-pending', rights: '© W. Cleon Skousen / Verity Publishing. 출판사 서면 허가 전에는 본문·번역을 넣지 않음.', paragraphs: [] },
+        { id: 'skousen-fourth-1000', ko: '네 번째 천 년 — 다윗에서 그리스도까지', en: 'The Fourth Thousand Years: From David to Christ', author: 'W. Cleon Skousen', status: 'permission-pending', rights: '© 1966, 1997 W. Cleon Skousen, 전자책판 © 1998, 2016 Verity Publishing (첨부 파일 저작권 페이지 확인). 출판사 서면 허가 전에는 본문·번역을 넣지 않음.', paragraphs: [] }
+      ]
+    },
+    {
+      id: 'apocrypha',
+      ko: '외경',
+      en: 'Apocrypha',
+      subKo: '야살서 · 킹제임스 외경 15권',
+      subEn: 'Jasher · King James Apocrypha',
+      tone: 'burgundy',
+      books: [
+        { id: 'jasher', ko: '야살서 (의인의 책)', en: 'The Book of Jasher', author: '1840 영어 번역본 (M. M. Noah & A. S. Gould)', status: 'translation-pending', rights: '1840년 영어 번역본은 공개 영역. 여호수아 10장 13절과 사무엘하 1장 18절이 언급하는 책과 같은 책인지는 확정되지 않았음을 함께 표시함.', source: 'https://archive.org/details/AncientBookOfJasher.1stEd', chapters: 91, paragraphs: [] },
+        { id: 'kjv-apocrypha', ko: '킹제임스 외경', en: 'King James Apocrypha', author: '1611 / 1769 표준 본문', status: 'translation-pending', rights: '미국에서 공개 영역 (Project Gutenberg #124). 영국 내 인쇄 권리는 별도이므로 영국 배포 전 확인 필요.', source: 'https://www.gutenberg.org/ebooks/124', titles: ['에스드라 1서','에스드라 2서','토빗서','유딧서','에스더 추가 부분','솔로몬의 지혜','집회서','바룩서','예레미야의 편지','세 청년의 노래','수산나','벨과 용','므낫세의 기도','마카베오 1서','마카베오 2서'], paragraphs: [] }
+      ]
+    },
+    {
+      id: 'jst',
+      ko: '조셉 스미스역 성경',
+      en: 'Joseph Smith Translation',
+      subKo: '영감역 · 문단별 한영',
+      subEn: 'Inspired Version · paragraph Korean/English',
+      tone: 'brown',
+      books: [
+        { id: 'jst-bible', ko: '조셉 스미스역 성경 (영감역)', en: 'Joseph Smith Translation (Inspired Version)', author: 'Joseph Smith, 1830–1833', status: 'translation-pending', rights: '1867년 영감역 초판은 저작권이 만료되어 공개 영역. 현대 편집본·교회 사이트의 편집 본문은 복사하지 않음. 이미 정경화된 발췌(모세서, 조셉 스미스—마태)는 값진 진주에 공식 한국어로 있으므로 중복 수집하지 않음.', source: 'https://en.wikipedia.org/wiki/Joseph_Smith_Translation', paragraphs: [] }
+      ]
+    }
+  ];
+
+  function kor() {
+    var ui = root.S && root.S.st && root.S.st.ui;
+    return !ui || ui === 'kor';
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function statusLabel(status) {
+    var map = {
+      'permission-pending': ['허가 확인 중 — 본문 미수록', 'Permission pending — text not included'],
+      'translation-pending': ['원본 확인 완료 — 번역·검수 대기', 'Source verified — translation pending'],
+      'draft': ['초벌 번역 — 검수 전', 'Draft translation — not reviewed'],
+      'reviewed': ['검수 완료', 'Reviewed']
+    };
+    var pair = map[status] || [status, status];
+    return kor() ? pair[0] : pair[1];
+  }
+
+  function coverHtml(c) {
+    return '<button type="button" class="bc-cover bc-' + c.tone + '" onclick="bookCollectionOpen(\'' + c.id + '\')">' +
+      '<span class="bc-rule" aria-hidden="true"></span>' +
+      '<span class="bc-title">' + esc(kor() ? c.ko : c.en) + '</span>' +
+      '<span class="bc-sub">' + esc(kor() ? c.subKo : c.subEn) + '</span>' +
+      '<span class="bc-rule" aria-hidden="true"></span></button>';
+  }
+
+  function bookHtml(b) {
+    var titles = (b.titles && b.titles.length)
+      ? '<p class="bc-titles">' + b.titles.map(esc).join(' · ') + '</p>' : '';
+    var paras = (b.paragraphs || []).map(function (p) {
+      return '<div class="bc-para"><p class="bc-ko">' + esc(p.ko) + '</p>' +
+        '<p class="bc-en">' + esc(p.en) + '</p></div>';
+    }).join('');
+    var source = b.source
+      ? '<p><a href="' + esc(b.source) + '" target="_blank" rel="noopener noreferrer">' +
+        (kor() ? '원본 출처 열기 ↗' : 'Open source ↗') + '</a></p>' : '';
+    return '<article class="bc-book"><h3>' + esc(kor() ? b.ko : b.en) + '</h3>' +
+      '<p class="bc-author">' + esc(b.author) + '</p>' +
+      '<p class="bc-status">' + esc(statusLabel(b.status)) + '</p>' +
+      '<p class="bc-rights">' + esc(b.rights) + '</p>' + titles + source + paras + '</article>';
+  }
+
+  root.bookCollectionOpen = function (id) {
+    var c = COLLECTIONS.filter(function (x) { return x.id === id; })[0];
+    if (!c || typeof document === 'undefined') return;
+    var old = document.getElementById('bc-overlay');
+    if (old) old.remove();
+    var el = document.createElement('div');
+    el.id = 'bc-overlay';
+    el.innerHTML = '<div class="bc-sheet" role="dialog" aria-label="' + esc(kor() ? c.ko : c.en) + '">' +
+      '<button type="button" class="bc-close" onclick="document.getElementById(\'bc-overlay\').remove()" aria-label="' +
+      (kor() ? '닫기' : 'Close') + '">✕</button>' +
+      '<h2 class="bc-sheet-title">' + esc(kor() ? c.ko : c.en) + '</h2>' +
+      c.books.map(bookHtml).join('') + '</div>';
+    document.body.appendChild(el);
+  };
+
+  function organize() {
+    if (typeof document === 'undefined') return false;
+    var panel = document.getElementById('home-cover-panel');
+    if (!panel || document.getElementById('book-collections')) return !!panel;
+    var section = document.createElement('section');
+    section.id = 'book-collections';
+    section.innerHTML = '<div class="bc-grid">' + COLLECTIONS.map(coverHtml).join('') + '</div>';
+    panel.insertBefore(section, panel.firstChild);
+    return true;
+  }
+
+  if (typeof document !== 'undefined') {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', organize);
+    else organize();
+    if (root.MutationObserver) {
+      var timer = null;
+      new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(organize, 60); })
+        .observe(document.documentElement, { childList: true, subtree: true });
+    }
+  }
+
+  var api = { COLLECTIONS: COLLECTIONS, organize: organize, statusLabel: statusLabel };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.BookCollections = api;
+})(typeof window === 'object' ? window : this);
