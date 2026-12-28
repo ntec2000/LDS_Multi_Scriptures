@@ -11,7 +11,7 @@
 
 작업 기록은 [RELEASE-REPORT.md](RELEASE-REPORT.md), 기능 범위는 [FEATURES-ko-en.md](FEATURES-ko-en.md), 업데이트 이력은 [CHANGELOG.md](CHANGELOG.md)에 있습니다. Android/웹 소스와 빌드 안내는 [preview/v3.3.0](preview/v3.3.0/README-v3.3.0.md)에 있습니다.
 
-교회 허가를 받았다고 Peter가 확인해(2026-12-28) KnoWhy·Evidence 수집 도구를 실행 단계로 올렸습니다(preview/v3.3.0/collect-knowy.cjs, 글 한 개씩 수집, 저장 번역 재사용, 바뀐 문단만 재번역, 검수 후에만 검수 완료 표시). 첫 수집 대상 KnoWhy #22(니파이일서 19장 1절)의 제목 초벌 번역과 연결 구절을 수집 대기로 저장했고, 본문 수집·문단별 번역은 재배포·번역 범위 확인과 검수 담당자 결정 뒤 한 글씩 진행합니다. 아직 수집·번역이 끝난 글은 없습니다. 교리 익히기 목록은 현재 공식 핵심 자료와 대조해 과정별 24개·총 96개가 정확히 맞습니다(docs/doctrinal-mastery-reconciliation.md). Android 서명 AAB·플레이 출시 준비는 docs/android-release.md, docs/play-store/에 정리했으며, Play Console 계정은 제한 상태로 신원 확인 문서가 심사 중이며, 심사 통과 뒤 전화번호 확인·EU 거래자 선언, 업로드 키·패키지 이름 확정·실기기 검증·스크린샷이 남았습니다.
+교회 허가를 받았다고 Peter가 확인해(2026-12-28) KnoWhy·Evidence 수집 도구를 실행 단계로 올렸습니다(preview/v3.3.0/collect-knowy.cjs, 글 한 개씩 수집, 저장 번역 재사용, 바뀐 문단만 재번역, 검수 후에만 검수 완료 표시). 첫 수집 대상 KnoWhy #22(니파이일서 19장 1절)의 제목 초벌 번역과 연결 구절을 수집 대기로 저장했고, 본문 수집·문단별 번역은 재배포·번역 범위 확인과 검수 담당자 결정 뒤 한 글씩 진행합니다. 아직 수집·번역이 끝난 글은 없습니다. 교리 익히기 목록은 현재 공식 핵심 자료와 대조해 과정별 24개·총 96개가 정확히 맞습니다(docs/doctrinal-mastery-reconciliation.md). Android 서명 AAB·플레이 출시 준비는 docs/android-release.md, docs/play-store/에 정리했으며, Play Console 계정은 제한 상태로 비사업자 선언은 완료했고 신원 확인 문서가 심사 중이며, 심사 통과 뒤 전화번호 확인, 업로드 키·패키지 이름 확정·실기기 검증·스크린샷이 남았습니다. 최종 완료 상태는 [docs/completion-status-1228.md](docs/completion-status-1228.md)에 정리했습니다.
 
 ---
 

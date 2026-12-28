@@ -1,5 +1,5 @@
 /* P0 study features (2026-12-28)
- * Paragraph IDs, tags/notebooks, record export, home cards, reading aids.
+ * Paragraph IDs, tags/notebooks, record export/import, home cards, reading aids.
  * Records stay on this device. No scripture or study text is invented here:
  * today's passage is only a reference chosen from the existing doctrinal
  * mastery list, and opening it uses the existing official-language bundle.
@@ -105,6 +105,53 @@
   function exportJSON(state, meta) {
     return JSON.stringify({ format: 'lds-multi-scriptures-study-records', version: 1, exportedAt: new Date().toISOString(), records: collectRecords(state, meta) }, null, 2);
   }
+
+  // Import an exported JSON file by merging it into existing records.
+  // Existing bookmarks, highlights, notes and notebooks are never replaced;
+  // tags are combined. Invalid records are skipped and counted.
+  function importJSON(state, meta, payload) {
+    var data = payload;
+    if (typeof payload === 'string') {
+      try { data = JSON.parse(payload); } catch (e) { return null; }
+    }
+    if (!data || data.format !== 'lds-multi-scriptures-study-records' ||
+        data.version !== 1 || !Array.isArray(data.records) || data.records.length > 10000) return null;
+    var nextState = JSON.parse(JSON.stringify(state || {}));
+    var nextMeta = JSON.parse(JSON.stringify(meta || {}));
+    nextState.bm = Array.isArray(nextState.bm) ? nextState.bm : [];
+    nextState.hl = nextState.hl && typeof nextState.hl === 'object' ? nextState.hl : {};
+    nextState.nt = nextState.nt && typeof nextState.nt === 'object' ? nextState.nt : {};
+    var imported = 0, skipped = 0;
+    data.records.forEach(function (r) {
+      if (!r || typeof r !== 'object') { skipped++; return; }
+      var parsed = parseParaId(r.paraId || keyToParaId(r.key));
+      if (!parsed) { skipped++; return; }
+      var key = recordKey(parsed.book, parsed.chapter, parsed.verse);
+      var changed = false;
+      if (r.bookmark && !nextState.bm.some(function (b) { return b && b.k === key; })) {
+        nextState.bm.push({ k: key, bid: parsed.book, ch: parsed.chapter, vn: parsed.verse,
+          bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() });
+        changed = true;
+      }
+      if (r.highlight && !nextState.hl[key]) {
+        nextState.hl[key] = String(r.highlight).slice(0, 20); changed = true;
+      }
+      if (r.note && !nextState.nt[key]) {
+        nextState.nt[key] = { text: String(r.note).slice(0, 10000), c: 'y', bid: parsed.book,
+          ch: parsed.chapter, vn: parsed.verse,
+          bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() };
+        changed = true;
+      }
+      var oldMeta = nextMeta[key] || { tags: [], notebook: '' };
+      var tags = normalizeTags((oldMeta.tags || []).concat(r.tags || []));
+      var notebook = String(oldMeta.notebook || r.notebook || '').trim().slice(0, 60);
+      if (tags.join('\n') !== normalizeTags(oldMeta.tags || []).join('\n') || notebook !== String(oldMeta.notebook || '')) changed = true;
+      if (tags.length || notebook) nextMeta[key] = { tags: tags, notebook: notebook };
+      if (changed) imported++; else skipped++;
+    });
+    return { state: nextState, meta: nextMeta, imported: imported, skipped: skipped };
+  }
+
   function exportText(state, meta) {
     return collectRecords(state, meta).map(function (r) {
       var lines = [(r.ref || r.paraId) + '  [' + r.paraId + ']'];
@@ -131,7 +178,7 @@
     paraId: paraId, parseParaId: parseParaId, recordKey: recordKey, keyToParaId: keyToParaId,
     normalizeTags: normalizeTags, getMeta: getMeta, setMeta: setMeta, allMeta: allMeta,
     prefs: prefs, setPref: setPref, collectRecords: collectRecords, filterRecords: filterRecords,
-    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText,
+    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText, importJSON: importJSON,
     dayIndex: dayIndex, todayEntry: todayEntry, META_KEY: META_KEY, PREF_KEY: PREF_KEY
   };
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
@@ -150,6 +197,32 @@
   root.p0Export = function (kind) {
     if (kind === 'json') download('study-records.json', exportJSON(root.S), 'application/json');
     else download('study-records.txt', exportText(root.S));
+  };
+
+  root.p0Import = function (input) {
+    var file = input && input.files && input.files[0];
+    if (!file) return;
+    if (file.size > 5 * 1024 * 1024) { root.alert(L('파일이 너무 큽니다.', 'The file is too large.')); input.value = ''; return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      var result = importJSON(root.S, allMeta(), String(reader.result || ''));
+      input.value = '';
+      if (!result) { root.alert(L('공부 기록 JSON 파일이 아닙니다.', 'This is not a study-records JSON file.')); return; }
+      if (!root.confirm(L('기존 기록을 지우지 않고 가져온 기록을 합칠까요?', 'Merge the imported records without deleting existing records?'))) return;
+      var before = { bm: root.S.bm, hl: root.S.hl, nt: root.S.nt };
+      root.S.bm = result.state.bm; root.S.hl = result.state.hl; root.S.nt = result.state.nt;
+      var saved = true;
+      if (root.savBM && !root.savBM()) saved = false;
+      if (root.savHL && !root.savHL()) saved = false;
+      if (root.savNT && !root.savNT()) saved = false;
+      if (!writeJSON(META_KEY, result.meta)) saved = false;
+      if (!saved) { root.S.bm = before.bm; root.S.hl = before.hl; root.S.nt = before.nt; }
+      renderStudyScreen();
+      root.alert(saved
+        ? L('가져오기 완료: ', 'Import complete: ') + result.imported + L('개 합침, ', ' merged, ') + result.skipped + L('개 건너뜀', ' skipped')
+        : L('저장에 실패했습니다. 기존 기록을 확인하세요.', 'Save failed. Check your existing records.'));
+    };
+    reader.readAsText(file);
   };
   root.p0TogglePref = function (name) {
     setPref(name, !prefs()[name]); applyPrefs(); renderStudyScreen();
@@ -239,7 +312,9 @@
       '<input id="p0-q" type="search" value="' + esc(studyQuery) + '" placeholder="' + L('태그·공책·노트·문단 번호 검색', 'Search tags, notebooks, notes, paragraph ID') + '" oninput="p0StudySearch(this.value)">' +
       '<select onchange="p0StudyNotebook(this.value)"><option value="">' + L('모든 공책', 'All notebooks') + '</option>' +
       notebooks(records).map(function (n) { return '<option' + (n === studyNotebook ? ' selected' : '') + ' value="' + esc(n) + '">' + esc(n) + '</option>'; }).join('') + '</select>' +
-      '<div><button onclick="p0Export(\'json\')">JSON ' + L('내보내기', 'export') + '</button> <button onclick="p0Export(\'txt\')">TXT ' + L('내보내기', 'export') + '</button></div>' +
+      '<div><button onclick="p0Export(\'json\')">JSON ' + L('내보내기', 'export') + '</button> <button onclick="p0Export(\'txt\')">TXT ' + L('내보내기', 'export') + '</button> ' +
+      '<label><button type="button" onclick="document.getElementById(\'p0-import\').click()">JSON ' + L('가져오기', 'import') + '</button>' +
+      '<input id="p0-import" type="file" accept="application/json,.json" style="display:none" onchange="p0Import(this)"></label></div>' +
       '<div>' + L('읽기 도움', 'Reading aids') + ': ' +
       '<button onclick="p0TogglePref(\'showPara\')">' + (p.showPara ? '✓ ' : '') + L('문단 번호', 'Paragraph numbers') + '</button> ' +
       '<button onclick="p0TogglePref(\'bold\')">' + (p.bold ? '✓ ' : '') + L('굵은 글씨', 'Bold text') + '</button> ' +

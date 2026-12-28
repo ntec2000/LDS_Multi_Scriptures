@@ -4,7 +4,7 @@
 |---|---|
 | 경전/머리말 / Scriptures & headings | 한·영 로컬 본문, 문단별 제1 언어 위·제2 언어 아래 / Local bilingual text, first language on top |
 | 언어 설정 / Language settings | 제1·제2 언어 선택, 기본 한국어·영어, 불러올 수 없으면 한국어·영어 / First/second language, Korean/English default and fallback |
-| 공부 기록 / Study records | 문단 번호 연결, 태그·공책, JSON/TXT 내보내기, 기기 안에만 저장 / Paragraph-ID linked, tags & notebooks, export, on-device only |
+| 공부 기록 / Study records | 문단 번호 연결, 태그·공책, JSON/TXT 내보내기, JSON 가져오기(기존 기록 보존 병합), 기기 안에만 저장 / Paragraph-ID linked, tags & notebooks, export, JSON import merged without replacing existing records, on-device only |
 | 홈 카드 / Home cards | 이어 읽기, 오늘의 말씀(날짜별 성구 참조) / Continue reading, today's passage reference |
 | 읽기 도움 / Reading aids | 문단 번호·굵은 글씨·큰 글씨 / Paragraph numbers, bold, large text |
 | 검색 / Search | AND, phrase, reference, paging |
