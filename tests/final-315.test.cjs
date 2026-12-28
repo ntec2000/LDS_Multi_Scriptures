@@ -87,13 +87,28 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.1.7 final', read('assets/v211.js').includes('3.1.7 (3.1.5 기준 최종본)'));
-check('android version 3.1.7/30107',
-  read('android/app/build.gradle').includes("'3.1.7'") &&
-  read('android/app/build.gradle').includes("'30107'"));
+check('about version 3.1.8 final', read('assets/v211.js').includes('3.1.8 (3.1.5 기준 최종본)'));
+check('android version 3.1.8/30108',
+  read('android/app/build.gradle').includes("'3.1.8'") &&
+  read('android/app/build.gradle').includes("'30108'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.1.7, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.1.8, 3.1.5 기준 재구성)'));
+
+/* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
+check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
+check('bottom bar three svg icons', (index.match(/class="bbar-btn"/g)||[]).length===3 &&
+  (index.match(/<svg viewBox="0 0 24 24"/g)||[]).length===3);
+check('bottom bar labels menu back home',
+  index.includes('aria-label="메뉴"') && index.includes('aria-label="뒤로"') && index.includes('aria-label="홈"'));
+check('navy gold palette', index.includes('--primary:#10294f') && index.includes('--gold:#c9a25a'));
+check('bar gradient and gold line', index.includes('--bar:linear-gradient') && index.includes('rgba(201,162,90,.55)'));
+check('readable verse line height', index.includes('.vt1{line-height:1.68'));
+check('focus visible and reduced motion',
+  index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
+check('no duplicate hy-item border',
+  !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
+check('sw version 3.1.8', read('sw.js').includes('lds-web-v3.1.8-final315'));
 
 if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
 console.log('All final-315 checks passed');
