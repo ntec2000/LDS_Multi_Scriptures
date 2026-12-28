@@ -1584,7 +1584,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">버전 2.9.0</div>'+
+    '<div class="about-ver">버전 3.2.4</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+

@@ -9,7 +9,12 @@
 (function(){
   'use strict';
   var WEB_URL = 'https://ntec2000.github.io/LDS_Multi_Scriptures/';
-  var IS_APP = !!(window.Android && window.Android.share);          // 안드로이드 앱(WebView)
+  /* 안드로이드 앱(WebView) 판정: 셸에 window.Android 다리가 없을 수 있어
+     앱 주소(appassets·file)만으로도 앱으로 본다. 다리만 보면 앱이 웹으로
+     판정돼 안전 영역 여백이 하단 바에 더해지고 아이콘 아래가 벌어졌다(실기기). */
+  var IS_APP = !!(window.Android && window.Android.share) ||
+    location.hostname === 'appassets.androidplatform.net' ||
+    (location.protocol === 'file:' && !window.LDSDesktop);
   var IS_WEB = !IS_APP;
   var UA = navigator.userAgent || '';
   var IS_IOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -102,7 +107,7 @@
       'html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}' +
       'html,body{height:100%;overscroll-behavior:none}' +
       '@supports (height:100dvh){body,#app{height:100dvh}}' +
-      '#bottom-bar{height:calc(var(--nav-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom)}' +
+      '#bottom-bar{height:var(--nav-h);padding-bottom:0}' +
       '#sidebar{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}' +
       '#top-bar,.s-head,.home-hero{padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}' +
       '#lds-a2hs{position:fixed;left:10px;right:10px;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 10px);z-index:400;' +

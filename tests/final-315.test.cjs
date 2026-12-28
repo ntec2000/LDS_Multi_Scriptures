@@ -87,13 +87,15 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.3 final', read('assets/v211.js').includes('3.2.3 (3.1.5 기준 최종본)'));
-check('android version 3.2.3/30203',
-  read('android/app/build.gradle').includes("'3.2.3'") &&
-  read('android/app/build.gradle').includes("'30203'"));
+check('about version 3.2.4 final', read('assets/v211.js').includes('3.2.4 (3.1.5 기준 최종본)'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.4') &&
+  index.includes('.about-ver{font-size:21px;font-weight:800'));
+check('android version 3.2.4/30204',
+  read('android/app/build.gradle').includes("'3.2.4'") &&
+  read('android/app/build.gradle').includes("'30204'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.3, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.4, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -108,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.3', read('sw.js').includes('lds-web-v3.2.3-final315'));
+check('sw version 3.2.4', read('sw.js').includes('lds-web-v3.2.4-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -138,11 +140,24 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.3'"));
+  desktopPreload.includes("version: '3.2.4'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
 check('web lib home failure note', finalJs.includes("note.textContent = tx('webNote')"));
+/* v3.2.4 실기기 회귀: 다리 없는 셸에서도 앱 판정, 하단 바 안전영역 제거,
+   앱 안 CORS 안내 금지, 내장 범위 밖은 상위 목록으로 */
+const v310 = read('assets/v310.js');
+check('app detected by appassets/file without bridge',
+  v310.includes("location.hostname === 'appassets.androidplatform.net'") &&
+  v310.includes("location.protocol === 'file:'"));
+check('bottom bar no safe-area space',
+  !v310.includes('height:calc(var(--nav-h) + env(safe-area-inset-bottom))') &&
+  v310.includes('#bottom-bar{height:var(--nav-h);padding-bottom:0}'));
+check('library notes category removed (not stored)', !finalJs.includes("['notes', '노트'"));
+check('app never shows CORS note, falls back to stored list',
+  finalJs.includes('storedAncestor') && finalJs.includes('앱 안에서는 CORS 안내') &&
+  finalJs.includes("if (!isWebEnv()) return;"));
 check('ctrl wheel font size', finalJs.includes("addEventListener('wheel'") && finalJs.includes('e.ctrlKey'));
 check('relay server code prepared', exists('relay/worker.js') && exists('relay/README.md'));
 check('audit doc platforms', exists('docs/final-audit-platforms.md'));
@@ -290,6 +305,13 @@ async function runLibraryExecutionChecks() {
   check('exec: library home opens from embedded data with fetch blocked',
     home6.order.filter(p => p !== '/study').length >= 10 &&
     Object.keys(home6.cards || {}).length >= 15);
+  check('exec: stored ancestor for out-of-range item',
+    win6.ldsStoredAncestor('/study/general-conference/2025/10/some-talk') === '/study/general-conference' &&
+    win6.ldsStoredAncestor('/notes') === '/study' &&
+    win6.ldsStoredAncestor('/study/scriptures/gs') === '/study/scriptures/gs');
+  const anc6 = await win6.ldsLoadLibraryPage(win6.ldsStoredAncestor('/study/music/hymns/1'), 'kor');
+  check('exec: out-of-range item opens stored section list with fetch blocked',
+    anc6.order.filter(p => p !== '/study/music').length >= 2);
   const cat6 = await win6.ldsLoadLibraryPair('/study/jesus-christ', win6.ldsFinalLangs());
   check('exec: library category opens both languages with fetch blocked',
     !!cat6[0].page && !!cat6[1].page &&
