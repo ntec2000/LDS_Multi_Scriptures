@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.1.9)
+   3.1.5 기준 최종본 수정 (v3.2.0)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -8,21 +8,22 @@
    - 자료실: 교회 사이트 페이지를 직접 읽어 기본 한글 위·영어 아래,
      설정한 제1 언어 위·제2 언어 아래로 문단별 표시.
      안드로이드 앱은 앱 내부 다리로 직접 접속하고,
-     웹은 브라우저 CORS 제한으로 막힐 수 있어 공식 링크를 함께 제공
+     웹은 GitHub에 미리 저장한 자료(library-data/)를 같은 주소에서 읽어
+     브라우저 CORS 제한 없이 표시. 저장 자료가 없을 때만 공식 링크 안내
    ============================================================ */
 (function () {
   'use strict';
   var SITE = 'https://www.churchofjesuschrist.org';
   var TXT = {
     kor: { lib: '자료실', loading: '교회 공식 사이트에서 불러오는 중...', retry: '다시 시도',
-      webNote: '웹에서는 브라우저 보안 제한(CORS)으로 교회 페이지를 앱 안에 문단별 두 언어로 불러오지 못했습니다. 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
+      webNote: '이 자료는 아직 저장되어 있지 않아 웹에서 앱 안에 문단별 두 언어로 불러오지 못했습니다(CORS 제한). 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
       oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
       noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
       noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.',
       guide: '경전 안내서',
       installGuide: '설치·사용 안내', },
     eng: { lib: 'Library', loading: 'Loading from the official Church site...', retry: 'Retry',
-      webNote: 'On the web, browser security (CORS) prevents loading Church pages inside the app in two languages paragraph by paragraph. Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
+      webNote: 'This material is not stored yet, so on the web it cannot be loaded inside the app in two languages paragraph by paragraph (CORS limit). Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
       oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
       noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
       noAudio: 'No official audio is listed for this language and chapter.',
@@ -218,6 +219,41 @@
       return r.text();
     });
   }
+  /* GitHub 저장 자료 중계: 교회 공식 페이지를 미리 수집해 저장소
+     library-data/에 문단 단위로 저장해 두고, 웹은 같은 주소에서 읽는다.
+     같은 주소라 브라우저 보안(CORS)에 막히지 않는다.
+     수집·갱신은 tools/collect-library.cjs 수동 실행. */
+  var storedCache = {};
+  function storedSlug(path) { return path.replace(/^\//, '').replace(/\//g, '__') || 'study'; }
+  function fetchStoredPage(path, lang) {
+    if (!storedCache[path]) {
+      storedCache[path] = fetch('library-data/' + storedSlug(path) + '.json')
+        .then(function (r) { if (!r.ok) throw new Error('unavailable'); return r.json(); })
+        .catch(function () { return null; });
+    }
+    return storedCache[path].then(function (data) {
+      var page = data && data.pages && data.pages[lang];
+      if (!page) throw new Error('unavailable');
+      return page;
+    });
+  }
+  function isWebEnv() {
+    if (window.LDSDesktop) return false;
+    if (window.Android) return false;
+    return !(window.location && (window.location.hostname === 'appassets.androidplatform.net' ||
+      window.location.protocol === 'file:'));
+  }
+  /* 웹은 저장 자료 먼저, 앱·데스크탑은 직접 읽기 먼저. 실패하면 다른 쪽으로 넘어간다. */
+  function loadPage(path, lang) {
+    var stored = function () { return fetchStoredPage(path, lang); };
+    var direct = function () {
+      return fetchPageHtml(path, lang).then(function (html) { return parsePage(html, lang); });
+    };
+    var first = isWebEnv() ? stored : direct;
+    var second = isWebEnv() ? direct : stored;
+    return first().catch(second);
+  }
+  window.ldsLoadLibraryPage = loadPage;
   function imgUrlOf(a) {
     var img = a.querySelector && a.querySelector('img');
     if (!img) return '';
@@ -291,16 +327,15 @@
     h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
     screen.innerHTML = h;
     /* 공식 자료실 첫 화면에서 표지 그림 주소를 읽어 각 카드에 넣는다 */
-    fetchPageHtml('/study', pair[0]).then(function (html) {
-      var page = parsePage(html, pair[0]);
+    loadPage('/study', pair[0]).then(function (page) {
       var cards = page.cards || {};
       screen.querySelectorAll('[data-lib-cover]').forEach(function (box) {
         var img = cards[box.getAttribute('data-lib-cover')];
         if (img) box.innerHTML = '<img loading="lazy" decoding="async" alt="" src="' + esc(img) + '">';
       });
     }).catch(function () {
-      /* 웹에서는 CORS로 표지·본문을 앱 안에 불러오지 못할 수 있다.
-         빈 화면 대신 안내와 공식 링크를 보여 준다(링크는 이미 아래에 있음). */
+      /* 저장 자료도 직접 읽기도 실패하면 빈 화면 대신 안내와 공식 링크를
+         보여 준다(링크는 이미 아래에 있음). */
       var note = document.createElement('p');
       note.style.cssText = 'line-height:1.7;margin:14px 2px';
       note.textContent = tx('webNote');
@@ -321,8 +356,7 @@
     var pair = langs();
     screen.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
     Promise.all(pair.map(function (lang) {
-      return fetchPageHtml(path, lang).then(function (html) { return parsePage(html, lang); })
-        .catch(function () { return null; });
+      return loadPage(path, lang).catch(function () { return null; });
     })).then(function (pages) {
       if (stillHere ? !stillHere() : (!window.S || S.nav !== 'lib' || S._libTok !== tok)) return;
       var main = pages[0] || pages[1];
