@@ -17,6 +17,9 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 | 기이한 업적 (A Marvelous Work and a Wonder, 리처즈) | 1950년 저작, 저작권 보호 중. 한국어판(1981, 한국자재관리부 번역) 도서관 기록 확인, 그 번역문도 별도 권리 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
 | 신학의 열쇠 (Key to the Science of Theology, 프랫) | 1855년 원본은 공개 영역 시기의 저작 | 표지·서지 정보 수록. 문단별 번역·검수 후 본문 수록 |
 | 핵심 교리 서한집 (Spencer's Letters, 스펜서) | 서한 1842·1847, 책 형태 1848. 원본은 공개 영역 시기의 저작 | 표지·서지 정보 수록. 문단별 번역·검수 후 본문 수록 |
+| 저승에서의 삶 (The Life Beyond, 밀렛·조셉 필딩 맥콩키) | 1986년 Bookcraft 초판, 2004년 Deseret Book판. 저작권 보호 중 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
+| 몰몬 교리 (Mormon Doctrine, 브루스 알 맥콩키) | 1958년 Bookcraft 초판, 1966년 개정판 © Deseret Book Company. 저작권 보호 중. 교회 공식 발행물이 아니며 일부 해석은 개인 견해로 구분 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
+| 조셉 스미스: 거친 돌이 구르다 (Joseph Smith: Rough Stone Rolling, 부시먼) | 2005년 Alfred A. Knopf 출판. 저작권 보호 중. 외부 학계·역사학 관점의 전기 | 표지·서지 정보만 수록. 권리자 허가 후에만 본문·번역 수록 |
 
 출처:
 
@@ -26,6 +29,9 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 - 교회 한국어 번역·다운로드 (Peter 제공, 경전 PDF/EPUB/오디오 안내이며 위 다섯 권 본문 다운로드는 확인되지 않음): https://www.churchofjesuschrist.org/study/manual/translations-and-downloads/languages/korean?lang=eng
 - 『예수 그리스도』 한국어 상점: https://store.churchofjesuschrist.org/kor/en/top-cat/gospel-study/study-aids/5637160381.c
 - 『기이한 업적』 한국어판 도서관 기록: http://sponge.mokwon.ac.kr/Search/Detail/33543
+- 『저승에서의 삶』 서지 기록: https://openlibrary.org/books/OL8846879M/The_Life_Beyond
+- 『몰몬 교리』 개요: https://en.wikipedia.org/wiki/Mormon_Doctrine_(book)
+- 『조셉 스미스: 거친 돌이 구르다』 개요: https://en.wikipedia.org/wiki/Joseph_Smith:_Rough_Stone_Rolling
 
 표지 그림은 인터넷 이미지를 복사하지 않고, 기존 경전 표지와 같은
 감청색·금줄·세리프 제목 언어로 코드에서 새로 그렸다.
@@ -46,5 +52,5 @@ Peter 지시: 첨부 책들을 문단별 한영으로 「후기성도 저자의 
 3. 외경 15권 책별 수집·초벌 번역·검수.
 4. 조셉 스미스역: 1867년 본문 확보 후, 정경화 발췌를 제외한 부분부터 장별 진행.
 5. 탈매지·프랫·스펜서 4권: 공개 영역 판본 확정 후 문단별 번역·검수.
-6. 『기이한 업적』: 권리자 허가 확인 (Peter 결정) 전에는 본문 미수록.
+6. 『기이한 업적』·『저승에서의 삶』·『몰몬 교리』·『조셉 스미스: 거친 돌이 구르다』: 권리자 허가 확인 (Peter 결정) 전에는 본문 미수록.
 7. 검수 담당자 결정 후에만 reviewed 표시.
