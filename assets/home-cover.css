@@ -1,0 +1,48 @@
+/* Home: scriptures first, extras in one book-cover menu (2026-12-28).
+   The cover tile reuses the library cover language already in the app:
+   deep navy, thin gold rules, serif title. No copied artwork. */
+#home-cover{padding:6px 16px 22px}
+#home-cover-btn{
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  width:100%;padding:22px 18px 16px;cursor:pointer;text-align:center;
+  color:#e8d9ae;border:1px solid #0a2a57;border-radius:14px;
+  background:linear-gradient(160deg,#0d2c5c 0%,#081d41 55%,#061633 100%);
+  box-shadow:0 8px 22px rgba(8,29,65,.35),inset 0 0 0 1px rgba(197,164,98,.35);
+  font-family:inherit;
+}
+#home-cover-btn:active{filter:brightness(1.12)}
+.hc-rule{display:block;width:min(288px,80%);height:1.8px;background:linear-gradient(90deg,transparent,#c5a462,transparent)}
+.hc-title{
+  font-family:'Noto Serif KR','Nanum Myeongjo','Gowun Batang',Georgia,serif;
+  font-size:24px;font-weight:700;letter-spacing:.35em;text-indent:.35em;color:#d8bc7d;
+}
+.hc-sub{font-size:12.5px;line-height:1.55;color:rgba(232,217,174,.82);word-break:keep-all}
+#home-cover-chev{font-size:18px;line-height:1;color:#c5a462}
+#home-cover-panel{
+  margin-top:12px;padding:6px 2px 2px;
+  background:var(--bg2);border:1px solid var(--border);border-radius:14px;
+}
+#home-cover-panel[hidden]{display:none}
+#home-cover-cards #p0-home-cards{margin:10px 12px !important}
+#home-cover-extra .sec-label{padding-top:10px}
+.hc-menu{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;
+}
+.hc-item{
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+  padding:14px 4px 11px;cursor:pointer;font-family:inherit;
+  background:var(--bg);color:var(--fg);
+  border:1px solid var(--border);border-radius:12px;
+}
+.hc-item:active{background:var(--bg3)}
+.hc-icon{font-size:21px;line-height:1}
+.hc-label{font-size:12.5px;font-weight:600;line-height:1.3;word-break:keep-all;text-align:center}
+@media (min-width:900px){
+  .sc-img-grid{grid-template-columns:repeat(5,1fr)}
+  .hc-menu{grid-template-columns:repeat(5,1fr)}
+  .hc-item:hover{filter:brightness(1.04)}
+}
+@media (max-width:380px){
+  .hc-menu{grid-template-columns:repeat(2,1fr)}
+  .hc-title{font-size:21px}
+}
