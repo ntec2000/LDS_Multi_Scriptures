@@ -23,10 +23,10 @@ var UI_STRINGS={
     apply:'✓ 적용',theme:'테마',font:'글꼴',
     fontsize:'글자 크기 (12–50px)',brightness:'밝기',
     light:'밝게',dark:'어둡게',sepia:'세피아',
-    lang1:'제1 언어',lang2:'제2 언어',lang2_show:'제2 언어 표시',
+    lang1:'기본 언어',lang2:'추가 언어',lang2_show:'추가 언어 표시',
     ui_lang:'앱 표시 언어',
-    lang1_desc:'문단 위에 먼저 표시되는 언어 (기본: 한국어)',
-    lang2_desc:'문단 아래에 표시되는 언어 (기본: 영어). 불러올 수 없으면 한국어·영어로 표시합니다',
+    lang1_desc:'경전 절에 표시되는 주요 언어',
+    lang2_desc:'각 절 아래 이탤릭으로 표시되는 보조 언어',
     bible_no_l2:'⚠️ 추가언어는 구약·신약 성경에서 지원되지 않습니다',
     ch_note_write:'노트 작성',ch_note_ph:'노트를 입력하세요...',
     lang_loading:'언어 데이터 불러오는 중...',net_loading:'교회 공식 사이트 접속 중',
@@ -49,10 +49,10 @@ var UI_STRINGS={
     apply:'✓ Apply',theme:'Theme',font:'Font',
     fontsize:'Font Size (12–50px)',brightness:'Brightness',
     light:'Light',dark:'Dark',sepia:'Sepia',
-    lang1:'First Language',lang2:'Second Language',lang2_show:'Show Second Language',
+    lang1:'Primary Language',lang2:'Secondary Language',lang2_show:'Show Secondary',
     ui_lang:'App Display Language',
-    lang1_desc:'Shown first, on top of each paragraph (default: Korean)',
-    lang2_desc:'Shown below each paragraph (default: English). Falls back to Korean/English if unavailable',
+    lang1_desc:'The main language shown on each verse',
+    lang2_desc:'Secondary language shown below each verse (italic)',
     bible_no_l2:'⚠️ Secondary language is not supported for the Old/New Testament',
     ch_note_write:'Write Note',ch_note_ph:'Enter note...',
     lang_loading:'Loading language data...',net_loading:'Connecting to church site',
@@ -162,7 +162,7 @@ var S={
   hl:{},bm:[],nt:{},rc:[],phl:{},
   lc:{},lcOrder:[],
   pvk:null,pvn:null,nc:'y',
-  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'sys',theme:'light',br:1.0,ui:'kor',av:''},
+  st:{l1:'kor',l2:'eng',sl2:true,fs:16,ff:'sys',theme:'light',br:1.0,ui:'eng',av:''},
   srch:{q:'',res:null},
   sp:{uri:'',title:'',content:null},
   phlSel:{vk:null,vn:1,t1:'',t2:'',l1:{},l2:{},c:'y'}
@@ -174,84 +174,23 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 
 // ── Persistence ──
-// Keep the original WebView origin, storage names and verse IDs across upgrades.
-var recordKeys=['hl','bm','nt','rc','st','phl'];
-var recordState=Object.create(null);
-function decodeRecord(field,raw){
-  if(!raw)return null;
-  try{
-    var value=JSON.parse(raw);
-    var list=field==='bm'||field==='rc';
-    if(!value||typeof value!=='object'||Array.isArray(value)!==list)return null;
-    if(list&&value.some(function(item){return !item||typeof item!=='object';}))return null;
-    return value;
-  }catch(e){return null;}
-}
-function mirrorRecord(key,raw){
-  try{
-    if(localStorage.getItem(key+'.copy')!==raw)localStorage.setItem(key+'.copy',raw);
-  }catch(e){
-    // The original takes priority over the redundant copy.
-    try{localStorage.removeItem(key+'.copy');}catch(ignore){}
-  }
-}
-function readRecord(field){
-  var key='lds_'+field;
-  var state=recordState[field]={saved:JSON.stringify(S[field]),blocked:true};
-  try{
-    var raw=localStorage.getItem(key),value=decodeRecord(field,raw);
-    if(!value){
-      var copy=localStorage.getItem(key+'.copy');
-      value=decodeRecord(field,copy);
-      if(!value){
-        state.blocked=raw!==null||copy!==null;
-        return;
-      }
-      raw=copy;
-    }
-    S[field]=field==='st'?Object.assign({},S.st,value):value;
-    state.saved=JSON.stringify(S[field]);
-    state.blocked=false;
-    if(localStorage.getItem(key)!==raw)localStorage.setItem(key,raw);
-    mirrorRecord(key,raw);
-  }catch(e){/* Keep all other categories readable. */}
-}
 function loadSt(){
-  recordKeys.forEach(readRecord);
-  // 알 수 없는 언어 코드는 기본 한국어·영어로 되돌린다.
-  var codes=(typeof LANGS!=='undefined'?LANGS:[{c:'kor'},{c:'eng'}]).map(function(x){return x.c;});
-  if(codes.indexOf(S.st.l1)<0)S.st.l1='kor';
-  if(codes.indexOf(S.st.l2)<0)S.st.l2='eng';
-  if(typeof UI_STRINGS!=='undefined'&&!UI_STRINGS[S.st.ui])S.st.ui='kor';
-  loadLC();
-}
-function saveRecord(field){
-  var key='lds_'+field,state=recordState[field];
   try{
-    if(state&&state.blocked)throw Error('Unreadable record');
-    var raw=JSON.stringify(S[field]);
-    try{localStorage.setItem(key,raw);}
-    catch(e){
-      if(e.name!=='QuotaExceededError')throw e;
-      localStorage.removeItem(LC_KEY);
-      localStorage.removeItem(key+'.copy');
-      localStorage.setItem(key,raw);
-    }
-    recordState[field]={saved:raw,blocked:false};
-    mirrorRecord(key,raw);
-    return true;
-  }catch(e){
-    if(state)S[field]=JSON.parse(state.saved);
-    showToast(S.st.ui==='kor'?'저장 실패 · 기기 저장 공간과 기존 기록을 확인하세요.':'Save failed. Check storage and existing records.');
-    return false;
-  }
+    var h=localStorage.getItem('lds_hl');if(h)S.hl=JSON.parse(h);
+    var b=localStorage.getItem('lds_bm');if(b)S.bm=JSON.parse(b);
+    var n=localStorage.getItem('lds_nt');if(n)S.nt=JSON.parse(n);
+    var r=localStorage.getItem('lds_rc');if(r)S.rc=JSON.parse(r);
+    var s=localStorage.getItem('lds_st');if(s)S.st=Object.assign({},S.st,JSON.parse(s));
+    var p=localStorage.getItem('lds_phl');if(p)S.phl=JSON.parse(p);
+    loadLC();
+  }catch(e){}
 }
-function savHL(){return saveRecord('hl');}
-function savBM(){return saveRecord('bm');}
-function savNT(){return saveRecord('nt');}
-function savRC(){return saveRecord('rc');}
-function savST(){return saveRecord('st');}
-function savPHL(){return saveRecord('phl');}
+function savHL(){try{localStorage.setItem('lds_hl',JSON.stringify(S.hl));}catch(e){}}
+function savBM(){try{localStorage.setItem('lds_bm',JSON.stringify(S.bm));}catch(e){}}
+function savNT(){try{localStorage.setItem('lds_nt',JSON.stringify(S.nt));}catch(e){}}
+function savRC(){try{localStorage.setItem('lds_rc',JSON.stringify(S.rc));}catch(e){}}
+function savST(){try{localStorage.setItem('lds_st',JSON.stringify(S.st));}catch(e){}}
+function savPHL(){try{localStorage.setItem('lds_phl',JSON.stringify(S.phl));}catch(e){}}
 
 // ── Language cache persistence (localStorage, max 150 chapters, LRU eviction) ──
 var LC_KEY='lds_lc';var LC_MAX=150;
@@ -629,6 +568,7 @@ function loadStaticPage(){
   if(!S.sp.uri)return;
   var l1=S.st.l1,l2=S.st.l2;
   var showL2=S.st.sl2&&l2&&l2!==l1;
+  var API='https://www.churchofjesuschrist.org/study/api/v3/language-pages/type/content?lang=';
   var area=document.getElementById('sp-body');
   var ff=getFontCss();
   var uri=S.sp.uri;
@@ -648,12 +588,34 @@ function loadStaticPage(){
     return;
   }
 
-  var pages=window.LDS_FRONTMATTER||{};
-  var p1=pages[l1+'__'+uri]||[];
-  var p2=showL2?(pages[l2+'__'+uri]||[]):[];
-  if(area && p1.length) renderStaticArea(area,p1,p2,showL2&&p2.length>0,ff);
-  else if(area) area.innerHTML='<div class="empty"><p>'+eh(l1==='kor'?'저장된 소개가 없습니다. 공식 페이지에서 확인해 주세요.':'This introduction is available on the official site.')+'</p><a class="lds-official-link" target="_blank" rel="noopener noreferrer" href="'+eh(LDSReadingData.officialUrl(uri,l1))+'">'+eh(S.sp.title)+' ↗</a></div>';
+  function fetchParas(lang){
+    return new Promise(function(resolve){
+      xhrJson(API+lang+'&uri='+encodeURIComponent(uri),function(d){
+        var body=(d&&d.content&&d.content.body)||'';
+        resolve(parseStaticParas(body));
+      },function(){resolve([]);});
+    });
+  }
 
+  var tasks=[fetchParas(l1)];
+  if(showL2)tasks.push(fetchParas(l2));
+
+  Promise.all(tasks).then(function(results){
+    var paras1=results[0]||[];
+    var paras2=showL2?(results[1]||[]):[];
+    if(!paras1.length){
+      var fallbackLang=(l1!=='kor'&&l1!=='eng')?'kor':((l2&&l2!=='kor'&&l2!=='eng')?'eng':'eng');
+      fetchParas(fallbackLang).then(function(pe){
+        if(area)renderStaticArea(area,pe,[],false,ff);
+      }).catch(function(){
+        if(area)area.innerHTML='<div class="empty"><div class="empty-icon">🌐</div>'+'<div class="empty-txt">'+t('need_net')+'</div></div>';
+      });
+      return;
+    }
+    if(area)renderStaticArea(area,paras1,paras2,showL2&&paras2.length>0,ff);
+  }).catch(function(){
+    if(area)area.innerHTML='<div class="empty"><div class="empty-icon">🌐</div><div class="empty-txt">'+t('need_net')+'</div></div>';
+  });
 }
 
 // Parse simple bundled HTML into paragraphs
@@ -798,11 +760,8 @@ function doLoadCD(bid,ch,cb){
   Promise.all(proms).then(function(){
     var v1=bv1||(S.lc[ck1])||[];
     var v2=bv2||(S.lc[ck2])||[];
-    // 선택한 언어를 불러올 수 없으면 기본 한국어·영어로 표시한다.
-    if(!v1.length&&l1!=='kor'&&l1!=='eng')v1=raw.kor||[];
-    if(S.st.sl2&&l2!==l1&&!v2.length&&l2!=='kor'&&l2!=='eng')v2=(l1==='eng'?(raw.kor||[]):(raw.eng||[]));
     cb(v1,v2);
-  }).catch(function(){cb(bv1||raw.kor||[],bv2||[]);});
+  }).catch(function(){cb(bv1||[],bv2||[]);});
 }
 
 function getRawChapter(bid,ch){
@@ -1125,7 +1084,7 @@ window.vpHL=function(){
 window.doHL=function(c){
   if(!S.pvk)return;
   if(c==='')delete S.hl[S.pvk];else S.hl[S.pvk]=c;
-  if(!savHL())return;
+  savHL();
   var el=document.getElementById('v'+S.pvn);
   if(el){
     var phlData=S.phl[S.pvk]||null;
@@ -1146,7 +1105,7 @@ window.vpBM=function(){
   var idx=S.bm.findIndex(function(x){return x.k===S.pvk;});
   if(idx>=0){S.bm.splice(idx,1);showToast(t('bm_removed'));}
   else{S.bm.push({k:S.pvk,bid:S.book?S.book.id:'',ch:S.ch,vn:S.pvn,bname:S.book?getBN(S.book).kor:'',sid:S.sid,ts:Date.now()});showToast(t('bm_added'));}
-  if(!savBM())return;closeVP();
+  savBM();closeVP();
   refreshVerseIcons(S.pvk,S.pvn);
 };
 function shareText(txt){
@@ -1280,7 +1239,7 @@ window.savePHL=function(){
   }else{
     S.phl[vk]={l1:l1,l2:l2};showToast(t('phl_saved'));
   }
-  if(!savPHL())return;closePHL();
+  savPHL();closePHL();
   // Re-render verse text
   var el=document.getElementById('v'+S.phlSel.vn);
   if(el){
@@ -1311,7 +1270,7 @@ window.saveNM=function(){
   var t=(document.getElementById('nm-ta')||{}).value||'';t=t.trim();
   if(t){S.nt[S.pvk]={text:t,c:S.nc,bid:S.book?S.book.id:'',ch:S.ch,vn:S.pvn,bname:S.book?getBN(S.book).kor:'',sid:S.sid,ts:Date.now()};}
   else{delete S.nt[S.pvk];}
-  if(!savNT())return;closeNM();
+  savNT();closeNM();
   showToast(t?'노트 저장됨':'노트 삭제됨');
   refreshVerseIcons(S.pvk,S.pvn);
 };
@@ -1750,7 +1709,7 @@ function buildShare(){
   var copy_btn=ui==='eng'?'Copy Link':ui==='jpn'?'リンクをコピー':'링크 복사';
   var copied_msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
 
-  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
+  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
 
   return'<div class="s-head"><span class="s-head-title">'+title_str+'</span></div>'+
     '<div style="padding:30px 20px;text-align:center">'+
@@ -1770,7 +1729,7 @@ function buildShare(){
 }
 window.doShare=function(){
   var ui=S.st?S.st.ui||'kor':'kor';
-  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
+  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
   var appName='LDS 다국어 경전';
   var shareText=ui==='eng'
     ?'Try this multilingual LDS scriptures app!\n'+DL_URL
@@ -1788,7 +1747,7 @@ window.doShare=function(){
   }
 };
 window.copyDlLink=function(){
-  var url=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/download/v3.1.5/lds-scripture-v3.1.5.apk':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
+  var url=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
   var ui=S.st?S.st.ui||'kor':'kor';
   var msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
   if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){showToast(msg);});}

@@ -1,0 +1,85 @@
+/* 3.1.5 기준 최종본 검사: node tests/final-315.test.cjs */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const root = path.join(__dirname, '..');
+let failed = 0;
+function check(name, ok) {
+  console.log((ok ? 'PASS' : 'FAIL') + ' ' + name);
+  if (!ok) failed++;
+}
+function read(p) { return fs.readFileSync(path.join(root, p), 'utf8'); }
+function exists(p) { return fs.existsSync(path.join(root, p)); }
+
+/* 3.1.5 구성 파일 */
+for (const p of ['index.html', 'install.html', 'manifest.webmanifest', 'sw.js',
+  'assets/data.js', 'assets/app.js', 'assets/v211.js', 'assets/v212.js',
+  'assets/v217.js', 'assets/v300.js', 'assets/v310.js',
+  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/v315-final.js',
+  'docs/final-315.md',
+  'android/app/src/main/java/com/lds/scripture/MainActivity.java',
+  'android/app/src/main/java/com/lds/scripture/LibraryPages.java']) {
+  check('exists ' + p, exists(p));
+}
+
+/* 이후 기능이 앱 화면에 없음 */
+const index = read('index.html');
+for (const bad of ['book-collections', 'dead-sea', 'cover-menu', 'study/', 'desktop/', 'preview/']) {
+  check('index has no ' + bad, !index.includes(bad));
+}
+const finalJs = read('assets/v315-final.js');
+for (const bad of ['후기성도 저자의 서적', '사해 두루마리', '조셉 스미스역', 'KnoWhy', '성구 익히기']) {
+  check('final js has no ' + bad, !finalJs.includes(bad));
+}
+
+/* 스크립트 순서: 저장 자료가 최종 수정보다 먼저 */
+check('script order meta<audio<final',
+  index.indexOf('chapter-meta.js') < index.indexOf('audio-index.js') &&
+  index.indexOf('audio-index.js') < index.indexOf('v315-final.js'));
+
+/* 말머리·음성 미리 저장 건수 */
+const sandbox = { window: {} };
+vm.createContext(sandbox);
+vm.runInContext(read('assets/chapter-meta.js'), sandbox);
+vm.runInContext(read('assets/audio-index.js'), sandbox);
+const meta = sandbox.window.LDS_CHAPTER_META || {};
+const audio = sandbox.window.LDS_AUDIO_INDEX || {};
+const metaKeys = Object.keys(meta), audioKeys = Object.keys(audio);
+check('chapter meta 3168 entries', metaKeys.length === 3168);
+check('chapter meta kor 1584', metaKeys.filter(k => k.startsWith('kor__')).length === 1584);
+check('chapter meta eng 1584', metaKeys.filter(k => k.startsWith('eng__')).length === 1584);
+check('audio index 1971 entries', audioKeys.length === 1971);
+check('audio kor 395', audioKeys.filter(k => k.startsWith('kor__')).length === 395);
+check('audio eng 1576', audioKeys.filter(k => k.startsWith('eng__')).length === 1576);
+check('meta sample 1-ne 1 kor', !!(meta['kor__1-ne__1'] && meta['kor__1-ne__1'].headers.length));
+check('audio sample gen 1 eng', !!(audio['eng__gen__1'] && audio['eng__gen__1'][0].url.includes('.mp3')));
+
+/* 최종 수정 코드는 교회 API를 부르지 않음 */
+check('final js does not call church content API',
+  !finalJs.includes('language-pages/type/content'));
+check('final js uses bundled meta', finalJs.includes('LDS_CHAPTER_META'));
+check('final js uses bundled audio', finalJs.includes('LDS_AUDIO_INDEX'));
+check('final js caches audio', finalJs.includes('lds-audio-v1'));
+
+/* 자료실 기본 한글·영어, 제1·제2 언어 */
+check('library default kor/eng fallback', finalJs.includes("st.l1 || 'kor'") && finalJs.includes("'eng'"));
+check('library direct page fetch', finalJs.includes('library-page?path='));
+check('library web CORS note', finalJs.includes('CORS'));
+const mainActivity = read('android/app/src/main/java/com/lds/scripture/MainActivity.java');
+check('android library bridge', mainActivity.includes('/library-page') && mainActivity.includes('LibraryPages.read'));
+const libraryPages = read('android/app/src/main/java/com/lds/scripture/LibraryPages.java');
+check('android reads church site directly',
+  libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
+
+/* 버전 표시 */
+check('about version 3.1.6 final', read('assets/v211.js').includes('3.1.6 (3.1.5 기준 최종본)'));
+check('android version 3.1.6/30106',
+  read('android/app/build.gradle').includes("'3.1.6'") &&
+  read('android/app/build.gradle').includes("'30106'"));
+check('sw caches bundled meta/audio',
+  read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.1.6, 3.1.5 기준 재구성)'));
+
+if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
+console.log('All final-315 checks passed');

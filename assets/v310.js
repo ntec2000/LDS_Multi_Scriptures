@@ -17,6 +17,62 @@
   window.LDS_ENV = { app: IS_APP, web: IS_WEB, ios: IS_IOS, standalone: STANDALONE, webUrl: WEB_URL };
   function ui(){ return (window.S && S.st && S.st.ui) || 'kor'; }
 
+  /* ── v3.1.3 교회 서버 응답 오류 대응 ──
+     교회 서버 캐시는 처음 요청한 사이트의 출처 허용 정보를 저장해 두므로, 웹 앱에서는 거부될 수 있습니다.
+     웹 앱은 같은 내용을 여러 주소 형식(값 순서·인코딩)으로 차례로 요청해 캐시를 우회합니다.
+     (안드로이드 앱은 출처 확인을 건너뛰는 설정이 있어 원래 주소 그대로 사용) */
+  function apiVariants(url){
+    var m = /^(https:\/\/www\.churchofjesuschrist\.org\/study\/api\/v3\/language-pages\/type\/[a-z]+)\?(.*)$/.exec(url || '');
+    if(!m) return [url];
+    var base = m[1], q = {}, extra = [];
+    m[2].split('&').forEach(function(kv){
+      if(!kv) return;
+      var k = kv.split('=')[0], v = kv.slice(k.length + 1);
+      if(k === 'lang' || k === 'uri') q[k] = v; else extra.push(kv);
+    });
+    if(!q.lang || q.uri == null) return [url];
+    var raw; try{ raw = decodeURIComponent(q.uri); }catch(e){ raw = q.uri; }
+    var enc = encodeURIComponent(raw), low = enc.replace(/%[0-9A-F]{2}/g, function(h){ return h.toLowerCase(); });
+    var slash = enc.replace(/%2F/g, '/');
+    var tail = extra.length ? '&' + extra.join('&') : '';
+    var list = [
+      base + '?uri=' + low + '&lang=' + q.lang + tail,     // 웹 앱 전용 형식 (다른 사이트가 거의 쓰지 않음)
+      base + '?lang=' + q.lang + '&uri=' + low + tail,
+      base + '?uri=' + slash + '&lang=' + q.lang + tail,
+      base + '?uri=' + enc + '&lang=' + q.lang + tail,
+      base + '?lang=' + q.lang + '&uri=' + slash + tail,
+      url
+    ];
+    var seen = {}, out = [];
+    list.forEach(function(u){ if(!seen[u]){ seen[u] = 1; out.push(u); } });
+    return out;
+  }
+  window.ldsApiVariants = apiVariants;
+  (function(){
+    var base = window.xhrJson;
+    if(typeof base !== 'function') return;
+    window.xhrJson = function(url, cb, errCb){
+      var list = IS_WEB ? apiVariants(url) : [url];
+      var idx = 0, done = false;
+      function attempt(){
+        var u = list[idx];
+        var settled = false;
+        base(u, function(d){ if(done || settled) return; settled = true; done = true; cb(d); }, function(e){
+          if(done || settled) return; settled = true;
+          var m = (e && e.message) || '';
+          // 404 등 실제 "없음" 응답은 그대로 전달 (재요청하지 않음)
+          if(/HTTP 4\d\d/.test(m) && !/HTTP 40[89]|HTTP 429/.test(m)){ done = true; if(errCb) errCb(e); return; }
+          idx++;
+          if(idx < list.length && (IS_WEB || /churchofjesuschrist\.org/.test(u))){ attempt(); return; }
+          if(!IS_WEB && idx === 1 && /churchofjesuschrist\.org/.test(u)){ list.push(u); attempt(); return; }
+          done = true; if(errCb) errCb(e);
+        });
+      }
+      attempt();
+    };
+    try{ xhrJson = window.xhrJson; }catch(e){} // eslint-disable-line no-undef
+  })();
+
   /* ── v3.1.5 설치·사용 안내서(한·영) 메뉴 (안드로이드·웹 공통) ── */
   var GUIDE = { kor:'설치·사용 안내', eng:'Install & User Guide', jpn:'インストール・使い方' };
   window.openGuideDoc = function(){
@@ -72,6 +128,42 @@
   window.exitApp = function(){ if(window.goHome) goHome(); };
   try{ exitApp = window.exitApp; }catch(e){} // eslint-disable-line no-undef
 
+  /* ── v3.1.4 교회 웹페이지(찬송가 등): 웹 앱에서는 사파리 창으로 열기 ──
+     사파리는 화면 안에 넣은 다른 사이트 페이지의 저장소를 제한해 악보가 그려지지 않으므로,
+     교회 페이지는 새 창(아이폰 홈 화면 앱에서는 앱 안 사파리 창, '완료'로 복귀)으로 엽니다. */
+  var OPEN_TXT = {
+    kor:{ t:'교회 공식 페이지를 새 창에서 엽니다', b:'페이지 열기', d:'찬송가 가사·PDF 악보·음원이 교회 공식 사이트 그대로 표시됩니다. 다 보신 뒤 ‘완료’ 또는 ‘닫기’를 누르면 앱으로 돌아옵니다.' },
+    eng:{ t:'The official Church page opens in a new window', b:'Open page', d:'Hymn lyrics, PDF sheet music and audio appear exactly as on the Church site. Tap “Done” or close it to return to the app.' },
+    jpn:{ t:'教会公式ページを新しいウィンドウで開きます', b:'ページを開く', d:'賛美歌の歌詞・PDF楽譜・音声が教会公式サイトそのままに表示されます。「完了」または閉じるとアプリに戻ります。' }
+  };
+  function crossOrigin(u){ try{ return new URL(u, location.href).origin !== location.origin; }catch(e){ return false; } }
+  var _rs310 = window.renderScreen;
+  window.renderScreen = function(){
+    try{
+      if(window.S && S.nav === 'lib' && S.sp && /^web:https?:/.test(S.sp.uri || '')){
+        var u = S.sp.uri.slice(4);
+        if(crossOrigin(u)){
+          var w = null;
+          try{ w = window.open(u, '_blank'); }catch(e){ w = null; }
+          if(w){ if(window.goBack) goBack(); return; }
+          var tx = OPEN_TXT[ui()] || OPEN_TXT.eng, sc = document.getElementById('screen');
+          if(window.hideTopBar) hideTopBar();
+          if(window.showTopBar) showTopBar((S.sp && S.sp.title) || '');
+          if(sc){
+            sc.innerHTML = '<div style="padding:48px 22px;text-align:center;line-height:1.7">' +
+              '<div style="font-size:34px">🎵</div><div style="font-size:16px;font-weight:700;color:var(--c-l1,#1F2D4D);margin:8px 0">' + tx.t + '</div>' +
+              '<a href="' + u.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener" style="display:inline-block;margin:10px 0 14px;background:#081D41;color:#E8CF8E;border-radius:10px;padding:11px 22px;font-weight:700;text-decoration:none">' + tx.b + ' ↗</a>' +
+              '<div style="font-size:13px;color:var(--fg2)">' + tx.d + '</div></div>';
+            sc.scrollTop = 0;
+          }
+          return;
+        }
+      }
+    }catch(e){}
+    return _rs310.apply(this, arguments);
+  };
+  try{ renderScreen = window.renderScreen; }catch(e){} // eslint-disable-line no-undef
+
   /* ── v3.1.4 사파리에서 처음 열었을 때 "홈 화면에 추가" 안내 ── */
   var A2HS = {
     kor:'<b>홈 화면에 추가</b>하면 앱처럼 사용할 수 있습니다.<br>아래쪽(아이패드는 위쪽) <b>공유 버튼</b> <span style="font-size:15px">⬆︎</span> → <b>홈 화면에 추가</b> → <b>추가</b>',
@@ -90,7 +182,7 @@
   setTimeout(showA2HS, 1500);
 
   /* ── v3.1.1 오프라인 저장(서비스 워커) + 새 버전 자동 적용 ── */
-  if(location.hostname!=='appassets.androidplatform.net' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
+  if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')){
     var hadCtrl = !!navigator.serviceWorker.controller, reloaded = false;
     navigator.serviceWorker.addEventListener('controllerchange', function(){
       if(!hadCtrl){ hadCtrl = true; return; }

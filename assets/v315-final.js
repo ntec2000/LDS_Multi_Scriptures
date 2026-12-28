@@ -1,0 +1,324 @@
+/* ============================================================
+   3.1.5 기준 최종본 수정 (v3.1.6)
+   - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
+     앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
+   - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
+     assets/audio-index.js의 장별 음성 목록을 사용.
+     한 번 들은 음성은 기기 캐시에 저장해 다음부터 저장본 재생 시도
+   - 자료실: 교회 사이트 페이지를 직접 읽어 기본 한글 위·영어 아래,
+     설정한 제1 언어 위·제2 언어 아래로 문단별 표시.
+     안드로이드 앱은 앱 내부 다리로 직접 접속하고,
+     웹은 브라우저 CORS 제한으로 막힐 수 있어 공식 링크를 함께 제공
+   ============================================================ */
+(function () {
+  'use strict';
+  var SITE = 'https://www.churchofjesuschrist.org';
+  var TXT = {
+    kor: { lib: '자료실', loading: '교회 공식 사이트에서 불러오는 중...', retry: '다시 시도',
+      webNote: '웹에서는 브라우저 보안 제한(CORS)으로 교회 페이지를 앱 안에 문단별 두 언어로 불러오지 못했습니다. 아래 공식 링크에서 제1 언어와 제2 언어를 각각 열어 보세요. 안드로이드 앱에서는 앱 안에서 문단별 두 언어로 표시됩니다.',
+      oneLang: '이 자료는 한 언어의 공식 번역만 확인되어, 있는 공식 페이지만 표시합니다.',
+      noHead: '이 언어의 말머리는 아직 앱에 저장되어 있지 않습니다. 한글·영어 말머리는 저장되어 있습니다.',
+      noAudio: '이 언어·장에는 등록된 공식 음원이 없습니다.' },
+    eng: { lib: 'Library', loading: 'Loading from the official Church site...', retry: 'Retry',
+      webNote: 'On the web, browser security (CORS) prevents loading Church pages inside the app in two languages paragraph by paragraph. Open the official links below for the first and second languages. In the Android app they are shown inside the app.',
+      oneLang: 'Only one official translation was found for this material, so only that official page is shown.',
+      noHead: 'Headings for this language are not stored in the app yet. Korean and English headings are stored.',
+      noAudio: 'No official audio is listed for this language and chapter.' },
+    jpn: { lib: 'ライブラリー', loading: '教会公式サイトから読み込み中...', retry: '再試行',
+      webNote: 'ウェブではブラウザのセキュリティ制限（CORS）のため、教会ページをアプリ内に段落ごと二言語で読み込めません。下の公式リンクで第一言語と第二言語を開いてください。Androidアプリではアプリ内に表示されます。',
+      oneLang: 'この資料は一言語の公式翻訳のみ確認できたため、その公式ページだけを表示します。',
+      noHead: 'この言語の見出しはまだアプリに保存されていません。韓国語と英語の見出しは保存されています。',
+      noAudio: 'この言語と章には公式音声が登録されていません。' }
+  };
+  function ui() { return (window.S && S.st && S.st.ui) || 'kor'; }
+  function tx(k) { return (TXT[ui()] || TXT.eng)[k] || TXT.eng[k] || k; }
+  function esc(s) { return window.eh ? eh(String(s == null ? '' : s)) : String(s == null ? '' : s); }
+  /* 기본 한글 위·영어 아래. 설정한 제1·제2 언어를 따르고,
+     두 언어가 같으면 한글·영어 쌍으로 돌아간다. */
+  function langs() {
+    var st = (window.S && S.st) || {};
+    var l1 = st.l1 || 'kor';
+    var l2 = (st.l2 && st.l2 !== l1) ? st.l2 : (l1 === 'kor' ? 'eng' : 'kor');
+    return [l1, l2];
+  }
+  window.ldsFinalLangs = langs;
+
+  /* ── 미리 저장한 말머리·서두·요약 ── */
+  function metaKey(lang, bid, ch) { return lang + '__' + bid + '__' + ch; }
+  function bundledMeta(lang, bid, ch) {
+    var db = window.LDS_CHAPTER_META || {};
+    return db[metaKey(lang, bid, ch)] || null;
+  }
+  function bundledAudio(lang, bid, ch) {
+    var db = window.LDS_AUDIO_INDEX || {};
+    return db[metaKey(lang, bid, ch)] || [];
+  }
+  window.ldsBundledMeta = bundledMeta;
+  window.ldsBundledAudio = bundledAudio;
+  /* 옛 코드가 교회 API를 부르지 않도록 저장본으로 교체 */
+  window.fetchMeta = function (lang, bid, ch) {
+    return Promise.resolve(bundledMeta(lang, bid, ch));
+  };
+  window.renderChHead = function (m1, m2, showL2) {
+    var box = document.getElementById('ch-head');
+    if (!box) return;
+    var pair = langs();
+    var first = (m1 && m1.headers) || [], second = (showL2 && m2 && m2.headers) || [];
+    var ids = {}, order = [];
+    first.forEach(function (h, i) { var id = h.id || 'header' + i; ids[id] = { one: h }; order.push(id); });
+    second.forEach(function (h, i) {
+      var id = h.id || 'header' + i;
+      if (!ids[id]) { ids[id] = {}; order.push(id); }
+      ids[id].two = h;
+    });
+    function para(h, lang, secondary) {
+      if (!h || !h.text) return '';
+      var fs = (window.S && S.st && S.st.fs) || 16;
+      var size = h.tag === 'h1' ? fs + 2 : Math.max(12, fs - 2);
+      return '<p lang="' + esc(lang === 'kor' ? 'ko' : lang === 'eng' ? 'en' : lang) +
+        '" style="font-size:' + size + 'px;line-height:1.65;text-align:left;color:var(' +
+        (secondary ? '--c-l2,var(--fg2)' : '--c-l1,var(--fg)') + ');margin:0 0 10px;' +
+        (h.tag === 'h1' ? 'font-weight:700;' : '') + '">' + esc(h.text) + '</p>';
+    }
+    var out = order.map(function (id) {
+      return para(ids[id].one, pair[0], false) + para(ids[id].two, pair[1], true);
+    }).join('');
+    if (!m1) out = '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('noHead')) + '</p>' + out;
+    box.innerHTML = out
+      ? '<section aria-label="Chapter heading" style="padding:4px 2px 14px;margin-bottom:12px;border-bottom:1px solid var(--border)">' + out + '</section>'
+      : '';
+    window._chMeta = { m1: m1, m2: m2, showL2: showL2 };
+  };
+  window.loadChapterMeta = function () {
+    if (!window.S || !S.book) return;
+    var pair = langs();
+    var m1 = bundledMeta(pair[0], S.book.id, S.ch);
+    var m2 = bundledMeta(pair[1], S.book.id, S.ch);
+    window.renderChHead(m1, m2, true);
+    var audio = bundledAudio(pair[0], S.book.id, S.ch);
+    if (window.setupAudio) setupAudio({ audio: audio });
+    var bar = document.getElementById('audio-box');
+    if (bar && !audio.length) {
+      bar.innerHTML = '<p style="font-size:13px;color:var(--fg2);margin:0 0 14px">' + esc(tx('noAudio')) + '</p>';
+    }
+  };
+
+  /* ── 음성: 저장 목록으로 재생, 들은 파일은 기기에 저장 시도 ── */
+  var AUDIO_CACHE = 'lds-audio-v1';
+  function cacheAudio(url) {
+    if (!window.caches || !window.fetch) return;
+    caches.open(AUDIO_CACHE).then(function (c) {
+      return c.match(url).then(function (hit) {
+        if (hit) return null;
+        return fetch(url).then(function (r) {
+          if (r && r.ok) return c.put(url, r.clone());
+          return null;
+        });
+      });
+    }).catch(function () {});
+  }
+  var oldToggle = window.toggleAudio;
+  window.toggleAudio = function () {
+    var a = window._audEl;
+    if (window.S && S._audUrl && window.caches && (!a || a.paused)) {
+      caches.open(AUDIO_CACHE).then(function (c) { return c.match(S._audUrl); }).then(function (hit) {
+        if (hit && hit.ok) {
+          return hit.blob().then(function (b) {
+            var el = window.ensureAudioEl ? ensureAudioEl() : null;
+            if (!el) return;
+            var obj = URL.createObjectURL(b);
+            el.src = obj; el.setAttribute('data-src', S._audUrl);
+            el.play().then(function () {
+              var btn = document.getElementById('aud-btn'); if (btn) btn.textContent = '⏸';
+            }).catch(function () { if (oldToggle) oldToggle(); });
+          });
+        }
+        if (oldToggle) oldToggle();
+        cacheAudio(S._audUrl);
+        return null;
+      }).catch(function () { if (oldToggle) oldToggle(); });
+      return;
+    }
+    if (oldToggle) oldToggle();
+  };
+
+  /* ── 자료실: 교회 페이지 직접 읽기 ── */
+  var CATEGORIES = [
+    ['jesus-christ', '예수 그리스도', 'Jesus Christ', 'イエス・キリスト'],
+    ['scriptures', '경전', 'Scriptures', '聖典'],
+    ['general-conference', '연차 대회', 'General Conference', '総大会'],
+    ['come-follow-me', '와서 나를 따르라', 'Come, Follow Me', 'わたしに従ってきなさい'],
+    ['music', '음악', 'Music & Hymns', '音楽・賛美歌'],
+    ['handbooks-and-callings', '지침서 및 부름', 'Handbooks and Callings', '手引きと召し'],
+    ['magazines', '잡지', 'Magazines & Liahona', '機関誌・リアホナ'],
+    ['books-and-lessons', '교재 및 공과', 'Books and Lessons', '書籍とレッスン'],
+    ['manual/gospel-topics', '주제 및 질문', 'Topics and Questions', 'トピックと質問'],
+    ['church-history', '교회 역사', 'Church History', '教会歴史'],
+    ['videos-and-images', '동영상 및 이미지', 'Videos and Images', 'ビデオと画像'],
+    ['life-help', '삶을 위한 도움', 'Life Help', '生活の助け'],
+    ['children', '어린이', 'Children', '子供'],
+    ['youth', '청소년', 'Youth', '青少年'],
+    ['adults', '성인', 'Adults', '成人'],
+    ['caring-for-those-in-need', '도움이 필요한 사람을 돌봄', 'Caring for Those in Need', '助けを必要とする人を世話する'],
+    ['sharing-the-gospel', '복음 나누기', 'Sharing the Gospel', '福音を分かち合う'],
+    ['temple-and-family-history', '성전 및 가족 역사', 'Temple and Family History', '神殿・家族歴史'],
+    ['archived-content', '파일 저장소에 있는 자료', 'Archived Content', 'アーカイブ資料'],
+    ['notes', '노트', 'Notes', 'ノート']
+  ];
+  function catLabel(c, lang) { return c[lang === 'kor' ? 1 : lang === 'jpn' ? 3 : 2]; }
+  function studyPathOf(href) {
+    try {
+      var u = new URL(href, SITE);
+      if (u.origin === SITE && /^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/.test(u.pathname)) return u.pathname;
+      if (u.origin === SITE && u.pathname === '/notes') return '/notes';
+    } catch (e) {}
+    return null;
+  }
+  function fetchPageHtml(path, lang) {
+    var direct = SITE + path + '?lang=' + encodeURIComponent(lang);
+    if (window.Android) {
+      /* 안드로이드 앱 내부 다리: MainActivity가 교회 페이지를 직접 읽어 돌려준다 */
+      return fetch('library-page?path=' + encodeURIComponent(path) + '&lang=' + encodeURIComponent(lang),
+        { cache: 'no-store' }).then(function (r) {
+          if (!r.ok) throw new Error('unavailable');
+          return r.text();
+        });
+    }
+    return fetch(direct, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('unavailable');
+      return r.text();
+    });
+  }
+  function parsePage(html, lang) {
+    var tpl = document.createElement('template');
+    tpl.innerHTML = html;
+    var root = tpl.content.querySelector('main') || tpl.content;
+    var article = root.querySelector('article');
+    var parts = {}, order = [], links = [];
+    if (article && article.querySelector('p[id],.body-block')) {
+      var seq = {}, i = 0;
+      article.querySelectorAll('nav,footer,script,style,form,button,iframe,svg,.inlineFootnotes,.study-notes')
+        .forEach(function (n) { n.remove(); });
+      article.querySelectorAll('p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption').forEach(function (el) {
+        if (el.querySelector('p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption')) return;
+        var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+        if (!text) return;
+        var id = el.id || ('@seq:' + el.tagName + ':' + (seq[el.tagName] = (seq[el.tagName] || 0) + 1));
+        if (parts[id]) return;
+        parts[id] = { text: text, tag: el.tagName.toLowerCase(), idx: i++ };
+        order.push(id);
+      });
+      return { doc: true, parts: parts, order: order, lang: lang };
+    }
+    root.querySelectorAll('a[href]').forEach(function (a) {
+      var p = studyPathOf(a.getAttribute('href') || '');
+      var text = (a.textContent || '').replace(/\s+/g, ' ').trim();
+      if (!p || !text || parts[p]) return;
+      parts[p] = { text: text, idx: links.length };
+      links.push(p);
+    });
+    return { doc: false, parts: parts, order: links, lang: lang };
+  }
+  function officialLink(path, lang, label) {
+    return '<a href="' + esc(SITE + path + '?lang=' + encodeURIComponent(lang)) +
+      '" target="_blank" rel="noopener noreferrer" style="display:block;padding:10px 0;color:var(--c-link,#2F5D62);font-weight:600">' +
+      esc(label) + ' (' + esc(lang) + ') ↗</a>';
+  }
+  function renderLibHome(screen) {
+    var pair = langs();
+    var h = '<div class="lib-wrap"><div class="lib-grid">';
+    CATEGORIES.forEach(function (c, i) {
+      h += '<div class="lib-card" onclick="ldsFinalLibOpen(' + i + ')"><div class="lib-cover" ' +
+        'style="background:#081D41;color:#E8CF8E;display:flex;align-items:center;justify-content:center;min-height:96px;padding:12px;text-align:center;line-height:1.4">' +
+        '<span>' + esc(catLabel(c, pair[0])) +
+        '<span style="display:block;font-size:.82em;opacity:.85;margin-top:6px">' + esc(catLabel(c, pair[1])) + '</span></span></div>' +
+        '<div class="lib-ttl">' + esc(catLabel(c, pair[0])) + '</div></div>';
+    });
+    h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
+    screen.innerHTML = h;
+  }
+  window.ldsFinalLibOpen = function (i) {
+    var c = CATEGORIES[i];
+    if (!c) return;
+    var path = c[0] === 'notes' ? '/notes' : '/study/' + c[0];
+    if (window.libGo) libGo('read', path, catLabel(c, langs()[0]));
+  };
+  window.ldsFinalLibPath = function (path, title) {
+    if (window.libGo) libGo('read', path, title || '');
+  };
+  function displayPage(path, tok, screen) {
+    var pair = langs();
+    screen.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
+    Promise.all(pair.map(function (lang) {
+      return fetchPageHtml(path, lang).then(function (html) { return parsePage(html, lang); })
+        .catch(function () { return null; });
+    })).then(function (pages) {
+      if (!window.S || S.nav !== 'lib' || S._libTok !== tok) return;
+      var main = pages[0] || pages[1];
+      var other = (pages[0] && pages[1] && pages[1].doc === main.doc) ? pages[1] : null;
+      if (!main) {
+        screen.innerHTML = '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('webNote')) + '</p>' +
+          officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) +
+          '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button></div>';
+        return;
+      }
+      var fs = (S.st && S.st.fs) || 16;
+      var h = '<div id="lib-doc" style="font-size:' + fs + 'px">';
+      if (!other) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
+      if (main.doc) {
+        main.order.forEach(function (id) {
+          var p = main.parts[id];
+          var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
+          h += '<' + tag + ' lang="' + esc(pair[0] === 'kor' ? 'ko' : pair[0] === 'eng' ? 'en' : pair[0]) + '">' + esc(p.text) + '</' + tag + '>';
+          var q = other && other.parts[id];
+          if (q && q.text !== p.text) {
+            h += '<p class="lib-l2" lang="' + esc(pair[1] === 'kor' ? 'ko' : pair[1] === 'eng' ? 'en' : pair[1]) + '">' + esc(q.text) + '</p>';
+          }
+        });
+      } else {
+        h += '<div class="lib-toc">';
+        main.order.forEach(function (p) {
+          if (p === path) return;
+          var q = other && other.parts[p];
+          h += '<div class="lib-toc-r" onclick="ldsFinalLibPath(\'' + esc(p) + '\')"><span>' + esc(main.parts[p].text) +
+            (q && q.text !== main.parts[p].text
+              ? '<span style="display:block;color:var(--c-l2,#6B3E1F);font-weight:400;font-size:.9em;margin-top:3px">' + esc(q.text) + '</span>'
+              : '') + '</span><b>›</b></div>';
+        });
+        h += '</div>';
+      }
+      h += officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) + '</div>';
+      screen.innerHTML = h;
+      screen.scrollTop = 0;
+    });
+  }
+  var prevRender = window.renderScreen;
+  window.renderScreen = function () {
+    if (!window.S || S.nav !== 'lib') return prevRender.apply(this, arguments);
+    var uri = (S.sp && S.sp.uri) || 'col:/';
+    if (/^web:/.test(uri)) return prevRender.apply(this, arguments); /* 설치 안내 등 */
+    if (window.stopAudio) stopAudio();
+    if (window.libCloseFn) libCloseFn();
+    S._libTok = (S._libTok || 0) + 1;
+    var tok = S._libTok;
+    var screen = document.getElementById('screen');
+    if (!screen) return;
+    if (window.showTopBar) showTopBar((S.sp && S.sp.title) || tx('lib'));
+    if (/^read:/.test(uri)) { displayPage(uri.slice(5), tok, screen); return; }
+    renderLibHome(screen);
+    screen.scrollTop = 0;
+  };
+  try { renderScreen = window.renderScreen; } catch (e) {}
+  window.openLibrary = function () {
+    if (window.closeSidebar) closeSidebar();
+    if (window.libGo) libGo('col', '/', tx('lib'));
+  };
+  window.libOpenWebUrl = function (url) {
+    var p = studyPathOf(url);
+    if (p) { window.ldsFinalLibPath(p === '/study' ? '/study' : p, ''); return; }
+    try {
+      if (window.Android && window.Android.openUrl) { window.Android.openUrl(url); return; }
+      window.open(url, '_blank', 'noopener,noreferrer');
+    } catch (e) {}
+  };
+})();

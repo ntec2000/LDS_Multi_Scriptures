@@ -1,22 +1,14 @@
 /* LDS 다국어 경전 — 오프라인 저장(서비스 워커)
    - 앱 파일·내장 경전 데이터(한·영)를 첫 방문 때 저장 → 이후 인터넷 없이 실행
    - 화면 파일(index.html)은 인터넷이 있으면 항상 최신으로 받아 자동 업데이트
-   - 교회 사이트 자료(자료실·다국어 경전·찬송가·영상)는 저장하지 않고 항상 실시간 */
-var VERSION = 'lds-web-v3.3.13-r29';
+   - 교회 사이트 자료(자료실·찬송가·영상)는 항상 실시간으로 읽고, 말머리·음성 목록은 앱에 미리 저장 */
+var VERSION = 'lds-web-v3.1.6-final315';
 var FONT_CACHE = 'lds-fonts-v1';
 var CORE = [
-  'study/books.html','study/books.js','study/books.css',
-  'study/article-translation.js','study/translation-rules.js',
-  'study/hub.html','study/hub.css','study/hub-core.js','study/hub-data.js','study/hub-catalog.js','study/hub.js','assets/study-panel.js','assets/p0-study.js','assets/memorize.js','assets/knowy-pipeline.js','assets/translate-store.js',
-  'assets/doctrinal-mastery.js','assets/platform.js','assets/platform.css','assets/home-cover.js','assets/home-cover.css',
-  'assets/search-core.js','assets/search-update.js','assets/app-info.js','assets/search-info.css',
-  'study/data/index.json','study/index.html','study/study.css','study/device-translation.js','study/core.js','study/viewer.js','study/sources.js','study/bundled.json','study/privacy.html',
   './', 'index.html', 'manifest.webmanifest',
   'assets/data.js', 'assets/hymns_override.js', 'assets/app.js',
   'assets/v211.js', 'assets/v212.js', 'assets/v217.js', 'assets/v300.js', 'assets/v310.js',
-  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/library-covers.js','assets/v320.js',
-  'assets/frontmatter.js',
-  'assets/reading-data.js', 'assets/reading-design.js', 'assets/reading-design.css',
+  'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/v315-final.js',
   'assets/img/logo.png', 'assets/img/banner.jpg', 'assets/img/guide.jpg', 'assets/img/ot.jpg', 'assets/img/nt.jpg',
   'assets/img/bom.jpg', 'assets/img/dc.jpg', 'assets/img/pgp.jpg', 'assets/img/hymns.jpg', 'assets/img/newhymns.jpg',
   'assets/img/primary.jpg', 'assets/img/wallpaper.png',
@@ -29,9 +21,8 @@ self.addEventListener('install', function (e) {
     caches.open(VERSION).then(function (c) {
       return Promise.all(CORE.map(function (u) {
         return fetch(new Request(u, { cache: 'reload' })).then(function (r) {
-          if (!r || !r.ok) throw new Error('Offline install failed: ' + u);
-          return c.put(u, r);
-        });
+          if (r && r.ok) return c.put(u, r);
+        }).catch(function () {});
       }));
     }).then(function () { return self.skipWaiting(); })
   );
@@ -41,7 +32,7 @@ self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (keys) {
       return Promise.all(keys.map(function (k) {
-        if (k.indexOf('lds-web-') === 0 && k !== VERSION) return caches.delete(k);
+        if (k !== VERSION && k !== FONT_CACHE) return caches.delete(k);
       }));
     }).then(function () { return self.clients.claim(); })
   );
@@ -65,17 +56,31 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
+  // 장별 음성 파일: 한 번 들은 파일은 저장해 다음부터 저장본 사용
+  if (url.hostname === 'binary-lookup.churchofjesuschrist.org' && /\.mp3$/.test(url.pathname)) {
+    e.respondWith(caches.open('lds-audio-v1').then(function (c) {
+      return c.match(req.url).then(function (hit) {
+        if (hit) return hit;
+        return fetch(req).then(function (r) {
+          if (r && r.ok && r.status === 200) c.put(req.url, r.clone());
+          return r;
+        });
+      });
+    }));
+    return;
+  }
+
   // 교회 사이트 등 외부: 저장하지 않음(항상 실시간)
   if (!isSameOrigin(url)) return;
 
-  if (url.pathname.endsWith('/study/published.json')) { e.respondWith(fetch(req)); return; }
-
-  // Keep HTML and scripts in the same installed version. SW update installs a complete new set.
+  // 화면 진입(index.html): 인터넷 우선 → 실패 시 저장본
   if (req.mode === 'navigate' || /\/(index\.html)?$/.test(url.pathname)) {
     e.respondWith(
-      caches.open(VERSION).then(function(c) {
-        var page = url.pathname.indexOf('/study/') >= 0 ? 'study/' + (url.pathname.split('/').pop() || 'index.html') : 'index.html';
-        return c.match(page).then(function(hit) { return hit || fetch(req); });
+      fetch(req).then(function (r) {
+        if (r && r.ok) { var cp = r.clone(); caches.open(VERSION).then(function (c) { c.put('index.html', cp); }); }
+        return r;
+      }).catch(function () {
+        return caches.match('index.html').then(function (hit) { return hit || caches.match('./'); });
       })
     );
     return;
@@ -83,7 +88,7 @@ self.addEventListener('fetch', function (e) {
 
   // 앱 파일: 저장본 우선 → 없으면 인터넷에서 받아 저장
   e.respondWith(
-    caches.open(VERSION).then(function(c){return c.match(req, { ignoreSearch: true });}).then(function (hit) {
+    caches.match(req, { ignoreSearch: true }).then(function (hit) {
       if (hit) return hit;
       return fetch(req).then(function (r) {
         if (r && r.ok) { var cp = r.clone(); caches.open(VERSION).then(function (c) { c.put(req, cp); }); }
@@ -92,4 +97,3 @@ self.addEventListener('fetch', function (e) {
     })
   );
 });
-
