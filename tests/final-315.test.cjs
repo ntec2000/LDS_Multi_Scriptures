@@ -87,13 +87,13 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.0 final', read('assets/v211.js').includes('3.2.0 (3.1.5 기준 최종본)'));
-check('android version 3.2.0/30200',
-  read('android/app/build.gradle').includes("'3.2.0'") &&
-  read('android/app/build.gradle').includes("'30200'"));
+check('about version 3.2.1 final', read('assets/v211.js').includes('3.2.1 (3.1.5 기준 최종본)'));
+check('android version 3.2.1/30201',
+  read('android/app/build.gradle').includes("'3.2.1'") &&
+  read('android/app/build.gradle').includes("'30201'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.0, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.1, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -108,7 +108,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.0', read('sw.js').includes('lds-web-v3.2.0-final315'));
+check('sw version 3.2.1', read('sw.js').includes('lds-web-v3.2.1-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -120,8 +120,9 @@ check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "'
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
 check('body detection not article-only', finalJs.includes('longText >= 2'));
-check('bottom bar slim 50px icons lowered', index.includes('--nav-h:50px') &&
-  index.includes('align-items:flex-end') && index.includes('padding:0 0 7px'));
+check('bottom bar slim 46px safe-area capped', index.includes('--nav-h:46px') &&
+  index.includes('min(env(safe-area-inset-bottom), 10px)') &&
+  !index.includes('height:calc(var(--nav-h) + env(safe-area-inset-bottom))'));
 const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');
 check('preview shell follows church redirects', previewPages.includes('getHeaderField("Location")') &&
   previewPages.includes('GZIPInputStream') && previewPages.includes('User-Agent'));
@@ -137,7 +138,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.0'"));
+  desktopPreload.includes("version: '3.2.1'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -174,9 +175,8 @@ check('library home stored official covers',
   Object.keys(studyData.pages.kor.cards).length >= 15);
 check('final js reads stored library data',
   finalJs.includes("fetch('library-data/'") && finalJs.includes('fetchStoredPage'));
-check('web stored first, app direct first',
-  finalJs.includes('isWebEnv() ? stored : direct') &&
-  finalJs.includes('isWebEnv() ? direct : stored'));
+check('stored data first on every platform',
+  finalJs.includes('저장 자료를 먼저 쓴다') && finalJs.includes('usablePage'));
 check('collect tool manual only scope',
   read('tools/collect-library.cjs').includes('수동 실행 전용') &&
   read('tools/collect-library.cjs').includes('/study/scriptures/gs'));
@@ -184,5 +184,64 @@ check('v3.2.0 test final record',
   read('README.md').includes('현재 기능 기준 테스트·최종 버전') &&
   read('CHANGELOG.md').includes('이후 업그레이드가'));
 
-if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
-console.log('All final-315 checks passed');
+/* 실행 검사: 직접 읽기가 실패하거나 비어 있어도 저장 자료로 본문이 열리는지 실제로 돌려 본다.
+   앱 주소(appassets)로 흉내 내고, /library-page 직접 읽기는 실패하게 만든다. */
+async function runLibraryExecutionChecks() {
+  const guideJson = JSON.parse(read('library-data/study__scriptures__gs.json'));
+  const jesusJson = JSON.parse(read('library-data/study__jesus-christ.json'));
+  function makeCtx(fetchImpl) {
+    const win = {
+      location: { hostname: 'appassets.androidplatform.net', protocol: 'https:' },
+      S: { st: { l1: 'kor', l2: 'eng', fs: 18 }, nav: 'lib' },
+      addEventListener() {}
+    };
+    const doc = {
+      addEventListener() {},
+      getElementById() { return null; },
+      createElement() {
+        return { innerHTML: '', content: { querySelector() { return null; },
+          querySelectorAll() { return []; } } };
+      },
+      documentElement: { style: { setProperty() {} } },
+      body: { contains() { return true; } }
+    };
+    const ctx = { window: win, document: doc, fetch: fetchImpl, console, URL, Promise, setTimeout };
+    ctx.globalThis = ctx;
+    vm.createContext(ctx);
+    vm.runInContext(finalJs, ctx);
+    return win;
+  }
+  /* 1) 직접 읽기 실패 + 저장 자료 있음 -> 안내서 본문 문단이 열려야 한다 */
+  const win1 = makeCtx(function (url) {
+    if (String(url).indexOf('/library-page') >= 0) return Promise.reject(new Error('direct failed'));
+    if (String(url).indexOf('study__scriptures__gs.json') >= 0)
+      return Promise.resolve({ ok: true, json: () => Promise.resolve(guideJson) });
+    if (String(url).indexOf('study__jesus-christ.json') >= 0)
+      return Promise.resolve({ ok: true, json: () => Promise.resolve(jesusJson) });
+    return Promise.resolve({ ok: false, json: () => Promise.reject(new Error('404')) });
+  });
+  const guide = await win1.ldsLoadLibraryPage('/study/scriptures/gs', 'kor');
+  check('exec: guide opens stored paragraphs when direct fails',
+    guide.doc === true && guide.order.length > 100 &&
+    guide.parts[guide.order[0]].text.includes('경전 안내서'));
+  const cat = await win1.ldsLoadLibraryPage('/study/jesus-christ', 'kor');
+  check('exec: library category opens stored list when direct fails',
+    cat.doc === false && cat.order.filter(p => p !== '/study/jesus-christ').length >= 2);
+  /* 2) 저장 자료 없음 + 직접 읽기가 빈 화면(링크만) -> 실패로 떨어져야 한다 */
+  const win2 = makeCtx(function (url) {
+    if (String(url).indexOf('/library-page') >= 0)
+      return Promise.resolve({ ok: true, text: () => Promise.resolve('<html><body></body></html>') });
+    return Promise.resolve({ ok: false, json: () => Promise.reject(new Error('404')) });
+  });
+  let rejected = false;
+  try { await win2.ldsLoadLibraryPage('/study/scriptures/gs', 'kor'); }
+  catch (e) { rejected = true; }
+  check('exec: empty direct page is not treated as success', rejected);
+}
+runLibraryExecutionChecks().then(function () {
+  if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
+  console.log('All final-315 checks passed');
+}).catch(function (e) {
+  console.error('execution checks error', e);
+  process.exit(1);
+});
