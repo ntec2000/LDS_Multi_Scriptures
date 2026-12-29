@@ -1,5 +1,5 @@
 /* ============================================================
-   3.1.5 기준 최종본 수정 (v3.2.6)
+   3.1.5 기준 최종본 수정 (v3.2.7)
    - 장 말머리·서두·요약: 교회 API 링크로 가져오지 않고
      앱에 미리 저장한 assets/chapter-meta.js(한·영)를 사용
    - 음성: 교회 API로 주소를 찾지 않고 앱에 미리 저장한
@@ -328,11 +328,30 @@
   }
   /* 내용이 실제로 있는 페이지인지 판정한다. 직접 읽기가 성공해도
      본문·목록이 비어 있으면(링크만 남는 화면) 실패로 보고 저장 자료로 넘어간다. */
+  /* 이동 경로(자료실·상위 분류·자기 자신)는 카드로 다시 보여 주지 않는다.
+     저장 목록 첫머리에 /study와 자기 경로가 들어 있어 중복 표지가 생겼다. */
+  function visibleListPaths(page, path) {
+    return (page && page.order || []).filter(function (p) {
+      return p && p !== '/study' && p !== path && !(path && path.indexOf(p + '/') === 0);
+    });
+  }
+  window.ldsVisibleLibraryPaths = visibleListPaths;
   function usablePage(page, path) {
     if (!page || !page.order || !page.parts) return false;
     if (page.doc) return page.order.length >= 2;
-    return page.order.filter(function (p) { return p !== path && p !== '/study'; }).length >= 2;
+    return visibleListPaths(page, path).length >= 1;
   }
+  /* 교재 차례가 링크 없는 글 목록(doc+li)으로 저장된 경우.
+     그대로 보여 주면 눌러도 본문으로 넘어가지 않으므로 직접 읽은 링크 목록을 먼저 쓴다. */
+  function isStoredTocDoc(page) {
+    if (!page || !page.doc) return false;
+    var li = page.order.filter(function (id) { return page.parts[id] && page.parts[id].tag === 'li'; }).length;
+    var longP = page.order.filter(function (id) {
+      var p = page.parts[id]; return p && p.tag === 'p' && p.text.length >= 120;
+    }).length;
+    return li >= 3 && longP < 2;
+  }
+  window.ldsIsStoredTocDoc = isStoredTocDoc;
   window.ldsUsableLibraryPage = usablePage;
   /* 저장 자료를 먼저 쓴다(웹·앱·데스크탑 공통). 저장 자료가 없거나 비어 있을 때만
      교회 사이트를 직접 읽고, 직접 읽은 내용도 비어 있으면 실패로 본다.
@@ -348,11 +367,15 @@
   }
   function readPage(path, lang) {
     return fetchStoredPage(path, lang).then(function (page) {
-      if (usablePage(page, path)) return page;
-      throw new Error('stored-empty');
+      if (!usablePage(page, path)) throw new Error('stored-empty');
+      if (!isStoredTocDoc(page)) return page;
+      return fetchPageHtml(path, lang).then(function (html) {
+        var direct = parsePage(html, lang, path);
+        return usablePage(direct, path) && !direct.doc ? direct : page;
+      }).catch(function () { return page; });
     }).catch(function () {
       return fetchPageHtml(path, lang).then(function (html) {
-        var page = parsePage(html, lang);
+        var page = parsePage(html, lang, path);
         if (!usablePage(page, path)) throw new Error('direct-empty');
         return page;
       });
@@ -416,7 +439,7 @@
      이동 경로(breadcrumbs)와 각주·도구만 지운다. */
   var BLOCKS = 'p,h1,h2,h3,h4,h5,h6,li,dt,dd,figcaption';
   function cleanText(el) { return (el.textContent || '').replace(/\s+/g, ' ').trim(); }
-  function parsePage(html, lang) {
+  function parsePage(html, lang, currentPath) {
     var tpl = document.createElement('template');
     tpl.innerHTML = html;
     var main = tpl.content.querySelector('main') || tpl.content;
@@ -439,7 +462,8 @@
         if (el.tagName !== 'A') { if (!el.closest('a')) sec = cleanText(el); return; }
         var p = studyPathOf(el.getAttribute('href') || '');
         var text = cleanText(el.querySelector('[class*="body__title"],.title') || el) || cleanText(el);
-        if (!p || !text || parts[p]) return;
+        if (!p || !text || parts[p] || p === '/study' || p === currentPath ||
+            (currentPath && currentPath.indexOf(p + '/') === 0)) return;
         parts[p] = { text: text, img: cards[p] || '', idx: links.length };
         if (sec) { parts[p].sec = sec; sec = ''; }
         links.push(p);
@@ -447,8 +471,16 @@
       return { doc: false, parts: parts, order: links, cards: cards, lang: lang };
     }
     /* 책·대회·안내서의 차례: 눌러서 들어갈 수 있는 목록 */
-    var manifest = root.querySelector('nav.manifest');
+    var manifest = root.querySelector('nav.manifest,nav[class*="manifest"]');
     if (manifest) return listOf(manifest);
+    /* 차례 링크가 많은 교재 첫 화면은 본문이 아니라 눌러 들어가는 목록이다 */
+    var tocLinks = {};
+    root.querySelectorAll('li a[href]').forEach(function (a) {
+      var p = studyPathOf(a.getAttribute('href') || '');
+      if (p && p !== '/study' && p !== currentPath &&
+          !(currentPath && currentPath.indexOf(p + '/') === 0)) tocLinks[p] = true;
+    });
+    if (Object.keys(tocLinks).length >= 3) return listOf(root);
     /* 본문 판정: article 안쪽만이 아니라 main 전체의 문단을 모은다.
        옛 판정은 article+p[id]가 없으면 링크 목록으로 떨어져 본문이 안 나왔다. */
     var seq = {}, i = 0, longText = 0;
@@ -499,18 +531,28 @@
       esc(label) + ' (' + esc(lang) + ') ↗</a>';
   }
   function catPath(c) { return c[0] === 'notes' ? '/notes' : '/study/' + c[0]; }
+  function bindLibCards(scope) {
+    if (!scope || !scope.querySelectorAll) return;
+    scope.querySelectorAll('[data-lib-open]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        window.ldsFinalLibPath(el.getAttribute('data-lib-open'), el.getAttribute('data-lib-name') || '');
+      });
+    });
+  }
   function renderLibHome(screen) {
     var pair = langs();
     var h = '<div class="lib-wrap"><div class="lib-grid">';
     CATEGORIES.forEach(function (c, i) {
       /* 표지는 교회 공식 라이브러리 그림을 링크로 불러온다. 제목은 아래에 한 번만. */
-      h += '<div class="lib-card" onclick="ldsFinalLibOpen(' + i + ')">' +
-        '<div class="lib-cover" data-lib-cover="' + esc(catPath(c)) + '">' +
-        '<div class="lib-cover-fallback">' + esc(catLabel(c, pair[0])) + '</div></div>' +
-        '<div class="lib-ttl" data-lib-title="' + esc(catPath(c)) + '">' + esc(catLabel(c, pair[0])) + '</div></div>';
+      h += '<button type="button" class="lib-card" data-lib-open="' + esc(catPath(c)) +
+        '" data-lib-name="' + esc(catLabel(c, pair[0])) + '">' +
+        '<span class="lib-cover" data-lib-cover="' + esc(catPath(c)) + '">' +
+        '<span class="lib-cover-fallback" aria-hidden="true">✦</span></span>' +
+        '<span class="lib-ttl" data-lib-title="' + esc(catPath(c)) + '">' + esc(catLabel(c, pair[0])) + '</span></button>';
     });
     h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
     screen.innerHTML = h;
+    bindLibCards(screen);
     /* 공식 자료실 첫 화면에서 표지 그림 주소를 읽어 각 카드에 넣는다 */
     loadPageSlot('/study', pair[0], null).then(function (slot) {
       var page = slot && slot.page;
@@ -604,7 +646,8 @@
           }
         });
       } else {
-        var withImg = main.order.filter(function (p) { return p !== path && main.parts[p].img; });
+        var visible = visibleListPaths(main, path);
+        var withImg = visible.filter(function (p) { return main.parts[p].img; });
         var secondTitle = function (p) {
           var q = other && other.parts[p];
           return q && q.text !== main.parts[p].text
@@ -613,28 +656,29 @@
         var sectioned = main.order.some(function (p) { return main.parts[p].sec; });
         if (withImg.length >= 3 && !sectioned) {
           h += '<div class="lib-grid">';
-          main.order.forEach(function (p) {
-            if (p === path) return;
-            h += '<div class="lib-card" onclick="ldsFinalLibPath(\'' + esc(p) + '\')">' +
-              '<div class="lib-cover">' + (main.parts[p].img
+          visible.forEach(function (p) {
+            h += '<button type="button" class="lib-card" data-lib-open="' + esc(p) +
+              '" data-lib-name="' + esc(main.parts[p].text) + '">' +
+              '<span class="lib-cover">' + (main.parts[p].img
                 ? '<img loading="lazy" decoding="async" alt="" src="' + esc(main.parts[p].img) + '">'
-                : '<div class="lib-cover-fallback">' + esc(main.parts[p].text) + '</div>') + '</div>' +
-              '<div class="lib-ttl">' + esc(main.parts[p].text) + secondTitle(p) + '</div></div>';
+                : '<span class="lib-cover-fallback" aria-hidden="true">✦</span>') + '</span>' +
+              '<span class="lib-ttl">' + esc(main.parts[p].text) + secondTitle(p) + '</span></button>';
           });
           h += '</div>';
         } else {
           h += '<div class="lib-toc">';
-          main.order.forEach(function (p) {
-            if (p === path) return;
+          visible.forEach(function (p) {
             if (main.parts[p].sec) h += '<div class="lib-toc-h">' + esc(main.parts[p].sec) + '</div>';
-            h += '<div class="lib-toc-r" onclick="ldsFinalLibPath(\'' + esc(p) + '\')"><span>' + esc(main.parts[p].text) +
-              secondTitle(p) + '</span><b>›</b></div>';
+            h += '<button type="button" class="lib-toc-r" data-lib-open="' + esc(p) +
+              '" data-lib-name="' + esc(main.parts[p].text) + '" style="width:100%;background:transparent;border:none;border-bottom:1px solid var(--border);font:inherit;text-align:left;color:inherit"><span>' + esc(main.parts[p].text) +
+              secondTitle(p) + '</span><b>›</b></button>';
           });
           h += '</div>';
         }
       }
       h += officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) + '</div>';
       screen.innerHTML = h;
+      bindLibCards(screen);
       if (window.ldsApplyScreenZoom) window.ldsApplyScreenZoom();
       screen.scrollTop = 0;
     });

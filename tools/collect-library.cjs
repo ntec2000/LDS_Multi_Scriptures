@@ -85,7 +85,7 @@ function imgUrlOf(inner) {
 }
 
 /* 앱의 parsePage(assets/v315-final.js)와 같은 모양으로 문단·링크·표지를 뽑는다. */
-function parsePage(html, lang) {
+function parsePage(html, lang, currentPath) {
   let root = html;
   const mainStart = root.search(/<main\b/i);
   if (mainStart >= 0) {
@@ -106,7 +106,7 @@ function parsePage(html, lang) {
 
   /* 책·안내서 차례(<nav class="manifest">)는 본문 문단이 아니라 눌러 들어가는 목록이다.
      문단으로 저장하면 가나다순·ABC순이 순서대로 짝지어져 두 언어가 어긋난다. */
-  const nav = root.match(/<nav class="manifest">([\s\S]*?)<\/nav>/i);
+  const nav = root.match(/<nav\b[^>]*class="[^"]*\bmanifest\b[^"]*"[^>]*>([\s\S]*?)<\/nav>/i);
   if (nav) {
     const list = {}, paths = [];
     let sec = '';
@@ -115,7 +115,7 @@ function parsePage(html, lang) {
       const p = studyPathOf(decodeEntities(m[2]));
       const title = m[3].match(/body__title">([\s\S]*?)<\/div>/i);
       const text = textOf((title ? title[1] : m[3]).replace(/<!--[\s\S]*?-->/g, ''));
-      if (!p || !text || list[p]) continue;
+      if (!p || !text || list[p] || p === '/study' || p === currentPath || (currentPath && currentPath.startsWith(p + '/'))) continue;
       list[p] = { text, img: cards[p] || '', idx: paths.length };
       if (sec) { list[p].sec = sec; sec = ''; }
       paths.push(p);
@@ -123,6 +123,23 @@ function parsePage(html, lang) {
     return { doc: false, parts: list, order: paths, cards, lang };
   }
 
+  const tocLinks = new Set();
+  for (const m of root.matchAll(/<li\b[^>]*>[\s\S]*?<a\b[^>]*\bhref="([^"]*)"/gi)) {
+    const p = studyPathOf(decodeEntities(m[1]));
+    if (p && p !== '/study' && p !== currentPath && !(currentPath && currentPath.startsWith(p + '/'))) tocLinks.add(p);
+  }
+  if (tocLinks.size >= 3) {
+    const linkParts = {}, links = [];
+    for (const m of root.matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+      const p = studyPathOf(decodeEntities(m[1]));
+      const text = textOf(m[2]);
+      if (!p || !text || linkParts[p] || p === '/study' || p === currentPath ||
+          (currentPath && currentPath.startsWith(p + '/'))) continue;
+      linkParts[p] = { text, img: cards[p] || '', idx: links.length };
+      links.push(p);
+    }
+    return { doc: false, parts: linkParts, order: links, cards, lang };
+  }
   const parts = {}, order = [], seq = {};
   let i = 0, longText = 0;
   const blockRe = /<(p|h1|h2|h3|h4|h5|h6|li|dt|dd|figcaption)\b([^>]*)>([\s\S]*?)<\/\1>/gi;
@@ -150,7 +167,7 @@ function parsePage(html, lang) {
   for (const m of root.matchAll(/<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)) {
     const p = studyPathOf(decodeEntities(m[1]));
     const text = textOf(m[2]);
-    if (!p || !text || linkParts[p]) continue;
+    if (!p || !text || linkParts[p] || p === '/study' || p === currentPath || (currentPath && currentPath.startsWith(p + '/'))) continue;
     linkParts[p] = { text, img: cards[p] || '', idx: links.length };
     links.push(p);
   }
@@ -201,7 +218,7 @@ async function main() {
     for (const lang of LANGS) {
       try {
         const { url, html } = await fetchPage(p, lang);
-        pages[lang] = parsePage(html, lang);
+        pages[lang] = parsePage(html, lang, p);
         sources[lang] = url;
       } catch (e) {
         console.error('FAIL', p, lang, e.message);

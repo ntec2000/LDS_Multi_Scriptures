@@ -238,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.2.7',d:'2026.12',g:'v3.1',eng:['Library contents open as tappable lists so each lesson text opens in the first/second languages; duplicate Library cover cards removed','Left menu redesigned with grouped sections and clear icons'],kor:['자료실 교재 차례를 눌러 들어가는 목록으로 열어 각 공과 본문이 제1 언어 위·제2 언어 아래로 열림, 중복 표지 카드 제거','왼쪽 메뉴를 구역별로 나누고 아이콘을 분명하게 다시 디자인']},
   {v:'v3.2.6',d:'2026.12',g:'v3.1',eng:['Library sub-items under each category are now pre-stored in the app, so their text opens inside the app in the first/second languages even when the Church site cannot be reached'],kor:['자료실 분류 아래 하위 항목까지 앱에 미리 저장해, 교회 사이트에 접속이 안 돼도 본문이 앱 안에서 제1 언어 위·제2 언어 아래로 열림']},
   {v:'v3.2.5',d:'2026.12',g:'v3.1',eng:['Library books, conference sessions and Guide topics open inside the app paragraph by paragraph in both languages (contents and entries were being removed while reading the page)','Guide to the Scriptures list pairs the right Korean and English topics, and each topic can be opened','Pretendard is the built-in default font; the font you pick applies to the whole app','Bottom bar sits on the bottom edge with the 3.1.5 height'],kor:['자료실의 책·대회·안내서 항목이 앱 안에서 두 언어로 문단별 표시됨(페이지를 읽을 때 차례와 본문을 지우던 오류 수정)','경전 안내서 목록의 한국어·영어 짝을 바로잡고 주제를 눌러 열 수 있게 함','기본 글꼴 프리텐다드 내장, 설정에서 고른 글꼴은 앱 전체에 적용','하단 바를 화면 맨 아래에 붙이고 3.1.5 높이로 복원']},
   {v:'v3.2.4',d:'2026.12',g:'v3.1',eng:['Fixed the app being treated as web when the shell has no bridge, which added safe-area space under the bottom bar icons','In the app the Library never shows a CORS/link-only screen; items outside the stored range open the stored section list','About screen shows the installed version large'],kor:['셸에 다리가 없을 때 앱이 웹으로 판정돼 하단 바 아이콘 아래 안전 영역 여백이 벌어지던 문제 수정','앱 안 자료실에서는 CORS·링크만 있는 화면이 나오지 않고, 저장 범위 밖 자료는 저장된 상위 목록이 열림','정보 화면에 설치 버전을 크게 표시']},
@@ -362,7 +363,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">'+t('app_title')+'</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.6 (3.1.5 기준 최종본)</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.7 (3.1.5 기준 최종본)</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
     '<div class="about-desc" style="text-align:left">'+
