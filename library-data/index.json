@@ -13,52 +13,76 @@
     "eng": 20
    }
   },
-  "/study/scriptures/gs": {
-   "file": "study__scriptures__gs.json",
+  "/study/adults": {
+   "file": "study__adults.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
     "eng"
    ],
    "entries": {
-    "kor": 952,
-    "eng": 958
+    "kor": 7,
+    "eng": 8
    }
   },
-  "/study/jesus-christ": {
-   "file": "study__jesus-christ.json",
+  "/study/archived-content": {
+   "file": "study__archived-content.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
     "eng"
    ],
    "entries": {
-    "kor": 10,
-    "eng": 11
-   }
-  },
-  "/study/scriptures": {
-   "file": "study__scriptures.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 14,
-    "eng": 16
-   }
-  },
-  "/study/general-conference": {
-   "file": "study__general-conference.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 10,
+    "kor": 12,
     "eng": 12
+   }
+  },
+  "/study/books-and-lessons": {
+   "file": "study__books-and-lessons.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 20
+   }
+  },
+  "/study/caring-for-those-in-need": {
+   "file": "study__caring-for-those-in-need.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 10
+   }
+  },
+  "/study/children": {
+   "file": "study__children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 15
+   }
+  },
+  "/study/church-history": {
+   "file": "study__church-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 11
    }
   },
   "/study/come-follow-me": {
@@ -73,15 +97,15 @@
     "eng": 9
    }
   },
-  "/study/music": {
-   "file": "study__music.json",
+  "/study/general-conference": {
+   "file": "study__general-conference.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
     "eng"
    ],
    "entries": {
-    "kor": 9,
+    "kor": 10,
     "eng": 12
    }
   },
@@ -97,64 +121,16 @@
     "eng": 9
    }
   },
-  "/study/magazines": {
-   "file": "study__magazines.json",
+  "/study/jesus-christ": {
+   "file": "study__jesus-christ.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
     "eng"
    ],
    "entries": {
-    "kor": 7,
-    "eng": 8
-   }
-  },
-  "/study/books-and-lessons": {
-   "file": "study__books-and-lessons.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 15,
-    "eng": 20
-   }
-  },
-  "/study/manual/gospel-topics": {
-   "file": "study__manual__gospel-topics.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 255,
-    "eng": 298
-   }
-  },
-  "/study/church-history": {
-   "file": "study__church-history.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 9,
+    "kor": 10,
     "eng": 11
-   }
-  },
-  "/study/videos-and-images": {
-   "file": "study__videos-and-images.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 14,
-    "eng": 17
    }
   },
   "/study/life-help": {
@@ -169,32 +145,8 @@
     "eng": 28
    }
   },
-  "/study/children": {
-   "file": "study__children.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 13,
-    "eng": 15
-   }
-  },
-  "/study/youth": {
-   "file": "study__youth.json",
-   "collectedAt": "2026-12-29",
-   "langs": [
-    "kor",
-    "eng"
-   ],
-   "entries": {
-    "kor": 11,
-    "eng": 11
-   }
-  },
-  "/study/adults": {
-   "file": "study__adults.json",
+  "/study/magazines": {
+   "file": "study__magazines.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
@@ -205,16 +157,52 @@
     "eng": 8
    }
   },
-  "/study/caring-for-those-in-need": {
-   "file": "study__caring-for-those-in-need.json",
+  "/study/manual/gospel-topics": {
+   "file": "study__manual__gospel-topics.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
     "eng"
    ],
    "entries": {
-    "kor": 8,
-    "eng": 10
+    "kor": 255,
+    "eng": 298
+   }
+  },
+  "/study/music": {
+   "file": "study__music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 12
+   }
+  },
+  "/study/scriptures": {
+   "file": "study__scriptures.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 16
+   }
+  },
+  "/study/scriptures/gs": {
+   "file": "study__scriptures__gs.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 952,
+    "eng": 958
    }
   },
   "/study/sharing-the-gospel": {
@@ -241,8 +229,846 @@
     "eng": 11
    }
   },
-  "/study/archived-content": {
-   "file": "study__archived-content.json",
+  "/study/videos-and-images": {
+   "file": "study__videos-and-images.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 17
+   }
+  },
+  "/study/youth": {
+   "file": "study__youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/adults/men": {
+   "file": "study__adults__men.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/adults/single-adults": {
+   "file": "study__adults__single-adults.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/adults/new-or-returning-members": {
+   "file": "study__adults__new-or-returning-members.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/adults/women": {
+   "file": "study__adults__women.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 12
+   }
+  },
+  "/study/adults/young-adults": {
+   "file": "study__adults__young-adults.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 7
+   }
+  },
+  "/study/archived-content/come-follow-me": {
+   "file": "study__archived-content__come-follow-me.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 22
+   }
+  },
+  "/study/adults/military-members": {
+   "file": "study__adults__military-members.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/archived-content/media": {
+   "file": "study__archived-content__media.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 10
+   }
+  },
+  "/study/archived-content/handbooks-and-callings": {
+   "file": "study__archived-content__handbooks-and-callings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 25
+   }
+  },
+  "/study/archived-content/other-resources": {
+   "file": "study__archived-content__other-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 26
+   }
+  },
+  "/study/archived-content/primary": {
+   "file": "study__archived-content__primary.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 18
+   }
+  },
+  "/study/archived-content/self-reliance": {
+   "file": "study__archived-content__self-reliance.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/archived-content/sharing-the-gospel": {
+   "file": "study__archived-content__sharing-the-gospel.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 11
+   }
+  },
+  "/study/archived-content/seminaries-and-institutes": {
+   "file": "study__archived-content__seminaries-and-institutes.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/archived-content/sunday-school-gospel-doctrine": {
+   "file": "study__archived-content__sunday-school-gospel-doctrine.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 11
+   }
+  },
+  "/study/archived-content/youth": {
+   "file": "study__archived-content__youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 17
+   }
+  },
+  "/study/books-and-lessons/church-history": {
+   "file": "study__books-and-lessons__church-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 12
+   }
+  },
+  "/study/books-and-lessons/family-resources": {
+   "file": "study__books-and-lessons__family-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 10
+   }
+  },
+  "/study/books-and-lessons/institute": {
+   "file": "study__books-and-lessons__institute.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 8
+   }
+  },
+  "/study/books-and-lessons/mission-preparation": {
+   "file": "study__books-and-lessons__mission-preparation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 7
+   }
+  },
+  "/study/books-and-lessons/relief-society-and-elders-quorum": {
+   "file": "study__books-and-lessons__relief-society-and-elders-quorum.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/books-and-lessons/scripture-helps": {
+   "file": "study__books-and-lessons__scripture-helps.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/books-and-lessons/interfaith-relations": {
+   "file": "study__books-and-lessons__interfaith-relations.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/books-and-lessons/self-reliance-resources": {
+   "file": "study__books-and-lessons__self-reliance-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 15
+   }
+  },
+  "/study/books-and-lessons/seminary": {
+   "file": "study__books-and-lessons__seminary.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 16
+   }
+  },
+  "/study/books-and-lessons/religious-freedom": {
+   "file": "study__books-and-lessons__religious-freedom.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/books-and-lessons/teaching-and-learning": {
+   "file": "study__books-and-lessons__teaching-and-learning.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/books-and-lessons/teachings-of-presidents": {
+   "file": "study__books-and-lessons__teachings-of-presidents.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 20
+   }
+  },
+  "/study/books-and-lessons/temple-preparation": {
+   "file": "study__books-and-lessons__temple-preparation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 6
+   }
+  },
+  "/study/caring-for-those-in-need/help-with-lifes-challenges": {
+   "file": "study__caring-for-those-in-need__help-with-lifes-challenges.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 14
+   }
+  },
+  "/study/books-and-lessons/succeed-in-school": {
+   "file": "study__books-and-lessons__succeed-in-school.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/caring-for-those-in-need/programs-and-services": {
+   "file": "study__caring-for-those-in-need__programs-and-services.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 7
+   }
+  },
+  "/study/caring-for-those-in-need/resources-for-leaders": {
+   "file": "study__caring-for-those-in-need__resources-for-leaders.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 9
+   }
+  },
+  "/study/caring-for-those-in-need/self-reliance-resources": {
+   "file": "study__caring-for-those-in-need__self-reliance-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 15
+   }
+  },
+  "/study/children/coloring-books": {
+   "file": "study__children__coloring-books.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/caring-for-those-in-need/justserve": {
+   "file": "study__caring-for-those-in-need__justserve.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 13
+   }
+  },
+  "/study/caring-for-those-in-need/temporal-preparedness-resources": {
+   "file": "study__caring-for-those-in-need__temporal-preparedness-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 10
+   }
+  },
+  "/study/children/friend": {
+   "file": "study__children__friend.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 74
+   }
+  },
+  "/study/children/scripture-stories": {
+   "file": "study__children__scripture-stories.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/children/videos-for-children": {
+   "file": "study__children__videos-for-children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 8
+   }
+  },
+  "/study/children/new-2027-resources": {
+   "file": "study__children__new-2027-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/church-history/doctrine-and-covenants-study": {
+   "file": "study__church-history__doctrine-and-covenants-study.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 6
+   }
+  },
+  "/study/church-history/saints": {
+   "file": "study__church-history__saints.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/come-follow-me/additional-resources-for-teaching-children-2027": {
+   "file": "study__come-follow-me__additional-resources-for-teaching-children-2027.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 1,
+    "eng": 1
+   }
+  },
+  "/study/come-follow-me/additional-resources-for-teaching-children-2026": {
+   "file": "study__come-follow-me__additional-resources-for-teaching-children-2026.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 1
+   }
+  },
+  "/study/church-history/womens-history": {
+   "file": "study__church-history__womens-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 7
+   }
+  },
+  "/study/come-follow-me/previous-years": {
+   "file": "study__come-follow-me__previous-years.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/friend/2023/08-se": {
+   "file": "study__friend__2023__08-se.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 31
+   }
+  },
+  "/study/general-conference/20002009": {
+   "file": "study__general-conference__20002009.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/general-conference/19901999": {
+   "file": "study__general-conference__19901999.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 23
+   }
+  },
+  "/study/general-conference/20202024": {
+   "file": "study__general-conference__20202024.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 13
+   }
+  },
+  "/study/general-conference/20102019": {
+   "file": "study__general-conference__20102019.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/general-conference/19711979": {
+   "file": "study__general-conference__19711979.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 21
+   }
+  },
+  "/study/general-conference/19801989": {
+   "file": "study__general-conference__19801989.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 23
+   }
+  },
+  "/study/general-conference/2025/04": {
+   "file": "study__general-conference__2025__04.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 35,
+    "eng": 35
+   }
+  },
+  "/study/general-conference/2025/10": {
+   "file": "study__general-conference__2025__10.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 36,
+    "eng": 36
+   }
+  },
+  "/study/general-conference/2026/10": {
+   "file": "study__general-conference__2026__10.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 39,
+    "eng": 39
+   }
+  },
+  "/study/handbooks-and-callings/leadership-instruction": {
+   "file": "study__handbooks-and-callings__leadership-instruction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/general-conference/2026/04": {
+   "file": "study__general-conference__2026__04.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 38,
+    "eng": 38
+   }
+  },
+  "/study/handbooks-and-callings/mission-callings": {
+   "file": "study__handbooks-and-callings__mission-callings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 21
+   }
+  },
+  "/study/handbooks-and-callings/seminaries-and-institutes": {
+   "file": "study__handbooks-and-callings__seminaries-and-institutes.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 13
+   }
+  },
+  "/study/handbooks-and-callings/ward-or-branch-callings": {
+   "file": "study__handbooks-and-callings__ward-or-branch-callings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 20
+   }
+  },
+  "/study/history/global-histories": {
+   "file": "study__history__global-histories.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 479
+   }
+  },
+  "/study/handbooks-and-callings/stake-or-district-callings": {
+   "file": "study__handbooks-and-callings__stake-or-district-callings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 16
+   }
+  },
+  "/study/history/topics": {
+   "file": "study__history__topics.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 94
+   }
+  },
+  "/study/jesus-christ/bible-videos": {
+   "file": "study__jesus-christ__bible-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/jesus-christ/christmas-videos": {
+   "file": "study__jesus-christ__christmas-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/life-help/abuse": {
+   "file": "study__life-help__abuse.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/life-help/disabilities": {
+   "file": "study__life-help__disabilities.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 10
+   }
+  },
+  "/study/life-help/english-learning": {
+   "file": "study__life-help__english-learning.json",
    "collectedAt": "2026-12-29",
    "langs": [
     "kor",
@@ -251,6 +1077,4880 @@
    "entries": {
     "kor": 12,
     "eng": 12
+   }
+  },
+  "/study/life-help/mental-health": {
+   "file": "study__life-help__mental-health.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/life-help/parenting": {
+   "file": "study__life-help__parenting.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/life-help/addiction": {
+   "file": "study__life-help__addiction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 11
+   }
+  },
+  "/study/life-help/prison-ministry": {
+   "file": "study__life-help__prison-ministry.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/life-help/pornography": {
+   "file": "study__life-help__pornography.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 7
+   }
+  },
+  "/study/life-help/same-sex-attraction": {
+   "file": "study__life-help__same-sex-attraction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/life-help/hope": {
+   "file": "study__life-help__hope.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/life-help/suicide": {
+   "file": "study__life-help__suicide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/magazines/about-the-magazines": {
+   "file": "study__magazines__about-the-magazines.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 12,
+    "eng": 13
+   }
+  },
+  "/study/life-help/transgender": {
+   "file": "study__life-help__transgender.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/magazines/for-the-strength-of-youth": {
+   "file": "study__magazines__for-the-strength-of-youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 23
+   }
+  },
+  "/study/magazines/friend": {
+   "file": "study__magazines__friend.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 74
+   }
+  },
+  "/study/magazines/ya-weekly": {
+   "file": "study__magazines__ya-weekly.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/about-family-history/about-family-history": {
+   "file": "study__manual__about-family-history__about-family-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/magazines/liahona": {
+   "file": "study__magazines__liahona.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 34,
+    "eng": 68
+   }
+  },
+  "/study/magazines/ensign-19712020": {
+   "file": "study__magazines__ensign-19712020.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 53
+   }
+  },
+  "/study/manual/about-the-scriptures": {
+   "file": "study__manual__about-the-scriptures.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/manual/behold-your-little-ones-nursery-manual": {
+   "file": "study__manual__behold-your-little-ones-nursery-manual.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 42,
+    "eng": 15
+   }
+  },
+  "/study/manual/activity-ideas": {
+   "file": "study__manual__activity-ideas.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 3,
+    "eng": 33
+   }
+  },
+  "/study/manual/adoption/adoption": {
+   "file": "study__manual__adoption__adoption.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/childrens-songbook": {
+   "file": "study__manual__childrens-songbook.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 122,
+    "eng": 11
+   }
+  },
+  "/study/manual/caring-for-those-in-need-annual-report-2021": {
+   "file": "study__manual__caring-for-those-in-need-annual-report-2021.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/come-follow-me-for-home-and-church-new-testament-2027": {
+   "file": "study__manual__come-follow-me-for-home-and-church-new-testament-2027.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 58,
+    "eng": 59
+   }
+  },
+  "/study/manual/come-follow-me-for-home-and-church-old-testament-2026": {
+   "file": "study__manual__come-follow-me-for-home-and-church-old-testament-2026.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 27
+   }
+  },
+  "/study/manual/child-nutrition/child-nutrition": {
+   "file": "study__manual__child-nutrition__child-nutrition.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/53-appendix-a": {
+   "file": "study__manual__come-follow-me-for-home-and-church-old-testament-2026__53-appendix-a.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/54-appendix-b": {
+   "file": "study__manual__come-follow-me-for-home-and-church-old-testament-2026__54-appendix-b.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 48,
+    "eng": 49
+   }
+  },
+  "/study/manual/christmas-study-plan-2024": {
+   "file": "study__manual__christmas-study-plan-2024.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor"
+   ],
+   "entries": {
+    "kor": 9
+   }
+  },
+  "/study/manual/come-follow-me-for-home-and-church-old-testament-2026/55-appendix-c": {
+   "file": "study__manual__come-follow-me-for-home-and-church-old-testament-2026__55-appendix-c.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 39,
+    "eng": 39
+   }
+  },
+  "/study/manual/families-and-temples": {
+   "file": "study__manual__families-and-temples.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 17,
+    "eng": 5
+   }
+  },
+  "/study/manual/divorce/divorce": {
+   "file": "study__manual__divorce__divorce.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/education/education": {
+   "file": "study__manual__education__education.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/familysearch/familysearch": {
+   "file": "study__manual__familysearch__familysearch.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 9
+   }
+  },
+  "/study/manual/employment": {
+   "file": "study__manual__employment.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 8
+   }
+  },
+  "/study/manual/for-the-strength-of-youth": {
+   "file": "study__manual__for-the-strength-of-youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 19,
+    "eng": 4
+   }
+  },
+  "/study/manual/family/family": {
+   "file": "study__manual__family__family.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/first-vision-accounts": {
+   "file": "study__manual__first-vision-accounts.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/manual/for-the-strength-of-youth-conferences/for-the-strength-of-youth-conferences": {
+   "file": "study__manual__for-the-strength-of-youth-conferences__for-the-strength-of-youth-conferences.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/general-handbook": {
+   "file": "study__manual__general-handbook.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 346
+   }
+  },
+  "/study/manual/finances/finances": {
+   "file": "study__manual__finances__finances.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 18
+   }
+  },
+  "/study/manual/gospel-art-book": {
+   "file": "study__manual__gospel-art-book.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 10
+   }
+  },
+  "/study/manual/general-handbook-selections": {
+   "file": "study__manual__general-handbook-selections.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 12,
+    "eng": 164
+   }
+  },
+  "/study/manual/gospel-principles": {
+   "file": "study__manual__gospel-principles.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 54,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-foundations-digital-resource": {
+   "file": "study__manual__gospel-foundations-digital-resource.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 19,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics-essays": {
+   "file": "study__manual__gospel-topics-essays.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 19,
+    "eng": 17
+   }
+  },
+  "/study/manual/gospel-topics/abortion": {
+   "file": "study__manual__gospel-topics__abortion.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 19
+   }
+  },
+  "/study/manual/gospel-topics/abraham-book-of": {
+   "file": "study__manual__gospel-topics__abraham-book-of.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 39,
+    "eng": 39
+   }
+  },
+  "/study/manual/gospel-topics/aaronic-priesthood-study-guide": {
+   "file": "study__manual__gospel-topics__aaronic-priesthood-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/aaronic-priesthood": {
+   "file": "study__manual__gospel-topics__aaronic-priesthood.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 16
+   }
+  },
+  "/study/manual/gospel-topics/abrahamic-covenant": {
+   "file": "study__manual__gospel-topics__abrahamic-covenant.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/abuse": {
+   "file": "study__manual__gospel-topics__abuse.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/addiction": {
+   "file": "study__manual__gospel-topics__addiction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/adoption": {
+   "file": "study__manual__gospel-topics__adoption.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/adversity": {
+   "file": "study__manual__gospel-topics__adversity.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/agency-and-accountability": {
+   "file": "study__manual__gospel-topics__agency-and-accountability.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/agency-and-accountability-study-guide": {
+   "file": "study__manual__gospel-topics__agency-and-accountability-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/apostasy": {
+   "file": "study__manual__gospel-topics__apostasy.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/apostle": {
+   "file": "study__manual__gospel-topics__apostle.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/are-mormons-christian": {
+   "file": "study__manual__gospel-topics__are-mormons-christian.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/articles-of-faith": {
+   "file": "study__manual__gospel-topics__articles-of-faith.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/atonement-of-jesus-christ": {
+   "file": "study__manual__gospel-topics__atonement-of-jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 42,
+    "eng": 43
+   }
+  },
+  "/study/manual/gospel-topics/atonement-of-jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__atonement-of-jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 35,
+    "eng": 36
+   }
+  },
+  "/study/manual/gospel-topics/baptism": {
+   "file": "study__manual__gospel-topics__baptism.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/baptisms-for-the-dead": {
+   "file": "study__manual__gospel-topics__baptisms-for-the-dead.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/baptism-study-guide": {
+   "file": "study__manual__gospel-topics__baptism-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 30,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/becoming-like-god": {
+   "file": "study__manual__gospel-topics__becoming-like-god.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/bible": {
+   "file": "study__manual__gospel-topics__bible.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 16
+   }
+  },
+  "/study/manual/gospel-topics/bible-inerrancy-of": {
+   "file": "study__manual__gospel-topics__bible-inerrancy-of.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/bible-study-guide": {
+   "file": "study__manual__gospel-topics__bible-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/birth-control": {
+   "file": "study__manual__gospel-topics__birth-control.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/bishop": {
+   "file": "study__manual__gospel-topics__bishop.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/birth-of-jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__birth-of-jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/book-of-mormon-geography": {
+   "file": "study__manual__gospel-topics__book-of-mormon-geography.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/book-of-mormon-and-dna-studies": {
+   "file": "study__manual__gospel-topics__book-of-mormon-and-dna-studies.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/book-of-mormon": {
+   "file": "study__manual__gospel-topics__book-of-mormon.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/book-of-mormon-study-guide": {
+   "file": "study__manual__gospel-topics__book-of-mormon-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 32
+   }
+  },
+  "/study/manual/gospel-topics/book-of-mormon-translation": {
+   "file": "study__manual__gospel-topics__book-of-mormon-translation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 38,
+    "eng": 38
+   }
+  },
+  "/study/manual/gospel-topics/blessing": {
+   "file": "study__manual__gospel-topics__blessing.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/caring-for-those-in-need-study-guide": {
+   "file": "study__manual__gospel-topics__caring-for-those-in-need-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 30,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/celestial-kingdom": {
+   "file": "study__manual__gospel-topics__celestial-kingdom.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/charity-study-guide": {
+   "file": "study__manual__gospel-topics__charity-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/charity": {
+   "file": "study__manual__gospel-topics__charity.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/chastity": {
+   "file": "study__manual__gospel-topics__chastity.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 25,
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/children": {
+   "file": "study__manual__gospel-topics__children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/children-of-god-study-guide": {
+   "file": "study__manual__gospel-topics__children-of-god-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/chastity-study-guide": {
+   "file": "study__manual__gospel-topics__chastity-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/christmas": {
+   "file": "study__manual__gospel-topics__christmas.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/manual/gospel-topics/church-financial-administration": {
+   "file": "study__manual__gospel-topics__church-financial-administration.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 52,
+    "eng": 52
+   }
+  },
+  "/study/manual/gospel-topics/commandments-study-guide": {
+   "file": "study__manual__gospel-topics__commandments-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/church-organization-study-guide": {
+   "file": "study__manual__gospel-topics__church-organization-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 32
+   }
+  },
+  "/study/manual/gospel-topics/church-councils": {
+   "file": "study__manual__gospel-topics__church-councils.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/conscience": {
+   "file": "study__manual__gospel-topics__conscience.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/consecration-study-guide": {
+   "file": "study__manual__gospel-topics__consecration-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/consecration": {
+   "file": "study__manual__gospel-topics__consecration.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/conversion": {
+   "file": "study__manual__gospel-topics__conversion.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 15
+   }
+  },
+  "/study/manual/gospel-topics/conversion-study-guide": {
+   "file": "study__manual__gospel-topics__conversion-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/council-in-heaven": {
+   "file": "study__manual__gospel-topics__council-in-heaven.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/covenant-study-guide": {
+   "file": "study__manual__gospel-topics__covenant-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/creation": {
+   "file": "study__manual__gospel-topics__creation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/covenant": {
+   "file": "study__manual__gospel-topics__covenant.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/creation-study-guide": {
+   "file": "study__manual__gospel-topics__creation-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/cross": {
+   "file": "study__manual__gospel-topics__cross.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/dating-and-courtship": {
+   "file": "study__manual__gospel-topics__dating-and-courtship.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/deacon": {
+   "file": "study__manual__gospel-topics__deacon.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 36
+   }
+  },
+  "/study/manual/gospel-topics/death-physical": {
+   "file": "study__manual__gospel-topics__death-physical.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/death-spiritual": {
+   "file": "study__manual__gospel-topics__death-spiritual.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/disability": {
+   "file": "study__manual__gospel-topics__disability.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/dispensations": {
+   "file": "study__manual__gospel-topics__dispensations.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/diversity-and-unity": {
+   "file": "study__manual__gospel-topics__diversity-and-unity.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/doctrine-and-covenants": {
+   "file": "study__manual__gospel-topics__doctrine-and-covenants.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/debt": {
+   "file": "study__manual__gospel-topics__debt.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 34
+   }
+  },
+  "/study/manual/gospel-topics/education": {
+   "file": "study__manual__gospel-topics__education.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/easter": {
+   "file": "study__manual__gospel-topics__easter.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/elder": {
+   "file": "study__manual__gospel-topics__elder.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/emergency-preparedness": {
+   "file": "study__manual__gospel-topics__emergency-preparedness.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 41,
+    "eng": 41
+   }
+  },
+  "/study/manual/gospel-topics/divorce": {
+   "file": "study__manual__gospel-topics__divorce.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 31
+   }
+  },
+  "/study/manual/gospel-topics/employment": {
+   "file": "study__manual__gospel-topics__employment.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/emergency-response": {
+   "file": "study__manual__gospel-topics__emergency-response.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 40,
+    "eng": 43
+   }
+  },
+  "/study/manual/gospel-topics/endowment": {
+   "file": "study__manual__gospel-topics__endowment.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/endowment-and-sealing-study-guide": {
+   "file": "study__manual__gospel-topics__endowment-and-sealing-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/environmental-stewardship-and-conservation": {
+   "file": "study__manual__gospel-topics__environmental-stewardship-and-conservation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/endure-to-the-end-study-guide": {
+   "file": "study__manual__gospel-topics__endure-to-the-end-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/eternal-life": {
+   "file": "study__manual__gospel-topics__eternal-life.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/manual/gospel-topics/eternal-life-study-guide": {
+   "file": "study__manual__gospel-topics__eternal-life-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/faith-in-jesus-christ": {
+   "file": "study__manual__gospel-topics__faith-in-jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 16
+   }
+  },
+  "/study/manual/gospel-topics/everlasting-covenant-study-guide": {
+   "file": "study__manual__gospel-topics__everlasting-covenant-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 30,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/faith-in-jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__faith-in-jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/fall-of-adam-and-eve-study-guide": {
+   "file": "study__manual__gospel-topics__fall-of-adam-and-eve-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 31
+   }
+  },
+  "/study/manual/gospel-topics/fall-of-adam-and-eve": {
+   "file": "study__manual__gospel-topics__fall-of-adam-and-eve.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/family": {
+   "file": "study__manual__gospel-topics__family.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 16
+   }
+  },
+  "/study/manual/gospel-topics/family-councils": {
+   "file": "study__manual__gospel-topics__family-councils.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/family-history": {
+   "file": "study__manual__gospel-topics__family-history.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/family-history-study-guide": {
+   "file": "study__manual__gospel-topics__family-history-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/family-study-guide": {
+   "file": "study__manual__gospel-topics__family-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/fasting-and-fast-offerings": {
+   "file": "study__manual__gospel-topics__fasting-and-fast-offerings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 54,
+    "eng": 64
+   }
+  },
+  "/study/manual/gospel-topics/family-finances": {
+   "file": "study__manual__gospel-topics__family-finances.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/fasting-and-fast-offerings-study-guide": {
+   "file": "study__manual__gospel-topics__fasting-and-fast-offerings-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/family-home-evening": {
+   "file": "study__manual__gospel-topics__family-home-evening.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/first-presidency": {
+   "file": "study__manual__gospel-topics__first-presidency.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 15
+   }
+  },
+  "/study/manual/gospel-topics/first-vision": {
+   "file": "study__manual__gospel-topics__first-vision.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 12,
+    "eng": 12
+   }
+  },
+  "/study/manual/gospel-topics/first-vision-accounts": {
+   "file": "study__manual__gospel-topics__first-vision-accounts.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 37,
+    "eng": 37
+   }
+  },
+  "/study/manual/gospel-topics/first-vision-study-guide": {
+   "file": "study__manual__gospel-topics__first-vision-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/foreordination": {
+   "file": "study__manual__gospel-topics__foreordination.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/forgiveness-study-guide": {
+   "file": "study__manual__gospel-topics__forgiveness-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/forgiveness": {
+   "file": "study__manual__gospel-topics__forgiveness.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 17,
+    "eng": 18
+   }
+  },
+  "/study/manual/gospel-topics/gambling": {
+   "file": "study__manual__gospel-topics__gambling.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/food-storage": {
+   "file": "study__manual__gospel-topics__food-storage.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/garments": {
+   "file": "study__manual__gospel-topics__garments.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/gathering-of-israel-study-guide": {
+   "file": "study__manual__gospel-topics__gathering-of-israel-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 31
+   }
+  },
+  "/study/manual/gospel-topics/god-the-father": {
+   "file": "study__manual__gospel-topics__god-the-father.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 17,
+    "eng": 17
+   }
+  },
+  "/study/manual/gospel-topics/gifts-of-the-spirit-study-guide": {
+   "file": "study__manual__gospel-topics__gifts-of-the-spirit-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/godhead": {
+   "file": "study__manual__gospel-topics__godhead.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/god-the-father-study-guide": {
+   "file": "study__manual__gospel-topics__god-the-father-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/gold-plates": {
+   "file": "study__manual__gospel-topics__gold-plates.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/gospel": {
+   "file": "study__manual__gospel-topics__gospel.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/grace": {
+   "file": "study__manual__gospel-topics__grace.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/grace-study-guide": {
+   "file": "study__manual__gospel-topics__grace-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/godhead-study-guide": {
+   "file": "study__manual__gospel-topics__godhead-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 19,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/gratitude": {
+   "file": "study__manual__gospel-topics__gratitude.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/happiness": {
+   "file": "study__manual__gospel-topics__happiness.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/health": {
+   "file": "study__manual__gospel-topics__health.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/heavenly-parents": {
+   "file": "study__manual__gospel-topics__heavenly-parents.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/heaven": {
+   "file": "study__manual__gospel-topics__heaven.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 17,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/hell": {
+   "file": "study__manual__gospel-topics__hell.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/01-introduction-helping-others": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__01-introduction-helping-others.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/grief": {
+   "file": "study__manual__gospel-topics__grief.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 44
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/02-respond-with-love": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__02-respond-with-love.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/03-listen-with-humility": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__03-listen-with-humility.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/04-trust-in-the-lord": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__04-trust-in-the-lord.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/05-nourish-your-own-faith": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__05-nourish-your-own-faith.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/helping-others-with-their-questions/06-assist-them-throughout-their-journey": {
+   "file": "study__manual__gospel-topics__helping-others-with-their-questions__06-assist-them-throughout-their-journey.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/holy-ghost": {
+   "file": "study__manual__gospel-topics__holy-ghost.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/holy-ghost-gift-study-guide": {
+   "file": "study__manual__gospel-topics__holy-ghost-gift-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 25,
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/high-council": {
+   "file": "study__manual__gospel-topics__high-council.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 18
+   }
+  },
+  "/study/manual/gospel-topics/home-evening": {
+   "file": "study__manual__gospel-topics__home-evening.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/high-priest": {
+   "file": "study__manual__gospel-topics__high-priest.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/holy-ghost-study-guide": {
+   "file": "study__manual__gospel-topics__holy-ghost-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 19
+   }
+  },
+  "/study/manual/gospel-topics/honesty": {
+   "file": "study__manual__gospel-topics__honesty.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/hope-study-guide": {
+   "file": "study__manual__gospel-topics__hope-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/humility": {
+   "file": "study__manual__gospel-topics__humility.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/jesus-christ": {
+   "file": "study__manual__gospel-topics__jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/jesus-christ-chosen-as-savior": {
+   "file": "study__manual__gospel-topics__jesus-christ-chosen-as-savior.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/joseph-smith": {
+   "file": "study__manual__gospel-topics__joseph-smith.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/joseph-smith-study-guide": {
+   "file": "study__manual__gospel-topics__joseph-smith-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/joseph-smiths-teachings-about-priesthood-temple-women": {
+   "file": "study__manual__gospel-topics__joseph-smiths-teachings-about-priesthood-temple-women.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/joseph-smiths-character": {
+   "file": "study__manual__gospel-topics__joseph-smiths-character.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 52,
+    "eng": 52
+   }
+  },
+  "/study/manual/gospel-topics/hope": {
+   "file": "study__manual__gospel-topics__hope.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/judging-others-study-guide": {
+   "file": "study__manual__gospel-topics__judging-others-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/kingdoms-of-glory": {
+   "file": "study__manual__gospel-topics__kingdoms-of-glory.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/judging-others": {
+   "file": "study__manual__gospel-topics__judging-others.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor"
+   ],
+   "entries": {
+    "kor": 28
+   }
+  },
+  "/study/manual/gospel-topics/journal-of-discourses": {
+   "file": "study__manual__gospel-topics__journal-of-discourses.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/laying-on-of-hands": {
+   "file": "study__manual__gospel-topics__laying-on-of-hands.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/light-of-christ": {
+   "file": "study__manual__gospel-topics__light-of-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/justice-and-mercy": {
+   "file": "study__manual__gospel-topics__justice-and-mercy.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/love": {
+   "file": "study__manual__gospel-topics__love.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/media": {
+   "file": "study__manual__gospel-topics__media.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/marriage-study-guide": {
+   "file": "study__manual__gospel-topics__marriage-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/melchizedek-priesthood": {
+   "file": "study__manual__gospel-topics__melchizedek-priesthood.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/membership-councils": {
+   "file": "study__manual__gospel-topics__membership-councils.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/melchizedek-priesthood-study-guide": {
+   "file": "study__manual__gospel-topics__melchizedek-priesthood-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/millennium": {
+   "file": "study__manual__gospel-topics__millennium.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/marriage": {
+   "file": "study__manual__gospel-topics__marriage.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/miracles": {
+   "file": "study__manual__gospel-topics__miracles.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/ministering": {
+   "file": "study__manual__gospel-topics__ministering.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/missionary-work": {
+   "file": "study__manual__gospel-topics__missionary-work.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/miracles-study-guide": {
+   "file": "study__manual__gospel-topics__miracles-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/missionary-work-study-guide": {
+   "file": "study__manual__gospel-topics__missionary-work-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/modesty": {
+   "file": "study__manual__gospel-topics__modesty.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 14,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/mortal-ministry-of-jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__mortal-ministry-of-jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 39,
+    "eng": 39
+   }
+  },
+  "/study/manual/gospel-topics/mortality": {
+   "file": "study__manual__gospel-topics__mortality.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/mormonism": {
+   "file": "study__manual__gospel-topics__mormonism.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 46
+   }
+  },
+  "/study/manual/gospel-topics/mormon-church": {
+   "file": "study__manual__gospel-topics__mormon-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 44
+   }
+  },
+  "/study/manual/gospel-topics/mormons": {
+   "file": "study__manual__gospel-topics__mormons.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/mortality-study-guide": {
+   "file": "study__manual__gospel-topics__mortality-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 27
+   }
+  },
+  "/study/manual/gospel-topics/mountain-meadows-massacre": {
+   "file": "study__manual__gospel-topics__mountain-meadows-massacre.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/mother-in-heaven": {
+   "file": "study__manual__gospel-topics__mother-in-heaven.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/music": {
+   "file": "study__manual__gospel-topics__music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/obedience-study-guide": {
+   "file": "study__manual__gospel-topics__obedience-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/obedience": {
+   "file": "study__manual__gospel-topics__obedience.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 30,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/only-true-living-church-questions": {
+   "file": "study__manual__gospel-topics__only-true-living-church-questions.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/ordinances": {
+   "file": "study__manual__gospel-topics__ordinances.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/movies-and-television": {
+   "file": "study__manual__gospel-topics__movies-and-television.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 59
+   }
+  },
+  "/study/manual/gospel-topics/parenting": {
+   "file": "study__manual__gospel-topics__parenting.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/patriarch": {
+   "file": "study__manual__gospel-topics__patriarch.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/patriarchal-blessings": {
+   "file": "study__manual__gospel-topics__patriarchal-blessings.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/patriarchal-blessings-study-guide": {
+   "file": "study__manual__gospel-topics__patriarchal-blessings-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/peace": {
+   "file": "study__manual__gospel-topics__peace.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 42,
+    "eng": 15
+   }
+  },
+  "/study/manual/gospel-topics/paradise": {
+   "file": "study__manual__gospel-topics__paradise.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/peace-and-violence-among-19th-century-latter-day-saints": {
+   "file": "study__manual__gospel-topics__peace-and-violence-among-19th-century-latter-day-saints.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/plan-of-salvation": {
+   "file": "study__manual__gospel-topics__plan-of-salvation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/plan-of-salvation-study-guide": {
+   "file": "study__manual__gospel-topics__plan-of-salvation-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/plural-marriage": {
+   "file": "study__manual__gospel-topics__plural-marriage.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 41,
+    "eng": 41
+   }
+  },
+  "/study/manual/gospel-topics/pearl-of-great-price": {
+   "file": "study__manual__gospel-topics__pearl-of-great-price.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/postmortality": {
+   "file": "study__manual__gospel-topics__postmortality.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/prayer": {
+   "file": "study__manual__gospel-topics__prayer.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 59,
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/pornography": {
+   "file": "study__manual__gospel-topics__pornography.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 38,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/prayer-study-guide": {
+   "file": "study__manual__gospel-topics__prayer-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/premortality": {
+   "file": "study__manual__gospel-topics__premortality.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 6
+   }
+  },
+  "/study/manual/gospel-topics/premortality-study-guide": {
+   "file": "study__manual__gospel-topics__premortality-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/priesthood": {
+   "file": "study__manual__gospel-topics__priesthood.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 43,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/priest": {
+   "file": "study__manual__gospel-topics__priest.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 19,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/priesthood-blessing-study-guide": {
+   "file": "study__manual__gospel-topics__priesthood-blessing-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/priesthood-and-race": {
+   "file": "study__manual__gospel-topics__priesthood-and-race.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/priesthood-blessing": {
+   "file": "study__manual__gospel-topics__priesthood-blessing.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 25,
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/priesthood-keys-study-guide": {
+   "file": "study__manual__gospel-topics__priesthood-keys-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/prophets": {
+   "file": "study__manual__gospel-topics__prophets.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 36,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/prophets-questions": {
+   "file": "study__manual__gospel-topics__prophets-questions.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 38,
+    "eng": 38
+   }
+  },
+  "/study/manual/gospel-topics/prophets-study-guide": {
+   "file": "study__manual__gospel-topics__prophets-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 39,
+    "eng": 39
+   }
+  },
+  "/study/manual/gospel-topics/quorum": {
+   "file": "study__manual__gospel-topics__quorum.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 12
+   }
+  },
+  "/study/manual/gospel-topics/quorum-of-the-twelve-apostles": {
+   "file": "study__manual__gospel-topics__quorum-of-the-twelve-apostles.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/race-and-the-church-of-jesus-christ-of-latter-day-saints": {
+   "file": "study__manual__gospel-topics__race-and-the-church-of-jesus-christ-of-latter-day-saints.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 67,
+    "eng": 67
+   }
+  },
+  "/study/manual/gospel-topics/religion-and-science": {
+   "file": "study__manual__gospel-topics__religion-and-science.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 27
+   }
+  },
+  "/study/manual/gospel-topics/racial-prejudice": {
+   "file": "study__manual__gospel-topics__racial-prejudice.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/relief-society": {
+   "file": "study__manual__gospel-topics__relief-society.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 40
+   }
+  },
+  "/study/manual/gospel-topics/religious-freedom": {
+   "file": "study__manual__gospel-topics__religious-freedom.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/repentance": {
+   "file": "study__manual__gospel-topics__repentance.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 42,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/repentance-study-guide": {
+   "file": "study__manual__gospel-topics__repentance-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 27
+   }
+  },
+  "/study/manual/gospel-topics/restoration-of-the-church": {
+   "file": "study__manual__gospel-topics__restoration-of-the-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 32,
+    "eng": 14
+   }
+  },
+  "/study/manual/gospel-topics/restoration-of-the-priesthood": {
+   "file": "study__manual__gospel-topics__restoration-of-the-priesthood.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 25,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/restoration-of-the-church-study-guide": {
+   "file": "study__manual__gospel-topics__restoration-of-the-church-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 31,
+    "eng": 32
+   }
+  },
+  "/study/manual/gospel-topics/restoration-of-the-priesthood-study-guide": {
+   "file": "study__manual__gospel-topics__restoration-of-the-priesthood-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/religion-vs-violence": {
+   "file": "study__manual__gospel-topics__religion-vs-violence.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 51
+   }
+  },
+  "/study/manual/gospel-topics/revelation": {
+   "file": "study__manual__gospel-topics__revelation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 41,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/resurrection-study-guide": {
+   "file": "study__manual__gospel-topics__resurrection-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 23
+   }
+  },
+  "/study/manual/gospel-topics/resurrection": {
+   "file": "study__manual__gospel-topics__resurrection.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 33,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/revelation-study-guide": {
+   "file": "study__manual__gospel-topics__revelation-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 32,
+    "eng": 32
+   }
+  },
+  "/study/manual/gospel-topics/sabbath-day": {
+   "file": "study__manual__gospel-topics__sabbath-day.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 34,
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/sabbath-day-study-guide": {
+   "file": "study__manual__gospel-topics__sabbath-day-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 25,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/reverence": {
+   "file": "study__manual__gospel-topics__reverence.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 24,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/sacrament": {
+   "file": "study__manual__gospel-topics__sacrament.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 34,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/sacrament-study-guide": {
+   "file": "study__manual__gospel-topics__sacrament-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 22
+   }
+  },
+  "/study/manual/gospel-topics/sacrifice": {
+   "file": "study__manual__gospel-topics__sacrifice.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/sacrament-meeting": {
+   "file": "study__manual__gospel-topics__sacrament-meeting.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/sacrifice-study-guide": {
+   "file": "study__manual__gospel-topics__sacrifice-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 27,
+    "eng": 27
+   }
+  },
+  "/study/manual/gospel-topics/salvation-study-guide": {
+   "file": "study__manual__gospel-topics__salvation-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/salvation": {
+   "file": "study__manual__gospel-topics__salvation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 33,
+    "eng": 46
+   }
+  },
+  "/study/manual/gospel-topics/scriptures": {
+   "file": "study__manual__gospel-topics__scriptures.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 56,
+    "eng": 34
+   }
+  },
+  "/study/manual/gospel-topics/scriptures-study-guide": {
+   "file": "study__manual__gospel-topics__scriptures-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/same-sex-attraction": {
+   "file": "study__manual__gospel-topics__same-sex-attraction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/same-sex-marriage": {
+   "file": "study__manual__gospel-topics__same-sex-marriage.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/second-coming-of-jesus-christ": {
+   "file": "study__manual__gospel-topics__second-coming-of-jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 42,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/satan": {
+   "file": "study__manual__gospel-topics__satan.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/second-coming-of-jesus-christ-study-guide": {
+   "file": "study__manual__gospel-topics__second-coming-of-jesus-christ-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 24
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/01-intro-seeking-answers": {
+   "file": "study__manual__gospel-topics__seeking-answers__01-intro-seeking-answers.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 3,
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/02-center-your-life-on-jesus-christ": {
+   "file": "study__manual__gospel-topics__seeking-answers__02-center-your-life-on-jesus-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/03-be-patient": {
+   "file": "study__manual__gospel-topics__seeking-answers__03-be-patient.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/sealing": {
+   "file": "study__manual__gospel-topics__sealing.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 27
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/04-recognize-revelation-is-a-process": {
+   "file": "study__manual__gospel-topics__seeking-answers__04-recognize-revelation-is-a-process.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/05-consult-reliable-sources": {
+   "file": "study__manual__gospel-topics__seeking-answers__05-consult-reliable-sources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/seeking-answers/06-work-to-understand-the-past": {
+   "file": "study__manual__gospel-topics__seeking-answers__06-work-to-understand-the-past.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/service": {
+   "file": "study__manual__gospel-topics__service.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 32,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/self-reliance": {
+   "file": "study__manual__gospel-topics__self-reliance.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/single-adult-members-of-the-church": {
+   "file": "study__manual__gospel-topics__single-adult-members-of-the-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/sex-education-and-behavior": {
+   "file": "study__manual__gospel-topics__sex-education-and-behavior.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/sin": {
+   "file": "study__manual__gospel-topics__sin.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/single-parent-families": {
+   "file": "study__manual__gospel-topics__single-parent-families.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/soul": {
+   "file": "study__manual__gospel-topics__soul.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/manual/gospel-topics/spirit": {
+   "file": "study__manual__gospel-topics__spirit.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 16,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/spirit-world-study-guide": {
+   "file": "study__manual__gospel-topics__spirit-world-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 26,
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/spaulding-manuscript": {
+   "file": "study__manual__gospel-topics__spaulding-manuscript.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/spirit-world": {
+   "file": "study__manual__gospel-topics__spirit-world.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 18
+   }
+  },
+  "/study/manual/gospel-topics/spirit-children-of-heavenly-parents": {
+   "file": "study__manual__gospel-topics__spirit-children-of-heavenly-parents.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 26
+   }
+  },
+  "/study/manual/gospel-topics/spiritual-gifts": {
+   "file": "study__manual__gospel-topics__spiritual-gifts.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 35,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/spiritual-experiences": {
+   "file": "study__manual__gospel-topics__spiritual-experiences.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/stake": {
+   "file": "study__manual__gospel-topics__stake.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 29
+   }
+  },
+  "/study/manual/gospel-topics/stewardship": {
+   "file": "study__manual__gospel-topics__stewardship.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/tattooing": {
+   "file": "study__manual__gospel-topics__tattooing.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/standard-works": {
+   "file": "study__manual__gospel-topics__standard-works.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/suicide": {
+   "file": "study__manual__gospel-topics__suicide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/teacher-aaronic-priesthood": {
+   "file": "study__manual__gospel-topics__teacher-aaronic-priesthood.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/teaching-the-gospel-study-guide": {
+   "file": "study__manual__gospel-topics__teaching-the-gospel-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/temples": {
+   "file": "study__manual__gospel-topics__temples.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 44,
+    "eng": 19
+   }
+  },
+  "/study/manual/gospel-topics/temples-of-the-church-of-jesus-christ-of-latter-day-saints": {
+   "file": "study__manual__gospel-topics__temples-of-the-church-of-jesus-christ-of-latter-day-saints.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 57,
+    "eng": 59
+   }
+  },
+  "/study/manual/gospel-topics/teaching-the-gospel": {
+   "file": "study__manual__gospel-topics__teaching-the-gospel.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/ten-commandments": {
+   "file": "study__manual__gospel-topics__ten-commandments.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 33,
+    "eng": 37
+   }
+  },
+  "/study/manual/gospel-topics/testimony": {
+   "file": "study__manual__gospel-topics__testimony.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/tithing": {
+   "file": "study__manual__gospel-topics__tithing.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 41,
+    "eng": 10
+   }
+  },
+  "/study/manual/gospel-topics/temples-study-guide": {
+   "file": "study__manual__gospel-topics__temples-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 30,
+    "eng": 30
+   }
+  },
+  "/study/manual/gospel-topics/tithing-study-guide": {
+   "file": "study__manual__gospel-topics__tithing-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/temptation": {
+   "file": "study__manual__gospel-topics__temptation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 13
+   }
+  },
+  "/study/manual/gospel-topics/translation-and-historicity-of-the-book-of-abraham": {
+   "file": "study__manual__gospel-topics__translation-and-historicity-of-the-book-of-abraham.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/gospel-topics/transparency-about-church-history-questions": {
+   "file": "study__manual__gospel-topics__transparency-about-church-history-questions.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 20
+   }
+  },
+  "/study/manual/gospel-topics/truth-study-guide": {
+   "file": "study__manual__gospel-topics__truth-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/unity": {
+   "file": "study__manual__gospel-topics__unity.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 21,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/transgender": {
+   "file": "study__manual__gospel-topics__transgender.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/transgression": {
+   "file": "study__manual__gospel-topics__transgression.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 28
+   }
+  },
+  "/study/manual/gospel-topics/unwed-pregnancy": {
+   "file": "study__manual__gospel-topics__unwed-pregnancy.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 37
+   }
+  },
+  "/study/manual/gospel-topics/urim-and-thummim": {
+   "file": "study__manual__gospel-topics__urim-and-thummim.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 25
+   }
+  },
+  "/study/manual/gospel-topics/vicarious-work": {
+   "file": "study__manual__gospel-topics__vicarious-work.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 3
+   }
+  },
+  "/study/manual/gospel-topics/war-in-heaven": {
+   "file": "study__manual__gospel-topics__war-in-heaven.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 5
+   }
+  },
+  "/study/manual/gospel-topics/virtue": {
+   "file": "study__manual__gospel-topics__virtue.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/witness": {
+   "file": "study__manual__gospel-topics__witness.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/word-of-wisdom": {
+   "file": "study__manual__gospel-topics__word-of-wisdom.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 35,
+    "eng": 8
+   }
+  },
+  "/study/manual/gospel-topics/womens-service-and-leadership-in-the-church": {
+   "file": "study__manual__gospel-topics__womens-service-and-leadership-in-the-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 53,
+    "eng": 55
+   }
+  },
+  "/study/manual/gospel-topics/war": {
+   "file": "study__manual__gospel-topics__war.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/women-in-the-church": {
+   "file": "study__manual__gospel-topics__women-in-the-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/gospel-topics/worship": {
+   "file": "study__manual__gospel-topics__worship.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 29,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/word-of-wisdom-study-guide": {
+   "file": "study__manual__gospel-topics__word-of-wisdom-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 21
+   }
+  },
+  "/study/manual/gospel-topics/worship-study-guide": {
+   "file": "study__manual__gospel-topics__worship-study-guide.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 28,
+    "eng": 28
+   }
+  },
+  "/study/manual/hear-him-launch": {
+   "file": "study__manual__hear-him-launch.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 17
+   }
+  },
+  "/study/manual/help-a-friend-worship-with-us/01": {
+   "file": "study__manual__help-a-friend-worship-with-us__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 7
+   }
+  },
+  "/study/manual/gospel-topics/zion": {
+   "file": "study__manual__gospel-topics__zion.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 20,
+    "eng": 5
+   }
+  },
+  "/study/manual/hymns": {
+   "file": "study__manual__hymns.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 204,
+    "eng": 51
+   }
+  },
+  "/study/manual/introduce-friends-to-missionaries/01": {
+   "file": "study__manual__introduce-friends-to-missionaries__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 7
+   }
+  },
+  "/study/manual/jesus-christ-artwork/jesus-christ-artwork": {
+   "file": "study__manual__jesus-christ-artwork__jesus-christ-artwork.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 2
+   }
+  },
+  "/study/manual/grief/grief": {
+   "file": "study__manual__grief__grief.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/learn-about-love-share-and-invite/01": {
+   "file": "study__manual__learn-about-love-share-and-invite__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 9
+   }
+  },
+  "/study/manual/joseph-smith-papers-podcasts": {
+   "file": "study__manual__joseph-smith-papers-podcasts.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 37
+   }
+  },
+  "/study/manual/jesus-the-christ": {
+   "file": "study__manual__jesus-the-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 21
+   }
+  },
+  "/study/manual/leadership-portraits/001": {
+   "file": "study__manual__leadership-portraits__001.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 18
+   }
+  },
+  "/study/manual/media-safety": {
+   "file": "study__manual__media-safety.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/manual/my-family-history/getting-started": {
+   "file": "study__manual__my-family-history__getting-started.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 10
+   }
+  },
+  "/study/manual/learn-about-love-share-and-invite/02": {
+   "file": "study__manual__learn-about-love-share-and-invite__02.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 13
+   }
+  },
+  "/study/manual/preach-my-gospel-2023": {
+   "file": "study__manual__preach-my-gospel-2023.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 23,
+    "eng": 13
+   }
+  },
+  "/study/manual/physical-health/physical-health": {
+   "file": "study__manual__physical-health__physical-health.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/manual/resources-for-teaching-children": {
+   "file": "study__manual__resources-for-teaching-children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 58
+   }
+  },
+  "/study/manual/pregnant-and-single/pregnant-and-single": {
+   "file": "study__manual__pregnant-and-single__pregnant-and-single.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/manual/primary-leader-resources/primary-leader-resources": {
+   "file": "study__manual__primary-leader-resources__primary-leader-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 38
+   }
+  },
+  "/study/manual/scripture-study-ideas": {
+   "file": "study__manual__scripture-study-ideas.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 4
+   }
+  },
+  "/study/manual/share-church-resources/01": {
+   "file": "study__manual__share-church-resources__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 22,
+    "eng": 24
+   }
+  },
+  "/study/manual/sacred-music-gospel-study-resource-pilot": {
+   "file": "study__manual__sacred-music-gospel-study-resource-pilot.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 59
+   }
+  },
+  "/study/manual/share-the-book-of-mormon-2024/01": {
+   "file": "study__manual__share-the-book-of-mormon-2024__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 10
+   }
+  },
+  "/study/manual/sharing-the-gospel-resources-for-leaders": {
+   "file": "study__manual__sharing-the-gospel-resources-for-leaders.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 4
+   }
+  },
+  "/study/manual/self-reliance/self-reliance": {
+   "file": "study__manual__self-reliance__self-reliance.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/taking-charge-of-technology-for-children": {
+   "file": "study__manual__taking-charge-of-technology-for-children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 9
+   }
+  },
+  "/study/manual/share-ward-activities-2025/01-share-ward-activities": {
+   "file": "study__manual__share-ward-activities-2025__01-share-ward-activities.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 24
+   }
+  },
+  "/study/manual/videos-about-sharing-the-gospel/01": {
+   "file": "study__manual__videos-about-sharing-the-gospel__01.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 3,
+    "eng": 14
+   }
+  },
+  "/study/manual/single-parent-families/single-parent-families": {
+   "file": "study__manual__single-parent-families__single-parent-families.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/manual/ways-to-share-the-gospel": {
+   "file": "study__manual__ways-to-share-the-gospel.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 9
+   }
+  },
+  "/study/manual/translations-and-downloads": {
+   "file": "study__manual__translations-and-downloads.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 150
+   }
+  },
+  "/study/music/conference-music": {
+   "file": "study__music__conference-music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 41
+   }
+  },
+  "/study/music/hymn-helps": {
+   "file": "study__music__hymn-helps.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 7
+   }
+  },
+  "/study/music/hymns-for-home-and-church": {
+   "file": "study__music__hymns-for-home-and-church.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 75,
+    "eng": 10
+   }
+  },
+  "/study/music/christmas": {
+   "file": "study__music__christmas.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 7
+   }
+  },
+  "/study/music/youth-music": {
+   "file": "study__music__youth-music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 17
+   }
+  },
+  "/study/scriptures/bible-videos": {
+   "file": "study__scriptures__bible-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/music/songs-of-devotion": {
+   "file": "study__music__songs-of-devotion.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/music/tabernacle-choir-music": {
+   "file": "study__music__tabernacle-choir-music.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/scriptures/bofm": {
+   "file": "study__scriptures__bofm.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 228,
+    "eng": 243
+   }
+  },
+  "/study/scriptures/dc-testament": {
+   "file": "study__scriptures__dc-testament.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 142,
+    "eng": 142
+   }
+  },
+  "/study/scriptures/nt": {
+   "file": "study__scriptures__nt.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 32,
+    "eng": 257
+   }
+  },
+  "/study/scriptures/ordinances-and-proclamations": {
+   "file": "study__scriptures__ordinances-and-proclamations.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 10
+   }
+  },
+  "/study/scriptures/book-of-mormon-videos": {
+   "file": "study__scriptures__book-of-mormon-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 48,
+    "eng": 51
+   }
+  },
+  "/study/scriptures/sacrament": {
+   "file": "study__scriptures__sacrament.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 3,
+    "eng": 3
+   }
+  },
+  "/study/scriptures/pgp": {
+   "file": "study__scriptures__pgp.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 15
+   }
+  },
+  "/study/scriptures/ot": {
+   "file": "study__scriptures__ot.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 121,
+    "eng": 929
+   }
+  },
+  "/study/scriptures/study-helps": {
+   "file": "study__scriptures__study-helps.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 9,
+    "eng": 17
+   }
+  },
+  "/study/scriptures/the-living-christ-the-testimony-of-the-apostles/the-living-christ-the-testimony-of-the-apostles": {
+   "file": "study__scriptures__the-living-christ-the-testimony-of-the-apostles__the-living-christ-the-testimony-of-the-apostles.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 18,
+    "eng": 18
+   }
+  },
+  "/study/scriptures/scripture-stories": {
+   "file": "study__scriptures__scripture-stories.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
+   }
+  },
+  "/study/temple-and-family-history/inspirational-videos": {
+   "file": "study__temple-and-family-history__inspirational-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 6
+   }
+  },
+  "/study/scriptures/scripture-helps": {
+   "file": "study__scriptures__scripture-helps.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 5
+   }
+  },
+  "/study/temple-and-family-history/rootstech": {
+   "file": "study__temple-and-family-history__rootstech.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 14
+   }
+  },
+  "/study/temple-and-family-history/temple-preparation": {
+   "file": "study__temple-and-family-history__temple-preparation.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 6
+   }
+  },
+  "/study/temple-and-family-history/leadership-instruction": {
+   "file": "study__temple-and-family-history__leadership-instruction.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 13,
+    "eng": 14
+   }
+  },
+  "/study/video/dedicate": {
+   "file": "study__video__dedicate.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 6
+   }
+  },
+  "/study/video/easter-videos": {
+   "file": "study__video__easter-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 16
+   }
+  },
+  "/study/video/insights-from-the-apostles-2026": {
+   "file": "study__video__insights-from-the-apostles-2026.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 13
+   }
+  },
+  "/study/video/inspirational-messages": {
+   "file": "study__video__inspirational-messages.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 102,
+    "eng": 38
+   }
+  },
+  "/study/video/answers-to-church-history-questions": {
+   "file": "study__video__answers-to-church-history-questions.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 10
+   }
+  },
+  "/study/video/sing-along-videos/2013-06-1041-missionary-song-medley": {
+   "file": "study__video__sing-along-videos__2013-06-1041-missionary-song-medley.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/video/special-witnesses-of-christ": {
+   "file": "study__video__special-witnesses-of-christ.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 15,
+    "eng": 13
+   }
+  },
+  "/study/video/insights-from-the-apostles-2027/then-the-devil-leaveth-him": {
+   "file": "study__video__insights-from-the-apostles-2027__then-the-devil-leaveth-him.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 3
+   }
+  },
+  "/study/videos-and-images/bible-videos": {
+   "file": "study__videos-and-images__bible-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 8,
+    "eng": 8
+   }
+  },
+  "/study/videos-and-images/book-of-mormon-videos": {
+   "file": "study__videos-and-images__book-of-mormon-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 48,
+    "eng": 51
+   }
+  },
+  "/study/videos-and-images/broadcasts-and-devotionals": {
+   "file": "study__videos-and-images__broadcasts-and-devotionals.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 10,
+    "eng": 11
+   }
+  },
+  "/study/video/sing-along-videos": {
+   "file": "study__video__sing-along-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 6
+   }
+  },
+  "/study/videos-and-images/holiday-videos": {
+   "file": "study__videos-and-images__holiday-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 7
+   }
+  },
+  "/study/videos-and-images/scripture-videos": {
+   "file": "study__videos-and-images__scripture-videos.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 9
+   }
+  },
+  "/study/videos-and-images/videos-for-children": {
+   "file": "study__videos-and-images__videos-for-children.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 8
+   }
+  },
+  "/study/youth/for-the-strength-of-youth-magazine": {
+   "file": "study__youth__for-the-strength-of-youth-magazine.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 11,
+    "eng": 11
+   }
+  },
+  "/study/videos-and-images/inspiration-and-beliefs": {
+   "file": "study__videos-and-images__inspiration-and-beliefs.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 5
+   }
+  },
+  "/study/videos-and-images/gospel-workshops": {
+   "file": "study__videos-and-images__gospel-workshops.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "eng"
+   ],
+   "entries": {
+    "eng": 4
+   }
+  },
+  "/study/youth/program-instruction-for-youth": {
+   "file": "study__youth__program-instruction-for-youth.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 7
+   }
+  },
+  "/study/youth/preparing-for-the-future": {
+   "file": "study__youth__preparing-for-the-future.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 6,
+    "eng": 7
+   }
+  },
+  "/study/youth/seminary-resources": {
+   "file": "study__youth__seminary-resources.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 5,
+    "eng": 6
+   }
+  },
+  "/study/youth/youth-activity-ideas": {
+   "file": "study__youth__youth-activity-ideas.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/youth/youth-theme-experiences": {
+   "file": "study__youth__youth-theme-experiences.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 4,
+    "eng": 5
+   }
+  },
+  "/study/youth/youth-media": {
+   "file": "study__youth__youth-media.json",
+   "collectedAt": "2026-12-29",
+   "langs": [
+    "kor",
+    "eng"
+   ],
+   "entries": {
+    "kor": 7,
+    "eng": 7
    }
   }
  }

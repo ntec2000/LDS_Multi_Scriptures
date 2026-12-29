@@ -4,9 +4,11 @@
 
    수동 실행 전용(자동 수집 일정 없음):
      node tools/collect-library.cjs              주요 분류 전체 수집
+     node tools/collect-library.cjs subitems     분류 아래 하위 항목까지 수집
      node tools/collect-library.cjs /study/scriptures/gs   특정 경로만 갱신
 
-   범위: 경전 안내서와 자료실 첫 화면의 주요 분류만. 교회 사이트 전체를 긁지 않는다.
+   범위: 경전 안내서, 자료실 주요 분류와 그 분류 목록이 링크하는 하위 항목.
+   교회 사이트 전체를 긁지 않는다. 하위 항목은 동시 4개씩 배치로 수집한다.
    각 자료에는 출처 주소와 수집 날짜를 함께 저장한다. */
 'use strict';
 const fs = require('fs');
@@ -165,8 +167,23 @@ async function fetchPage(p, lang) {
   return { url, html: await r.text() };
 }
 
+function subitemPaths(index) {
+  const stored = new Set(Object.keys(index.items || {}));
+  const subs = new Set();
+  for (const name of fs.readdirSync(OUT)) {
+    if (!name.endsWith('.json') || name === 'index.json') continue;
+    let item;
+    try { item = JSON.parse(fs.readFileSync(path.join(OUT, name), 'utf8')); } catch (e) { continue; }
+    if (!DEFAULT_PATHS.includes(item.path)) continue;
+    for (const pg of Object.values(item.pages || {})) {
+      if (pg.doc) continue;
+      for (const p of pg.order || []) if (!stored.has(p) && p !== '/notes') subs.add(p);
+    }
+  }
+  return [...subs].sort();
+}
+
 async function main() {
-  const paths = process.argv.slice(2).length ? process.argv.slice(2) : DEFAULT_PATHS;
   fs.mkdirSync(OUT, { recursive: true });
   const collectedAt = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); /* 한국 날짜 */
   const indexPath = path.join(OUT, 'index.json');
@@ -175,8 +192,11 @@ async function main() {
     try { index = JSON.parse(fs.readFileSync(indexPath, 'utf8')); } catch (e) {}
   }
   index.collectedAt = collectedAt;
+  const args = process.argv.slice(2);
+  const paths = args.length === 1 && args[0] === 'subitems' ? subitemPaths(index)
+    : args.length ? args : DEFAULT_PATHS;
   let ok = 0, failed = 0, bytes = 0;
-  for (const p of paths) {
+  async function collectOne(p) {
     const pages = {}, sources = {};
     for (const lang of LANGS) {
       try {
@@ -188,7 +208,7 @@ async function main() {
         failed++;
       }
     }
-    if (!Object.keys(pages).length) continue;
+    if (!Object.keys(pages).length) return;
     const data = { path: p, collectedAt, sources, pages };
     const file = slugOf(p) + '.json';
     const json = JSON.stringify(data);
@@ -203,6 +223,14 @@ async function main() {
     console.log('OK', p, Object.entries(pages).map(([l, pg]) =>
       l + ':' + (pg.doc ? 'doc' : 'list') + '/' + pg.order.length).join(' '));
   }
+  const queue = paths.slice();
+  async function worker() {
+    while (queue.length) {
+      await collectOne(queue.shift());
+      await new Promise(res => setTimeout(res, 120));
+    }
+  }
+  await Promise.all([worker(), worker(), worker(), worker()]);
   fs.writeFileSync(indexPath, JSON.stringify(index, null, 1));
   /* 앱 내장본(assets/library-data.js)도 함께 갱신한다 */
   require('child_process').execFileSync(process.execPath,
