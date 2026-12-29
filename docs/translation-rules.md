@@ -7,6 +7,21 @@
   `study/article-translation.js`·`study/device-translation.js`·
   `assets/translate-store.js`·`study/viewer.js`가 이를 사용한다.
 
+## 항상 지키는 규칙
+
+Peter가 2026-12-29에 정한 규칙이며, 모든 번역 작업에 먼저 적용한다.
+
+1. **경전 인용은 번역하지 않는다.** 교회가 이미 번역한 공식 한국어 경전 본문을 가져와 그대로 넣는다.
+2. **경전 안내서의 용어를 공식 용어로 쓴다.** 번역하기 전에
+   [용어 목록](scripture-guide-terms-ko.csv)(표제어 957개)에서 찾는다.
+   아래 고정 용어와 표기가 다르면 경전 안내서를 따른다.
+3. **모르면 질문한다.** 목록에 없는 교회 용어나 뜻이 분명하지 않은 표현은
+   임의로 쓰지 않고, Peter에게 확인을 받은 뒤 쓴다.
+
+번역을 시작할 때는 [번역 프롬프트](translation-prompt.md)를 쓴다.
+용어 목록은 `library-data/study__scriptures__gs.json`(2026-12-29 수집)의 표제어만 담으며,
+항목 본문에만 나오는 용어는 들어 있지 않다.
+
 ## 자료를 나누는 기준
 
 1. **Scripture Central KnoWhy·Evidence** — 번역 규칙에 따라 번역한다.

@@ -26,7 +26,7 @@
     'book of mormon': '몰몬경',
     'doctrine and covenants': '교리와 성약',
     'pearl of great price': '값진 진주',
-    'sermon on the mount': '산상 수훈',
+    'sermon on the mount': '산상수훈',
     'kolob': '콜롭',
     'bountiful': '풍요',
     'abstract': '개요',
@@ -41,7 +41,7 @@
     [/세미한 음성/g, '세미한 소리'],
     [/지극히 거룩한 곳/g, '지성소'],
     [/인다우먼트/g, '엔다우먼트'],
-    [/산상수훈/g, '산상 수훈']
+    [/산상 수훈/g, '산상수훈']
   ];
 
   function exactTerm(text) {
