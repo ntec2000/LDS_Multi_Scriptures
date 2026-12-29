@@ -79,14 +79,21 @@
       if (!byKey[key]) byKey[key] = { key: key, paraId: keyToParaId(key), bookmark: false, highlight: '', note: '', tags: [], notebook: '' };
       return byKey[key];
     }
-    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = ((b.bname || b.bid || '') + ' ' + b.ch + ':' + b.vn).trim(); } });
+    function reference(record) {
+      var id = parseParaId(keyToParaId(record.k));
+      if (!id) return '';
+      var name = record.bname || record.bid || id.book;
+      if (String(name).includes('undefined')) name = id.book;
+      return name + ' ' + id.chapter + ':' + id.verse;
+    }
+    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = reference(b); } });
     Object.keys(state.hl || {}).forEach(function (k) { var r = slot(k); if (r) r.highlight = String(state.hl[k] || ''); });
     Object.keys(state.phl || {}).forEach(function (k) {
       var r = slot(k); if (r) r.partial = state.phl[k];
     });
     Object.keys(state.nt || {}).forEach(function (k) {
       var r = slot(k), n = state.nt[k] || {};
-      if (r) { r.noteColor = color(n.c); r.note = String(n.text || ''); if (!r.ref) r.ref = ((n.bname || n.bid || '') + ' ' + n.ch + ':' + n.vn).trim(); }
+      if (r) { r.noteColor = color(n.c); r.note = String(n.text || ''); if (!r.ref) r.ref = reference({ k: k, bname: n.bname, bid: n.bid }); }
     });
     Object.keys(meta || {}).forEach(function (k) {
       var r = slot(k); if (!r) return;

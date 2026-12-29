@@ -5,6 +5,7 @@ const k = '1-ne__1__7';
 const record = {bm:[{k}], nt:{[k]:{text:'믿음',c:'pu'}}, hl:{[k]:'g'},
   phl:{[k]:{l1:{0:'cy'},l2:{1:'sk'}}}};
 const json = api.exportJSON(record, {});
+assert.equal(JSON.parse(json).records[0].ref, '1-ne 1:7');
 const merged = api.importJSON({}, {}, json);
 assert.deepEqual(merged.state.phl, record.phl);
 assert.equal(merged.state.nt[k].c, 'pu');
