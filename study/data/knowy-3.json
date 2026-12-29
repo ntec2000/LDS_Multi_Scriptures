@@ -1,0 +1,1209 @@
+{
+  "id": "knowy-3",
+  "kind": "knowy",
+  "number": 3,
+  "sourceUrl": "https://scripturecentral.org/knowhy/are-there-mistakes-in-the-book-of-mormon",
+  "sourceTitle": "Are There Mistakes in the Book of Mormon?",
+  "titleKo": "(몰몬경에 잘못이 있는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "dc.84.57",
+    "dc.18.2"
+  ],
+  "collectedAt": "2026-12-29",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-29",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "The Book of Mormon “title page,” which was translated by Joseph Smith, 1 ends with a rather intruiging disclaimer for a book of scripture. “And now if there be fault, it be the mistake of men. Wherefore condemn not the things of God, that ye may be found spotless at the judgment seat of Christ.” 2",
+      "kor": "조셉 스미스(Joseph Smith)가 번역한 몰몬경의 “표제지”1는 경전인 책으로서는 다소 흥미로운 면책 문구로 끝난다. “이에 이제, 만일 잘못이 있다면 그것은 사람의 실수라, 그러한즉, 너희는 그리스도의 심판대에서 흠 없는 자가 될 수 있도록 하나님의 것을 정죄하지 말지니라.”2",
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "id": "p3",
+      "eng": "By its own admission the Book of Mormon is not a perfect text, something the book’s authors and compilers themselves frequently insisted (1 Nephi 19:6; Mormon 8:12, 16–17; Mormon 9:31; Ether 12:23–25).",
+      "kor": "스스로 인정하듯이 몰몬경은 완전한 본문이 아니며, 이는 그 책의 저자들과 편찬자들 자신도 자주 주장했다(니파이일서 19장 6절, 몰몬서 8장 12절, 16절에서 17절, 몰몬서 9장 31절, 이더서 12장 23절에서 25절).",
+      "links": [
+        {
+          "text": "1 Nephi 19:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.6"
+        },
+        {
+          "text": "Mormon 8:12, 16–17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/8.12,16-17?lang=eng#p11",
+          "kind": "scriptureRef",
+          "ref": "morm.8.12"
+        },
+        {
+          "text": "Mormon 9:31",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9.31?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "morm.9.31"
+        },
+        {
+          "text": "Ether 12:23–25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.23-25?lang=eng#p22",
+          "kind": "scriptureRef",
+          "ref": "ether.12.23"
+        }
+      ],
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "Although the principles of the Gospel of Jesus Christ as contained in the Book of Mormon remain correct, the text itself suffered some problems and difficulties not only in its initial recording by ancient prophets, but also in its transcription, typesetting, and transmission from edition to edition in the latter days.",
+      "kor": "몰몬경에 담긴 예수 그리스도의 복음 원리는 여전히 옳지만, 본문 자체는 고대 선지자들이 처음 기록할 때뿐 아니라 후기에 필사하고 조판하며 판을 거듭해 전승되는 과정에서도 몇 가지 문제와 어려움을 겪었다.",
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "Even so, as Wilford Woodruff recorded in 1841, “Joseph said the Book of Mormon [is] the most correct of any book on earth, and the keystone of our religion, and a man would get nearer to God by abiding by its precepts, than by any other book.”3",
+      "kor": "그럼에도 윌포드 우드럽(Wilford Woodruff)이 1841년에 기록했듯이, “조셉은 몰몬경이 지상의 어떤 책보다도 가장 정확하며, 우리 종교의 종석이고, 사람은 그 교훈에 순종함으로써 다른 어떤 책보다도 하나님께 더 가까이 갈 수 있다고 말했다.”3",
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p6",
+      "eng": "Many have wondered how this could be if there were possible mistakes made in the book’s textual history. Latter-day Saint scholar Hugh Nibley answered this question by distinguishing between the message of the Book of Mormon and the “mechanical details” of its printing:",
+      "kor": "많은 사람은 그 책의 본문 역사에서 실수가 있을 수 있었다면 어떻게 그럴 수 있는지 궁금해해 왔다. 후기 성도 학자 휴 니블리(Hugh Nibley)는 몰몬경의 메시지와 그 인쇄의 “기계적인 세부 사항”을 구분함으로써 이 질문에 답했다.",
+      "blockId": "b6"
+    },
+    {
+      "id": "p7",
+      "eng": "Joseph Smith . . . proclaimed [the Book of Mormon] the most correct book on earth. Most correct in what sense? . . . What is a “correct” book? One with properly cut margins, appropriate binding, a useful index, accurately numbered pages? Not at all; these are mere mechanical details, as are also punctuation, spelling, and even grammar—those matters about which the critics of the Book of Mormon have made such a to-do.4",
+      "kor": "조셉 스미스는 …… [몰몬경이] 지상의 가장 정확한 책이라고 선언했다. 가장 정확하다는 것은 어떤 의미인가? …… “정확한” 책이란 무엇인가? 여백이 제대로 재단되고, 제본이 적절하며, 쓸 만한 색인이 있고, 쪽 번호가 정확히 매겨진 책인가? 전혀 그렇지 않다. 이것들은 단지 기계적인 세부 사항일 뿐이며, 구두점과 철자, 심지어 문법도 마찬가지이다. 몰몬경의 비평가들이 그토록 소란을 피운 것도 바로 그런 것들이다.4",
+      "quote": true,
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p8",
+      "eng": "It seems clear that the Book of Mormon is the “most correct book on earth” because by living and applying its teachings one can come closer to God than by any other book.",
+      "kor": "몰몬경이 “지상의 가장 정확한 책”인 것은 그 가르침대로 살고 그것을 적용함으로써 사람이 다른 어떤 책보다도 하나님께 더 가까이 갈 수 있기 때문임이 분명해 보인다.",
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "In a revelation given to the Prophet in 1832, the Lord explained that members of the Church “remain under . . . condemnation until they repent and remember the new covenant, even the Book of Mormon and the former commandments which I have given them, not only to say, but to do according to that which I have written” (Doctrine and Covenants 84:57.",
+      "kor": "1832년에 선지자에게 주어진 계시에서 주님은 교회 회원들이 “회개하고 새 성약 곧 몰몬경과 내가 그들에게 준 이전의 계명들을 기억하여 말로써만이 아니라 내가 기록한 것에 따라 행하기까지 그들은 이 정죄 아래 머물러 있으리니”라고 설명하셨다(교리와 성약 84편 57절).",
+      "links": [
+        {
+          "text": "Doctrine and Covenants 84:57",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84.57?lang=eng#p56",
+          "kind": "scriptureRef",
+          "ref": "dc.84.57"
+        }
+      ],
+      "blockId": "b10",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 교리와 성약 84편 57절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "id": "p10",
+      "eng": "Thus, the “correctness” of the Book of Mormon, along with other holy scripture, is not to be found in any supposed mechanical or verbal perfection, but rather with the transformative power it has in correcting and guiding the lives of readers who follow its teachings.",
+      "kor": "따라서 몰몬경과 다른 거룩한 경전의 “정확성”은 어떤 기계적 또는 언어적 완전성에서 찾을 것이 아니라, 그 가르침을 따르는 독자들의 삶을 바로잡고 인도하는 변화의 권능에서 찾아야 한다.",
+      "blockId": "b11"
+    },
+    {
+      "id": "p11",
+      "eng": "That being said, close examination of the manuscripts and various printed editions of the Book of Mormon help readers appreciate the true integrity of its text. This kind of scholarly examination is called a “critical text” analysis.",
+      "kor": "그렇다고는 해도, 원고와 몰몬경의 여러 인쇄본을 면밀히 살펴보면 독자들이 그 본문의 진정한 온전함을 더 잘 이해할 수 있다. 이러한 학문적 검토를 “비평 본문(critical text)” 분석이라고 한다.",
+      "blockId": "b12"
+    },
+    {
+      "id": "p12",
+      "eng": "Work to produce a Book of Mormon “critical text,” or the uncovering of the textual history of the English Book of Mormon, has been a particularly fruitful area of academic research for Latter-day Saint scholars. Early work done by scholars broke the ground for analyzing selected changes in the English Book of Mormon throughout its transmission history.5",
+      "kor": "몰몬경 “비평 본문”, 곧 영어 몰몬경의 본문 역사를 밝혀내는 작업은 후기 성도 학자들에게 특히 풍성한 학술 연구 분야가 되어 왔다. 학자들의 초기 작업은 영어 몰몬경이 전승되는 역사 전반에 걸쳐 선택된 변경 사항들을 분석하는 토대를 마련했다.5",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b13"
+    },
+    {
+      "id": "p13",
+      "eng": "Royal Skousen, a professor of linguistics and English language at Brigham Young University, after working more than 25 years, has produced a full-fledged, multi-volume Book of Mormon critical text.6",
+      "kor": "브리검 영 대학교(Brigham Young University)의 언어학 및 영어 교수인 로열 스카우즌(Royal Skousen)은 25년 넘게 작업한 끝에 본격적인 다권본 몰몬경 비평 본문을 완성했다.6",
+      "footnoteRefs": [
+        "6"
+      ],
+      "blockId": "b14"
+    },
+    {
+      "id": "p14",
+      "eng": "Skousen's work has resulted in such contributions as the publication of transcripts of the Original and Printer’s manuscripts of the Book of Mormon in 2001, his 2009 Yale University Press edition of the Book of Mormon, four thousand pages of analysis of virtually every non-grammatical textual variant, and the 2015 publication of a photographic facsimile edition of the Book of Mormon Printer’s Manuscript in the Joseph Smith Papers.7",
+      "kor": "스카우즌의 작업은 2001년 몰몬경 원본 원고와 인쇄용 원고의 전사본 출판, 2009년 예일 대학교 출판부(Yale University Press)판 몰몬경, 문법과 무관한 거의 모든 본문 이문에 대한 4천 쪽 분량의 분석, 그리고 2015년 조셉 스미스 문서(Joseph Smith Papers)에 수록된 몰몬경 인쇄용 원고의 사진 영인본 출판과 같은 성과로 이어졌다.7",
+      "footnoteRefs": [
+        "7"
+      ],
+      "blockId": "b15"
+    },
+    {
+      "id": "p15",
+      "eng": "With Skousen's work we not only get much closer to the original text of the Book of Mormon as dictated by Joseph Smith, but we can also track more closely than ever before how and when changes and mistakes were made—whether intentionally or unintentionally—when the Book of Mormon was initially copied, typeset, and printed in 1829-1830.",
+      "kor": "스카우즌의 작업을 통해 우리는 조셉 스미스가 구술한 몰몬경의 원문에 훨씬 더 가까이 다가갈 수 있을 뿐 아니라, 1829년에서 1830년에 몰몬경이 처음 필사되고 조판되고 인쇄될 때 변경과 실수가 의도적이든 비의도적이든 어떻게, 언제 이루어졌는지도 그 어느 때보다 면밀히 추적할 수 있다.",
+      "blockId": "b16"
+    },
+    {
+      "id": "p16",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b17"
+    },
+    {
+      "id": "p17",
+      "eng": "This textual work is useful and impressive for many reasons. To discuss all of the findings of Skousen’s voluminous work is far beyond the scope of this brief treatment. Nevertheless, broadly speaking, in addition to tracking changes in the Book of Mormon text, Skousen’s work has revealed three major findings related to the Book of Mormon text worth highlighting. As Skousen himself explained in a 2012 article:",
+      "kor": "이 본문 작업은 여러 면에서 유용하고 인상적이다. 스카우즌의 방대한 작업이 밝혀낸 모든 것을 논의하는 것은 이 짧은 글의 범위를 훨씬 벗어난다. 그럼에도 대체로 말하자면, 몰몬경 본문의 변경 사항을 추적하는 것 외에도 스카우즌의 작업은 몰몬경 본문과 관련해 강조할 만한 세 가지 주요 발견을 드러냈다. 스카우즌 자신이 2012년 논문에서 설명했듯이 다음과 같다.",
+      "blockId": "b18"
+    },
+    {
+      "id": "p18",
+      "eng": "I have concluded that there are three important findings resulting from the critical text project of the Book of Mormon. The first is that Joseph Smith received an English-language text word for word, which he read off to his scribe. The second finding is that the original English-language text itself was very precisely constructed; where textual error has occurred in its transmission, the earliest reading is usually the superior reading. The third finding is the identification of 256 changes in the text that make a difference in the meaning or in the spelling of a name, changes that would show up in any translation of the book. Ultimately, these findings have led me to the conclusion that a rigorous study of the Book of Mormon requires the most accurate text possible.8",
+      "kor": "나는 몰몬경 비평 본문 프로젝트에서 세 가지 중요한 발견이 나왔다고 결론지었다. 첫째는 조셉 스미스가 영어 본문을 한 단어 한 단어 받아 서기에게 읽어 주었다는 것이다. 둘째는 영어 원문 자체가 매우 정밀하게 구성되었다는 것으로, 전승 과정에서 본문 오류가 생긴 경우 가장 이른 독법이 대개 더 우수한 독법이다. 셋째는 의미나 이름의 철자에 차이를 만드는 본문의 변경 256건을 확인한 것으로, 이는 그 책의 어떤 번역에서도 드러날 변경이다. 궁극적으로 이러한 발견은 몰몬경을 엄밀히 연구하려면 가능한 한 가장 정확한 본문이 필요하다는 결론으로 나를 이끌었다.8",
+      "quote": true,
+      "footnoteRefs": [
+        "8"
+      ],
+      "blockId": "b19"
+    },
+    {
+      "id": "p19",
+      "eng": "In addition to these three points, Skousen has identified non-English Hebraisms in the Book of Mormon text, including Hebraisms in the earliest manuscripts of the Book of Mormon that were later excised, apparently due to the awkwardness of these Hebrew-like linguistic constructs in English.9",
+      "kor": "이 세 가지 외에도 스카우즌은 몰몬경 본문에서 영어가 아닌 히브리식 표현들을 확인했는데, 여기에는 몰몬경의 가장 이른 원고에 있던 히브리식 표현이 영어에서는 어색하다는 이유로 나중에 삭제된 것들도 포함된다.9",
+      "footnoteRefs": [
+        "9"
+      ],
+      "blockId": "b20"
+    },
+    {
+      "id": "p20",
+      "eng": "Skousen and his research collaborator Stanford Carmack have also argued that the English language of the Book of Mormon is not to be attributed to the 19th-century English of Joseph Smith’s day, but rather uses idioms from an earlier period in the development of the English language.10",
+      "kor": "스카우즌과 그의 연구 협력자 스탠퍼드 카맥(Stanford Carmack)은 또한 몰몬경의 영어가 조셉 스미스 시대의 19세기 영어에 기인한 것이 아니라, 영어 발전의 더 이른 시기의 관용구를 사용한다고 주장했다.10",
+      "footnoteRefs": [
+        "10"
+      ],
+      "blockId": "b21"
+    },
+    {
+      "id": "p21",
+      "eng": "The resulting Book of Mormon Critical Text is indispensable in helping readers understand the nature of the Nephite record and the Prophet’s translation. From historical accounts, Joseph saw and methodically dictated the words of the text to his scribe.11 Line-by-line evidence in the manuscript, as shown by Skousen, corroborates this historical evidence and points to this bringing forth of a “tight” translation of the text.12",
+      "kor": "그 결과물인 몰몬경 비평 본문은 독자들이 니파이 기록의 본질과 선지자의 번역을 이해하는 데 없어서는 안 된다. 역사 기록에 따르면 조셉은 본문의 단어들을 보고 체계적으로 서기에게 구술했다.11 스카우즌이 보여 준 원고의 행 단위 증거는 이 역사 기록을 뒷받침하며, “엄밀한(tight)” 번역이 이루어졌음을 가리킨다.12",
+      "footnoteRefs": [
+        "11",
+        "12"
+      ],
+      "blockId": "b22"
+    },
+    {
+      "id": "p22",
+      "eng": "The critical text has been helpful not only in clarifying confusing passages that were the result of transcription errors, but also it has identified and explained places where editors have sought to make stylistic improvements in the text.",
+      "kor": "비평 본문은 필사 오류로 생긴 혼란스러운 구절들을 분명히 하는 데 도움이 되었을 뿐 아니라, 편집자들이 문체를 개선하려고 한 부분들을 확인하고 설명해 주기도 했다.",
+      "blockId": "b23"
+    },
+    {
+      "id": "p23",
+      "eng": "One example of the latter can be seen in Moroni’s words near the end of the Book of Mormon title page quoted above at the beginning of this article. While the 1830 edition of the Book of Mormon read “if there be fault, it be the mistake of men,” the 1837 edition of the Book of Mormon, edited by Joseph Smith himself, was amended to read “if there are faults, they are the mistakes of men.”13 It would appear that the Prophet made this modification to make the passage more readable.14",
+      "kor": "후자의 한 예는 이 글의 처음에 인용한 몰몬경 표제지 끝부분에 나오는 모로나이의 말에서 볼 수 있다. 1830년판 몰몬경에는 “만일 잘못이 있다면 그것은 사람의 실수라”라고 되어 있었으나, 조셉 스미스 자신이 편집한 1837년판 몰몬경은 “만일 잘못들이 있다면 그것들은 사람들의 실수라”로 고쳐졌다.13 선지자는 그 구절을 더 읽기 쉽게 만들기 위해 이렇게 수정한 것으로 보인다.14",
+      "footnoteRefs": [
+        "13",
+        "14"
+      ],
+      "blockId": "b24",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지의 교회 공식 한국어 본문을 바탕으로, 1830년판 단수형과 1837년판 복수형의 차이를 드러나게 옮겼습니다. 검수 때 확정합니다."
+    },
+    {
+      "id": "p24",
+      "eng": "Ultimately, Skousen’s work shows that the Book of Mormon was brought forth with amazing care and consistency. This confirms what the Lord told Oliver Cowdery in June 1829, the same month as the completion of the translation of the Book of Mormon,15 “Behold, I have manifested unto you, by my Spirit in many instances, that the things which you have written are true; wherefore you know that they are true. And if you know that they are true, behold, I give unto you a commandment, that you rely upon the things which are written; For in them are all things written concerning the foundation of my church, my gospel, and my rock” (Doctrine and Covenants 18:2–4).",
+      "kor": "궁극적으로 스카우즌의 작업은 몰몬경이 놀라운 정성과 일관성으로 세상에 나왔음을 보여 준다. 이는 몰몬경 번역이 완성된 달과 같은 달인 1829년 6월에 주님께서 올리버 카우드리(Oliver Cowdery)에게 하신 말씀을 확인해 준다.15 “보라, 나는 네가 기록한 것들이 참됨을 여러 경우에 나의 영으로써 네게 나타내 보였나니, 그런즉 그것들이 참됨을 너는 알고 있느니라. 그리고 만일 그것들이 참됨을 네가 알고 있으면, 보라, 내가 네게 한 가지 명령을 주노니, 너는 기록된 것에 의지하라. 이는 그 가운데 나의 교회와 나의 복음과 나의 반석의 기초에 관한 모든 것이 기록되어 있음이니라”(교리와 성약 18편 2절에서 4절).",
+      "links": [
+        {
+          "text": "Doctrine and Covenants 18:2–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18.2-4?lang=eng#p1",
+          "kind": "scriptureRef",
+          "ref": "dc.18.2"
+        }
+      ],
+      "footnoteRefs": [
+        "15"
+      ],
+      "blockId": "b25",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 교리와 성약 18편 2절에서 4절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "id": "p25",
+      "eng": "The “things which [Oliver] has written” spoken of in this passage certainly included the Book of Mormon. With Skousen’s work, Latter-day Saints have verification alongside the witness of the Spirit that they can indeed “rely” on the Book of Mormon as a credible witness and a solid scriptural foundation. “Errors have crept into the text,” Skousen acknowledges, “but no errors significantly interfere with either the message of the [Book of Mormon] or its doctrine. These textual errors have never prevented readers of the Book of Mormon from receiving their own personal witness of its truth.” As such, “all of this worry over the number of changes [in the Book of Mormon] is specious. . . . The word of God still comes through . . . the Book of Mormon despite the occasional errors in transmission.”16",
+      "kor": "이 구절에서 말하는 “[올리버가] 기록한 것들”에는 분명 몰몬경이 포함되었다. 스카우즌의 작업을 통해 후기 성도들은 영의 증거와 함께, 몰몬경을 신뢰할 수 있는 증거이자 견고한 경전적 토대로 “의지”할 수 있다는 검증을 갖게 된다. 스카우즌은 “오류가 본문에 스며들었다”고 인정하면서도 “그러나 어떤 오류도 [몰몬경의] 메시지나 그 교리를 심각하게 방해하지 않는다. 이러한 본문 오류는 독자들이 몰몬경의 참됨에 대한 개인적인 증거를 받는 것을 결코 막지 못했다”고 말한다. 따라서 “변경 횟수에 대한 이 모든 걱정은 그럴듯해 보일 뿐이다. …… 하나님의 말씀은 …… 전승 과정의 가끔 있는 오류에도 불구하고 몰몬경을 통해 여전히 전해진다.”16",
+      "footnoteRefs": [
+        "16"
+      ],
+      "blockId": "b26"
+    },
+    {
+      "id": "p26",
+      "eng": "One may safely conclude that the authenticity of the Book of Mormon is supported by both the testimony of the flesh-and-blood Book of Mormon witnesses, such as Martin Harris and David Whitmer, as well as the testimony of the ink-and-paper Book of Mormon manuscripts.",
+      "kor": "몰몬경의 진정성은 마틴 해리스(Martin Harris)와 데이비드 휘트머(David Whitmer)와 같은, 피와 살을 가진 몰몬경 증인들의 증거와, 잉크와 종이로 된 몰몬경 원고의 증거 모두에 의해 뒷받침된다고 안전하게 결론지을 수 있다.",
+      "blockId": "b27"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The Book of Mormon “title page,” which was translated by Joseph Smith, 1 ends with a rather intruiging disclaimer for a book of scripture. “And now if there be fault, it be the mistake of men. Wherefore condemn not the things of God, that ye may be found spotless at the judgment seat of Christ.” 2",
+      "kor": "조셉 스미스(Joseph Smith)가 번역한 몰몬경의 “표제지”1는 경전인 책으로서는 다소 흥미로운 면책 문구로 끝난다. “이에 이제, 만일 잘못이 있다면 그것은 사람의 실수라, 그러한즉, 너희는 그리스도의 심판대에서 흠 없는 자가 될 수 있도록 하나님의 것을 정죄하지 말지니라.”2",
+      "hash": "8e68ffbf201c7ef8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Book of Mormon “title page,” which was translated by Joseph Smith, "
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " ends with a rather intruiging disclaimer for a book of scripture. “And now if there be fault, it be the mistake of men. Wherefore condemn not the things of God, that ye may be found spotless at the judgment seat of Christ.” "
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "By its own admission the Book of Mormon is not a perfect text, something the book’s authors and compilers themselves frequently insisted (1 Nephi 19:6; Mormon 8:12, 16–17; Mormon 9:31; Ether 12:23–25).",
+      "kor": "스스로 인정하듯이 몰몬경은 완전한 본문이 아니며, 이는 그 책의 저자들과 편찬자들 자신도 자주 주장했다(니파이일서 19장 6절, 몰몬서 8장 12절, 16절에서 17절, 몰몬서 9장 31절, 이더서 12장 23절에서 25절).",
+      "hash": "7b279b9a765e40f9",
+      "segments": [
+        {
+          "type": "text",
+          "text": "By its own admission the Book of Mormon is not a perfect text, something the book’s authors and compilers themselves frequently insisted ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 19:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.6"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Mormon 8:12, 16–17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/8.12,16-17?lang=eng#p11",
+          "kind": "scriptureRef",
+          "ref": "morm.8.12"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Mormon 9:31",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9.31?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "morm.9.31"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Ether 12:23–25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.23-25?lang=eng#p22",
+          "kind": "scriptureRef",
+          "ref": "ether.12.23"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 19:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.6"
+        },
+        {
+          "text": "Mormon 8:12, 16–17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/8.12,16-17?lang=eng#p11",
+          "kind": "scriptureRef",
+          "ref": "morm.8.12"
+        },
+        {
+          "text": "Mormon 9:31",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/9.31?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "morm.9.31"
+        },
+        {
+          "text": "Ether 12:23–25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.23-25?lang=eng#p22",
+          "kind": "scriptureRef",
+          "ref": "ether.12.23"
+        }
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Although the principles of the Gospel of Jesus Christ as contained in the Book of Mormon remain correct, the text itself suffered some problems and difficulties not only in its initial recording by ancient prophets, but also in its transcription, typesetting, and transmission from edition to edition in the latter days.",
+      "kor": "몰몬경에 담긴 예수 그리스도의 복음 원리는 여전히 옳지만, 본문 자체는 고대 선지자들이 처음 기록할 때뿐 아니라 후기에 필사하고 조판하며 판을 거듭해 전승되는 과정에서도 몇 가지 문제와 어려움을 겪었다.",
+      "hash": "782dfd1842d5b6d5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Although the principles of the Gospel of Jesus Christ as contained in the Book of Mormon remain correct, the text itself suffered some problems and difficulties not only in its initial recording by ancient prophets, but also in its transcription, typesetting, and transmission from edition to edition in the latter days."
+        }
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Even so, as Wilford Woodruff recorded in 1841, “Joseph said the Book of Mormon [is] the most correct of any book on earth, and the keystone of our religion, and a man would get nearer to God by abiding by its precepts, than by any other book.”3",
+      "kor": "그럼에도 윌포드 우드럽(Wilford Woodruff)이 1841년에 기록했듯이, “조셉은 몰몬경이 지상의 어떤 책보다도 가장 정확하며, 우리 종교의 종석이고, 사람은 그 교훈에 순종함으로써 다른 어떤 책보다도 하나님께 더 가까이 갈 수 있다고 말했다.”3",
+      "hash": "4f89963e2b0a69a3",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Even so, as Wilford Woodruff recorded in 1841, “Joseph said the Book of Mormon [is] the most correct of any book on earth, and the keystone of our religion, and a man would get nearer to God by abiding by its precepts, than by any other book.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Many have wondered how this could be if there were possible mistakes made in the book’s textual history. Latter-day Saint scholar Hugh Nibley answered this question by distinguishing between the message of the Book of Mormon and the “mechanical details” of its printing:",
+      "kor": "많은 사람은 그 책의 본문 역사에서 실수가 있을 수 있었다면 어떻게 그럴 수 있는지 궁금해해 왔다. 후기 성도 학자 휴 니블리(Hugh Nibley)는 몰몬경의 메시지와 그 인쇄의 “기계적인 세부 사항”을 구분함으로써 이 질문에 답했다.",
+      "hash": "d228889dd20490b5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Many have wondered how this could be if there were possible mistakes made in the book’s textual history. Latter-day Saint scholar Hugh Nibley answered this question by distinguishing between the message of the Book of Mormon and the “mechanical details” of its printing:"
+        }
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "quote",
+      "eng": "Joseph Smith . . . proclaimed [the Book of Mormon] the most correct book on earth. Most correct in what sense? . . . What is a “correct” book? One with properly cut margins, appropriate binding, a useful index, accurately numbered pages? Not at all; these are mere mechanical details, as are also punctuation, spelling, and even grammar—those matters about which the critics of the Book of Mormon have made such a to-do.4",
+      "kor": "조셉 스미스는 …… [몰몬경이] 지상의 가장 정확한 책이라고 선언했다. 가장 정확하다는 것은 어떤 의미인가? …… “정확한” 책이란 무엇인가? 여백이 제대로 재단되고, 제본이 적절하며, 쓸 만한 색인이 있고, 쪽 번호가 정확히 매겨진 책인가? 전혀 그렇지 않다. 이것들은 단지 기계적인 세부 사항일 뿐이며, 구두점과 철자, 심지어 문법도 마찬가지이다. 몰몬경의 비평가들이 그토록 소란을 피운 것도 바로 그런 것들이다.4",
+      "hash": "724229764345efaf",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Joseph Smith . . . proclaimed [the Book of Mormon] the most correct book on earth. Most correct in what sense? . . . What is a “correct” book? One with properly cut margins, appropriate binding, a useful index, accurately numbered pages? Not at all; these are mere mechanical details, as are also punctuation, spelling, and even grammar—those matters about which the critics of the Book of Mormon have made such a to-do."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_3_are_there_mistakes_in_the_skousen_2_3fd276d82b/kw_3_are_there_mistakes_in_the_skousen_2_3fd276d82b.jpg",
+      "alt": {
+        "eng": "Royal Skousen with facsimile of the Original Manuscript",
+        "kor": "원본 원고의 영인본과 함께 있는 로열 스카우즌(Royal Skousen)"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b8"
+    },
+    {
+      "type": "paragraph",
+      "eng": "It seems clear that the Book of Mormon is the “most correct book on earth” because by living and applying its teachings one can come closer to God than by any other book.",
+      "kor": "몰몬경이 “지상의 가장 정확한 책”인 것은 그 가르침대로 살고 그것을 적용함으로써 사람이 다른 어떤 책보다도 하나님께 더 가까이 갈 수 있기 때문임이 분명해 보인다.",
+      "hash": "bfdcf8e3688f5603",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It seems clear that the Book of Mormon is the “most correct book on earth” because by living and applying its teachings one can come closer to God than by any other book."
+        }
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In a revelation given to the Prophet in 1832, the Lord explained that members of the Church “remain under . . . condemnation until they repent and remember the new covenant, even the Book of Mormon and the former commandments which I have given them, not only to say, but to do according to that which I have written” (Doctrine and Covenants 84:57.",
+      "kor": "1832년에 선지자에게 주어진 계시에서 주님은 교회 회원들이 “회개하고 새 성약 곧 몰몬경과 내가 그들에게 준 이전의 계명들을 기억하여 말로써만이 아니라 내가 기록한 것에 따라 행하기까지 그들은 이 정죄 아래 머물러 있으리니”라고 설명하셨다(교리와 성약 84편 57절).",
+      "hash": "4bfb19028a16130d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In a revelation given to the Prophet in 1832, the Lord explained that members of the Church “remain under . . . condemnation until they repent and remember the new covenant, even the Book of Mormon and the former commandments which I have given them, not only to say, but to do according to that which I have written” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Doctrine and Covenants 84:57",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84.57?lang=eng#p56",
+          "kind": "scriptureRef",
+          "ref": "dc.84.57"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "links": [
+        {
+          "text": "Doctrine and Covenants 84:57",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84.57?lang=eng#p56",
+          "kind": "scriptureRef",
+          "ref": "dc.84.57"
+        }
+      ],
+      "id": "b10",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 교리와 성약 84편 57절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Thus, the “correctness” of the Book of Mormon, along with other holy scripture, is not to be found in any supposed mechanical or verbal perfection, but rather with the transformative power it has in correcting and guiding the lives of readers who follow its teachings.",
+      "kor": "따라서 몰몬경과 다른 거룩한 경전의 “정확성”은 어떤 기계적 또는 언어적 완전성에서 찾을 것이 아니라, 그 가르침을 따르는 독자들의 삶을 바로잡고 인도하는 변화의 권능에서 찾아야 한다.",
+      "hash": "761ffb1f702651e2",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Thus, the “correctness” of the Book of Mormon, along with other holy scripture, is not to be found in any supposed mechanical or verbal perfection, but rather with the transformative power it has in correcting and guiding the lives of readers who follow its teachings."
+        }
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "paragraph",
+      "eng": "That being said, close examination of the manuscripts and various printed editions of the Book of Mormon help readers appreciate the true integrity of its text. This kind of scholarly examination is called a “critical text” analysis.",
+      "kor": "그렇다고는 해도, 원고와 몰몬경의 여러 인쇄본을 면밀히 살펴보면 독자들이 그 본문의 진정한 온전함을 더 잘 이해할 수 있다. 이러한 학문적 검토를 “비평 본문(critical text)” 분석이라고 한다.",
+      "hash": "5f033c28ca9cebf6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "That being said, close examination of the manuscripts and various printed editions of the Book of Mormon help readers appreciate the true integrity of its text. This kind of scholarly examination is called a “critical text” analysis."
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Work to produce a Book of Mormon “critical text,” or the uncovering of the textual history of the English Book of Mormon, has been a particularly fruitful area of academic research for Latter-day Saint scholars. Early work done by scholars broke the ground for analyzing selected changes in the English Book of Mormon throughout its transmission history.5",
+      "kor": "몰몬경 “비평 본문”, 곧 영어 몰몬경의 본문 역사를 밝혀내는 작업은 후기 성도 학자들에게 특히 풍성한 학술 연구 분야가 되어 왔다. 학자들의 초기 작업은 영어 몰몬경이 전승되는 역사 전반에 걸쳐 선택된 변경 사항들을 분석하는 토대를 마련했다.5",
+      "hash": "6ae80e33e94f9627",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Work to produce a Book of Mormon “critical text,” or the uncovering of the textual history of the English Book of Mormon, has been a particularly fruitful area of academic research for Latter-day Saint scholars. Early work done by scholars broke the ground for analyzing selected changes in the English Book of Mormon throughout its transmission history."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Royal Skousen, a professor of linguistics and English language at Brigham Young University, after working more than 25 years, has produced a full-fledged, multi-volume Book of Mormon critical text.6",
+      "kor": "브리검 영 대학교(Brigham Young University)의 언어학 및 영어 교수인 로열 스카우즌(Royal Skousen)은 25년 넘게 작업한 끝에 본격적인 다권본 몰몬경 비평 본문을 완성했다.6",
+      "hash": "603399e79f137533",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Royal Skousen, a professor of linguistics and English language at Brigham Young University, after working more than 25 years, has produced a full-fledged, multi-volume Book of Mormon critical text."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        }
+      ],
+      "footnoteRefs": [
+        "6"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Skousen's work has resulted in such contributions as the publication of transcripts of the Original and Printer’s manuscripts of the Book of Mormon in 2001, his 2009 Yale University Press edition of the Book of Mormon, four thousand pages of analysis of virtually every non-grammatical textual variant, and the 2015 publication of a photographic facsimile edition of the Book of Mormon Printer’s Manuscript in the Joseph Smith Papers.7",
+      "kor": "스카우즌의 작업은 2001년 몰몬경 원본 원고와 인쇄용 원고의 전사본 출판, 2009년 예일 대학교 출판부(Yale University Press)판 몰몬경, 문법과 무관한 거의 모든 본문 이문에 대한 4천 쪽 분량의 분석, 그리고 2015년 조셉 스미스 문서(Joseph Smith Papers)에 수록된 몰몬경 인쇄용 원고의 사진 영인본 출판과 같은 성과로 이어졌다.7",
+      "hash": "132d527670292547",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Skousen's work has resulted in such contributions as the publication of transcripts of the Original and Printer’s manuscripts of the Book of Mormon in 2001, his 2009 Yale University Press edition of the Book of Mormon, four thousand pages of analysis of virtually every non-grammatical textual variant, and the 2015 publication of a photographic facsimile edition of the Book of Mormon Printer’s Manuscript in the Joseph Smith Papers."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        }
+      ],
+      "footnoteRefs": [
+        "7"
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "paragraph",
+      "eng": "With Skousen's work we not only get much closer to the original text of the Book of Mormon as dictated by Joseph Smith, but we can also track more closely than ever before how and when changes and mistakes were made—whether intentionally or unintentionally—when the Book of Mormon was initially copied, typeset, and printed in 1829-1830.",
+      "kor": "스카우즌의 작업을 통해 우리는 조셉 스미스가 구술한 몰몬경의 원문에 훨씬 더 가까이 다가갈 수 있을 뿐 아니라, 1829년에서 1830년에 몰몬경이 처음 필사되고 조판되고 인쇄될 때 변경과 실수가 의도적이든 비의도적이든 어떻게, 언제 이루어졌는지도 그 어느 때보다 면밀히 추적할 수 있다.",
+      "hash": "d061f85225d64e58",
+      "segments": [
+        {
+          "type": "text",
+          "text": "With Skousen's work we not only get much closer to the original text of the Book of Mormon as dictated by Joseph Smith, but we can also track more closely than ever before how and when changes and mistakes were made—whether intentionally or unintentionally—when the Book of Mormon was initially copied, typeset, and printed in 1829-1830."
+        }
+      ],
+      "id": "b16"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "paragraph",
+      "eng": "This textual work is useful and impressive for many reasons. To discuss all of the findings of Skousen’s voluminous work is far beyond the scope of this brief treatment. Nevertheless, broadly speaking, in addition to tracking changes in the Book of Mormon text, Skousen’s work has revealed three major findings related to the Book of Mormon text worth highlighting. As Skousen himself explained in a 2012 article:",
+      "kor": "이 본문 작업은 여러 면에서 유용하고 인상적이다. 스카우즌의 방대한 작업이 밝혀낸 모든 것을 논의하는 것은 이 짧은 글의 범위를 훨씬 벗어난다. 그럼에도 대체로 말하자면, 몰몬경 본문의 변경 사항을 추적하는 것 외에도 스카우즌의 작업은 몰몬경 본문과 관련해 강조할 만한 세 가지 주요 발견을 드러냈다. 스카우즌 자신이 2012년 논문에서 설명했듯이 다음과 같다.",
+      "hash": "19ac9aefe820a98a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This textual work is useful and impressive for many reasons. To discuss all of the findings of Skousen’s voluminous work is far beyond the scope of this brief treatment. Nevertheless, broadly speaking, in addition to tracking changes in the Book of Mormon text, Skousen’s work has revealed three major findings related to the Book of Mormon text worth highlighting. As Skousen himself explained in a 2012 article:"
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "quote",
+      "eng": "I have concluded that there are three important findings resulting from the critical text project of the Book of Mormon. The first is that Joseph Smith received an English-language text word for word, which he read off to his scribe. The second finding is that the original English-language text itself was very precisely constructed; where textual error has occurred in its transmission, the earliest reading is usually the superior reading. The third finding is the identification of 256 changes in the text that make a difference in the meaning or in the spelling of a name, changes that would show up in any translation of the book. Ultimately, these findings have led me to the conclusion that a rigorous study of the Book of Mormon requires the most accurate text possible.8",
+      "kor": "나는 몰몬경 비평 본문 프로젝트에서 세 가지 중요한 발견이 나왔다고 결론지었다. 첫째는 조셉 스미스가 영어 본문을 한 단어 한 단어 받아 서기에게 읽어 주었다는 것이다. 둘째는 영어 원문 자체가 매우 정밀하게 구성되었다는 것으로, 전승 과정에서 본문 오류가 생긴 경우 가장 이른 독법이 대개 더 우수한 독법이다. 셋째는 의미나 이름의 철자에 차이를 만드는 본문의 변경 256건을 확인한 것으로, 이는 그 책의 어떤 번역에서도 드러날 변경이다. 궁극적으로 이러한 발견은 몰몬경을 엄밀히 연구하려면 가능한 한 가장 정확한 본문이 필요하다는 결론으로 나를 이끌었다.8",
+      "hash": "e7b36d4a5033630a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I have concluded that there are three important findings resulting from the critical text project of the Book of Mormon. The first is that Joseph Smith received an English-language text word for word, which he read off to his scribe. The second finding is that the original English-language text itself was very precisely constructed; where textual error has occurred in its transmission, the earliest reading is usually the superior reading. The third finding is the identification of 256 changes in the text that make a difference in the meaning or in the spelling of a name, changes that would show up in any translation of the book. Ultimately, these findings have led me to the conclusion that a rigorous study of the Book of Mormon requires the most accurate text possible."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        }
+      ],
+      "footnoteRefs": [
+        "8"
+      ],
+      "id": "b19"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In addition to these three points, Skousen has identified non-English Hebraisms in the Book of Mormon text, including Hebraisms in the earliest manuscripts of the Book of Mormon that were later excised, apparently due to the awkwardness of these Hebrew-like linguistic constructs in English.9",
+      "kor": "이 세 가지 외에도 스카우즌은 몰몬경 본문에서 영어가 아닌 히브리식 표현들을 확인했는데, 여기에는 몰몬경의 가장 이른 원고에 있던 히브리식 표현이 영어에서는 어색하다는 이유로 나중에 삭제된 것들도 포함된다.9",
+      "hash": "285411149f6aa010",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In addition to these three points, Skousen has identified non-English Hebraisms in the Book of Mormon text, including Hebraisms in the earliest manuscripts of the Book of Mormon that were later excised, apparently due to the awkwardness of these Hebrew-like linguistic constructs in English."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        }
+      ],
+      "footnoteRefs": [
+        "9"
+      ],
+      "id": "b20"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Skousen and his research collaborator Stanford Carmack have also argued that the English language of the Book of Mormon is not to be attributed to the 19th-century English of Joseph Smith’s day, but rather uses idioms from an earlier period in the development of the English language.10",
+      "kor": "스카우즌과 그의 연구 협력자 스탠퍼드 카맥(Stanford Carmack)은 또한 몰몬경의 영어가 조셉 스미스 시대의 19세기 영어에 기인한 것이 아니라, 영어 발전의 더 이른 시기의 관용구를 사용한다고 주장했다.10",
+      "hash": "182a87d65c497514",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Skousen and his research collaborator Stanford Carmack have also argued that the English language of the Book of Mormon is not to be attributed to the 19th-century English of Joseph Smith’s day, but rather uses idioms from an earlier period in the development of the English language."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "10",
+          "footnoteId": "fn10"
+        }
+      ],
+      "footnoteRefs": [
+        "10"
+      ],
+      "id": "b21"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The resulting Book of Mormon Critical Text is indispensable in helping readers understand the nature of the Nephite record and the Prophet’s translation. From historical accounts, Joseph saw and methodically dictated the words of the text to his scribe.11 Line-by-line evidence in the manuscript, as shown by Skousen, corroborates this historical evidence and points to this bringing forth of a “tight” translation of the text.12",
+      "kor": "그 결과물인 몰몬경 비평 본문은 독자들이 니파이 기록의 본질과 선지자의 번역을 이해하는 데 없어서는 안 된다. 역사 기록에 따르면 조셉은 본문의 단어들을 보고 체계적으로 서기에게 구술했다.11 스카우즌이 보여 준 원고의 행 단위 증거는 이 역사 기록을 뒷받침하며, “엄밀한(tight)” 번역이 이루어졌음을 가리킨다.12",
+      "hash": "493ebb44eb300a50",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The resulting Book of Mormon Critical Text is indispensable in helping readers understand the nature of the Nephite record and the Prophet’s translation. From historical accounts, Joseph saw and methodically dictated the words of the text to his scribe."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "11",
+          "footnoteId": "fn11"
+        },
+        {
+          "type": "text",
+          "text": " Line-by-line evidence in the manuscript, as shown by Skousen, corroborates this historical evidence and points to this bringing forth of a “tight” translation of the text."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "12",
+          "footnoteId": "fn12"
+        }
+      ],
+      "footnoteRefs": [
+        "11",
+        "12"
+      ],
+      "id": "b22"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The critical text has been helpful not only in clarifying confusing passages that were the result of transcription errors, but also it has identified and explained places where editors have sought to make stylistic improvements in the text.",
+      "kor": "비평 본문은 필사 오류로 생긴 혼란스러운 구절들을 분명히 하는 데 도움이 되었을 뿐 아니라, 편집자들이 문체를 개선하려고 한 부분들을 확인하고 설명해 주기도 했다.",
+      "hash": "eee849cd7170aeb5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The critical text has been helpful not only in clarifying confusing passages that were the result of transcription errors, but also it has identified and explained places where editors have sought to make stylistic improvements in the text."
+        }
+      ],
+      "id": "b23"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One example of the latter can be seen in Moroni’s words near the end of the Book of Mormon title page quoted above at the beginning of this article. While the 1830 edition of the Book of Mormon read “if there be fault, it be the mistake of men,” the 1837 edition of the Book of Mormon, edited by Joseph Smith himself, was amended to read “if there are faults, they are the mistakes of men.”13 It would appear that the Prophet made this modification to make the passage more readable.14",
+      "kor": "후자의 한 예는 이 글의 처음에 인용한 몰몬경 표제지 끝부분에 나오는 모로나이의 말에서 볼 수 있다. 1830년판 몰몬경에는 “만일 잘못이 있다면 그것은 사람의 실수라”라고 되어 있었으나, 조셉 스미스 자신이 편집한 1837년판 몰몬경은 “만일 잘못들이 있다면 그것들은 사람들의 실수라”로 고쳐졌다.13 선지자는 그 구절을 더 읽기 쉽게 만들기 위해 이렇게 수정한 것으로 보인다.14",
+      "hash": "a733102f781b6c95",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One example of the latter can be seen in Moroni’s words near the end of the Book of Mormon title page quoted above at the beginning of this article. While the 1830 edition of the Book of Mormon read “if there be fault, it be the mistake of men,” the 1837 edition of the Book of Mormon, edited by Joseph Smith himself, was amended to read “if there are faults, they are the mistakes of men.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "13",
+          "footnoteId": "fn13"
+        },
+        {
+          "type": "text",
+          "text": " It would appear that the Prophet made this modification to make the passage more readable."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "14",
+          "footnoteId": "fn14"
+        }
+      ],
+      "footnoteRefs": [
+        "13",
+        "14"
+      ],
+      "id": "b24",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지의 교회 공식 한국어 본문을 바탕으로, 1830년판 단수형과 1837년판 복수형의 차이를 드러나게 옮겼습니다. 검수 때 확정합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Ultimately, Skousen’s work shows that the Book of Mormon was brought forth with amazing care and consistency. This confirms what the Lord told Oliver Cowdery in June 1829, the same month as the completion of the translation of the Book of Mormon,15 “Behold, I have manifested unto you, by my Spirit in many instances, that the things which you have written are true; wherefore you know that they are true. And if you know that they are true, behold, I give unto you a commandment, that you rely upon the things which are written; For in them are all things written concerning the foundation of my church, my gospel, and my rock” (Doctrine and Covenants 18:2–4).",
+      "kor": "궁극적으로 스카우즌의 작업은 몰몬경이 놀라운 정성과 일관성으로 세상에 나왔음을 보여 준다. 이는 몰몬경 번역이 완성된 달과 같은 달인 1829년 6월에 주님께서 올리버 카우드리(Oliver Cowdery)에게 하신 말씀을 확인해 준다.15 “보라, 나는 네가 기록한 것들이 참됨을 여러 경우에 나의 영으로써 네게 나타내 보였나니, 그런즉 그것들이 참됨을 너는 알고 있느니라. 그리고 만일 그것들이 참됨을 네가 알고 있으면, 보라, 내가 네게 한 가지 명령을 주노니, 너는 기록된 것에 의지하라. 이는 그 가운데 나의 교회와 나의 복음과 나의 반석의 기초에 관한 모든 것이 기록되어 있음이니라”(교리와 성약 18편 2절에서 4절).",
+      "hash": "3c268508ebeeb703",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Ultimately, Skousen’s work shows that the Book of Mormon was brought forth with amazing care and consistency. This confirms what the Lord told Oliver Cowdery in June 1829, the same month as the completion of the translation of the Book of Mormon,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "15",
+          "footnoteId": "fn15"
+        },
+        {
+          "type": "text",
+          "text": " “Behold, I have manifested unto you, by my Spirit in many instances, that the things which you have written are true; wherefore you know that they are true. And if you know that they are true, behold, I give unto you a commandment, that you rely upon the things which are written; For in them are all things written concerning the foundation of my church, my gospel, and my rock” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Doctrine and Covenants 18:2–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18.2-4?lang=eng#p1",
+          "kind": "scriptureRef",
+          "ref": "dc.18.2"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Doctrine and Covenants 18:2–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18.2-4?lang=eng#p1",
+          "kind": "scriptureRef",
+          "ref": "dc.18.2"
+        }
+      ],
+      "footnoteRefs": [
+        "15"
+      ],
+      "id": "b25",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 교리와 성약 18편 2절에서 4절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "The “things which [Oliver] has written” spoken of in this passage certainly included the Book of Mormon. With Skousen’s work, Latter-day Saints have verification alongside the witness of the Spirit that they can indeed “rely” on the Book of Mormon as a credible witness and a solid scriptural foundation. “Errors have crept into the text,” Skousen acknowledges, “but no errors significantly interfere with either the message of the [Book of Mormon] or its doctrine. These textual errors have never prevented readers of the Book of Mormon from receiving their own personal witness of its truth.” As such, “all of this worry over the number of changes [in the Book of Mormon] is specious. . . . The word of God still comes through . . . the Book of Mormon despite the occasional errors in transmission.”16",
+      "kor": "이 구절에서 말하는 “[올리버가] 기록한 것들”에는 분명 몰몬경이 포함되었다. 스카우즌의 작업을 통해 후기 성도들은 영의 증거와 함께, 몰몬경을 신뢰할 수 있는 증거이자 견고한 경전적 토대로 “의지”할 수 있다는 검증을 갖게 된다. 스카우즌은 “오류가 본문에 스며들었다”고 인정하면서도 “그러나 어떤 오류도 [몰몬경의] 메시지나 그 교리를 심각하게 방해하지 않는다. 이러한 본문 오류는 독자들이 몰몬경의 참됨에 대한 개인적인 증거를 받는 것을 결코 막지 못했다”고 말한다. 따라서 “변경 횟수에 대한 이 모든 걱정은 그럴듯해 보일 뿐이다. …… 하나님의 말씀은 …… 전승 과정의 가끔 있는 오류에도 불구하고 몰몬경을 통해 여전히 전해진다.”16",
+      "hash": "daa588129bb1e699",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The “things which [Oliver] has written” spoken of in this passage certainly included the Book of Mormon. With Skousen’s work, Latter-day Saints have verification alongside the witness of the Spirit that they can indeed “rely” on the Book of Mormon as a credible witness and a solid scriptural foundation. “Errors have crept into the text,” Skousen acknowledges, “but no errors significantly interfere with either the message of the [Book of Mormon] or its doctrine. These textual errors have never prevented readers of the Book of Mormon from receiving their own personal witness of its truth.” As such, “all of this worry over the number of changes [in the Book of Mormon] is specious. . . . The word of God still comes through . . . the Book of Mormon despite the occasional errors in transmission.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "16",
+          "footnoteId": "fn16"
+        }
+      ],
+      "footnoteRefs": [
+        "16"
+      ],
+      "id": "b26"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One may safely conclude that the authenticity of the Book of Mormon is supported by both the testimony of the flesh-and-blood Book of Mormon witnesses, such as Martin Harris and David Whitmer, as well as the testimony of the ink-and-paper Book of Mormon manuscripts.",
+      "kor": "몰몬경의 진정성은 마틴 해리스(Martin Harris)와 데이비드 휘트머(David Whitmer)와 같은, 피와 살을 가진 몰몬경 증인들의 증거와, 잉크와 종이로 된 몰몬경 원고의 증거 모두에 의해 뒷받침된다고 안전하게 결론지을 수 있다.",
+      "hash": "7f7c5b4c65c049e4",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One may safely conclude that the authenticity of the Book of Mormon is supported by both the testimony of the flesh-and-blood Book of Mormon witnesses, such as Martin Harris and David Whitmer, as well as the testimony of the ink-and-paper Book of Mormon manuscripts."
+        }
+      ],
+      "id": "b27"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "JS History, 1838–1856, vol. A–1, 34, online at http://josephsmithpapers.org/paperSummary/history-circa-june-1839-circa-1841-draft-2 (Accessed September 10, 2015). “I wish also to mention here, that the Title Page of the Book of Mormon is a literal translation, taken from the very last leaf, on the left hand side of the collection or book of plates, which contained the record which has been translated; and not by any means the language of the whole running same as all Hebrew writing in general; and that, said Title Page is not by any means a modern composition either of mine or of any other man’s who has lived or does live in this generation. Therefore, in order to correct an error which generally exists concerning it, I give below that part of the Title Page of the English Version of the Book of Mormon, which is a genuine and literal translation of the Title Page of the Original Book of Mormon, as recorded on the plates.” JSP Histories 1:352–54.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "http://josephsmithpapers.org/paperSummary/history-circa-june-1839-circa-1841-draft-2",
+          "url": "http://josephsmithpapers.org/paperSummary/history-circa-june-1839-circa-1841-draft-2",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Royal Skousen, ed., The Book of Mormon: The Earliest Text (New Haven, CT: Yale Univeristy Press, 2009), 4. The singulars “fault” and “mistake” were changed by Joseph Smith to plurals “faults” and “mistakes” in the second edition of the Book of Mormon, printed in Kirtland in 1837. This comports partially with Moroni's words in Mormon 8:17, “and if there be faults they be the faults of a man.”",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Book of Mormon: The Earliest Text",
+          "url": "https://bookofmormoncentral.org/content/book-mormon-earliest-text",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "B. H. Roberts, ed., History of the Church of Jesus Christ of Latter-day Saints (Salt Lake City: Deseret Book Company, 1948), 4:461. The source underlying this entry in History of the Church comes from Wilford Woodruff’s journal entry on November 28, 1841. “Joseph Said the Book of Mormon was the most correct of any Book on Earth & the key stone of our religion & a man would get nearer to God by abiding by its precepts than by any other Book.” Wilford Woodruff, Journal, November 28, 1841.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Hugh Nibley, Since Cumorah, The Collected Works of Hugh Nibley: Volume 7 (Provo: FARMS, 1988), 8.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Jeffrey R. Holland, “An Analysis of Selected Changes in Major Editions of the Book of Mormon-1830–1920” (Master’s thesis, Brigham Young University, 1966); Stanley R. Larson, “A Study of Some Textual Variations in the Book of Mormon Comparing the Original and the Printer’s Manuscripts and the 1830, the 1837 and the 1840 Editions” (Master’s thesis, Brigham Young University, 1974); Robert F. Smith, ed., Book of Mormon Critical Text: A Tool for Scholarly Reference, 3 vols. (Provo, UT: FARMS, 1984–1987). See Royal Skousen, “A Brief History of Critical Text Work on the Book of Mormon,” Interpreter: A Journal of Mormon Scripture 8 (2014): 233-48.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "A Brief History of Critical Text Work on the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/brief-history-critical-text-work-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Skousen has published his work under the FARMS imprint, through the Foundation for Ancient Research and Mormon Studies, also the Neal A. Maxwell Institute for Religious Scholarship, and now, since September 2015, through BYU Studies in 2015.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Royal Skousen, ed. The Original Manuscript of the Book of Mormon: Typographical Facsimile of the Extant Text (Provo: FARMS, 2001); The Printer’s Manuscript of the Book of Mormon: Typographical Facsimile of the Extant Text in Two Parts (Provo: FARMS, 2001); Analysis of Textual Variants of the Book of Mormon, six volumes (Provo: FARMS, 2004–2009); The Book of Mormon: The Earliest Text (New Haven: Yale University Press, 2009); Royal Skousen and Robin Scott Jensen, eds. Revelations and Translations, Volume 3, Part 1: Printer’s Manuscript of the Book of Mormon, 1 Nephi 1–Alma 35. Facsimile edition. Part 1 of vol. 3 of the Revelations and Translations series of The Joseph Smith Papers, edited by Ronald K. Esplin and Matthew J. Grow (Salt Lake City: Church Historian’s Press, 2015); Revelations and Translations, Volume 3, Part 2: Printer’s Manuscript of the Book of Mormon, Alma 36–Moroni 10. Facsimile edition. Part 2 of vol. 3 of the Revelations and Translations series of The Joseph Smith Papers, edited by Ronald K. Esplin and Matthew J. Grow (Salt Lake City: Church Historian’s Press, 2015).",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "Royal Skousen, “Some Textual Changes for a Scholarly Study of the Book of Mormon,” BYU Studies Quarterly 51, no. 4 (2012): 99–100.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Some Textual Changes for a Scholarly Study of the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/node/11",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "Royal Skousen, “The Original Language of the Book of Mormon: Upstate New York Dialect, King James English, or Hebrew?” Journal of Book of Mormon Studies 3/1 (1994): 28–38; Skousen, The Book of Mormon: The Earliest Text, xxxvi–xxxvii.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Original Language of the Book of Mormon: Upstate New York Dialect, King James English, or Hebrew?",
+          "url": "https://archive.bookofmormoncentral.org/content/original-language-book-mormon-upstate-new-york-dialect-king-james-english-or-hebrew",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn10",
+      "label": "10",
+      "eng": "Skousen, The Book of Mormon: The Earliest Text, xxxvii–xxxix. See also Royal Skousen, “The Nature of the Original Text,” Stanford Carmack, “A Look at Some ‘Nonstandard’ Book of Mormon Grammar,” Interpreter: A Journal of Mormon Scripture 11 (2014): 209–262; “What Command Syntax Tells Us About Book of Mormon Authorship,” Interpreter: A Journal of Mormon Scripture 13 (2015): 175–217; “The Implications of Past-Tense Syntax in the Book of Mormon,” Interpreter: A Journal of Mormon Scripture 14 (2015): 119–186; “Why the Oxford English Dictionary (and not Webster’s 1828),” Interpreter: A Journal of Mormon Scripture 15 (2015): 65–77; “Exploding the Myth of Unruly Book of Mormon Grammar: A Look at the Excellent Match with Early Modern English,”.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Book of Mormon: The Earliest Text",
+          "url": "https://bookofmormoncentral.org/content/book-mormon-earliest-text",
+          "kind": "internal"
+        },
+        {
+          "text": "The Nature of the Original Text",
+          "url": "https://youtu.be/o9VxuFI_zUw",
+          "kind": "external"
+        },
+        {
+          "text": "A Look at Some ‘Nonstandard’ Book of Mormon Grammar",
+          "url": "https://archive.bookofmormoncentral.org/content/look-some-nonstandard-book-mormon-grammar",
+          "kind": "internal"
+        },
+        {
+          "text": "The Implications of Past-Tense Syntax in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/what-command-syntax-tells-us-about-book-mormon-authorship",
+          "kind": "internal"
+        },
+        {
+          "text": "Why the Oxford English Dictionary (and not Webster’s 1828)",
+          "url": "https://archive.bookofmormoncentral.org/content/why-oxford-english-dictionary-and-not-webster%E2%80%99s-1828",
+          "kind": "internal"
+        },
+        {
+          "text": "Exploding the Myth of Unruly Book of Mormon Grammar: A Look at the Excellent Match with Early Modern English",
+          "url": "https://www.youtube.com/watch?v=oHJzY_9RZ4E",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn11",
+      "label": "11",
+      "eng": "For a recent account of Joseph’s means and methods of translation, see Michael Hubbard MacKay and Gerrit J. Dirkmaat, “Firsthand Witness Accounts of the Translation Process,” in The Coming Forth of the Book of Mormon: A Marvelous Work and a Wonder, ed. Dennis L. Largey et al. (Provo: Religious Studies Center, Brigham Young University, 2015), 61–79. Especially from Martin Harris’ accounts, the translation process included Joseph placing his seer stone into his hat, drawing the brim of the hat around his face to exclude the ambient light in the room.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn12",
+      "label": "12",
+      "eng": "Royal Skousen, “Translating the Book of Mormon: Evidence from the Original Manuscript,” in Book of Mormon Authorship Revisited: The Evidence for Ancient Origins, ed. Noel B. Reynolds (Provo, UT: FARMS, 1997), 61–93; “‘A theory! A theory! We have already got a theory, and there cannot be any more theories!’” Skousen and Jensen, Revelations and Translations, Volume 3, Part 1, xvii–xxv. The exact “tightness” of the translation of the Book of Mormon, and all that it entails, remains open for discussion.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "A theory! A theory! We have already got a theory, and there cannot be any more theories!",
+          "url": "https://www.youtube.com/watch?v=4V5TZKyrMqg",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn13",
+      "label": "13",
+      "eng": "The Book of Mormon: An Account Written by the Hand of Mormon, upon Plates Taken from the Plates of Nephi (Kirtland, OH: P. P. Pratt and J. Goodson; printed by O. Cowdery & Co., 1837).",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn14",
+      "label": "14",
+      "eng": "See the analysis of this passage in Royal Skousen, Analysis of Textual Variants of the Book of Mormon: Part One: 1 Nephi 1–2 Nephi 10 (Provo: FARMS, 2004), 33. This series is available online for free at http://www.mormoninterpreter.com/announcing-the-online-edition-of-royal-skousens-analysis-of-textual-variants-of-the-book-of-mormon/ (Accessed October 22, 2015).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "http://www.mormoninterpreter.com/announcing-the-online-edition-of-royal-skousens-analysis-of-textual-variants-of-the-book-of-mormon/",
+          "url": "http://www.mormoninterpreter.com/announcing-the-online-edition-of-royal-skousens-analysis-of-textual-variants-of-the-book-of-mormon/",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn15",
+      "label": "15",
+      "eng": "Davidson, Karen Lynn, David J. Whittaker, Mark Ashurst-McGee, and Richard L. Jensen, eds. Histories, Volume 1: Joseph Smith Histories, 1832–1844. Vol. 1 of the Histories series of The Joseph Smith Papers, edited by Dean C. Jessee, Ronald K. Esplin, and Richard Lyman Bushman (Salt Lake City: Church Historian’s Press, 2012), 353–359.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn16",
+      "label": "16",
+      "eng": "Royal Skousen, “Changes in The Book of Mormon,” Interpreter: A Journal of Mormon Scripture 11 (2014): 172.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Changes in The Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/changes-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "The full Book of Mormon Critical Text can be found on this Book of Mormon Central website and a new Book of Mormon Critical Text website, part of BYU Studies. See also http://www.mormoninterpreter.com/author/royals/.",
+      "kor": "몰몬경 비평 본문 전체는 이 Book of Mormon Central 웹사이트와, BYU Studies의 일부인 새 몰몬경 비평 본문 웹사이트에서 볼 수 있다. http://www.mormoninterpreter.com/author/royals/ 도 참조하라.",
+      "hash": "5ccce5e1e99b0cea",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The full Book of Mormon Critical Text can be found on this "
+        },
+        {
+          "type": "link",
+          "text": "Book of Mormon Central website",
+          "url": "http://www.bookofmormoncentral.org/content/book-mormon-earliest-text",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": " and a new "
+        },
+        {
+          "type": "link",
+          "text": "Book of Mormon Critical Text",
+          "url": "http://bookofmormoncriticaltext.byustudies.byu.edu/",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": " website, part of "
+        },
+        {
+          "type": "link",
+          "text": "BYU Studie",
+          "url": "http://byustudies.byu.edu/",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": "s. See also "
+        },
+        {
+          "type": "link",
+          "text": "http://www.mormoninterpreter.com/author/royals/",
+          "url": "http://www.mormoninterpreter.com/author/royals/",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "links": [
+        {
+          "text": "Book of Mormon Central website",
+          "url": "http://www.bookofmormoncentral.org/content/book-mormon-earliest-text",
+          "kind": "furtherReading"
+        },
+        {
+          "text": "Book of Mormon Critical Text",
+          "url": "http://bookofmormoncriticaltext.byustudies.byu.edu/",
+          "kind": "furtherReading"
+        },
+        {
+          "text": "BYU Studie",
+          "url": "http://byustudies.byu.edu/",
+          "kind": "furtherReading"
+        },
+        {
+          "text": "http://www.mormoninterpreter.com/author/royals/",
+          "url": "http://www.mormoninterpreter.com/author/royals/",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "For a handy summary of the most meaningful findings of the critical text project, see Royal Skousen, “Some Textual Changes for a Scholarly Study of the Book of Mormon,” BYU Studies, 51 no. 4 (2012), 99–117.",
+      "kor": "가장 의미 있는 발견들을 편리하게 요약한 것으로는 로열 스카우즌(Royal Skousen), “몰몬경의 학문적 연구를 위한 몇 가지 본문 변경(Some Textual Changes for a Scholarly Study of the Book of Mormon)”, 『BYU Studies』 51, no. 4(2012), 99~117쪽을 보라.",
+      "hash": "df7c37180e36ed82",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For a handy summary of the most meaningful findings of the critical text project, see Royal Skousen, “"
+        },
+        {
+          "type": "link",
+          "text": "Some Textual Changes for a Scholarly Study of the Book of Mormon",
+          "url": "http://www.archive.bookofmormoncentral.org/node/11",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "BYU Studies"
+        },
+        {
+          "type": "text",
+          "text": ", 51 no. 4 (2012), 99–117."
+        }
+      ],
+      "links": [
+        {
+          "text": "Some Textual Changes for a Scholarly Study of the Book of Mormon",
+          "url": "http://www.archive.bookofmormoncentral.org/node/11",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

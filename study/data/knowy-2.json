@@ -1,0 +1,414 @@
+{
+  "id": "knowy-2",
+  "kind": "knowy",
+  "number": 2,
+  "sourceUrl": "https://scripturecentral.org/knowhy/an-apostles-witness",
+  "sourceTitle": "An Apostle's Witness",
+  "titleKo": "(사도의 증거)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "2-ne.33.11"
+  ],
+  "collectedAt": "2026-12-29",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-29",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 홀런드 장로 말씀 인용은 교회 공식 사이트의 공식 한국어 번역(연차 대회 2009년 10월, “영혼의 안전”)을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "Elder Jeffrey R. Holland, during the LDS General Conference on October 4, 2009, delivered a sermon entitled “Safety for the Soul.” In it, Elder Holland spoke of “prophecies regarding the last days” and how individuals could find safety and shelter from strife and calamities foretold.",
+      "kor": "제프리 알 홀런드(Jeffrey R. Holland) 장로는 2009년 10월 4일 연차 대회에서 “영혼의 안전”이라는 제목의 말씀을 전했다. 그 말씀에서 홀런드 장로는 “마지막 날에 대한 예언”과, 개인이 예언된 다툼과 재난으로부터 안전과 피난처를 찾을 수 있는 방법에 관해 말했다.",
+      "blockId": "b2"
+    },
+    {
+      "id": "p3",
+      "eng": "According to Elder Holland, preeminent in the Lord’s arsenal to combat the evils of the world is the Book of Mormon, as the book is infused with “the power of Christ to counter all troubles in all times—including the end of times.”",
+      "kor": "홀런드 장로에 따르면 세상의 악과 싸우기 위해 주님께서 갖추신 것 가운데 으뜸은 몰몬경인데, 이는 그 책이 “종말의 시대를 비롯해 모든 시대의 모든 근심을 이기는 그리스도의 권능”으로 가득 차 있기 때문이다.",
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "Following those words came one of the most powerful apostolic witnesses of the Book of Mormon. After recounting how Hyrum Smith read from the Book of Mormon (Ether 12:36–38) on the day of his and Joseph Smith’s martyrdom, Elder Holland remarked, “before closing the book, Hyrum turned down the corner of the page from which he had read, marking it as part of the everlasting testimony for which these two brothers were about to die.” Then came perhaps the most unforgettable moment of Elder Holland’s testimony.",
+      "kor": "그 말씀 뒤에는 몰몬경에 대한 가장 강력한 사도적 증거 중 하나가 이어졌다. 하이럼 스미스(Hyrum Smith)가 자신과 조셉 스미스(Joseph Smith)가 순교한 날 몰몬경을 읽은 일(이더서 12장 36절에서 38절)을 이야기한 뒤, 홀런드 장로는 이렇게 말했다. “몰몬경을 덮기 전에 하이럼은 이 두 형제가 곧 맞이할 죽음에 대한 영원한 간증의 일부를 표시하기 위해 읽던 페이지의 모퉁이를 접어 두었습니다.” 그다음에는 아마도 홀런드 장로의 간증에서 가장 잊을 수 없는 순간이 이어졌다.",
+      "links": [
+        {
+          "text": "Ether 12:36–38",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.36-38?lang=eng#p35",
+          "kind": "scriptureRef",
+          "ref": "ether.12.36"
+        }
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p5",
+      "eng": "I hold in my hand that book, the very copy from which Hyrum read, the same corner of the page turned down, still visible. Later, when actually incarcerated in the jail, Joseph the Prophet turned to the guards who held him captive and bore a powerful testimony of the divine authenticity of the Book of Mormon. Shortly thereafter pistol and ball would take the lives of these two testators.",
+      "kor": "지금 제 손에 하이럼이 읽던 책, 아직도 그 페이지의 모퉁이가 접힌 것을 볼 수 있는 바로 그 몰몬경이 있습니다. 이후 실제로 감옥에 투옥되었을 때, 선지자 조셉은 자신을 붙잡아 둔 간수들에게 몰몬경에 대한 신성한 진실을 강하게 간증했습니다. 그런 뒤 얼마 있지 않아서 권총과 총알이 이 두 증인의 목숨을 앗아갔습니다.",
+      "quote": true,
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "Elder Holland then declared his own testimony of the Book of Mormon, but not before asking a penetrating question to those who question the book’s divinity.",
+      "kor": "그 뒤 홀런드 장로는 몰몬경에 대한 자신의 간증을 선언했지만, 그 전에 그 책의 신성함에 의문을 제기하는 사람들에게 예리한 질문을 던졌다.",
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "As one of a thousand elements of my own testimony of the divinity of the Book of Mormon, I submit this as yet one more evidence of its truthfulness. In this their greatest—and last—hour of need, I ask you: would these men blaspheme before God by continuing to fix their lives, their honor, and their own search for eternal salvation on a book (and by implication a church and a ministry) they had fictitiously created out of whole cloth? . . . [T]ell me whether in this hour of death these two men would enter the presence of their Eternal Judge quoting from and finding solace in a book which, if not the very word of God, would brand them as imposters and charlatans until the end of time? They would not do that! They were willing to die rather than deny the divine origin and the eternal truthfulness of the Book of Mormon.",
+      "kor": "몰몬경의 신성함에 대해 간증을 갖게 해 준 수천 가지 요소 중 하나로서, 그 진실성에 대한 또 하나의 증거로서 말씀드립니다. 여러분에게 묻겠습니다. 이 절박한 마지막 순간에 두 사람이 사실적 기반 없이 허구로 만든 책(또한 함축적으로 교회와 성역)을 바탕으로 자신의 목숨, 명예, 그리고 영원한 구원을 추구하는 불경을 하나님 앞에 저질렀겠습니까? …… 만약 이 책이 하나님의 말씀이 아니라면, 과연 이 두 사람이 영원한 재판관의 면전으로 가게 되는 이 죽음의 순간에, 그 책을 인용하고 거기서 위안을 찾으면서 마지막 순간까지 사기꾼과 협잡꾼의 누명을 썼겠습니까? 물론 그러지 않습니다! 그들은 몰몬경의 신성한 기원과 영원한 진실성을 부인하기보다는 기꺼이 죽고자 했습니다.",
+      "quote": true,
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Elder Holland continued, “For 179 years this book has been examined and attacked, denied and deconstructed, targeted and torn apart like perhaps no other book in modern religious history—perhaps like no other book in any religious history.”",
+      "kor": "홀런드 장로는 이렇게 이어 갔다. “179년 동안 이 책만큼 조사받고, 공격당하고, 거부당하고, 분석되고, 표적이 되고, 비난 받은 책은 아마도 현대 종교 역사에서, 아마도 그 어떤 종교 역사에도 없을 것입니다.”",
+      "blockId": "b10"
+    },
+    {
+      "id": "p10",
+      "eng": "And still it stands. Failed theories about its origins have been born and parroted and have died—from Ethan Smith to Solomon Spaulding to deranged paranoid to cunning genius. None of these frankly pathetic answers for this book has ever withstood examination because there is no other answer than the one Joseph gave as its young unlearned translator. In this I stand with my own great-grandfather, who said simply enough, “No wicked man could write such a book as this; and no good man would write it, unless it were true and he were commanded of God to do so.”",
+      "kor": "그러나 이 책은 여전히 건재합니다. 종종 이 책의 기원에 관한 실패한 이론들이, 에단 스미스(Ethan Smith), 솔로몬 스폴딩(Solomon Spaulding), 정신이 이상한 편집증 환자들과 교활한 천재들이 만들어 낸 주장들이 뜻도 모른 채 되풀이되고 사라지곤 합니다. 이 책에 대한 이들의 한심한 답변 중에 그 어떤 것도 시험을 견뎌 내지 못했습니다. 이 책의 번역자인 젊고 배우지 못한 조셉이 준 것 외에는 다른 답이 없기 때문입니다. 저는 제 증조할아버지의 다음과 같은 간단한 말씀에 전적으로 동의합니다. “그 어떤 사악한 사람도 이 같은 책을 쓸 수 없으며, 그 어떤 선한 사람도 그것이 참되며 하나님께서 명하시지 아니하고서는 이 같은 책을 쓰지 못한다.”",
+      "quote": true,
+      "blockId": "b11"
+    },
+    {
+      "id": "p11",
+      "eng": "Elder Holland emphasized the significance of the Book of Mormon for those who contemplate leaving the Church. “If anyone is foolish enough or misled enough to reject 531 pages of a heretofore unknown text teeming with literary and Semitic complexity without honestly attempting to account for the origin of those pages . . . then such a person, elect or otherwise, has been deceived; and if he or she leaves this Church, it must be done by crawling over or under or around the Book of Mormon to make that exit.” He concluded with a powerful apostolic witness of the truthfulness of the Book of Mormon that stands in effect today.",
+      "kor": "홀런드 장로는 교회를 떠나려는 생각을 하는 사람들에게 몰몬경이 지니는 의미를 강조했다. “만약 누군가가 이전에 알려지지 않은 복잡한 문체와 셈어로 가득한 531쪽짜리 책을, 그 기원을 알려는 시도, 특히 예수 그리스도에 대한 강한 간증과 그 간증이 지금 수천만 명의 독자들에게 미친 심오한 영적 영향에 대해 알려는 정직한 시도도 없이 거부할 만큼 어리석거나 현혹되어 있다면, 그렇다면 그런 사람은 하나님이 택하신 자이거나 아니거나 상관없이 미혹된 것입니다. 그리고 그 사람이 이 교회를 떠난다면, 그것은 이 교회를 떠나려는 목적으로 몰몬경에 대해 논하기를 거부한 것이 틀림없습니다.” 그는 오늘날에도 유효한, 몰몬경의 참됨에 대한 강력한 사도적 증거로 말씀을 마쳤다.",
+      "blockId": "b12"
+    },
+    {
+      "id": "p12",
+      "eng": "I ask that my testimony of the Book of Mormon and all that it implies, given today under my own oath and office, be recorded by men on earth and angels in heaven. I hope I have a few years left in my “last days,” but whether I do or do not, I want it absolutely clear when I stand before the judgment bar of God that I declared to the world, in the most straightforward language I could summon, that the Book of Mormon is true, that it came forth the way Joseph said it came forth and was given to bring happiness and hope to the faithful in the travail of the latter days.",
+      "kor": "저의 맹세와 제 신권의 직분으로 오늘 증거한 몰몬경과 그것에 함축되어 있는 모든 것에 대한 저의 간증을 지상에 있는 인간과 하늘의 천사들이 기록하기를 바랍니다. 제 생애의 “마지막 날”이 몇 해 더 남아 있기를 소망합니다. 그러나 더 남아 있든 그렇지 않든, 저는 하나님의 심판대 앞에 설 때 제가 할 수 있는 가장 직접적인 표현으로, 몰몬경은 참되다는 것과, 조셉이 말한 대로 그것이 세상에 출현했다는 것, 그리고 후기에 고통받는 모든 충실한 사람에게 희망과 행복을 가져다주기 위해 이 몰몬경이 주어졌다는 사실을 제가 세상에 선포했음을 분명히 하고 싶습니다.",
+      "quote": true,
+      "blockId": "b13"
+    },
+    {
+      "id": "p13",
+      "eng": "“Brothers and sisters,” Elder Holland assured, “God always provides safety for the soul, and with the Book of Mormon, He has again done that in our time.”",
+      "kor": "“형제자매 여러분,” 홀런드 장로는 확언했다. “하나님은 언제나 영혼을 안전하게 보호하시며, 우리 시대에 몰몬경으로 더욱 보호를 해 주셨습니다.”",
+      "blockId": "b14"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Elder Jeffrey R. Holland, during the LDS General Conference on October 4, 2009, delivered a sermon entitled “Safety for the Soul.” In it, Elder Holland spoke of “prophecies regarding the last days” and how individuals could find safety and shelter from strife and calamities foretold.",
+      "kor": "제프리 알 홀런드(Jeffrey R. Holland) 장로는 2009년 10월 4일 연차 대회에서 “영혼의 안전”이라는 제목의 말씀을 전했다. 그 말씀에서 홀런드 장로는 “마지막 날에 대한 예언”과, 개인이 예언된 다툼과 재난으로부터 안전과 피난처를 찾을 수 있는 방법에 관해 말했다.",
+      "hash": "912a675053b33478",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Elder Jeffrey R. Holland, during the LDS General Conference on October 4, 2009, delivered a sermon entitled “Safety for the Soul.” In it, Elder Holland spoke of “prophecies regarding the last days” and how individuals could find safety and shelter from strife and calamities foretold."
+        }
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "paragraph",
+      "eng": "According to Elder Holland, preeminent in the Lord’s arsenal to combat the evils of the world is the Book of Mormon, as the book is infused with “the power of Christ to counter all troubles in all times—including the end of times.”",
+      "kor": "홀런드 장로에 따르면 세상의 악과 싸우기 위해 주님께서 갖추신 것 가운데 으뜸은 몰몬경인데, 이는 그 책이 “종말의 시대를 비롯해 모든 시대의 모든 근심을 이기는 그리스도의 권능”으로 가득 차 있기 때문이다.",
+      "hash": "073005bb753dc860",
+      "segments": [
+        {
+          "type": "text",
+          "text": "According to Elder Holland, preeminent in the Lord’s arsenal to combat the evils of the world is the Book of Mormon, as the book is infused with “the power of Christ to counter all troubles in all times—including the end of times.”"
+        }
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_2_an_apostles_witness_holland2_ed51f96ab3/kw_2_an_apostles_witness_holland2_ed51f96ab3.png",
+      "alt": {
+        "eng": "Book Of Mormon",
+        "kor": "몰몬경"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Following those words came one of the most powerful apostolic witnesses of the Book of Mormon. After recounting how Hyrum Smith read from the Book of Mormon (Ether 12:36–38) on the day of his and Joseph Smith’s martyrdom, Elder Holland remarked, “before closing the book, Hyrum turned down the corner of the page from which he had read, marking it as part of the everlasting testimony for which these two brothers were about to die.” Then came perhaps the most unforgettable moment of Elder Holland’s testimony.",
+      "kor": "그 말씀 뒤에는 몰몬경에 대한 가장 강력한 사도적 증거 중 하나가 이어졌다. 하이럼 스미스(Hyrum Smith)가 자신과 조셉 스미스(Joseph Smith)가 순교한 날 몰몬경을 읽은 일(이더서 12장 36절에서 38절)을 이야기한 뒤, 홀런드 장로는 이렇게 말했다. “몰몬경을 덮기 전에 하이럼은 이 두 형제가 곧 맞이할 죽음에 대한 영원한 간증의 일부를 표시하기 위해 읽던 페이지의 모퉁이를 접어 두었습니다.” 그다음에는 아마도 홀런드 장로의 간증에서 가장 잊을 수 없는 순간이 이어졌다.",
+      "hash": "4a5c2889e564d8b0",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Following those words came one of the most powerful apostolic witnesses of the Book of Mormon. After recounting how Hyrum Smith read from the Book of Mormon ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Ether 12:36–38",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.36-38?lang=eng#p35",
+          "kind": "scriptureRef",
+          "ref": "ether.12.36"
+        },
+        {
+          "type": "text",
+          "text": ") on the day of his and Joseph Smith’s martyrdom, Elder Holland remarked, “before closing the book, Hyrum turned down the corner of the page from which he had read, marking it as part of the everlasting testimony for which these two brothers were about to die.” Then came perhaps the most unforgettable moment of Elder Holland’s testimony."
+        }
+      ],
+      "links": [
+        {
+          "text": "Ether 12:36–38",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12.36-38?lang=eng#p35",
+          "kind": "scriptureRef",
+          "ref": "ether.12.36"
+        }
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "quote",
+      "eng": "I hold in my hand that book, the very copy from which Hyrum read, the same corner of the page turned down, still visible. Later, when actually incarcerated in the jail, Joseph the Prophet turned to the guards who held him captive and bore a powerful testimony of the divine authenticity of the Book of Mormon. Shortly thereafter pistol and ball would take the lives of these two testators.",
+      "kor": "지금 제 손에 하이럼이 읽던 책, 아직도 그 페이지의 모퉁이가 접힌 것을 볼 수 있는 바로 그 몰몬경이 있습니다. 이후 실제로 감옥에 투옥되었을 때, 선지자 조셉은 자신을 붙잡아 둔 간수들에게 몰몬경에 대한 신성한 진실을 강하게 간증했습니다. 그런 뒤 얼마 있지 않아서 권총과 총알이 이 두 증인의 목숨을 앗아갔습니다.",
+      "hash": "de77d1ea78db46b6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I hold in my hand that book, the very copy from which Hyrum read, the same corner of the page turned down, still visible. Later, when actually incarcerated in the jail, Joseph the Prophet turned to the guards who held him captive and bore a powerful testimony of the divine authenticity of the Book of Mormon. Shortly thereafter pistol and ball would take the lives of these two testators."
+        }
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Elder Holland then declared his own testimony of the Book of Mormon, but not before asking a penetrating question to those who question the book’s divinity.",
+      "kor": "그 뒤 홀런드 장로는 몰몬경에 대한 자신의 간증을 선언했지만, 그 전에 그 책의 신성함에 의문을 제기하는 사람들에게 예리한 질문을 던졌다.",
+      "hash": "f348bcef7a598266",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Elder Holland then declared his own testimony of the Book of Mormon, but not before asking a penetrating question to those who question the book’s divinity."
+        }
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "quote",
+      "eng": "As one of a thousand elements of my own testimony of the divinity of the Book of Mormon, I submit this as yet one more evidence of its truthfulness. In this their greatest—and last—hour of need, I ask you: would these men blaspheme before God by continuing to fix their lives, their honor, and their own search for eternal salvation on a book (and by implication a church and a ministry) they had fictitiously created out of whole cloth? . . . [T]ell me whether in this hour of death these two men would enter the presence of their Eternal Judge quoting from and finding solace in a book which, if not the very word of God, would brand them as imposters and charlatans until the end of time? They would not do that! They were willing to die rather than deny the divine origin and the eternal truthfulness of the Book of Mormon.",
+      "kor": "몰몬경의 신성함에 대해 간증을 갖게 해 준 수천 가지 요소 중 하나로서, 그 진실성에 대한 또 하나의 증거로서 말씀드립니다. 여러분에게 묻겠습니다. 이 절박한 마지막 순간에 두 사람이 사실적 기반 없이 허구로 만든 책(또한 함축적으로 교회와 성역)을 바탕으로 자신의 목숨, 명예, 그리고 영원한 구원을 추구하는 불경을 하나님 앞에 저질렀겠습니까? …… 만약 이 책이 하나님의 말씀이 아니라면, 과연 이 두 사람이 영원한 재판관의 면전으로 가게 되는 이 죽음의 순간에, 그 책을 인용하고 거기서 위안을 찾으면서 마지막 순간까지 사기꾼과 협잡꾼의 누명을 썼겠습니까? 물론 그러지 않습니다! 그들은 몰몬경의 신성한 기원과 영원한 진실성을 부인하기보다는 기꺼이 죽고자 했습니다.",
+      "hash": "ad1e52cc85801363",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As one of a thousand elements of my own testimony of the divinity of the Book of Mormon, I submit this as yet one more evidence of its truthfulness. In this their greatest—and last—hour of need, I ask you: would these men blaspheme before God by continuing to fix their lives, their honor, and their own search for eternal salvation on a book (and by implication a church and a ministry) they had fictitiously created out of whole cloth? . . . [T]ell me whether in this hour of death these two men would enter the presence of their Eternal Judge quoting from and finding solace in a book which, if "
+        },
+        {
+          "type": "emphasis",
+          "text": "not"
+        },
+        {
+          "type": "text",
+          "text": " the very word of God, would brand them as imposters and charlatans until the end of time? "
+        },
+        {
+          "type": "emphasis",
+          "text": "They would not do that!"
+        },
+        {
+          "type": "text",
+          "text": " They were willing to die rather than deny the divine origin and the eternal truthfulness of the Book of Mormon."
+        }
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Elder Holland continued, “For 179 years this book has been examined and attacked, denied and deconstructed, targeted and torn apart like perhaps no other book in modern religious history—perhaps like no other book in any religious history.”",
+      "kor": "홀런드 장로는 이렇게 이어 갔다. “179년 동안 이 책만큼 조사받고, 공격당하고, 거부당하고, 분석되고, 표적이 되고, 비난 받은 책은 아마도 현대 종교 역사에서, 아마도 그 어떤 종교 역사에도 없을 것입니다.”",
+      "hash": "046593ac6e0e4af4",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Elder Holland continued, “For 179 years this book has been examined and attacked, denied and deconstructed, targeted and torn apart like perhaps no other book in modern religious history—perhaps like no other book in "
+        },
+        {
+          "type": "emphasis",
+          "text": "any"
+        },
+        {
+          "type": "text",
+          "text": " religious history.”"
+        }
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "quote",
+      "eng": "And still it stands. Failed theories about its origins have been born and parroted and have died—from Ethan Smith to Solomon Spaulding to deranged paranoid to cunning genius. None of these frankly pathetic answers for this book has ever withstood examination because there is no other answer than the one Joseph gave as its young unlearned translator. In this I stand with my own great-grandfather, who said simply enough, “No wicked man could write such a book as this; and no good man would write it, unless it were true and he were commanded of God to do so.”",
+      "kor": "그러나 이 책은 여전히 건재합니다. 종종 이 책의 기원에 관한 실패한 이론들이, 에단 스미스(Ethan Smith), 솔로몬 스폴딩(Solomon Spaulding), 정신이 이상한 편집증 환자들과 교활한 천재들이 만들어 낸 주장들이 뜻도 모른 채 되풀이되고 사라지곤 합니다. 이 책에 대한 이들의 한심한 답변 중에 그 어떤 것도 시험을 견뎌 내지 못했습니다. 이 책의 번역자인 젊고 배우지 못한 조셉이 준 것 외에는 다른 답이 없기 때문입니다. 저는 제 증조할아버지의 다음과 같은 간단한 말씀에 전적으로 동의합니다. “그 어떤 사악한 사람도 이 같은 책을 쓸 수 없으며, 그 어떤 선한 사람도 그것이 참되며 하나님께서 명하시지 아니하고서는 이 같은 책을 쓰지 못한다.”",
+      "hash": "f8edbfeb9ef71d2c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "And still it stands. Failed theories about its origins have been born and parroted and have died—from Ethan Smith to Solomon Spaulding to deranged paranoid to cunning genius. None of these frankly pathetic answers for this book has ever withstood examination because there is no other answer than the one Joseph gave as its young unlearned translator. In this I stand with my own great-grandfather, who said simply enough, “No wicked man could write such a book as this; and no good man would write it, unless it were true and he were commanded of God to do so.”"
+        }
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Elder Holland emphasized the significance of the Book of Mormon for those who contemplate leaving the Church. “If anyone is foolish enough or misled enough to reject 531 pages of a heretofore unknown text teeming with literary and Semitic complexity without honestly attempting to account for the origin of those pages . . . then such a person, elect or otherwise, has been deceived; and if he or she leaves this Church, it must be done by crawling over or under or around the Book of Mormon to make that exit.” He concluded with a powerful apostolic witness of the truthfulness of the Book of Mormon that stands in effect today.",
+      "kor": "홀런드 장로는 교회를 떠나려는 생각을 하는 사람들에게 몰몬경이 지니는 의미를 강조했다. “만약 누군가가 이전에 알려지지 않은 복잡한 문체와 셈어로 가득한 531쪽짜리 책을, 그 기원을 알려는 시도, 특히 예수 그리스도에 대한 강한 간증과 그 간증이 지금 수천만 명의 독자들에게 미친 심오한 영적 영향에 대해 알려는 정직한 시도도 없이 거부할 만큼 어리석거나 현혹되어 있다면, 그렇다면 그런 사람은 하나님이 택하신 자이거나 아니거나 상관없이 미혹된 것입니다. 그리고 그 사람이 이 교회를 떠난다면, 그것은 이 교회를 떠나려는 목적으로 몰몬경에 대해 논하기를 거부한 것이 틀림없습니다.” 그는 오늘날에도 유효한, 몰몬경의 참됨에 대한 강력한 사도적 증거로 말씀을 마쳤다.",
+      "hash": "168fe4da3dfa4526",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Elder Holland emphasized the significance of the Book of Mormon for those who contemplate leaving the Church. “If "
+        },
+        {
+          "type": "emphasis",
+          "text": "anyone"
+        },
+        {
+          "type": "text",
+          "text": " is foolish enough or misled enough to reject 531 pages of a heretofore unknown text teeming with literary and Semitic complexity without honestly attempting to account for the origin of those pages . . . then such a person, elect or otherwise, has been deceived; and if he or she leaves this Church, it must be done by crawling over or under or around the Book of Mormon to make that exit.” He concluded with a powerful apostolic witness of the truthfulness of the Book of Mormon that stands in effect today."
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "quote",
+      "eng": "I ask that my testimony of the Book of Mormon and all that it implies, given today under my own oath and office, be recorded by men on earth and angels in heaven. I hope I have a few years left in my “last days,” but whether I do or do not, I want it absolutely clear when I stand before the judgment bar of God that I declared to the world, in the most straightforward language I could summon, that the Book of Mormon is true, that it came forth the way Joseph said it came forth and was given to bring happiness and hope to the faithful in the travail of the latter days.",
+      "kor": "저의 맹세와 제 신권의 직분으로 오늘 증거한 몰몬경과 그것에 함축되어 있는 모든 것에 대한 저의 간증을 지상에 있는 인간과 하늘의 천사들이 기록하기를 바랍니다. 제 생애의 “마지막 날”이 몇 해 더 남아 있기를 소망합니다. 그러나 더 남아 있든 그렇지 않든, 저는 하나님의 심판대 앞에 설 때 제가 할 수 있는 가장 직접적인 표현으로, 몰몬경은 참되다는 것과, 조셉이 말한 대로 그것이 세상에 출현했다는 것, 그리고 후기에 고통받는 모든 충실한 사람에게 희망과 행복을 가져다주기 위해 이 몰몬경이 주어졌다는 사실을 제가 세상에 선포했음을 분명히 하고 싶습니다.",
+      "hash": "8347ffd5bc8ab1bf",
+      "segments": [
+        {
+          "type": "text",
+          "text": "I ask that my testimony of the Book of Mormon and all that it implies, given today under my own oath and office, be recorded by men on earth and angels in heaven. I hope I have a few years left in my “last days,” but whether I do or do not, I want it absolutely clear when I stand before the judgment bar of God that I declared to the world, in the most straightforward language I could summon, that the Book of Mormon is true, that it came forth the way Joseph said it came forth and was given to bring happiness and hope to the faithful in the travail of the latter days."
+        }
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "“Brothers and sisters,” Elder Holland assured, “God always provides safety for the soul, and with the Book of Mormon, He has again done that in our time.”",
+      "kor": "“형제자매 여러분,” 홀런드 장로는 확언했다. “하나님은 언제나 영혼을 안전하게 보호하시며, 우리 시대에 몰몬경으로 더욱 보호를 해 주셨습니다.”",
+      "hash": "ffefe54a5f604c40",
+      "segments": [
+        {
+          "type": "text",
+          "text": "“Brothers and sisters,” Elder Holland assured, “God always provides safety for the soul, and with the Book of Mormon, He has again done that in our time.”"
+        }
+      ],
+      "id": "b14"
+    }
+  ],
+  "footnotes": [],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Jeffrey R. Holland, “Safety for the Soul,” Ensign, November 2009, 88–90.",
+      "kor": "제프리 알 홀런드(Jeffrey R. Holland), “영혼의 안전(Safety for the Soul)”, 『엔사인(Ensign)』, 2009년 11월호, 88~90쪽.",
+      "hash": "4653c8595c2bcb85",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeffrey R. Holland, “"
+        },
+        {
+          "type": "link",
+          "text": "Safety for the Soul",
+          "url": "https://www.churchofjesuschrist.org/study/general-conference/2009/10/safety-for-the-soul?lang=eng",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Ensign"
+        },
+        {
+          "type": "text",
+          "text": ", November 2009, 88–90."
+        }
+      ],
+      "links": [
+        {
+          "text": "Safety for the Soul",
+          "url": "https://www.churchofjesuschrist.org/study/general-conference/2009/10/safety-for-the-soul?lang=eng",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Jeffrey R. Holland, Christ and the New Covenant: The Messianic Message of the Book of Mormon (Salt Lake City, UT: Deseret Book, 1997).",
+      "kor": "제프리 알 홀런드(Jeffrey R. Holland), 『그리스도와 새 성약: 몰몬경의 메시야적 메시지(Christ and the New Covenant: The Messianic Message of the Book of Mormon)』(유타주 솔트레이크시티: 데저렛 북(Deseret Book), 1997).",
+      "hash": "a818e73a0e6c587c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeffrey R. Holland, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Christ and the New Covenant: The Messianic Message of the Book of Mormon "
+        },
+        {
+          "type": "text",
+          "text": "(Salt Lake City, UT: Deseret Book, 1997)."
+        }
+      ]
+    }
+  ]
+}

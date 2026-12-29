@@ -3,6 +3,20 @@
   "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다. 최종본 앱 화면에는 아직 넣지 않습니다.",
   "articles": [
     {
+      "id": "evidence-1",
+      "kind": "evidence",
+      "number": 1,
+      "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-joseph-smith-s-education",
+      "sourceTitle": "Book of Mormon Evidence: Joseph Smith's Education",
+      "titleKo": "(조셉 스미스의 교육)",
+      "refs": [
+        "2-ne.27.19",
+        "2-ne.27.20"
+      ],
+      "status": "draft",
+      "file": "evidence-1.json"
+    },
+    {
       "id": "knowy-1",
       "kind": "knowy",
       "number": 1,
@@ -17,18 +31,31 @@
       "file": "knowy-1.json"
     },
     {
-      "id": "evidence-1",
-      "kind": "evidence",
-      "number": 1,
-      "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-joseph-smith-s-education",
-      "sourceTitle": "Book of Mormon Evidence: Joseph Smith's Education",
-      "titleKo": "(조셉 스미스의 교육)",
+      "id": "knowy-2",
+      "kind": "knowy",
+      "number": 2,
+      "sourceUrl": "https://scripturecentral.org/knowhy/an-apostles-witness",
+      "sourceTitle": "An Apostle's Witness",
+      "titleKo": "(사도의 증거)",
       "refs": [
-        "2-ne.27.19",
-        "2-ne.27.20"
+        "2-ne.33.11"
       ],
       "status": "draft",
-      "file": "evidence-1.json"
+      "file": "knowy-2.json"
+    },
+    {
+      "id": "knowy-3",
+      "kind": "knowy",
+      "number": 3,
+      "sourceUrl": "https://scripturecentral.org/knowhy/are-there-mistakes-in-the-book-of-mormon",
+      "sourceTitle": "Are There Mistakes in the Book of Mormon?",
+      "titleKo": "(몰몬경에 잘못이 있는가?)",
+      "refs": [
+        "dc.84.57",
+        "dc.18.2"
+      ],
+      "status": "draft",
+      "file": "knowy-3.json"
     }
   ],
   "targets": [

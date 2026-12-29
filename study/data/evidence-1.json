@@ -13,203 +13,1820 @@
   "collectedAt": "2026-12-29",
   "translation": {
     "status": "draft",
-    "translatedAt": "2026-12-29",
+    "translatedAt": null,
     "reviewedAt": null,
     "reviewer": null,
     "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
-    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 제목은 규칙대로 부제만 번역했습니다."
+    "note": "원문만 수집했습니다. 번역 규칙대로 문단별로 번역해 draft로 올리고, 사람 검수 후에만 reviewed가 됩니다."
   },
   "paragraphs": [
     {
       "id": "p1",
       "eng": "Early critics of the Book of Mormon tended to characterize it as a mundane and poorly written book, one which clearly reflected its having been composed by an unskilled author, which was typically assumed to be Joseph Smith himself.1 In recent decades, however, numerous studies have demonstrated that the book is much more complex, sophisticated, and believably ancient than early critics (or believers, for that matter) ever seemed to notice. This article reexamines whether the twenty-three-year-old Joseph Smith likely had the skills and ability in 1829 to fabricate a text like the Book of Mormon,2 as we understand it today.",
-      "kor": "몰몬경의 초기 비평가들은 그 책을 평범하고 형편없이 쓰인 책으로 규정하는 경향이 있었으며, 미숙한 저자가 지은 것임이 분명히 드러난다고 보았고, 그 저자는 보통 조셉 스미스 자신이라고 여겨졌다.1 그러나 최근 수십 년 동안 수많은 연구는 그 책이 초기 비평가들(또는 신자들)이 알아차렸던 것보다 훨씬 더 복잡하고 정교하며 믿을 만하게 고대적이라는 것을 보여 주었다. 이 글은 오늘날 우리가 이해하는 바와 같은 몰몬경 같은 본문을 1829년에 스물세 살의 조셉 스미스가 지어낼 기술과 능력을 갖추었을 가능성이 있는지를 다시 검토한다.2"
+      "kor": "몰몬경의 초기 비평가들은 그 책을 평범하고 형편없이 쓰인 책으로 규정하는 경향이 있었으며, 미숙한 저자가 지은 것임이 분명히 드러난다고 보았고, 그 저자는 보통 조셉 스미스 자신이라고 여겨졌다.1 그러나 최근 수십 년 동안 수많은 연구는 그 책이 초기 비평가들(또는 신자들)이 알아차렸던 것보다 훨씬 더 복잡하고 정교하며 믿을 만하게 고대적이라는 것을 보여 주었다. 이 글은 오늘날 우리가 이해하는 바와 같은 몰몬경 같은 본문을 1829년에 스물세 살의 조셉 스미스가 지어낼 기술과 능력을 갖추었을 가능성이 있는지를 다시 검토한다.2",
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "blockId": "b1"
     },
     {
       "id": "p2",
       "eng": "Joseph Smith’s Education",
       "kor": "✅조셉 스미스의 교육 (Joseph Smith’s Education)",
-      "heading": true
+      "heading": true,
+      "blockId": "b2"
     },
     {
       "id": "p3",
       "eng": "The historical record of Joseph Smith’s schooling opportunities is patchy and difficult to calculate. One scholar has estimated that Joseph likely obtained more education than is commonly believed, perhaps as many as seven years of formal academic instruction.3 Yet even if he could possibly have attended that many years of school (the calculation is only an estimate), it is impossible to demonstrate whether he actually did attend during those years. Several historical reports indicate that Joseph was involved in activities that conflicted with his schooling.4",
-      "kor": "조셉 스미스가 학교 교육을 받을 기회에 대한 역사 기록은 단편적이어서 계산하기 어렵다. 한 학자는 조셉이 흔히 믿어지는 것보다 더 많은 교육을 받았을 가능성이 있으며, 정규 학업 교육을 최대 7년 받았을 수도 있다고 추정했다.3 그러나 그가 그만큼 학교에 다녔을 가능성이 있다고 해도(그 계산은 추정에 불과하다), 그 기간에 실제로 다녔는지는 입증할 수 없다. 여러 역사 기록은 조셉이 학교 교육과 충돌하는 활동에 참여했음을 보여 준다.4"
+      "kor": "조셉 스미스가 학교 교육을 받을 기회에 대한 역사 기록은 단편적이어서 계산하기 어렵다. 한 학자는 조셉이 흔히 믿어지는 것보다 더 많은 교육을 받았을 가능성이 있으며, 정규 학업 교육을 최대 7년 받았을 수도 있다고 추정했다.3 그러나 그가 그만큼 학교에 다녔을 가능성이 있다고 해도(그 계산은 추정에 불과하다), 그 기간에 실제로 다녔는지는 입증할 수 없다. 여러 역사 기록은 조셉이 학교 교육과 충돌하는 활동에 참여했음을 보여 준다.4",
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "blockId": "b3"
     },
     {
       "id": "p4",
-      "eng": "\"An Obscure Boy,\" by Joseph Brickey",
-      "kor": "조셉 브리키(Joseph Brickey)의 “무명의 소년”.",
-      "caption": true
+      "eng": "It should also be remembered that rural educators in early ninteenth-century America often had little education or ability beyond the subject or grade level that they were teaching.5 So Joseph’s formal years of schooling, however many they were, would likely not measure up to the quality and standards expected by most modern education systems.",
+      "kor": "19세기 초 미국 농촌의 교육자들은 흔히 자신이 가르치는 과목이나 학년 수준을 넘는 교육이나 능력을 거의 갖추지 못했다는 점도 기억해야 한다.5 따라서 조셉의 정규 학교 교육 기간이 얼마였든, 대부분의 현대 교육 제도가 기대하는 질과 수준에는 미치지 못했을 가능성이 크다.",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b5"
     },
     {
       "id": "p5",
-      "eng": "It should also be remembered that rural educators in early ninteenth-century America often had little education or ability beyond the subject or grade level that they were teaching.5 So Joseph’s formal years of schooling, however many they were, would likely not measure up to the quality and standards expected by most modern education systems.",
-      "kor": "19세기 초 미국 농촌의 교육자들은 흔히 자신이 가르치는 과목이나 학년 수준을 넘는 교육이나 능력을 거의 갖추지 못했다는 점도 기억해야 한다.5 따라서 조셉의 정규 학교 교육 기간이 얼마였든, 대부분의 현대 교육 제도가 기대하는 질과 수준에는 미치지 못했을 가능성이 크다."
+      "eng": "Joseph’s non-formal educational opportunities should also be taken into account. He apparently read the family Bible with at least some diligence,6 attended Sunday school, participated in a debate club, and was possibly instructed by parents and siblings who had better educational backgrounds.7 Yet, as demonstrated in the following statements, whatever advancements these informal learning opportunities offered, in addition to those provided by his limited formal education, they weren’t enough to overshadow Joseph’s relative ignorance.",
+      "kor": "조셉의 비형식적 교육 기회도 고려해야 한다. 그는 분명히 가족 성경을 적어도 어느 정도 부지런히 읽었고,6 주일학교에 다녔으며, 토론 모임에 참여했고, 더 나은 교육 배경을 가진 부모와 형제자매에게 가르침을 받았을 수도 있다.7 그러나 다음 진술들이 보여 주듯이, 이러한 비형식적 학습 기회가 제한된 정규 교육에 더해 어떤 진전을 주었든, 조셉의 상대적인 무지를 가리기에는 충분하지 않았다.",
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "blockId": "b6"
     },
     {
       "id": "p6",
-      "eng": "Joseph’s non-formal educational opportunities should also be taken into account. He apparently read the family Bible with at least some diligence,6 attended Sunday school, participated in a debate club, and was possibly instructed by parents and siblings who had better educational backgrounds.7 Yet, as demonstrated in the following statements, whatever advancements these informal learning opportunities offered, in addition to those provided by his limited formal education, they weren’t enough to overshadow Joseph’s relative ignorance.",
-      "kor": "조셉의 비형식적 교육 기회도 고려해야 한다. 그는 분명히 가족 성경을 적어도 어느 정도 부지런히 읽었고,6 주일학교에 다녔으며, 토론 모임에 참여했고, 더 나은 교육 배경을 가진 부모와 형제자매에게 가르침을 받았을 수도 있다.7 그러나 다음 진술들이 보여 주듯이, 이러한 비형식적 학습 기회가 제한된 정규 교육에 더해 어떤 진전을 주었든, 조셉의 상대적인 무지를 가리기에는 충분하지 않았다."
+      "eng": "Testimonial Evidence from Believers",
+      "kor": "✅신자들의 증언 증거 (Testimonial Evidence from Believers)",
+      "heading": true,
+      "blockId": "b7"
     },
     {
       "id": "p7",
-      "eng": "Testimonial Evidence from Believers",
-      "kor": "✅신자들의 증언 증거 (Testimonial Evidence from Believers)",
-      "heading": true
+      "eng": "In 1832 Joseph Smith wrote with his own hand that he was “deprived of the bennifit [sic] of an education suffice it to say I was mearly [sic] instructtid [sic] in reading writing and the ground rules of Arithmatic [sic] which constituted my whole literary acquirements.”8 Reports from Joseph’s family members and close acquaintances are consistent with this claim.",
+      "kor": "1832년에 조셉 스미스는 자기 손으로, 자신이 “교육의 혜택을 박탈당했으며, 읽기·쓰기와 산수의 기본 규칙만을 배웠을 뿐인데, 그것이 내 문학적 소양의 전부였다”고 썼다(원문의 철자 오류는 그대로 두었다).8 조셉의 가족과 가까운 지인들의 기록은 이 주장과 일치한다.",
+      "footnoteRefs": [
+        "8"
+      ],
+      "blockId": "b8"
     },
     {
       "id": "p8",
-      "eng": "In 1832 Joseph Smith wrote with his own hand that he was “deprived of the bennifit [sic] of an education suffice it to say I was mearly [sic] instructtid [sic] in reading writing and the ground rules of Arithmatic [sic] which constituted my whole literary acquirements.”8 Reports from Joseph’s family members and close acquaintances are consistent with this claim.",
-      "kor": "1832년에 조셉 스미스는 자기 손으로, 자신이 “교육의 혜택을 박탈당했으며, 읽기·쓰기와 산수의 기본 규칙만을 배웠을 뿐인데, 그것이 내 문학적 소양의 전부였다”고 썼다(원문의 철자 오류는 그대로 두었다).8 조셉의 가족과 가까운 지인들의 기록은 이 주장과 일치한다."
+      "eng": "Joseph’s mother remembered that he was “less inclined to the perusal of books than any of the rest of our children” and said that at “eighteen years of age” he had “never read the Bible through in his life.”9 His wife, Emma, explained that at the time of the translation, he “could neither write nor dictate a coherent and well-worded letter; let alone dictating a book like the Book of Mormon.”10",
+      "kor": "조셉의 어머니는 그가 “우리 다른 자녀들 누구보다도 책을 읽는 데 관심이 적었다”고 회상했고, “열여덟 살” 때에도 “생애에 성경을 처음부터 끝까지 읽은 적이 없었다”고 말했다.9 그의 아내 엠마는 번역 당시 그가 “조리 있고 잘 표현된 편지를 쓰거나 구술할 수도 없었으며, 몰몬경 같은 책을 구술하는 것은 말할 것도 없었다”고 설명했다.10",
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "blockId": "b10"
     },
     {
       "id": "p9",
-      "eng": "Lucy Mack Smith. Image via history.churchofjesuschrist.org",
-      "kor": "루시 맥 스미스(Lucy Mack Smith). 그림 출처: history.churchofjesuschrist.org.",
-      "caption": true
+      "eng": "Martin Harris similarly declared that Joseph was “a poor writer, and could not even draw up a note of hand as his education was so limited.”11 David Whitmer described him as “illiterate,”12 a “man of limited education,” and “ignorant of the Bible.”13 The story of Joseph’s surprise at learning that Jerusalem was a walled city shows up in several accounts as an example of his relative ignorance.14 Other accounts state that during the translation, he sometimes stumbled when trying to correctly pronounce difficult words or names.15",
+      "kor": "마틴 해리스(Martin Harris)도 마찬가지로 조셉이 “글을 잘 쓰지 못했고, 교육이 너무 제한적이어서 약속 어음조차 작성할 수 없었다”고 선언했다.11 데이비드 휘트머(David Whitmer)는 그를 “문맹”이며,12 “교육이 제한된 사람”이고, “성경에 무지한 사람”이라고 묘사했다.13 예루살렘이 성벽으로 둘러싸인 도시라는 것을 알고 놀랐다는 조셉의 이야기는 그의 상대적인 무지의 예로 여러 기록에 나타난다.14 다른 기록들은 번역 중에 그가 어려운 단어나 이름을 올바르게 발음하려다 때때로 더듬었다고 말한다.15",
+      "footnoteRefs": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "blockId": "b11"
     },
     {
       "id": "p10",
-      "eng": "Joseph’s mother remembered that he was “less inclined to the perusal of books than any of the rest of our children” and said that at “eighteen years of age” he had “never read the Bible through in his life.”9 His wife, Emma, explained that at the time of the translation, he “could neither write nor dictate a coherent and well-worded letter; let alone dictating a book like the Book of Mormon.”10",
-      "kor": "조셉의 어머니는 그가 “우리 다른 자녀들 누구보다도 책을 읽는 데 관심이 적었다”고 회상했고, “열여덟 살” 때에도 “생애에 성경을 처음부터 끝까지 읽은 적이 없었다”고 말했다.9 그의 아내 엠마는 번역 당시 그가 “조리 있고 잘 표현된 편지를 쓰거나 구술할 수도 없었으며, 몰몬경 같은 책을 구술하는 것은 말할 것도 없었다”고 설명했다.10"
+      "eng": "Testimonial Evidence from Non-believers",
+      "kor": "✅비신자들의 증언 증거 (Testimonial Evidence from Non-believers)",
+      "heading": true,
+      "blockId": "b12"
     },
     {
       "id": "p11",
-      "eng": "Martin Harris similarly declared that Joseph was “a poor writer, and could not even draw up a note of hand as his education was so limited.”11 David Whitmer described him as “illiterate,”12 a “man of limited education,” and “ignorant of the Bible.”13 The story of Joseph’s surprise at learning that Jerusalem was a walled city shows up in several accounts as an example of his relative ignorance.14 Other accounts state that during the translation, he sometimes stumbled when trying to correctly pronounce difficult words or names.15",
-      "kor": "마틴 해리스(Martin Harris)도 마찬가지로 조셉이 “글을 잘 쓰지 못했고, 교육이 너무 제한적이어서 약속 어음조차 작성할 수 없었다”고 선언했다.11 데이비드 휘트머(David Whitmer)는 그를 “문맹”이며,12 “교육이 제한된 사람”이고, “성경에 무지한 사람”이라고 묘사했다.13 예루살렘이 성벽으로 둘러싸인 도시라는 것을 알고 놀랐다는 조셉의 이야기는 그의 상대적인 무지의 예로 여러 기록에 나타난다.14 다른 기록들은 번역 중에 그가 어려운 단어나 이름을 올바르게 발음하려다 때때로 더듬었다고 말한다.15"
+      "eng": "Lest one assume that such reports were only given by believers to promote their cause, there are records of critics and neutral observers alike remarking upon Joseph’s lack of refinement. In 1834 Isaac Hale, Joseph Smith’s father-in-law, recalled his first impressions of Joseph: “I first became acquainted with Joseph Smith Jr. in November, 1825. … His appearance at this time, was that of a careless young man—not very well educated.”16",
+      "kor": "이러한 기록이 자신들의 대의를 홍보하려는 신자들에 의해서만 주어졌다고 여길까 봐 말하자면, 비평가와 중립적인 관찰자 모두 조셉의 세련됨 부족을 언급한 기록이 있다. 1834년에 조셉 스미스의 장인 아이작 헤일(Isaac Hale)은 조셉에 대한 첫인상을 이렇게 회상했다. “나는 1825년 11월에 조셉 스미스 이세와 처음 알게 되었다. … 당시 그의 모습은 부주의한 젊은이, 교육을 잘 받지 못한 사람의 모습이었다.”16",
+      "footnoteRefs": [
+        "16"
+      ],
+      "blockId": "b13"
     },
     {
       "id": "p12",
-      "eng": "Testimonial Evidence from Non-believers",
-      "kor": "✅비신자들의 증언 증거 (Testimonial Evidence from Non-believers)",
-      "heading": true
+      "eng": "When asked if Joseph was educated at the time of the translation, John H. Gilbert, who typeset the Book of Mormon, replied, “Oh, not at all then.”17 Michael Morse, Joseph’s brother-in-law, stated “that he first knew Joseph when he came to Harmony, Pa., an awkward, unlearned youth of about nineteen years of age.”18 When asked whether Joseph was “sufficiently intelligent and talented to compose and dictate of his own ability the [Book of Mormon] written down by the scribes,” Morse responded in the negative, explaining that “he was confident that he [Morse] had more learning than Joseph then had.”19",
+      "kor": "번역 당시 조셉이 교육을 받았느냐는 질문에, 몰몬경을 조판한 존 에이치 길버트(John H. Gilbert)는 “아, 그때는 전혀 아니었습니다”라고 답했다.17 조셉의 처남 마이클 모스(Michael Morse)는 “조셉이 펜실베이니아주 하모니(Harmony)에 왔을 때 처음 알았는데, 열아홉 살쯤 된 어색하고 배우지 못한 청년이었다”고 말했다.18 조셉이 “서기들이 받아 적은 [몰몬경]을 자기 능력으로 지어 구술할 만큼 충분히 지적이고 재능이 있었느냐”는 질문에 모스는 부정적으로 답하며, “자신[모스]이 당시 조셉보다 더 많이 배웠다고 확신한다”고 설명했다.19",
+      "footnoteRefs": [
+        "17",
+        "18",
+        "19"
+      ],
+      "blockId": "b14"
     },
     {
       "id": "p13",
-      "eng": "Lest one assume that such reports were only given by believers to promote their cause, there are records of critics and neutral observers alike remarking upon Joseph’s lack of refinement. In 1834 Isaac Hale, Joseph Smith’s father-in-law, recalled his first impressions of Joseph: “I first became acquainted with Joseph Smith Jr. in November, 1825. … His appearance at this time, was that of a careless young man—not very well educated.”16",
-      "kor": "이러한 기록이 자신들의 대의를 홍보하려는 신자들에 의해서만 주어졌다고 여길까 봐 말하자면, 비평가와 중립적인 관찰자 모두 조셉의 세련됨 부족을 언급한 기록이 있다. 1834년에 조셉 스미스의 장인 아이작 헤일(Isaac Hale)은 조셉에 대한 첫인상을 이렇게 회상했다. “나는 1825년 11월에 조셉 스미스 이세와 처음 알게 되었다. … 당시 그의 모습은 부주의한 젊은이, 교육을 잘 받지 못한 사람의 모습이었다.”16"
+      "eng": "Joseph Smith apparently attended William E. McLellin’s high school in 1834. Concerning Joseph’s mental capacity, McLellin remarked, “he had one of [the] strongest, well balanced, penetrating, and retentive minds of any whom I ever formed an acquaintance.” Nevertheless, McLellin further noted that “when I took [Joseph] into my school, he was without scientific knowledge or attainments.”20",
+      "kor": "조셉 스미스는 1834년에 윌리엄 이 맥렐린(William E. McLellin)의 고등학교에 다닌 것으로 보인다. 조셉의 정신적 능력에 대해 맥렐린은 “그는 내가 알게 된 누구보다도 가장 강하고 균형 잡히며 통찰력 있고 기억력이 좋은 정신 중 하나를 가졌다”고 말했다. 그럼에도 맥렐린은 “내가 [조셉]을 내 학교에 받아들였을 때, 그는 과학적 지식이나 소양이 없었다”고 덧붙였다.20",
+      "footnoteRefs": [
+        "20"
+      ],
+      "blockId": "b15"
     },
     {
       "id": "p14",
-      "eng": "When asked if Joseph was educated at the time of the translation, John H. Gilbert, who typeset the Book of Mormon, replied, “Oh, not at all then.”17 Michael Morse, Joseph’s brother-in-law, stated “that he first knew Joseph when he came to Harmony, Pa., an awkward, unlearned youth of about nineteen years of age.”18 When asked whether Joseph was “sufficiently intelligent and talented to compose and dictate of his own ability the [Book of Mormon] written down by the scribes,” Morse responded in the negative, explaining that “he was confident that he [Morse] had more learning than Joseph then had.”19",
-      "kor": "번역 당시 조셉이 교육을 받았느냐는 질문에, 몰몬경을 조판한 존 에이치 길버트(John H. Gilbert)는 “아, 그때는 전혀 아니었습니다”라고 답했다.17 조셉의 처남 마이클 모스(Michael Morse)는 “조셉이 펜실베이니아주 하모니(Harmony)에 왔을 때 처음 알았는데, 열아홉 살쯤 된 어색하고 배우지 못한 청년이었다”고 말했다.18 조셉이 “서기들이 받아 적은 [몰몬경]을 자기 능력으로 지어 구술할 만큼 충분히 지적이고 재능이 있었느냐”는 질문에 모스는 부정적으로 답하며, “자신[모스]이 당시 조셉보다 더 많이 배웠다고 확신한다”고 설명했다.19"
+      "eng": "Eber D. Howe, a well-known critic of Joseph Smith, stated in 1834 that he believed “it to be a fact” that “the common advantages of education were denied to [Joseph Smith], or that they were much neglected.”21 The Palmyra Reflector remarked in 1831 that Joseph’s “mental powers appear to be extremely limited, and from the small opportunity he has had at school, he made little or no proficiency.”22 Many more such descriptions could be cited.",
+      "kor": "조셉 스미스의 잘 알려진 비평가 에버 디 하우는 1834년에 “[조셉 스미스]에게는 일반적인 교육의 혜택이 거부되었거나, 많이 소홀히 여겨졌다는 것이 사실”이라고 믿는다고 말했다.21 『팔마이라 리플렉터(Palmyra Reflector)』는 1831년에 조셉의 “정신적 능력은 극히 제한적으로 보이며, 학교에서 가진 적은 기회로는 거의 또는 전혀 진전을 이루지 못했다”고 언급했다.22 이런 묘사는 훨씬 더 많이 인용할 수 있다.",
+      "footnoteRefs": [
+        "21",
+        "22"
+      ],
+      "blockId": "b17"
     },
     {
       "id": "p15",
-      "eng": "Joseph Smith apparently attended William E. McLellin’s high school in 1834. Concerning Joseph’s mental capacity, McLellin remarked, “he had one of [the] strongest, well balanced, penetrating, and retentive minds of any whom I ever formed an acquaintance.” Nevertheless, McLellin further noted that “when I took [Joseph] into my school, he was without scientific knowledge or attainments.”20",
-      "kor": "조셉 스미스는 1834년에 윌리엄 이 맥렐린(William E. McLellin)의 고등학교에 다닌 것으로 보인다. 조셉의 정신적 능력에 대해 맥렐린은 “그는 내가 알게 된 누구보다도 가장 강하고 균형 잡히며 통찰력 있고 기억력이 좋은 정신 중 하나를 가졌다”고 말했다. 그럼에도 맥렐린은 “내가 [조셉]을 내 학교에 받아들였을 때, 그는 과학적 지식이나 소양이 없었다”고 덧붙였다.20"
+      "eng": "Textual and Manuscript Evidence",
+      "kor": "✅본문 및 원고 증거 (Textual and Manuscript Evidence)",
+      "heading": true,
+      "blockId": "b18"
     },
     {
       "id": "p16",
-      "eng": "Eber D. Howe. Image via findagrave.com.",
-      "kor": "에버 디 하우(Eber D. Howe). 그림 출처: findagrave.com.",
-      "caption": true
+      "eng": "We have few examples of Joseph Smith’s personal writings that date close to the publication of the Book of Mormon, but what we do have is consistent with the preceding lines of evidence.23 For example, as assessed by literary scholar Robert A. Rees,",
+      "kor": "몰몬경 출판 시기에 가까운 조셉 스미스의 개인 저술 사례는 많지 않지만, 있는 것들은 앞선 증거들과 일치한다.23 예를 들어, 문학 학자 로버트 에이 리스(Robert A. Rees)의 평가에 따르면,",
+      "footnoteRefs": [
+        "23"
+      ],
+      "blockId": "b19"
     },
     {
       "id": "p17",
-      "eng": "Eber D. Howe, a well-known critic of Joseph Smith, stated in 1834 that he believed “it to be a fact” that “the common advantages of education were denied to [Joseph Smith], or that they were much neglected.”21 The Palmyra Reflector remarked in 1831 that Joseph’s “mental powers appear to be extremely limited, and from the small opportunity he has had at school, he made little or no proficiency.”22 Many more such descriptions could be cited.",
-      "kor": "조셉 스미스의 잘 알려진 비평가 에버 디 하우는 1834년에 “[조셉 스미스]에게는 일반적인 교육의 혜택이 거부되었거나, 많이 소홀히 여겨졌다는 것이 사실”이라고 믿는다고 말했다.21 『팔마이라 리플렉터(Palmyra Reflector)』는 1831년에 조셉의 “정신적 능력은 극히 제한적으로 보이며, 학교에서 가진 적은 기회로는 거의 또는 전혀 진전을 이루지 못했다”고 언급했다.22 이런 묘사는 훨씬 더 많이 인용할 수 있다."
+      "eng": "[Joseph’s] handwritten account of the First Vision written in 1832 is ungrammatical, is written with little sense of punctuation or compositional structure, and, though sincere and authentic, shows little evidence of stylistic or compositional competence or confidence. Certainly there is evidence of the beginnings of an eloquent voice, but that voice is tentative and immature.24",
+      "kor": "1832년에 쓰인 [조셉의] 첫 번째 시현에 대한 자필 기록은 문법에 맞지 않고, 구두점이나 구성 구조에 대한 감각이 거의 없이 쓰였으며, 진실하고 진정성이 있기는 하지만 문체적·구성적 역량이나 자신감의 증거는 거의 보여 주지 않는다. 웅변적인 목소리의 시작을 보여 주는 증거가 분명히 있기는 하지만, 그 목소리는 잠정적이고 미숙하다.24",
+      "quote": true,
+      "footnoteRefs": [
+        "24"
+      ],
+      "blockId": "b20"
     },
     {
       "id": "p18",
-      "eng": "Textual and Manuscript Evidence",
-      "kor": "✅본문 및 원고 증거 (Textual and Manuscript Evidence)",
-      "heading": true
+      "eng": "Joseph’s 1832 account of his history was produced a few years after he had translated the Book of Mormon, completed significant portions of his inspired translation of the Bible, and received many other revelations.25 So it seems reasonable to suppose that if he was literarily unrefined in 1832, he was likely more so in April of 1829 when he began translating the portions of the Book of Mormon that we have today. Even after Joseph “gained more confidence as a writer,” notes Rees, “he continued to rely on the words and rhetorical styles of others more than on his own.”26",
+      "kor": "조셉의 1832년 역사 기록은 그가 몰몬경을 번역하고, 성경의 영감받은 번역의 상당 부분을 완성하고, 다른 많은 계시를 받은 지 몇 년 뒤에 만들어졌다.25 따라서 1832년에 그가 문학적으로 세련되지 못했다면, 오늘날 우리가 가진 몰몬경 부분을 번역하기 시작한 1829년 4월에는 더 그랬을 가능성이 크다고 보는 것이 타당해 보인다. 조셉이 “작가로서 더 자신감을 얻은” 뒤에도, 리스는 “그는 자기 자신의 말과 수사적 양식보다 다른 사람들의 것에 계속 의존했다”고 지적한다.26",
+      "footnoteRefs": [
+        "25",
+        "26"
+      ],
+      "blockId": "b21"
     },
     {
       "id": "p19",
-      "eng": "We have few examples of Joseph Smith’s personal writings that date close to the publication of the Book of Mormon, but what we do have is consistent with the preceding lines of evidence.23 For example, as assessed by literary scholar Robert A. Rees,",
-      "kor": "몰몬경 출판 시기에 가까운 조셉 스미스의 개인 저술 사례는 많지 않지만, 있는 것들은 앞선 증거들과 일치한다.23 예를 들어, 문학 학자 로버트 에이 리스(Robert A. Rees)의 평가에 따르면,"
+      "eng": "Conclusion",
+      "kor": "✅결론 (Conclusion)",
+      "heading": true,
+      "blockId": "b23"
     },
     {
       "id": "p20",
-      "eng": "[Joseph’s] handwritten account of the First Vision written in 1832 is ungrammatical, is written with little sense of punctuation or compositional structure, and, though sincere and authentic, shows little evidence of stylistic or compositional competence or confidence. Certainly there is evidence of the beginnings of an eloquent voice, but that voice is tentative and immature.24",
-      "kor": "1832년에 쓰인 [조셉의] 첫 번째 시현에 대한 자필 기록은 문법에 맞지 않고, 구두점이나 구성 구조에 대한 감각이 거의 없이 쓰였으며, 진실하고 진정성이 있기는 하지만 문체적·구성적 역량이나 자신감의 증거는 거의 보여 주지 않는다. 웅변적인 목소리의 시작을 보여 주는 증거가 분명히 있기는 하지만, 그 목소리는 잠정적이고 미숙하다.24",
-      "quote": true
+      "eng": "No matter how many years (or seasons) Joseph Smith attended school, or how helpful his supplemental educational opportunities may have been, or how quick he was as a learner, or how sharp his memory, or how creative his imagination, it doesn’t change the fact that he and those around him—both friend and foe—considered him relatively unlearned at the time of the Book of Mormon’s translation. These historical reports are consistent with the limited data available concerning his educational opportunities. They are also supported by textual and manuscript analysis of his early writing. Together, the evidence strongly points to his having a limited education and only rudimentary literary abilities when he translated the Book of Mormon in 1829.",
+      "kor": "조셉 스미스가 몇 년(또는 몇 계절) 학교에 다녔든, 보충 교육 기회가 얼마나 도움이 되었든, 학습자로서 얼마나 빨랐든, 기억력이 얼마나 좋았든, 상상력이 얼마나 창의적이었든, 그와 주변 사람들—친구와 적 모두—이 몰몬경 번역 당시 그를 상대적으로 배우지 못한 사람으로 여겼다는 사실은 변하지 않는다. 이러한 역사 기록은 그의 교육 기회에 관해 얻을 수 있는 제한된 자료와 일치한다. 초기 저술에 대한 본문 및 원고 분석도 이를 뒷받침한다. 종합하면, 증거는 그가 1829년에 몰몬경을 번역했을 때 제한된 교육과 기초적인 문학 능력만을 가졌음을 강하게 가리킨다.",
+      "blockId": "b24"
     },
     {
       "id": "p21",
-      "eng": "Joseph’s 1832 account of his history was produced a few years after he had translated the Book of Mormon, completed significant portions of his inspired translation of the Bible, and received many other revelations.25 So it seems reasonable to suppose that if he was literarily unrefined in 1832, he was likely more so in April of 1829 when he began translating the portions of the Book of Mormon that we have today. Even after Joseph “gained more confidence as a writer,” notes Rees, “he continued to rely on the words and rhetorical styles of others more than on his own.”26",
-      "kor": "조셉의 1832년 역사 기록은 그가 몰몬경을 번역하고, 성경의 영감받은 번역의 상당 부분을 완성하고, 다른 많은 계시를 받은 지 몇 년 뒤에 만들어졌다.25 따라서 1832년에 그가 문학적으로 세련되지 못했다면, 오늘날 우리가 가진 몰몬경 부분을 번역하기 시작한 1829년 4월에는 더 그랬을 가능성이 크다고 보는 것이 타당해 보인다. 조셉이 “작가로서 더 자신감을 얻은” 뒤에도, 리스는 “그는 자기 자신의 말과 수사적 양식보다 다른 사람들의 것에 계속 의존했다”고 지적한다.26"
+      "eng": "This situation has proven to be a stumbling block for theories which cast Joseph as the primary author of the Book of Mormon. One early detractor described the text as “mostly a blind mass of words, interwoven with scriptural language and quotations, without much of a leading plan or design. It is in fact such a production as might be expected from a person of Smith’s abilities and turn of mind.”27 Such views were still held even into the 20th century. In 1930 another commentator described the Book of Mormon as “a yeasty fermentation, formless, aimless, and inconceivably absurd.”28 Yet such critiques backfire in light of 20th- and 21st-century textual studies, which demonstrate that the Book of Mormon is anything but jumbled or unintentional.",
+      "kor": "이러한 상황은 조셉을 몰몬경의 주 저자로 보는 이론들에게 걸림돌이 되어 왔다. 한 초기 비난자는 그 본문을 “대부분 경전 언어와 인용이 뒤섞인 맹목적인 단어 덩어리로, 주도적인 계획이나 설계가 별로 없다. 실제로 그것은 스미스의 능력과 사고방식을 가진 사람에게서 기대할 수 있는 그런 작품이다”라고 묘사했다.27 그러한 견해는 20세기에 들어서도 여전히 유지되었다. 1930년에 또 다른 논평자는 몰몬경을 “효모 발효 같은, 형태 없고 목적 없으며 믿을 수 없을 만큼 터무니없는 것”이라고 묘사했다.28 그러나 그러한 비판은 몰몬경이 뒤죽박죽이거나 의도 없는 것이 결코 아님을 보여 주는 20세기와 21세기의 본문 연구에 비추어 역효과를 낸다.",
+      "footnoteRefs": [
+        "27",
+        "28"
+      ],
+      "blockId": "b25"
     },
     {
       "id": "p22",
-      "eng": "Excerpt from Joseph Smith's 1832 account in Joseph's own handwriting. Image via josephsmithpapers.org.",
-      "kor": "조셉 자신의 필체로 쓴 1832년 기록의 발췌. 그림 출처: josephsmithpapers.org.",
-      "caption": true
+      "eng": "As assessed by Melvin J. Thorne,",
+      "kor": "멜빈 제이 손(Melvin J. Thorne)의 평가에 따르면,",
+      "blockId": "b26"
     },
     {
       "id": "p23",
-      "eng": "Conclusion",
-      "kor": "✅결론 (Conclusion)",
-      "heading": true
+      "eng": "The Book of Mormon deals with hundreds of individual characters, at least three dating systems, three migrations from the Old World to the New, and a number of subgroups and splinter groups, all without contradiction. It presents complex geographical data that is internally consistent, so that places are always in the same relationship with each other. The book itself is structurally complex; for example, there are complicated sets of prefaces and summaries before and after a large number of significant sections, in which the editor gives the reader a forecast of what is coming and then summarizes what has been read. … In addition to this structural complexity, the Book of Mormon presents detailed sets of religious doctrines that are expressed in a variety of historical settings, sometimes with different emphases and different terminology but with remarkable consistency.29",
+      "kor": "몰몬경은 수백 명의 개별 인물을 다루고, 최소 세 가지 연대 체계, 구세계에서 신세계로의 세 차례 이주, 그리고 다수의 하위 집단과 분파를 다루면서도 모순이 없다. 내부적으로 일관된 복잡한 지리 자료를 제시하여, 장소들이 서로 항상 같은 관계에 있다. 그 책 자체가 구조적으로 복잡하다. 예를 들어, 다수의 중요한 부분 앞뒤에 복잡한 서문과 요약이 있어, 편집자가 독자에게 앞으로 나올 내용을 예고하고 읽은 내용을 요약한다. … 이러한 구조적 복잡성에 더해, 몰몬경은 다양한 역사적 배경에서 표현된 상세한 종교 교리들을 제시하는데, 때로는 강조점과 용어가 다르지만 놀라운 일관성을 보인다.29",
+      "quote": true,
+      "footnoteRefs": [
+        "29"
+      ],
+      "blockId": "b27"
     },
     {
       "id": "p24",
-      "eng": "No matter how many years (or seasons) Joseph Smith attended school, or how helpful his supplemental educational opportunities may have been, or how quick he was as a learner, or how sharp his memory, or how creative his imagination, it doesn’t change the fact that he and those around him—both friend and foe—considered him relatively unlearned at the time of the Book of Mormon’s translation. These historical reports are consistent with the limited data available concerning his educational opportunities. They are also supported by textual and manuscript analysis of his early writing. Together, the evidence strongly points to his having a limited education and only rudimentary literary abilities when he translated the Book of Mormon in 1829.",
-      "kor": "조셉 스미스가 몇 년(또는 몇 계절) 학교에 다녔든, 보충 교육 기회가 얼마나 도움이 되었든, 학습자로서 얼마나 빨랐든, 기억력이 얼마나 좋았든, 상상력이 얼마나 창의적이었든, 그와 주변 사람들—친구와 적 모두—이 몰몬경 번역 당시 그를 상대적으로 배우지 못한 사람으로 여겼다는 사실은 변하지 않는다. 이러한 역사 기록은 그의 교육 기회에 관해 얻을 수 있는 제한된 자료와 일치한다. 초기 저술에 대한 본문 및 원고 분석도 이를 뒷받침한다. 종합하면, 증거는 그가 1829년에 몰몬경을 번역했을 때 제한된 교육과 기초적인 문학 능력만을 가졌음을 강하게 가리킨다."
+      "eng": "Historian and literary scholar Grant Hardy offers a similar summary in his careful analysis of the text:",
+      "kor": "역사가이자 문학 학자인 그랜트 하디(Grant Hardy)는 그 본문에 대한 세심한 분석에서 비슷한 요약을 제시한다.",
+      "blockId": "b28"
     },
     {
       "id": "p25",
-      "eng": "This situation has proven to be a stumbling block for theories which cast Joseph as the primary author of the Book of Mormon. One early detractor described the text as “mostly a blind mass of words, interwoven with scriptural language and quotations, without much of a leading plan or design. It is in fact such a production as might be expected from a person of Smith’s abilities and turn of mind.”27 Such views were still held even into the 20th century. In 1930 another commentator described the Book of Mormon as “a yeasty fermentation, formless, aimless, and inconceivably absurd.”28 Yet such critiques backfire in light of 20th- and 21st-century textual studies, which demonstrate that the Book of Mormon is anything but jumbled or unintentional.",
-      "kor": "이러한 상황은 조셉을 몰몬경의 주 저자로 보는 이론들에게 걸림돌이 되어 왔다. 한 초기 비난자는 그 본문을 “대부분 경전 언어와 인용이 뒤섞인 맹목적인 단어 덩어리로, 주도적인 계획이나 설계가 별로 없다. 실제로 그것은 스미스의 능력과 사고방식을 가진 사람에게서 기대할 수 있는 그런 작품이다”라고 묘사했다.27 그러한 견해는 20세기에 들어서도 여전히 유지되었다. 1930년에 또 다른 논평자는 몰몬경을 “효모 발효 같은, 형태 없고 목적 없으며 믿을 수 없을 만큼 터무니없는 것”이라고 묘사했다.28 그러나 그러한 비판은 몰몬경이 뒤죽박죽이거나 의도 없는 것이 결코 아님을 보여 주는 20세기와 21세기의 본문 연구에 비추어 역효과를 낸다."
+      "eng": "Not only are there more than a thousand years of history involving some two hundred named individuals and nearly a hundred distinct places, but the narrative itself is presented as the work of three primary editor/historians—Nephi, Mormon, and Moroni. These figures, in turn, claim to have based their accounts on dozens of preexisting records. The result is a complex mix that incorporates multiple genres ranging from straightforward narration to inserted sermons and letters to scriptural commentary and poetry. It requires considerable patience to work out all the details of chronology, geography, genealogy, and source records, but the Book of Mormon is remarkably consistent on all this. The chronology is handled virtually without glitches, despite several flashbacks and temporally overlapping narratives; there are only two potential geographical discrepancies (at Alma 51:26 and 53:6); and the narrators keep straight both the order and family connections among the twenty-six Nephite record keepers and forty-one Jaredite kings (including rival lines).30",
+      "kor": "이름이 나온 약 이백 명의 개인과 거의 백 곳의 서로 다른 장소를 포함하는 천 년이 넘는 역사가 있을 뿐 아니라, 서사 자체가 세 명의 주요 편집자·역사가—니파이, 몰몬, 모로나이—의 작품으로 제시된다. 이 인물들은 차례로 수십 개의 기존 기록에 근거해 자신들의 기록을 만들었다고 주장한다. 그 결과는 단순한 서술부터 삽입된 설교와 편지, 경전 주석과 시에 이르는 여러 장르를 통합한 복잡한 혼합이다. 연대, 지리, 족보, 원본 기록의 모든 세부 사항을 파악하려면 상당한 인내가 필요하지만, 몰몬경은 이 모든 면에서 놀랍도록 일관된다. 연대는 여러 회상 장면과 시간적으로 겹치는 서사에도 불구하고 사실상 오류 없이 처리된다. 지리적 불일치 가능성이 있는 곳은 두 곳뿐이다(앨마서 51장 26절과 53장 6절). 그리고 서술자들은 스물여섯 명의 니파이인 기록자들과 마흔한 명의 야렛인 왕들(경쟁 계통 포함) 사이의 순서와 가족 관계를 모두 정확히 유지한다.30",
+      "quote": true,
+      "footnoteRefs": [
+        "30"
+      ],
+      "blockId": "b29"
     },
     {
       "id": "p26",
-      "eng": "As assessed by Melvin J. Thorne,",
-      "kor": "멜빈 제이 손(Melvin J. Thorne)의 평가에 따르면,"
+      "eng": "Can these types of complex features really be ascribed to Joseph Smith’s creative literary talent in 1829? Daniel C. Peterson thinks not. “The intricate structure and detailed complexity of the Book of Mormon,” he argues, “seem far better explained as the work of several ancient writers using various written sources over the space of centuries than exploding suddenly from the mind of a barely educated manual laborer on the American frontier.”31",
+      "kor": "이러한 복잡한 특징들을 정말로 1829년 조셉 스미스의 창의적인 문학 재능으로 돌릴 수 있는가? 대니얼 시 피터슨(Daniel C. Peterson)은 그렇지 않다고 생각한다. 그는 “몰몬경의 복잡한 구조와 상세한 복잡성은, 미국 변경에서 교육을 거의 받지 못한 육체노동자의 마음에서 갑자기 폭발한 것보다는, 수세기에 걸쳐 다양한 기록 자료를 사용한 여러 고대 저자들의 작품으로 훨씬 더 잘 설명되는 것 같다”고 주장한다.31",
+      "footnoteRefs": [
+        "31"
+      ],
+      "blockId": "b30"
     },
     {
       "id": "p27",
-      "eng": "The Book of Mormon deals with hundreds of individual characters, at least three dating systems, three migrations from the Old World to the New, and a number of subgroups and splinter groups, all without contradiction. It presents complex geographical data that is internally consistent, so that places are always in the same relationship with each other. The book itself is structurally complex; for example, there are complicated sets of prefaces and summaries before and after a large number of significant sections, in which the editor gives the reader a forecast of what is coming and then summarizes what has been read. … In addition to this structural complexity, the Book of Mormon presents detailed sets of religious doctrines that are expressed in a variety of historical settings, sometimes with different emphases and different terminology but with remarkable consistency.29",
-      "kor": "몰몬경은 수백 명의 개별 인물을 다루고, 최소 세 가지 연대 체계, 구세계에서 신세계로의 세 차례 이주, 그리고 다수의 하위 집단과 분파를 다루면서도 모순이 없다. 내부적으로 일관된 복잡한 지리 자료를 제시하여, 장소들이 서로 항상 같은 관계에 있다. 그 책 자체가 구조적으로 복잡하다. 예를 들어, 다수의 중요한 부분 앞뒤에 복잡한 서문과 요약이 있어, 편집자가 독자에게 앞으로 나올 내용을 예고하고 읽은 내용을 요약한다. … 이러한 구조적 복잡성에 더해, 몰몬경은 다양한 역사적 배경에서 표현된 상세한 종교 교리들을 제시하는데, 때로는 강조점과 용어가 다르지만 놀라운 일관성을 보인다.29",
-      "quote": true
+      "eng": "While some may understandably doubt the miraculous story of the Book of Mormon’s translation, skeptical readers have been hard-pressed to come up with an alternative explanation for its authorship and origins. This is largely because the available historical documentation overwhelmingly indicates that Joseph himself dictated the entire text to his scribes between April 7 and June 30, 1829.32 All efforts to confidently pin the text’s authorship on others have come up empty-handed.33",
+      "kor": "어떤 사람들은 몰몬경 번역의 기적적인 이야기를 당연히 의심할 수 있지만, 회의적인 독자들은 그 저작과 기원에 대한 대안적 설명을 내놓는 데 어려움을 겪어 왔다. 이는 주로 얻을 수 있는 역사 문서가 조셉 자신이 1829년 4월 7일부터 6월 30일 사이에 전체 본문을 서기들에게 구술했음을 압도적으로 보여 주기 때문이다.32 그 본문의 저작을 다른 사람들에게 확신 있게 돌리려는 모든 노력은 빈손으로 끝났다.33",
+      "footnoteRefs": [
+        "32",
+        "33"
+      ],
+      "blockId": "b31"
     },
     {
       "id": "p28",
-      "eng": "Historian and literary scholar Grant Hardy offers a similar summary in his careful analysis of the text:",
-      "kor": "역사가이자 문학 학자인 그랜트 하디(Grant Hardy)는 그 본문에 대한 세심한 분석에서 비슷한 요약을 제시한다."
+      "eng": "Perhaps someone will someday provide a historically supportable alternative theory. Until that day, readers are left with only Joseph Smith himself and a text that was almost certainly beyond his natural ability to create, especially under the circumstances described by the witnesses.34 This situation invites belief in Joseph’s repeated claim that he translated the Book of Mormon by the “gift and power of God,”35 rather than by his own literary talents.",
+      "kor": "어쩌면 언젠가 누군가가 역사적으로 뒷받침할 수 있는 대안 이론을 제시할지도 모른다. 그날까지 독자들에게 남은 것은 조셉 스미스 자신과, 특히 증인들이 묘사한 상황에서 그가 자연적인 능력으로 만들어 내기에는 거의 확실히 불가능했던 본문뿐이다.34 이러한 상황은 조셉이 자기 문학 재능이 아니라 “하나님의 은사와 권능”으로 몰몬경을 번역했다는 반복된 주장을 믿도록 초대한다.35",
+      "footnoteRefs": [
+        "34",
+        "35"
+      ],
+      "blockId": "b33"
     },
     {
       "id": "p29",
-      "eng": "Not only are there more than a thousand years of history involving some two hundred named individuals and nearly a hundred distinct places, but the narrative itself is presented as the work of three primary editor/historians—Nephi, Mormon, and Moroni. These figures, in turn, claim to have based their accounts on dozens of preexisting records. The result is a complex mix that incorporates multiple genres ranging from straightforward narration to inserted sermons and letters to scriptural commentary and poetry. It requires considerable patience to work out all the details of chronology, geography, genealogy, and source records, but the Book of Mormon is remarkably consistent on all this. The chronology is handled virtually without glitches, despite several flashbacks and temporally overlapping narratives; there are only two potential geographical discrepancies (at Alma 51:26 and 53:6); and the narrators keep straight both the order and family connections among the twenty-six Nephite record keepers and forty-one Jaredite kings (including rival lines).30",
-      "kor": "이름이 나온 약 이백 명의 개인과 거의 백 곳의 서로 다른 장소를 포함하는 천 년이 넘는 역사가 있을 뿐 아니라, 서사 자체가 세 명의 주요 편집자·역사가—니파이, 몰몬, 모로나이—의 작품으로 제시된다. 이 인물들은 차례로 수십 개의 기존 기록에 근거해 자신들의 기록을 만들었다고 주장한다. 그 결과는 단순한 서술부터 삽입된 설교와 편지, 경전 주석과 시에 이르는 여러 장르를 통합한 복잡한 혼합이다. 연대, 지리, 족보, 원본 기록의 모든 세부 사항을 파악하려면 상당한 인내가 필요하지만, 몰몬경은 이 모든 면에서 놀랍도록 일관된다. 연대는 여러 회상 장면과 시간적으로 겹치는 서사에도 불구하고 사실상 오류 없이 처리된다. 지리적 불일치 가능성이 있는 곳은 두 곳뿐이다(앨마서 51장 26절과 53장 6절). 그리고 서술자들은 스물여섯 명의 니파이인 기록자들과 마흔한 명의 야렛인 왕들(경쟁 계통 포함) 사이의 순서와 가족 관계를 모두 정확히 유지한다.30",
-      "quote": true
+      "eng": "Relevant Scriptures",
+      "kor": "✅관련 성구 (Relevant Scriptures)",
+      "heading": true,
+      "blockId": "b34"
     },
     {
       "id": "p30",
-      "eng": "Can these types of complex features really be ascribed to Joseph Smith’s creative literary talent in 1829? Daniel C. Peterson thinks not. “The intricate structure and detailed complexity of the Book of Mormon,” he argues, “seem far better explained as the work of several ancient writers using various written sources over the space of centuries than exploding suddenly from the mind of a barely educated manual laborer on the American frontier.”31",
-      "kor": "이러한 복잡한 특징들을 정말로 1829년 조셉 스미스의 창의적인 문학 재능으로 돌릴 수 있는가? 대니얼 시 피터슨(Daniel C. Peterson)은 그렇지 않다고 생각한다. 그는 “몰몬경의 복잡한 구조와 상세한 복잡성은, 미국 변경에서 교육을 거의 받지 못한 육체노동자의 마음에서 갑자기 폭발한 것보다는, 수세기에 걸쳐 다양한 기록 자료를 사용한 여러 고대 저자들의 작품으로 훨씬 더 잘 설명되는 것 같다”고 주장한다.31"
-    },
-    {
-      "id": "p31",
-      "eng": "While some may understandably doubt the miraculous story of the Book of Mormon’s translation, skeptical readers have been hard-pressed to come up with an alternative explanation for its authorship and origins. This is largely because the available historical documentation overwhelmingly indicates that Joseph Smith himself dictated the entire text to his scribes between April 7 and June 30, 1829.32 All efforts to confidently pin the text’s authorship on others have come up empty-handed.33",
-      "kor": "어떤 사람들은 몰몬경 번역의 기적적인 이야기를 당연히 의심할 수 있지만, 회의적인 독자들은 그 저작과 기원에 대한 대안적 설명을 내놓는 데 어려움을 겪어 왔다. 이는 주로 얻을 수 있는 역사 문서가 조셉 스미스 자신이 1829년 4월 7일부터 6월 30일 사이에 전체 본문을 서기들에게 구술했음을 압도적으로 보여 주기 때문이다.32 그 본문의 저작을 다른 사람들에게 확신 있게 돌리려는 모든 노력은 빈손으로 끝났다.33"
-    },
-    {
-      "id": "p32",
-      "eng": "Joseph Smith Translating the Book of Mormon. Image via churchofjesuschrist.org",
-      "kor": "몰몬경을 번역하는 조셉 스미스. 그림 출처: churchofjesuschrist.org.",
-      "caption": true
-    },
-    {
-      "id": "p33",
-      "eng": "Perhaps someone will someday provide a historically supportable alternative theory. Until that day, readers are left with only Joseph Smith himself and a text that was almost certainly beyond his natural ability to create, especially under the circumstances described by the witnesses.34 This situation invites belief in Joseph’s repeated claim that he translated the Book of Mormon by the “gift and power of God,”35 rather than by his own literary talents.",
-      "kor": "어쩌면 언젠가 누군가가 역사적으로 뒷받침할 수 있는 대안 이론을 제시할지도 모른다. 그날까지 독자들에게 남은 것은 조셉 스미스 자신과, 특히 증인들이 묘사한 상황에서 그가 자연적인 능력으로 만들어 내기에는 거의 확실히 불가능했던 본문뿐이다.34 이러한 상황은 조셉이 자기 문학 재능이 아니라 “하나님의 은사와 권능”으로 몰몬경을 번역했다는 반복된 주장을 믿도록 초대한다.35"
-    },
-    {
-      "id": "p34",
-      "eng": "Relevant Scriptures",
-      "kor": "✅관련 성구 (Relevant Scriptures)",
-      "heading": true
-    },
-    {
-      "id": "p35",
       "eng": "2 Nephi 27:19–20",
-      "kor": "니파이후서 27장 19절에서 20절"
+      "kor": "니파이후서 27장 19절에서 20절",
+      "blockId": "b35"
     }
   ],
-  "footnotesNote": "각주 1번부터 35번까지 원문은 출처 보존을 위해 영어로 저장했고, 한국어 번역은 검수 때 확정합니다. 각주 전문은 원문 주소에서 확인할 수 있습니다.",
-  "footnotes": []
+  "blocks": [
+    {
+      "type": "paragraph",
+      "eng": "Early critics of the Book of Mormon tended to characterize it as a mundane and poorly written book, one which clearly reflected its having been composed by an unskilled author, which was typically assumed to be Joseph Smith himself.1 In recent decades, however, numerous studies have demonstrated that the book is much more complex, sophisticated, and believably ancient than early critics (or believers, for that matter) ever seemed to notice. This article reexamines whether the twenty-three-year-old Joseph Smith likely had the skills and ability in 1829 to fabricate a text like the Book of Mormon,2 as we understand it today.",
+      "kor": "몰몬경의 초기 비평가들은 그 책을 평범하고 형편없이 쓰인 책으로 규정하는 경향이 있었으며, 미숙한 저자가 지은 것임이 분명히 드러난다고 보았고, 그 저자는 보통 조셉 스미스 자신이라고 여겨졌다.1 그러나 최근 수십 년 동안 수많은 연구는 그 책이 초기 비평가들(또는 신자들)이 알아차렸던 것보다 훨씬 더 복잡하고 정교하며 믿을 만하게 고대적이라는 것을 보여 주었다. 이 글은 오늘날 우리가 이해하는 바와 같은 몰몬경 같은 본문을 1829년에 스물세 살의 조셉 스미스가 지어낼 기술과 능력을 갖추었을 가능성이 있는지를 다시 검토한다.2",
+      "hash": "86e84cc3a1bb5999",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Early critics of the Book of Mormon tended to characterize it as a mundane and poorly written book, one which clearly reflected its having been composed by an unskilled author, which was typically assumed to be Joseph Smith himself."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " In recent decades, however, numerous studies have demonstrated that the book is much more complex, sophisticated, and believably ancient than early critics (or believers, for that matter) ever seemed to notice. This article reexamines whether the twenty-three-year-old Joseph Smith likely had the skills and ability in 1829 to fabricate a text like the Book of Mormon,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        },
+        {
+          "type": "text",
+          "text": " as we understand it today."
+        }
+      ],
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "heading",
+      "eng": "Joseph Smith’s Education",
+      "kor": "✅조셉 스미스의 교육 (Joseph Smith’s Education)",
+      "hash": "a52c6b9d202e3118",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Joseph Smith’s Education"
+        }
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The historical record of Joseph Smith’s schooling opportunities is patchy and difficult to calculate. One scholar has estimated that Joseph likely obtained more education than is commonly believed, perhaps as many as seven years of formal academic instruction.3 Yet even if he could possibly have attended that many years of school (the calculation is only an estimate), it is impossible to demonstrate whether he actually did attend during those years. Several historical reports indicate that Joseph was involved in activities that conflicted with his schooling.4",
+      "kor": "조셉 스미스가 학교 교육을 받을 기회에 대한 역사 기록은 단편적이어서 계산하기 어렵다. 한 학자는 조셉이 흔히 믿어지는 것보다 더 많은 교육을 받았을 가능성이 있으며, 정규 학업 교육을 최대 7년 받았을 수도 있다고 추정했다.3 그러나 그가 그만큼 학교에 다녔을 가능성이 있다고 해도(그 계산은 추정에 불과하다), 그 기간에 실제로 다녔는지는 입증할 수 없다. 여러 역사 기록은 조셉이 학교 교육과 충돌하는 활동에 참여했음을 보여 준다.4",
+      "hash": "28ae868b32c919e9",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The historical record of Joseph Smith’s schooling opportunities is patchy and difficult to calculate. One scholar has estimated that Joseph likely obtained more education than is commonly believed, perhaps as many as seven years of formal academic instruction."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " Yet even if he could "
+        },
+        {
+          "type": "emphasis",
+          "text": "possibly"
+        },
+        {
+          "type": "text",
+          "text": " have attended that many years of school (the calculation is only an estimate), it is impossible to demonstrate whether he actually "
+        },
+        {
+          "type": "emphasis",
+          "text": "did"
+        },
+        {
+          "type": "text",
+          "text": " attend during those years. Several historical reports indicate that Joseph was involved in activities that conflicted with his schooling."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Education_1_f0389f6bfb/Education_1_f0389f6bfb.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "\"An Obscure Boy,\" by Joseph Brickey",
+        "kor": "조셉 브리키(Joseph Brickey)의 “무명의 소년”."
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "width": 400,
+      "height": 600,
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "It should also be remembered that rural educators in early ninteenth-century America often had little education or ability beyond the subject or grade level that they were teaching.5 So Joseph’s formal years of schooling, however many they were, would likely not measure up to the quality and standards expected by most modern education systems.",
+      "kor": "19세기 초 미국 농촌의 교육자들은 흔히 자신이 가르치는 과목이나 학년 수준을 넘는 교육이나 능력을 거의 갖추지 못했다는 점도 기억해야 한다.5 따라서 조셉의 정규 학교 교육 기간이 얼마였든, 대부분의 현대 교육 제도가 기대하는 질과 수준에는 미치지 못했을 가능성이 크다.",
+      "hash": "b6b8f0985e4198d7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It should also be remembered that rural educators in early ninteenth-century America often had little education or ability beyond the subject or grade level that they were teaching."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        },
+        {
+          "type": "text",
+          "text": " So Joseph’s formal years of schooling, however many they were, would likely not measure up to the quality and standards expected by most modern education systems."
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Joseph’s non-formal educational opportunities should also be taken into account. He apparently read the family Bible with at least some diligence,6 attended Sunday school, participated in a debate club, and was possibly instructed by parents and siblings who had better educational backgrounds.7 Yet, as demonstrated in the following statements, whatever advancements these informal learning opportunities offered, in addition to those provided by his limited formal education, they weren’t enough to overshadow Joseph’s relative ignorance.",
+      "kor": "조셉의 비형식적 교육 기회도 고려해야 한다. 그는 분명히 가족 성경을 적어도 어느 정도 부지런히 읽었고,6 주일학교에 다녔으며, 토론 모임에 참여했고, 더 나은 교육 배경을 가진 부모와 형제자매에게 가르침을 받았을 수도 있다.7 그러나 다음 진술들이 보여 주듯이, 이러한 비형식적 학습 기회가 제한된 정규 교육에 더해 어떤 진전을 주었든, 조셉의 상대적인 무지를 가리기에는 충분하지 않았다.",
+      "hash": "1586a157818cb1c5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Joseph’s non-formal educational opportunities should also be taken into account. He apparently read the family Bible with at least some diligence,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        },
+        {
+          "type": "text",
+          "text": " attended Sunday school, participated in a debate club, and was possibly instructed by parents and siblings who had better educational backgrounds."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        },
+        {
+          "type": "text",
+          "text": " Yet, as demonstrated in the following statements, whatever advancements these informal learning opportunities offered, in addition to those provided by his limited formal education, they weren’t enough to overshadow Joseph’s relative ignorance."
+        }
+      ],
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "heading",
+      "eng": "Testimonial Evidence from Believers",
+      "kor": "✅신자들의 증언 증거 (Testimonial Evidence from Believers)",
+      "hash": "f1ee0f83af596073",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Testimonial Evidence from Believers"
+        }
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In 1832 Joseph Smith wrote with his own hand that he was “deprived of the bennifit [sic] of an education suffice it to say I was mearly [sic] instructtid [sic] in reading writing and the ground rules of Arithmatic [sic] which constituted my whole literary acquirements.”8 Reports from Joseph’s family members and close acquaintances are consistent with this claim.",
+      "kor": "1832년에 조셉 스미스는 자기 손으로, 자신이 “교육의 혜택을 박탈당했으며, 읽기·쓰기와 산수의 기본 규칙만을 배웠을 뿐인데, 그것이 내 문학적 소양의 전부였다”고 썼다(원문의 철자 오류는 그대로 두었다).8 조셉의 가족과 가까운 지인들의 기록은 이 주장과 일치한다.",
+      "hash": "a4326160785b60f2",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In 1832 Joseph Smith wrote with his own hand that he was “deprived of the bennifit [sic] of an education suffice it to say I was mearly [sic] instructtid [sic] in reading writing and the ground rules of Arithmatic [sic] which constituted my whole literary acquirements.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        },
+        {
+          "type": "text",
+          "text": " Reports from Joseph’s family members and close acquaintances are consistent with this claim."
+        }
+      ],
+      "footnoteRefs": [
+        "8"
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Education_2_199aac6d2c/Education_2_199aac6d2c.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Lucy Mack Smith. Image via history.churchofjesuschrist.org",
+        "kor": "루시 맥 스미스(Lucy Mack Smith). 그림 출처: history.churchofjesuschrist.org."
+      },
+      "credit": {
+        "eng": "Image via history.churchofjesuschrist.org",
+        "kor": "그림 출처: history.churchofjesuschrist.org"
+      },
+      "width": 750,
+      "height": 409,
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Joseph’s mother remembered that he was “less inclined to the perusal of books than any of the rest of our children” and said that at “eighteen years of age” he had “never read the Bible through in his life.”9 His wife, Emma, explained that at the time of the translation, he “could neither write nor dictate a coherent and well-worded letter; let alone dictating a book like the Book of Mormon.”10",
+      "kor": "조셉의 어머니는 그가 “우리 다른 자녀들 누구보다도 책을 읽는 데 관심이 적었다”고 회상했고, “열여덟 살” 때에도 “생애에 성경을 처음부터 끝까지 읽은 적이 없었다”고 말했다.9 그의 아내 엠마는 번역 당시 그가 “조리 있고 잘 표현된 편지를 쓰거나 구술할 수도 없었으며, 몰몬경 같은 책을 구술하는 것은 말할 것도 없었다”고 설명했다.10",
+      "hash": "d90769ed93a506f6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Joseph’s mother remembered that he was “less inclined to the perusal of books than any of the rest of our children” and said that at “eighteen years of age” he had “never read the Bible through in his life.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        },
+        {
+          "type": "text",
+          "text": " His wife, Emma, explained that at the time of the translation, he “could neither write nor dictate a coherent and well-worded letter; let alone dictating a book like the Book of Mormon.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "10",
+          "footnoteId": "fn10"
+        }
+      ],
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Martin Harris similarly declared that Joseph was “a poor writer, and could not even draw up a note of hand as his education was so limited.”11 David Whitmer described him as “illiterate,”12 a “man of limited education,” and “ignorant of the Bible.”13 The story of Joseph’s surprise at learning that Jerusalem was a walled city shows up in several accounts as an example of his relative ignorance.14 Other accounts state that during the translation, he sometimes stumbled when trying to correctly pronounce difficult words or names.15",
+      "kor": "마틴 해리스(Martin Harris)도 마찬가지로 조셉이 “글을 잘 쓰지 못했고, 교육이 너무 제한적이어서 약속 어음조차 작성할 수 없었다”고 선언했다.11 데이비드 휘트머(David Whitmer)는 그를 “문맹”이며,12 “교육이 제한된 사람”이고, “성경에 무지한 사람”이라고 묘사했다.13 예루살렘이 성벽으로 둘러싸인 도시라는 것을 알고 놀랐다는 조셉의 이야기는 그의 상대적인 무지의 예로 여러 기록에 나타난다.14 다른 기록들은 번역 중에 그가 어려운 단어나 이름을 올바르게 발음하려다 때때로 더듬었다고 말한다.15",
+      "hash": "d794929eaceb042d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Martin Harris similarly declared that Joseph was “a poor writer, and could not even draw up a note of hand as his education was so limited.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "11",
+          "footnoteId": "fn11"
+        },
+        {
+          "type": "text",
+          "text": " David Whitmer described him as “illiterate,”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "12",
+          "footnoteId": "fn12"
+        },
+        {
+          "type": "text",
+          "text": " a “man of limited education,” and “ignorant of the Bible.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "13",
+          "footnoteId": "fn13"
+        },
+        {
+          "type": "text",
+          "text": " The story of Joseph’s surprise at learning that Jerusalem was a walled city shows up in several accounts as an example of his relative ignorance."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "14",
+          "footnoteId": "fn14"
+        },
+        {
+          "type": "text",
+          "text": " Other accounts state that during the translation, he sometimes stumbled when trying to correctly pronounce difficult words or names."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "15",
+          "footnoteId": "fn15"
+        }
+      ],
+      "footnoteRefs": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "heading",
+      "eng": "Testimonial Evidence from Non-believers",
+      "kor": "✅비신자들의 증언 증거 (Testimonial Evidence from Non-believers)",
+      "hash": "27aaa425d39b5c1c",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Testimonial Evidence from Non-believers"
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Lest one assume that such reports were only given by believers to promote their cause, there are records of critics and neutral observers alike remarking upon Joseph’s lack of refinement. In 1834 Isaac Hale, Joseph Smith’s father-in-law, recalled his first impressions of Joseph: “I first became acquainted with Joseph Smith Jr. in November, 1825. … His appearance at this time, was that of a careless young man—not very well educated.”16",
+      "kor": "이러한 기록이 자신들의 대의를 홍보하려는 신자들에 의해서만 주어졌다고 여길까 봐 말하자면, 비평가와 중립적인 관찰자 모두 조셉의 세련됨 부족을 언급한 기록이 있다. 1834년에 조셉 스미스의 장인 아이작 헤일(Isaac Hale)은 조셉에 대한 첫인상을 이렇게 회상했다. “나는 1825년 11월에 조셉 스미스 이세와 처음 알게 되었다. … 당시 그의 모습은 부주의한 젊은이, 교육을 잘 받지 못한 사람의 모습이었다.”16",
+      "hash": "0769f0797a514473",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lest one assume that such reports were only given by believers to promote their cause, there are records of critics and neutral observers alike remarking upon Joseph’s lack of refinement. In 1834 Isaac Hale, Joseph Smith’s father-in-law, recalled his first impressions of Joseph: “I first became acquainted with Joseph Smith Jr. in November, 1825. … His appearance at this time, was that of a careless young man—not very well educated.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "16",
+          "footnoteId": "fn16"
+        }
+      ],
+      "footnoteRefs": [
+        "16"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "When asked if Joseph was educated at the time of the translation, John H. Gilbert, who typeset the Book of Mormon, replied, “Oh, not at all then.”17 Michael Morse, Joseph’s brother-in-law, stated “that he first knew Joseph when he came to Harmony, Pa., an awkward, unlearned youth of about nineteen years of age.”18 When asked whether Joseph was “sufficiently intelligent and talented to compose and dictate of his own ability the [Book of Mormon] written down by the scribes,” Morse responded in the negative, explaining that “he was confident that he [Morse] had more learning than Joseph then had.”19",
+      "kor": "번역 당시 조셉이 교육을 받았느냐는 질문에, 몰몬경을 조판한 존 에이치 길버트(John H. Gilbert)는 “아, 그때는 전혀 아니었습니다”라고 답했다.17 조셉의 처남 마이클 모스(Michael Morse)는 “조셉이 펜실베이니아주 하모니(Harmony)에 왔을 때 처음 알았는데, 열아홉 살쯤 된 어색하고 배우지 못한 청년이었다”고 말했다.18 조셉이 “서기들이 받아 적은 [몰몬경]을 자기 능력으로 지어 구술할 만큼 충분히 지적이고 재능이 있었느냐”는 질문에 모스는 부정적으로 답하며, “자신[모스]이 당시 조셉보다 더 많이 배웠다고 확신한다”고 설명했다.19",
+      "hash": "ec77b625de0eb797",
+      "segments": [
+        {
+          "type": "text",
+          "text": "When asked if Joseph was educated at the time of the translation, John H. Gilbert, who typeset the Book of Mormon, replied, “Oh, not at all then.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "17",
+          "footnoteId": "fn17"
+        },
+        {
+          "type": "text",
+          "text": " Michael Morse, Joseph’s brother-in-law, stated “that he first knew Joseph when he came to Harmony, Pa., an awkward, unlearned youth of about nineteen years of age.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "18",
+          "footnoteId": "fn18"
+        },
+        {
+          "type": "text",
+          "text": " When asked whether Joseph was “sufficiently intelligent and talented to compose and dictate of his own ability the [Book of Mormon] written down by the scribes,” Morse responded in the negative, explaining that “he was confident that he [Morse] had more learning than Joseph then had.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "19",
+          "footnoteId": "fn19"
+        }
+      ],
+      "footnoteRefs": [
+        "17",
+        "18",
+        "19"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Joseph Smith apparently attended William E. McLellin’s high school in 1834. Concerning Joseph’s mental capacity, McLellin remarked, “he had one of [the] strongest, well balanced, penetrating, and retentive minds of any whom I ever formed an acquaintance.” Nevertheless, McLellin further noted that “when I took [Joseph] into my school, he was without scientific knowledge or attainments.”20",
+      "kor": "조셉 스미스는 1834년에 윌리엄 이 맥렐린(William E. McLellin)의 고등학교에 다닌 것으로 보인다. 조셉의 정신적 능력에 대해 맥렐린은 “그는 내가 알게 된 누구보다도 가장 강하고 균형 잡히며 통찰력 있고 기억력이 좋은 정신 중 하나를 가졌다”고 말했다. 그럼에도 맥렐린은 “내가 [조셉]을 내 학교에 받아들였을 때, 그는 과학적 지식이나 소양이 없었다”고 덧붙였다.20",
+      "hash": "1fde7d8ebc3988de",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Joseph Smith apparently attended William E. McLellin’s high school in 1834. Concerning Joseph’s mental capacity, McLellin remarked, “he had one of [the] strongest, well balanced, penetrating, and retentive minds of any whom I ever formed an acquaintance.” Nevertheless, McLellin further noted that “when I took [Joseph] into my school, he was without scientific knowledge or attainments.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "20",
+          "footnoteId": "fn20"
+        }
+      ],
+      "footnoteRefs": [
+        "20"
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Education_3_2087932d6e/Education_3_2087932d6e.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Eber D. Howe. Image via findagrave.com.",
+        "kor": "에버 디 하우(Eber D. Howe). 그림 출처: findagrave.com."
+      },
+      "credit": {
+        "eng": "Image via findagrave.com",
+        "kor": "그림 출처: findagrave.com"
+      },
+      "width": 190,
+      "height": 270,
+      "id": "b16"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Eber D. Howe, a well-known critic of Joseph Smith, stated in 1834 that he believed “it to be a fact” that “the common advantages of education were denied to [Joseph Smith], or that they were much neglected.”21 The Palmyra Reflector remarked in 1831 that Joseph’s “mental powers appear to be extremely limited, and from the small opportunity he has had at school, he made little or no proficiency.”22 Many more such descriptions could be cited.",
+      "kor": "조셉 스미스의 잘 알려진 비평가 에버 디 하우는 1834년에 “[조셉 스미스]에게는 일반적인 교육의 혜택이 거부되었거나, 많이 소홀히 여겨졌다는 것이 사실”이라고 믿는다고 말했다.21 『팔마이라 리플렉터(Palmyra Reflector)』는 1831년에 조셉의 “정신적 능력은 극히 제한적으로 보이며, 학교에서 가진 적은 기회로는 거의 또는 전혀 진전을 이루지 못했다”고 언급했다.22 이런 묘사는 훨씬 더 많이 인용할 수 있다.",
+      "hash": "acf5a618a5eb2388",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Eber D. Howe, a well-known critic of Joseph Smith, stated in 1834 that he believed “it to be a fact” that “the common advantages of education were denied to [Joseph Smith], or that they were much neglected.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "21",
+          "footnoteId": "fn21"
+        },
+        {
+          "type": "text",
+          "text": " The "
+        },
+        {
+          "type": "emphasis",
+          "text": "Palmyra Reflector"
+        },
+        {
+          "type": "text",
+          "text": " remarked in 1831 that Joseph’s “mental powers appear to be extremely limited, and from the small opportunity he has had at school, he made little or no proficiency.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "22",
+          "footnoteId": "fn22"
+        },
+        {
+          "type": "text",
+          "text": " Many more such descriptions could be cited."
+        }
+      ],
+      "footnoteRefs": [
+        "21",
+        "22"
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "heading",
+      "eng": "Textual and Manuscript Evidence",
+      "kor": "✅본문 및 원고 증거 (Textual and Manuscript Evidence)",
+      "hash": "36558fddd212100a",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Textual and Manuscript Evidence"
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "paragraph",
+      "eng": "We have few examples of Joseph Smith’s personal writings that date close to the publication of the Book of Mormon, but what we do have is consistent with the preceding lines of evidence.23 For example, as assessed by literary scholar Robert A. Rees,",
+      "kor": "몰몬경 출판 시기에 가까운 조셉 스미스의 개인 저술 사례는 많지 않지만, 있는 것들은 앞선 증거들과 일치한다.23 예를 들어, 문학 학자 로버트 에이 리스(Robert A. Rees)의 평가에 따르면,",
+      "hash": "73ac8822a2a4b292",
+      "segments": [
+        {
+          "type": "text",
+          "text": "We have few examples of Joseph Smith’s personal writings that date close to the publication of the Book of Mormon, but what we do have is consistent with the preceding lines of evidence."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "23",
+          "footnoteId": "fn23"
+        },
+        {
+          "type": "text",
+          "text": " For example, as assessed by literary scholar Robert A. Rees,"
+        }
+      ],
+      "footnoteRefs": [
+        "23"
+      ],
+      "id": "b19"
+    },
+    {
+      "type": "quote",
+      "eng": "[Joseph’s] handwritten account of the First Vision written in 1832 is ungrammatical, is written with little sense of punctuation or compositional structure, and, though sincere and authentic, shows little evidence of stylistic or compositional competence or confidence. Certainly there is evidence of the beginnings of an eloquent voice, but that voice is tentative and immature.24",
+      "kor": "1832년에 쓰인 [조셉의] 첫 번째 시현에 대한 자필 기록은 문법에 맞지 않고, 구두점이나 구성 구조에 대한 감각이 거의 없이 쓰였으며, 진실하고 진정성이 있기는 하지만 문체적·구성적 역량이나 자신감의 증거는 거의 보여 주지 않는다. 웅변적인 목소리의 시작을 보여 주는 증거가 분명히 있기는 하지만, 그 목소리는 잠정적이고 미숙하다.24",
+      "hash": "4cd734ca0649cee8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "[Joseph’s] handwritten account of the First Vision written in 1832 is ungrammatical, is written with little sense of punctuation or compositional structure, and, though sincere and authentic, shows little evidence of stylistic or compositional competence or confidence. Certainly there is evidence of the beginnings of an eloquent voice, but that voice is tentative and immature."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "24",
+          "footnoteId": "fn24"
+        }
+      ],
+      "footnoteRefs": [
+        "24"
+      ],
+      "id": "b20"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Joseph’s 1832 account of his history was produced a few years after he had translated the Book of Mormon, completed significant portions of his inspired translation of the Bible, and received many other revelations.25 So it seems reasonable to suppose that if he was literarily unrefined in 1832, he was likely more so in April of 1829 when he began translating the portions of the Book of Mormon that we have today. Even after Joseph “gained more confidence as a writer,” notes Rees, “he continued to rely on the words and rhetorical styles of others more than on his own.”26",
+      "kor": "조셉의 1832년 역사 기록은 그가 몰몬경을 번역하고, 성경의 영감받은 번역의 상당 부분을 완성하고, 다른 많은 계시를 받은 지 몇 년 뒤에 만들어졌다.25 따라서 1832년에 그가 문학적으로 세련되지 못했다면, 오늘날 우리가 가진 몰몬경 부분을 번역하기 시작한 1829년 4월에는 더 그랬을 가능성이 크다고 보는 것이 타당해 보인다. 조셉이 “작가로서 더 자신감을 얻은” 뒤에도, 리스는 “그는 자기 자신의 말과 수사적 양식보다 다른 사람들의 것에 계속 의존했다”고 지적한다.26",
+      "hash": "e4c39644c9d36bbf",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Joseph’s 1832 account of his history was produced a few years after he had translated the Book of Mormon, completed significant portions of his inspired translation of the Bible, and received many other revelations."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "25",
+          "footnoteId": "fn25"
+        },
+        {
+          "type": "text",
+          "text": " So it seems reasonable to suppose that if he was literarily unrefined in 1832, he was likely more so in April of 1829 when he began translating the portions of the Book of Mormon that we have today. Even after Joseph “gained more confidence as a writer,” notes Rees, “he continued to rely on the words and rhetorical styles of others more than on his own.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "26",
+          "footnoteId": "fn26"
+        }
+      ],
+      "footnoteRefs": [
+        "25",
+        "26"
+      ],
+      "id": "b21"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Education_5_df49f984fa/Education_5_df49f984fa.png",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Excerpt from Joseph Smith's 1832 account in Joseph's own handwriting. Image via josephsmithpapers.org.",
+        "kor": "조셉 자신의 필체로 쓴 1832년 기록의 발췌. 그림 출처: josephsmithpapers.org."
+      },
+      "credit": {
+        "eng": "Image via josephsmithpapers.org",
+        "kor": "그림 출처: josephsmithpapers.org"
+      },
+      "width": 750,
+      "height": 139,
+      "id": "b22"
+    },
+    {
+      "type": "heading",
+      "eng": "Conclusion",
+      "kor": "✅결론 (Conclusion)",
+      "hash": "89db2ad881f29c18",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Conclusion"
+        }
+      ],
+      "id": "b23"
+    },
+    {
+      "type": "paragraph",
+      "eng": "No matter how many years (or seasons) Joseph Smith attended school, or how helpful his supplemental educational opportunities may have been, or how quick he was as a learner, or how sharp his memory, or how creative his imagination, it doesn’t change the fact that he and those around him—both friend and foe—considered him relatively unlearned at the time of the Book of Mormon’s translation. These historical reports are consistent with the limited data available concerning his educational opportunities. They are also supported by textual and manuscript analysis of his early writing. Together, the evidence strongly points to his having a limited education and only rudimentary literary abilities when he translated the Book of Mormon in 1829.",
+      "kor": "조셉 스미스가 몇 년(또는 몇 계절) 학교에 다녔든, 보충 교육 기회가 얼마나 도움이 되었든, 학습자로서 얼마나 빨랐든, 기억력이 얼마나 좋았든, 상상력이 얼마나 창의적이었든, 그와 주변 사람들—친구와 적 모두—이 몰몬경 번역 당시 그를 상대적으로 배우지 못한 사람으로 여겼다는 사실은 변하지 않는다. 이러한 역사 기록은 그의 교육 기회에 관해 얻을 수 있는 제한된 자료와 일치한다. 초기 저술에 대한 본문 및 원고 분석도 이를 뒷받침한다. 종합하면, 증거는 그가 1829년에 몰몬경을 번역했을 때 제한된 교육과 기초적인 문학 능력만을 가졌음을 강하게 가리킨다.",
+      "hash": "209f079bf943f0a7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "No matter how many years (or seasons) Joseph Smith attended school, or how helpful his supplemental educational opportunities may have been, or how quick he was as a learner, or how sharp his memory, or how creative his imagination, it doesn’t change the fact that he and those around him—both friend and foe—considered him relatively unlearned at the time of the Book of Mormon’s translation. These historical reports are consistent with the limited data available concerning his educational opportunities. They are also supported by textual and manuscript analysis of his early writing. Together, the evidence strongly points to his having a limited education and only rudimentary literary abilities when he translated the Book of Mormon in 1829."
+        }
+      ],
+      "id": "b24"
+    },
+    {
+      "type": "paragraph",
+      "eng": "This situation has proven to be a stumbling block for theories which cast Joseph as the primary author of the Book of Mormon. One early detractor described the text as “mostly a blind mass of words, interwoven with scriptural language and quotations, without much of a leading plan or design. It is in fact such a production as might be expected from a person of Smith’s abilities and turn of mind.”27 Such views were still held even into the 20th century. In 1930 another commentator described the Book of Mormon as “a yeasty fermentation, formless, aimless, and inconceivably absurd.”28 Yet such critiques backfire in light of 20th- and 21st-century textual studies, which demonstrate that the Book of Mormon is anything but jumbled or unintentional.",
+      "kor": "이러한 상황은 조셉을 몰몬경의 주 저자로 보는 이론들에게 걸림돌이 되어 왔다. 한 초기 비난자는 그 본문을 “대부분 경전 언어와 인용이 뒤섞인 맹목적인 단어 덩어리로, 주도적인 계획이나 설계가 별로 없다. 실제로 그것은 스미스의 능력과 사고방식을 가진 사람에게서 기대할 수 있는 그런 작품이다”라고 묘사했다.27 그러한 견해는 20세기에 들어서도 여전히 유지되었다. 1930년에 또 다른 논평자는 몰몬경을 “효모 발효 같은, 형태 없고 목적 없으며 믿을 수 없을 만큼 터무니없는 것”이라고 묘사했다.28 그러나 그러한 비판은 몰몬경이 뒤죽박죽이거나 의도 없는 것이 결코 아님을 보여 주는 20세기와 21세기의 본문 연구에 비추어 역효과를 낸다.",
+      "hash": "26ee465c20d47705",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This situation has proven to be a stumbling block for theories which cast Joseph as the primary author of the Book of Mormon. One early detractor described the text as “mostly a blind mass of words, interwoven with scriptural language and quotations, without much of a leading plan or design. It is in fact such a production as might be expected from a person of Smith’s abilities and turn of mind.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "27",
+          "footnoteId": "fn27"
+        },
+        {
+          "type": "text",
+          "text": " Such views were still held even into the 20th century. In 1930 another commentator described the Book of Mormon as “a yeasty fermentation, formless, aimless, and inconceivably absurd.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "28",
+          "footnoteId": "fn28"
+        },
+        {
+          "type": "text",
+          "text": " Yet such critiques backfire in light of 20th- and 21st-century textual studies, which demonstrate that the Book of Mormon is anything but jumbled or unintentional."
+        }
+      ],
+      "footnoteRefs": [
+        "27",
+        "28"
+      ],
+      "id": "b25"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As assessed by Melvin J. Thorne,",
+      "kor": "멜빈 제이 손(Melvin J. Thorne)의 평가에 따르면,",
+      "hash": "48e699c4467da679",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As assessed by Melvin J. Thorne,"
+        }
+      ],
+      "id": "b26"
+    },
+    {
+      "type": "quote",
+      "eng": "The Book of Mormon deals with hundreds of individual characters, at least three dating systems, three migrations from the Old World to the New, and a number of subgroups and splinter groups, all without contradiction. It presents complex geographical data that is internally consistent, so that places are always in the same relationship with each other. The book itself is structurally complex; for example, there are complicated sets of prefaces and summaries before and after a large number of significant sections, in which the editor gives the reader a forecast of what is coming and then summarizes what has been read. … In addition to this structural complexity, the Book of Mormon presents detailed sets of religious doctrines that are expressed in a variety of historical settings, sometimes with different emphases and different terminology but with remarkable consistency.29",
+      "kor": "몰몬경은 수백 명의 개별 인물을 다루고, 최소 세 가지 연대 체계, 구세계에서 신세계로의 세 차례 이주, 그리고 다수의 하위 집단과 분파를 다루면서도 모순이 없다. 내부적으로 일관된 복잡한 지리 자료를 제시하여, 장소들이 서로 항상 같은 관계에 있다. 그 책 자체가 구조적으로 복잡하다. 예를 들어, 다수의 중요한 부분 앞뒤에 복잡한 서문과 요약이 있어, 편집자가 독자에게 앞으로 나올 내용을 예고하고 읽은 내용을 요약한다. … 이러한 구조적 복잡성에 더해, 몰몬경은 다양한 역사적 배경에서 표현된 상세한 종교 교리들을 제시하는데, 때로는 강조점과 용어가 다르지만 놀라운 일관성을 보인다.29",
+      "hash": "251c20f8de25fb19",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Book of Mormon deals with hundreds of individual characters, at least three dating systems, three migrations from the Old World to the New, and a number of subgroups and splinter groups, all without contradiction. It presents complex geographical data that is internally consistent, so that places are always in the same relationship with each other. The book itself is structurally complex; for example, there are complicated sets of prefaces and summaries before and after a large number of significant sections, in which the editor gives the reader a forecast of what is coming and then summarizes what has been read. … In addition to this structural complexity, the Book of Mormon presents detailed sets of religious doctrines that are expressed in a variety of historical settings, sometimes with different emphases and different terminology but with remarkable consistency."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "29",
+          "footnoteId": "fn29"
+        }
+      ],
+      "footnoteRefs": [
+        "29"
+      ],
+      "id": "b27"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Historian and literary scholar Grant Hardy offers a similar summary in his careful analysis of the text:",
+      "kor": "역사가이자 문학 학자인 그랜트 하디(Grant Hardy)는 그 본문에 대한 세심한 분석에서 비슷한 요약을 제시한다.",
+      "hash": "2b1515f036483f0a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Historian and literary scholar Grant Hardy offers a similar summary in his careful analysis of the text:"
+        }
+      ],
+      "id": "b28"
+    },
+    {
+      "type": "quote",
+      "eng": "Not only are there more than a thousand years of history involving some two hundred named individuals and nearly a hundred distinct places, but the narrative itself is presented as the work of three primary editor/historians—Nephi, Mormon, and Moroni. These figures, in turn, claim to have based their accounts on dozens of preexisting records. The result is a complex mix that incorporates multiple genres ranging from straightforward narration to inserted sermons and letters to scriptural commentary and poetry. It requires considerable patience to work out all the details of chronology, geography, genealogy, and source records, but the Book of Mormon is remarkably consistent on all this. The chronology is handled virtually without glitches, despite several flashbacks and temporally overlapping narratives; there are only two potential geographical discrepancies (at Alma 51:26 and 53:6); and the narrators keep straight both the order and family connections among the twenty-six Nephite record keepers and forty-one Jaredite kings (including rival lines).30",
+      "kor": "이름이 나온 약 이백 명의 개인과 거의 백 곳의 서로 다른 장소를 포함하는 천 년이 넘는 역사가 있을 뿐 아니라, 서사 자체가 세 명의 주요 편집자·역사가—니파이, 몰몬, 모로나이—의 작품으로 제시된다. 이 인물들은 차례로 수십 개의 기존 기록에 근거해 자신들의 기록을 만들었다고 주장한다. 그 결과는 단순한 서술부터 삽입된 설교와 편지, 경전 주석과 시에 이르는 여러 장르를 통합한 복잡한 혼합이다. 연대, 지리, 족보, 원본 기록의 모든 세부 사항을 파악하려면 상당한 인내가 필요하지만, 몰몬경은 이 모든 면에서 놀랍도록 일관된다. 연대는 여러 회상 장면과 시간적으로 겹치는 서사에도 불구하고 사실상 오류 없이 처리된다. 지리적 불일치 가능성이 있는 곳은 두 곳뿐이다(앨마서 51장 26절과 53장 6절). 그리고 서술자들은 스물여섯 명의 니파이인 기록자들과 마흔한 명의 야렛인 왕들(경쟁 계통 포함) 사이의 순서와 가족 관계를 모두 정확히 유지한다.30",
+      "hash": "0e1f30af753aaaf7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Not only are there more than a thousand years of history involving some two hundred named individuals and nearly a hundred distinct places, but the narrative itself is presented as the work of three primary editor/historians—Nephi, Mormon, and Moroni. These figures, in turn, claim to have based their accounts on dozens of preexisting records. The result is a complex mix that incorporates multiple genres ranging from straightforward narration to inserted sermons and letters to scriptural commentary and poetry. It requires considerable patience to work out all the details of chronology, geography, genealogy, and source records, but the Book of Mormon is remarkably consistent on all this. The chronology is handled virtually without glitches, despite several flashbacks and temporally overlapping narratives; there are only two potential geographical discrepancies (at Alma 51:26 and 53:6); and the narrators keep straight both the order and family connections among the twenty-six Nephite record keepers and forty-one Jaredite kings (including rival lines)."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "30",
+          "footnoteId": "fn30"
+        }
+      ],
+      "footnoteRefs": [
+        "30"
+      ],
+      "id": "b29"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Can these types of complex features really be ascribed to Joseph Smith’s creative literary talent in 1829? Daniel C. Peterson thinks not. “The intricate structure and detailed complexity of the Book of Mormon,” he argues, “seem far better explained as the work of several ancient writers using various written sources over the space of centuries than exploding suddenly from the mind of a barely educated manual laborer on the American frontier.”31",
+      "kor": "이러한 복잡한 특징들을 정말로 1829년 조셉 스미스의 창의적인 문학 재능으로 돌릴 수 있는가? 대니얼 시 피터슨(Daniel C. Peterson)은 그렇지 않다고 생각한다. 그는 “몰몬경의 복잡한 구조와 상세한 복잡성은, 미국 변경에서 교육을 거의 받지 못한 육체노동자의 마음에서 갑자기 폭발한 것보다는, 수세기에 걸쳐 다양한 기록 자료를 사용한 여러 고대 저자들의 작품으로 훨씬 더 잘 설명되는 것 같다”고 주장한다.31",
+      "hash": "24abc89957240a99",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Can these types of complex features really be ascribed to Joseph Smith’s creative literary talent in 1829? Daniel C. Peterson thinks not. “The intricate structure and detailed complexity of the Book of Mormon,” he argues, “seem far better explained as the work of several ancient writers using various written sources over the space of centuries than exploding suddenly from the mind of a barely educated manual laborer on the American frontier.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "31",
+          "footnoteId": "fn31"
+        }
+      ],
+      "footnoteRefs": [
+        "31"
+      ],
+      "id": "b30"
+    },
+    {
+      "type": "paragraph",
+      "eng": "While some may understandably doubt the miraculous story of the Book of Mormon’s translation, skeptical readers have been hard-pressed to come up with an alternative explanation for its authorship and origins. This is largely because the available historical documentation overwhelmingly indicates that Joseph himself dictated the entire text to his scribes between April 7 and June 30, 1829.32 All efforts to confidently pin the text’s authorship on others have come up empty-handed.33",
+      "kor": "어떤 사람들은 몰몬경 번역의 기적적인 이야기를 당연히 의심할 수 있지만, 회의적인 독자들은 그 저작과 기원에 대한 대안적 설명을 내놓는 데 어려움을 겪어 왔다. 이는 주로 얻을 수 있는 역사 문서가 조셉 자신이 1829년 4월 7일부터 6월 30일 사이에 전체 본문을 서기들에게 구술했음을 압도적으로 보여 주기 때문이다.32 그 본문의 저작을 다른 사람들에게 확신 있게 돌리려는 모든 노력은 빈손으로 끝났다.33",
+      "hash": "cbd2414a2b787059",
+      "segments": [
+        {
+          "type": "text",
+          "text": "While some may understandably doubt the miraculous story of the Book of Mormon’s translation, skeptical readers have been hard-pressed to come up with an alternative explanation for its authorship and origins. This is largely because the available historical documentation overwhelmingly indicates that Joseph himself dictated the entire text to his scribes between April 7 and June 30, 1829."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "32",
+          "footnoteId": "fn32"
+        },
+        {
+          "type": "text",
+          "text": " All efforts to confidently pin the text’s authorship on others have come up empty-handed."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "33",
+          "footnoteId": "fn33"
+        }
+      ],
+      "footnoteRefs": [
+        "32",
+        "33"
+      ],
+      "id": "b31"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Earliest_Manuscripts_1_02c3b6b4a2/Earliest_Manuscripts_1_02c3b6b4a2.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Joseph Smith Translating the Book of Mormon. Image via churchofjesuschrist.org",
+        "kor": "몰몬경을 번역하는 조셉 스미스. 그림 출처: churchofjesuschrist.org."
+      },
+      "credit": {
+        "eng": "Image via churchofjesuschrist.org",
+        "kor": "그림 출처: churchofjesuschrist.org"
+      },
+      "width": 750,
+      "height": 375,
+      "id": "b32"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Perhaps someone will someday provide a historically supportable alternative theory. Until that day, readers are left with only Joseph Smith himself and a text that was almost certainly beyond his natural ability to create, especially under the circumstances described by the witnesses.34 This situation invites belief in Joseph’s repeated claim that he translated the Book of Mormon by the “gift and power of God,”35 rather than by his own literary talents.",
+      "kor": "어쩌면 언젠가 누군가가 역사적으로 뒷받침할 수 있는 대안 이론을 제시할지도 모른다. 그날까지 독자들에게 남은 것은 조셉 스미스 자신과, 특히 증인들이 묘사한 상황에서 그가 자연적인 능력으로 만들어 내기에는 거의 확실히 불가능했던 본문뿐이다.34 이러한 상황은 조셉이 자기 문학 재능이 아니라 “하나님의 은사와 권능”으로 몰몬경을 번역했다는 반복된 주장을 믿도록 초대한다.35",
+      "hash": "31fe7c9c955507ca",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Perhaps someone will someday provide a historically supportable alternative theory. Until that day, readers are left with only Joseph Smith himself and a text that was almost certainly beyond his natural ability to create, especially under the circumstances described by the witnesses."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "34",
+          "footnoteId": "fn34"
+        },
+        {
+          "type": "text",
+          "text": " This situation invites belief in Joseph’s repeated claim that he translated the Book of Mormon by the “gift and power of God,”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "35",
+          "footnoteId": "fn35"
+        },
+        {
+          "type": "text",
+          "text": " rather than by his own literary talents."
+        }
+      ],
+      "footnoteRefs": [
+        "34",
+        "35"
+      ],
+      "id": "b33"
+    },
+    {
+      "type": "heading",
+      "eng": "Relevant Scriptures",
+      "kor": "✅관련 성구 (Relevant Scriptures)",
+      "hash": "1d7656ef6a93c624",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Relevant Scriptures"
+        }
+      ],
+      "id": "b34"
+    },
+    {
+      "type": "paragraph",
+      "eng": "2 Nephi 27:19–20",
+      "kor": "니파이후서 27장 19절에서 20절",
+      "hash": "a79c756a0422cc9d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "2 Nephi 27:19–20"
+        }
+      ],
+      "id": "b35"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "See Daniel C. Peterson, “Editor’s Introduction: ‘In the Hope That Something Will Stick’: Changing Explanations for the Book of Mormon,” FARMS Review 16, no. 2 (2004): xi–xv.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Editor’s Introduction: ‘In the Hope That Something Will Stick’: Changing Explanations for the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/editors-introduction-hope-something-will-stick-changing-explanations-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "It should be noted that Joseph Smith later did become better educated. See, for example, Lincoln H. Blumell, Matthew J. Grey, and Andrew H. Hedges, eds., Approaching Antiquity: Joseph Smith and the Ancient World (Provo, UT: Religious Studies Center; Salt Lake City: Deseret Book, 2015), 3–22, 249–330, 331–355. Brian L. Smith, “Joseph Smith: Gifted Learner, Master Teacher, Prophetic Seer,” in Joseph Smith: The Prophet, the Man, ed. Susan Easton Black and Charles D. Tate Jr. (Salt Lake City, UT: Deseret Book, 1993), 169–181.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Approaching Antiquity: Joseph Smith and the Ancient World",
+          "url": "https://rsc.byu.edu/book/approaching-antiquity-joseph-smith-ancient-world",
+          "kind": "external"
+        },
+        {
+          "text": "Joseph Smith: Gifted Learner, Master Teacher, Prophetic Seer",
+          "url": "https://rsc-legacy.byu.edu/pt-pt/archived/joseph-smith-prophet-man/13-joseph-smith-gifted-learner-master-teacher-prophetic-seer",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "See William Davis, “Reassessing Joseph Smith, Jr.’s Formal Education,” Dialogue: A Journal of Mormon Thought 49, no. 4 (2016): 46.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Reassessing Joseph Smith, Jr.’s Formal Education",
+          "url": "http://www.academia.edu/31771595/Reassessing_Joseph_Smith_Jr._s_Formal_Education",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Pomery Tucker, for example, claimed that “instead of going to school like other boys” Joseph led his family members in endeavors such as “hunting and fishing, trapping muskrats, … digging out woodchucks from their holes and idly lounging around the stores and shops in the village.” Pomeroy Tucker, Origin, Rise, and Progress of Mormonism (New York: NY: D. Appleton and Co., 1867), 14–15. Perry Benjamin Pierce similarly remembered, “The boys grew up without desire for education; if they were sent to school, their days were passed in the woods with guns and dogs.” Perry Benjamin Pierce, “The Origin of the ‘Book of Mormon,’” American Anthropologist 1 (1899): 677. Pierce also remarked that a local farmer he had talked to said, “None of them Smith boys ever went to school when they could get out of it” (p. 680). Joseph’s own recollection ascribes his lack of education to the fact that his family was both large and poor: “it required the exertions of all that were able to render any assistance for the support of the Family therefore we were deprived of the bennifit of an education.” Letterbook 1, p. 1, The Joseph Smith Papers, accessed August 17, 2020, online at josephsmithpapers.org; original spelling retained. Whether Joseph’s non-educational activities were due to his engaging in work or play, or perhaps some of both, there is good reason to suspect that he did not always utilize the academic opportunities that were available to him.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Letterbook 1, p. 1",
+          "url": "https://www.josephsmithpapers.org/paper-summary/letterbook-1/7",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "See James G. Carter, Essays upon Popular Education Containing a particular Examination of Schools of Massachusetts, and an Outline Institution for the Education of Teachers (Boston, MA: Bowles and Dearborn, 1826), 36; Clifton Johnson, Old-Time Schools and School Books (London: The MacMillan Company, 1904), 129, 133. R. Freeman Butts and Lawrence A. Cremin, History of Education in American Culture (New York, NY: Holt, 1953), 286; “1815–1850: Education: Overview,” online at encyclopedia.com. See also, Brian C. Hales, “Theories and Assumptions: A Review of William L. Davis’s Visions in a Seer Stone,” Interpreter: A Journal of Latter-day Saint Faith and Scholarship 39 (2020): 169–170.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Old-Time Schools and School Books",
+          "url": "https://archive.org/details/oldtimeschoolss00john",
+          "kind": "external"
+        },
+        {
+          "text": "1815–1850: Education: Overview",
+          "url": "1815-1850:%20Education:%20Overview",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Joseph Smith’s mother, Lucy Mack Smith, once reported that Joseph told her: “I can take my Bible and go into the woods, and learn more in two hours, than you can learn at meeting in two years, if you should attend all the time.” “Lucy Mack Smith, History, 1845,” p. 94, The Joseph Smith Papers, accessed September 16, 2020. Richard Bushman has noted that “a neighbor remembered the Smiths holding school in their house and studying the Bible.” Richard Lyman Bushman, Joseph Smith: Rough Stone Rolling (New York, NY: Vintage, 2005), 42; citing Joseph Smith Jr., The Papers of Joseph Smith, 2 vols., ed. Dean C. Jessee (Salt Lake City, UT: Deseret Book, 1989–1992), 1:275. Joseph was led to the sacred grove by reading verses from the Bible, and the angel Moroni quoted verses from the Bible to him in their first encounters (see Joseph Smith—History 1:11–13, 36–41). So there is reason to believe that he was somewhat acquainted—although not necessarily intimately familiar—with the Bible. See also, Royal Skousen, “Critical Methodology and the Text of the Book of Mormon,” Review of Books on the Book of Mormon 6, no. 1 (1994): 129–132,",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lucy Mack Smith, History, 1845",
+          "url": "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1845/101",
+          "kind": "external"
+        },
+        {
+          "text": "Joseph Smith—History 1:11–13, 36–41",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "js-h.1"
+        },
+        {
+          "text": "Critical Methodology and the Text of the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/critical-methodology-and-text-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "See Davis, “Reassessing Joseph Smith,” 3–6, 46–47; Richard Lloyd Anderson, “The Early Preparation of the Prophet Joseph Smith,” Ensign, December 2005, online at churchofjesuschrist.org.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Reassessing Joseph Smith",
+          "url": "http://www.academia.edu/31771595/Reassessing_Joseph_Smith_Jr._s_Formal_Education",
+          "kind": "external"
+        },
+        {
+          "text": "The Early Preparation of the Prophet Joseph Smith",
+          "url": "https://www.lds.org/ensign/2005/12?lang=eng",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "Letterbook 1, p. 1, accessed August 8, 2020, online at josephsmithpapers.org.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Letterbook 1, p. 1",
+          "url": "http://www.josephsmithpapers.org/paper-summary/letterbook-1/7",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "“Lucy Mack Smith, History, 1845,” p. 86, The Joseph Smith Papers, accessed September 16, 2020, online at josephsmithpapers.org.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lucy Mack Smith, History, 1845",
+          "url": "https://www.josephsmithpapers.org/paper-summary/lucy-mack-smith-history-1845/93",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn10",
+      "label": "10",
+      "eng": "Joseph Smith III, “Last Testimony of Sister Emma,” Saints’ Herald 26 (October 1, 1879): 289–90; Joseph Smith III, “Last Testimony of Sister Emma,” Saints’ Advocate 2 (October 1879): 50–52; as cited in John W. Welch, “The Miraculous Timing of the Translation of the Book of Mormon,” in Opening the Heavens: Accounts of Divine Manifestations 1820–1844, 2nd edition, ed. John W. Welch (Salt Lake City and Provo, UT: Deseret Book and BYU Press, 2017), 144, doc. 41.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing of the Translation of the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/miraculous-translation-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn11",
+      "label": "11",
+      "eng": "Simon Smith to the editor, April 30, 1884, Saints’ Herald 31 (May 24, 1884): 324; as cited in Welch, “The Miraculous Timing,” 149–150, doc. 53. A “note of hand” was likely a promissory note, which was an agreement specifying the details of a financial transaction. See Robert A. Rees, “John Milton, Joseph Smith, and the Book of Mormon,” BYU Studies Quarterly 54, no. 3 (2015): 14.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        },
+        {
+          "text": "John Milton, Joseph Smith, and the Book of Mormon",
+          "url": "https://byustudies.byu.edu/content/volume-543-2015",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn12",
+      "label": "12",
+      "eng": "“The Golden Tables,” Chicago Times, August 7, 1875, 1. See also Blair, “Letter of W. W. Blair about Mr. Michael Morse,” 190–91; as cited in Welch, “The Miraculous Timing,” 92.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn13",
+      "label": "13",
+      "eng": "M. J. Hubble, interview, November 13, 1886; cited in Welch, “The Miraculous Timing,” 174–175, doc. 97.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn14",
+      "label": "14",
+      "eng": "See Book of Mormon Central, “Did Jerusalem Have Walls Around It? (1 Nephi 4:4),” KnoWhy 7 (January 8, 2016); Welch, “The Miraculous Timing,” 142 (doc. 38), 172 (doc. 95), 175 (doc. 97).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Did Jerusalem Have Walls Around It?",
+          "url": "https://knowhy.bookofmormoncentral.org/knowhy/did-jerusalem-have-walls-around-it",
+          "kind": "internal"
+        },
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn15",
+      "label": "15",
+      "eng": "See Welch, “The Miraculous Timing,” 141–142 (doc. 38), 150 (doc. 54), 169 (doc. 90), 170 (doc. 91), 172 (doc. 95). See also, Letter to William E. McLellin, 30 May 1847, Ensign of Liberty, 1 (January 1848): 63, as cited in Richard L. Anderson, “Personal Writings of the Book of Mormon Witnesses,” in Book of Mormon Authorship Revisited: The Evidence for Ancient Origins, ed. Noel B. Reynolds (Provo, UT: FARMS, 1997), 53: “To say that a man of Joseph’s ability, who at that time did not know how to pronounce the word Nephi, could write a book of six hundred pages, as correct as the Book of Mormon, without supernatural power … would be treating the God of heaven with contempt to deny these testimonies.”",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        },
+        {
+          "text": "Personal Writings of the Book of Mormon Witnesses",
+          "url": "https://archive.bookofmormoncentral.org/content/personal-writings-book-mormon-witnesses",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn16",
+      "label": "16",
+      "eng": "Isaac Hale as quoted in E. D. Howe, Mormonism Unvailed: or, A Faithful Account of That Singular Imposition and Delusion, from Its Rise to the Present Time (Painesville, OH: E. D. Howe, 1834), 263.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn17",
+      "label": "17",
+      "eng": "John H. Gilbert, quoted in “The Hill Cumorah and the Book of Mormon,” The Saints’ Herald, vol. 28, (1881): 165–166.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn18",
+      "label": "18",
+      "eng": "Michael Morse quoted in William W. Blair to Editors, 22 May 1879, Saints’ Herald 26 (15 June 1879): 190–191. It is noted in the interview that Morse “is not, and has never been a believer in the prophetic mission of Joseph.”",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn19",
+      "label": "19",
+      "eng": "Michael Morse quoted in William W. Blair to Editors, 22 May 1879, Saints’ Herald 26 (15 June 1879): 190–191.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn20",
+      "label": "20",
+      "eng": "Mitchell K. Schaefer, ed., Willliam E. McLellin’s Lost Manuscript (Salt Lake City, UT: Eborn Books, 2012), 175–176. See also, Michael De Groote, “Inside the lost McLellin notebook,” Deseret News, January, 28, 2009, accessed September 16, 2020, online at deseret.com.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Inside the lost McLellin notebook",
+          "url": "https://www.deseret.com/2009/1/28/20298664/inside-the-lost-mclellin-notebook",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn21",
+      "label": "21",
+      "eng": "Howe, Mormonism Unvailed, 12.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn22",
+      "label": "22",
+      "eng": "“Golden Bible, No. 3” Palmyra Reflector, 1 February 1831.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Golden Bible, No. 3",
+          "url": "https://contentdm.lib.byu.edu/digital/collection/BOMP/id/579/rec/4",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn23",
+      "label": "23",
+      "eng": "A list of documents that Joseph Smith dictated or produced in the early years of his ministry has been helpfully compiled here: https://www.josephsmithpapers.org/the-papers/documents/pre1830.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "https://www.josephsmithpapers.org/the-papers/documents/pre1830",
+          "url": "https://www.josephsmithpapers.org/the-papers/documents/pre1830",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn24",
+      "label": "24",
+      "eng": "Robert A. Rees, “Joseph Smith, the Book of Mormon, and the American Renaissance: An Update,” Interpreter: A Journal of Latter-day Saint Faith and Scholarship 19 (2016): 13. For more on Joseph Smith's writing ability, see Kirk Magleby, \"Joseph Smith as a Writer,\" Book of Mormon Resources (blog), April 28, 2024, online at bookofmormonresources.blogspot.com.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith, the Book of Mormon, and the American Renaissance: An Update",
+          "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/rees/2016-02-29/robert_a._rees_joseph_smith_2016.pdf",
+          "kind": "external"
+        },
+        {
+          "text": "Joseph Smith as a Writer",
+          "url": "https://bookofmormonresources.blogspot.com/2024/04/joseph-smith-as-writer.html",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn25",
+      "label": "25",
+      "eng": "Larry E. Morris has remarked, “In terms of allowing Joseph Smith to speak for himself, no document is more crucial than his 1832 history.” Larry E. Morris, A Documentary History of the Book of Mormon (New York, NY: Oxford University Press, 2019), 6.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn26",
+      "label": "26",
+      "eng": "Rees, “Joseph Smith,” 13.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith",
+          "url": "https://archive.bookofmormoncentral.org/sites/default/files/archive-files/pdf/rees/2016-02-29/robert_a._rees_joseph_smith_2016.pdf",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn27",
+      "label": "27",
+      "eng": "John W. Barber and Henry Howe, Historical Collections of the State of New York (New York, NY: Tuttle, 1841), 581.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Historical Collections of the State of New York",
+          "url": "https://babel.hathitrust.org/cgi/pt?id=yale.39002053504750&view=1up&seq=611&q1=turn%20of%20mind",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn28",
+      "label": "28",
+      "eng": "Bernard DeVoto, “The Centennial of Mormonism,” American Mercury 19, no. 5 (January 1930): 5.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn29",
+      "label": "29",
+      "eng": "Melvin J. Thorne, “Complexity, Consistency, Ignorance, and Probabilities,” in Book of Mormon Authorship Revisited: The Evidence for Ancient Origins, ed. Noel B. Reynolds (Provo, UT: FARMS, 1997), 181.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Complexity, Consistency, Ignorance, and Probabilities",
+          "url": "https://archive.bookofmormoncentral.org/content/complexity-consistency-ignorance-and-probabilities",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn30",
+      "label": "30",
+      "eng": "Grant Hardy, Understanding the Book of Mormon: A Reader’s Guide (New York, NY: Oxford University Press, 2010), 6–7. For a helpful review of Hardy’s book in relation to this discussion, see Daniel C. Peterson, “An Apologetically Important Nonapologetic Book,” Journal of Book of Mormon Studies 25, no. 1 (2016): 52–75.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "An Apologetically Important Nonapologetic Book",
+          "url": "https://archive.bookofmormoncentral.org/content/apologetically-important-nonapologetic-book",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn31",
+      "label": "31",
+      "eng": "Daniel C. Peterson, “Book of Mormon's consistency, complexity still amaze,” Deseret News, October 27, 2011, online at deseret.com.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Book of Mormon's consistency, complexity still amaze",
+          "url": "https://www.deseret.com/2011/10/27/20226115/book-of-mormon-s-consistency-complexity-still-amaze",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn32",
+      "label": "32",
+      "eng": "Welch, “The Miraculous Timing,” 79–228 provides more than 200 historical documents regarding the Book of Mormon’s translation. These documents overwhelmingly support the proposition that Joseph Smith dictated the text in the presences of multiple scribes and witnesses. For historical corroboration pertaining to the timing of the translation, see John W. Welch, “Timing the Translation of the Book of Mormon: ‘Days [and Hours] Never to Be Forgotten’,” BYU Studies Quarterly 57, no. 4 (2018): 10–50.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Miraculous Timing",
+          "url": "https://archive.bookofmormoncentral.org/sites/all/libraries/pdf.js/web/viewer.html?file=https%3A%2F%2Farchive.bookofmormoncentral.org%2Fsites%2Fdefault%2Ffiles%2Farchive-files%2Fpdf%2Fwelch%2F2016-04-11%2Fwelch_the_miraculous_translation_of_the_book_of_mormon_opening_the_heavens.pdf#page=1&zoom=auto,-19,574",
+          "kind": "external"
+        },
+        {
+          "text": "Timing the Translation of the Book of Mormon: ‘Days [and Hours] Never to Be Forgotten’",
+          "url": "https://byustudies.byu.edu/content/timing-translation-book-mormon-days-and-hours-never-be-forgotten",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn33",
+      "label": "33",
+      "eng": "See Brian C. Hales, “Naturalistic Explanations of the Origin of the Book of Mormon: A Longitudinal Study,” BYU Studies Quarterly 58, no. 3 (2019): 105–148; Peterson, “Editor’s Introduction: ‘In the Hope That Something Will Stick’,” xi-xxxv; Daniel C. Peterson, “The Divine Source of the Book of Mormon in the Face of Alternative Theories Advocated by LDS Critics,” 2001 FairMormon Conference Presentation, online at archive.bookofmormoncentral.org; Louis Midgley, “Who Really Wrote the Book of Mormon? The Critics and Their Theories,” in Book of Mormon Authorship Revisited: The Evidence for Ancient Origins, ed. Noel B. Reynolds (Provo, Utah: FARMS, 1997), 101–139. For an overview of stylometric studies involved in the authorship debate, see Book of Mormon Central, “What Can Stylometry Tell Us about Book of Mormon Authorship? (Jacob 4:4),” KnoWhy 389 (December 12, 2017); Book of Mormon Central, “Is It Possible That a Single Author Wrote the Book of Mormon? (2 Nephi 27:13),” KnoWhy 399 (January 16, 2018).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Naturalistic Explanations of the Origin of the Book of Mormon: A Longitudinal Study",
+          "url": "https://archive.bookofmormoncentral.org/content/naturalistic-explanations-origin-book-mormon-longitudinal-study",
+          "kind": "internal"
+        },
+        {
+          "text": "Editor’s Introduction: ‘In the Hope That Something Will Stick’",
+          "url": "https://archive.bookofmormoncentral.org/content/editors-introduction-hope-something-will-stick-changing-explanations-book-mormon",
+          "kind": "internal"
+        },
+        {
+          "text": "The Divine Source of the Book of Mormon in the Face of Alternative Theories Advocated by LDS Critics",
+          "url": "https://archive.bookofmormoncentral.org/content/divine-source-book-mormon-face-alternative-theories-advocated-lds-critics",
+          "kind": "internal"
+        },
+        {
+          "text": "Who Really Wrote the Book of Mormon? The Critics and Their Theories",
+          "url": "https://archive.bookofmormoncentral.org/content/who-really-wrote-book-mormon-critics-and-their-theories",
+          "kind": "internal"
+        },
+        {
+          "text": "What Can Stylometry Tell Us about Book of Mormon Authorship?",
+          "url": "https://knowhy.bookofmormoncentral.org/knowhy/what-can-stylometry-tell-us-about-book-of-mormon-authorship",
+          "kind": "internal"
+        },
+        {
+          "text": "Is It Possible That a Single Author Wrote the Book of Mormon?",
+          "url": "https://knowhy.bookofmormoncentral.org/knowhy/is-it-possible-that-a-single-author-wrote-the-book-of-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn34",
+      "label": "34",
+      "eng": "See Peterson, “A Response,” 67–70, Hales, “Naturalistic Explanations,” 125–137.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "A Response",
+          "url": "https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1302&context=jbms",
+          "kind": "external"
+        },
+        {
+          "text": "Naturalistic Explanations",
+          "url": "https://archive.bookofmormoncentral.org/content/naturalistic-explanations-origin-book-mormon-longitudinal-study",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn35",
+      "label": "35",
+      "eng": "Book of Mormon, 1830, p. iii, online at josephsmithpapers.org. See also Michael Hubbard MacKay and Gerrit J. Dirkmaat, “Firsthand Witness Accounts of the Translation Process,” in The Coming Forth of the Book of Mormon: A Marvelous Work and a Wonder, ed. Dennis L. Largey, Andrew H. Hedges, John Hilton III, and Kerry Hull (Salt Lake City and Provo, UT: Deseret Book and Religious Studies Center, Brigham Young University, 2015), 63.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Book of Mormon, 1830, p. iii",
+          "url": "http://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/9?highlight=I%20would%20inform%20you%20that%20I%20translated%2C%20by%20the%20gift%20and%20power%20of%20God",
+          "kind": "external"
+        },
+        {
+          "text": "Firsthand Witness Accounts of the Translation Process",
+          "url": "https://rsc.byu.edu/coming-forth-book-mormon/firsthand-witness-accounts-translation-process",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Brian C. Hales, “Joseph Smith’s Education and Intellect as Described in Documentary Sources,” Interpreter: A Journal of Latter-day Saint Faith and Scholarship 59 (2023): 1–32.",
+      "kor": "",
+      "hash": "504608b36c463d7a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brian C. Hales, “"
+        },
+        {
+          "type": "link",
+          "text": "Joseph Smith’s Education and Intellect as Described in Documentary Sources",
+          "url": "https://archive.bookofmormoncentral.org/content/joseph-smith%E2%80%99s-education-and-intellect-described-documentary-sources",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Interpreter: A Journal of Latter-day Saint Faith and Scholarship "
+        },
+        {
+          "type": "text",
+          "text": "59 (2023): 1–32"
+        },
+        {
+          "type": "emphasis",
+          "text": "."
+        }
+      ],
+      "links": [
+        {
+          "text": "Joseph Smith’s Education and Intellect as Described in Documentary Sources",
+          "url": "https://archive.bookofmormoncentral.org/content/joseph-smith%E2%80%99s-education-and-intellect-described-documentary-sources",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Brian C. Hales, “Theories and Assumptions: A Review of William L. Davis’s Visions in a Seer Stone,” Interpreter: A Journal of Latter-day Saint Faith and Scholarship 39 (2020): 151–190.",
+      "kor": "",
+      "hash": "bf148017a1af0fc6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brian C. Hales, “"
+        },
+        {
+          "type": "link",
+          "text": "Theories and Assumptions: A Review of William L. Davis’s Visions in a Seer Stone",
+          "url": "https://journal.interpreterfoundation.org/theories-and-assumptions-a-review-of-william-l-daviss-visions-in-a-seer-stone/#sdfootnote36anc",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Interpreter: A Journal of Latter-day Saint Faith and Scholarship"
+        },
+        {
+          "type": "text",
+          "text": " 39 (2020): 151–190."
+        }
+      ],
+      "links": [
+        {
+          "text": "Theories and Assumptions: A Review of William L. Davis’s Visions in a Seer Stone",
+          "url": "https://journal.interpreterfoundation.org/theories-and-assumptions-a-review-of-william-l-daviss-visions-in-a-seer-stone/#sdfootnote36anc",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Brian C. Hales, “Naturalistic Explanations of the Origin of the Book of Mormon: A Longitudinal Study,” BYU Studies Quarterly 58, no. 3 (2019): 105–148.",
+      "kor": "",
+      "hash": "b445e4a39df488d8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brian C. Hales, “"
+        },
+        {
+          "type": "link",
+          "text": "Naturalistic Explanations of the Origin of the Book of Mormon: A Longitudinal Study",
+          "url": "https://archive.bookofmormoncentral.org/content/naturalistic-explanations-origin-book-mormon-longitudinal-study",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "BYU Studies Quarterly"
+        },
+        {
+          "type": "text",
+          "text": " 58, no. 3 (2019): 105–148."
+        }
+      ],
+      "links": [
+        {
+          "text": "Naturalistic Explanations of the Origin of the Book of Mormon: A Longitudinal Study",
+          "url": "https://archive.bookofmormoncentral.org/content/naturalistic-explanations-origin-book-mormon-longitudinal-study",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Richard Lloyd Anderson, “The Early Preparation of the Prophet Joseph Smith,” Ensign, December 2005, online at churchofjesuschrist.org.",
+      "kor": "",
+      "hash": "c52fc643fb076872",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Richard Lloyd Anderson, “"
+        },
+        {
+          "type": "link",
+          "text": "The Early Preparation of the Prophet Joseph Smith",
+          "url": "https://www.lds.org/ensign/2005/12?lang=eng",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Ensign"
+        },
+        {
+          "type": "text",
+          "text": ", December 2005, online at churchofjesuschrist.org."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Early Preparation of the Prophet Joseph Smith",
+          "url": "https://www.lds.org/ensign/2005/12?lang=eng",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ],
+  "footnotesNote": "각주 1번부터 35번까지 원문을 항목으로 저장했고, 한국어 번역은 검수 때 확정합니다."
 }
