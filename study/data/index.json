@@ -22,10 +22,11 @@
       "number": 2,
       "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-earliest-manuscripts",
       "sourceTitle": "Book of Mormon Evidence: Earliest Manuscripts",
-      "titleKo": "(최초의 원고들)",
+      "titleKo": "(몰몬경 증거: 가장 이른 원고들)",
       "refs": [
         "1-ne.13.29",
-        "alma.41.14"
+        "alma.41.14",
+        "hel.1.15"
       ],
       "status": "draft",
       "file": "evidence-2.json"
@@ -77,13 +78,39 @@
       "number": 4,
       "sourceUrl": "https://scripturecentral.org/knowhy/did-ancient-israelites-write-in-egyptian",
       "sourceTitle": "Did Ancient Israelites Write in Egyptian?",
-      "titleKo": "(고대 이스라엘인들은 애굽어로 글을 썼는가?)",
+      "titleKo": "(고대 이스라엘인들은 애굽어로 기록했는가?)",
       "refs": [
-        "1-ne.1.2",
-        "morm.9.32"
+        "1-ne.1.2"
       ],
       "status": "draft",
       "file": "knowy-4.json"
+    },
+    {
+      "id": "knowy-5",
+      "kind": "knowy",
+      "number": 5,
+      "sourceUrl": "https://scripturecentral.org/knowhy/did-lehi-know-poetry-arabian-desert",
+      "sourceTitle": "Did Lehi Use the Poetry of the Ancient Bedouin?",
+      "titleKo": "(리하이는 고대 베두인의 시를 사용했는가?)",
+      "refs": [
+        "1-ne.2.9",
+        "1-ne.2.10"
+      ],
+      "status": "draft",
+      "file": "knowy-5.json"
+    },
+    {
+      "id": "knowy-6",
+      "kind": "knowy",
+      "number": 6,
+      "sourceUrl": "https://scripturecentral.org/knowhy/why-does-nephi-always-go-down-to-the-wilderness-and-up-to-jerusalem",
+      "sourceTitle": "Why Does Nephi Always Go Down to the Wilderness and Up to Jerusalem?",
+      "titleKo": "(니파이는 왜 항상 광야로 내려가고 예루살렘으로 올라가는가?)",
+      "refs": [
+        "1-ne.3.4"
+      ],
+      "status": "draft",
+      "file": "knowy-6.json"
     }
   ],
   "targets": [
