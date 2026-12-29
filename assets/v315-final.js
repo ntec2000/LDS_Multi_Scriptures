@@ -445,6 +445,12 @@
     var main = tpl.content.querySelector('main') || tpl.content;
     var article = main.querySelector('article[data-content-type][data-uri]');
     var root = article || main;
+    var videoParts = [];
+    root.querySelectorAll('iframe[src],a[href]').forEach(function (el) {
+      var src = el.getAttribute('src') || el.getAttribute('href') || '';
+      var vm = src.match(/(?:youtube\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i);
+      if (vm) videoParts.push(vm[1]);
+    });
     var parts = {}, order = [], links = [], cards = {};
     root.querySelectorAll('nav[data-testid="breadcrumbs"],nav[aria-label],script,style,noscript,form,iframe,svg,.inlineFootnotes,.study-notes,a.note-ref,sup.marker' +
       (article ? '' : ',header,footer'))
@@ -496,6 +502,10 @@
       order.push(id);
     });
     if ((article && order.length >= 2) || longText >= 2 || order.length >= 6) {
+      videoParts.forEach(function (id, n) {
+        var vid = '@video:' + n;
+        if (!parts[vid]) { parts[vid] = { text: '', tag: 'video', video: id, idx: i++ }; order.push(vid); }
+      });
       return { doc: true, parts: parts, order: order, cards: cards, lang: lang };
     }
     return listOf(root);
@@ -536,6 +546,11 @@
     scope.querySelectorAll('[data-lib-open]').forEach(function (el) {
       el.addEventListener('click', function () {
         window.ldsFinalLibPath(el.getAttribute('data-lib-open'), el.getAttribute('data-lib-name') || '');
+      });
+    });
+    scope.querySelectorAll('[data-video-url]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        if (window.libGo) libGo('web', el.getAttribute('data-video-url'), el.getAttribute('aria-label') || 'Video');
       });
     });
   }
@@ -638,6 +653,10 @@
         rows.forEach(function (row) {
           var p = row[0] && main.parts[row[0]], q = row[1] && other.parts[row[1]];
           if (p) {
+            if (p.video) {
+              h += '<button type="button" class="lib-video-card" data-video-url="https://www.youtube.com/embed/' + esc(p.video) + '?autoplay=1"><img loading="lazy" src="https://i.ytimg.com/vi/' + esc(p.video) + '/hqdefault.jpg" alt=""><span class="lib-video-play">▶</span></button>';
+              return;
+            }
             var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
             h += '<' + tag + ' lang="' + esc(mainLang) + '">' + esc(p.text) + '</' + tag + '>';
           }

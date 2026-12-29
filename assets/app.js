@@ -1361,7 +1361,8 @@ window.openSR=function(i){
 // ============================================================
 // SETTINGS
 // ============================================================
-function mkLOpts(sel){return LANGS.map(function(l){return'<option value="'+l.c+'"'+(l.c===sel?' selected':'')+'>'+l.n+'</option>';}).join('');}
+var LANG_FLAGS={kor:'🇰🇷',eng:'🇺🇸',jpn:'🇯🇵',zhs:'🇨🇳',zho:'🇹🇼',tha:'🇹🇭',vie:'🇻🇳',ind:'🇮🇩',msa:'🇲🇾',tgl:'🇵🇭',spa:'🇪🇸',por:'🇵🇹',fra:'🇫🇷',deu:'🇩🇪',ita:'🇮🇹',nld:'🇳🇱',pol:'🇵🇱',ukr:'🇺🇦',rus:'🇷🇺',hun:'🇭🇺',ron:'🇷🇴',ces:'🇨🇿',slk:'🇸🇰',slv:'🇸🇮',hrv:'🇭🇷',bul:'🇧🇬',dan:'🇩🇰',nor:'🇳🇴',swe:'🇸🇪',fin:'🇫🇮',ell:'🇬🇷',afr:'🇿🇦',mri:'🇳🇿',smo:'🇼🇸',tpi:'🇵🇬',ara:'🇸🇦',cat:'🏴',ceb:'🇵🇭'};
+function mkLOpts(sel){return LANGS.map(function(l){return'<option value="'+l.c+'"'+(l.c===sel?' selected':'')+'>'+((LANG_FLAGS[l.c]||'🌐')+' '+l.n)+'</option>';}).join('');}
 var _tL1=null,_tL2=null;
 window.tmpL1=function(v){_tL1=v;};
 window.tmpL2=function(v){_tL2=v;};
