@@ -100,7 +100,7 @@ check('readme final note', read('README.md').includes('최종본 안내 (v3.2.7,
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
 check('bottom bar three svg icons', (index.match(/class="bbar-btn"/g)||[]).length===3 &&
-  (index.match(/<svg viewBox="0 0 24 24"/g)||[]).length===3);
+  (index.match(/class="bbar-btn"[^>]*><svg viewBox="0 0 24 24"/g)||[]).length===3);
 check('bottom bar labels menu back home',
   index.includes('aria-label="메뉴"') && index.includes('aria-label="뒤로"') && index.includes('aria-label="홈"'));
 check('navy gold palette', index.includes('--primary:#10294f') && index.includes('--gold:#c9a25a'));
@@ -156,7 +156,7 @@ check('bottom bar safe-area space only on iPhone',
 check('old service worker removed in app before web-only return',
   v310.indexOf('unregister') > 0 && v310.indexOf('unregister') < v310.indexOf('if(!IS_WEB) return;'));
 check('page parser keeps nav contents and article header',
-  finalJs.includes("'nav.manifest'") && !finalJs.includes("'nav,header,footer"));
+  finalJs.includes('nav[class*="manifest"]') && !finalJs.includes("'nav,header,footer"));
 /* 기본 글꼴: 프리텐다드 내장, 사용자가 고른 글꼴 우선 */
 const appJs = read('assets/app.js');
 check('pretendard bundled and default',
