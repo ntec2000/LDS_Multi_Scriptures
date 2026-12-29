@@ -188,9 +188,9 @@ function loadSt(){
     loadLC();
   }catch(e){}
 }
-function savHL(){try{localStorage.setItem('lds_hl',JSON.stringify(S.hl));}catch(e){}}
-function savBM(){try{localStorage.setItem('lds_bm',JSON.stringify(S.bm));}catch(e){}}
-function savNT(){try{localStorage.setItem('lds_nt',JSON.stringify(S.nt));}catch(e){}}
+function savHL(){try{localStorage.setItem('lds_hl',JSON.stringify(S.hl));return true;}catch(e){return false;}}
+function savBM(){try{localStorage.setItem('lds_bm',JSON.stringify(S.bm));return true;}catch(e){return false;}}
+function savNT(){try{localStorage.setItem('lds_nt',JSON.stringify(S.nt));return true;}catch(e){return false;}}
 function savRC(){try{localStorage.setItem('lds_rc',JSON.stringify(S.rc));}catch(e){}}
 function savST(){try{localStorage.setItem('lds_st',JSON.stringify(S.st));}catch(e){}}
 function savPHL(){try{localStorage.setItem('lds_phl',JSON.stringify(S.phl));}catch(e){}}
@@ -386,7 +386,7 @@ function buildHome(){
     '<img src="assets/img/logo.png" style="width:44px;height:44px;object-fit:contain;border-radius:50%" onerror="this.style.display=\'none\'">'+
     '<div><div class="home-title">'+t('app_title')+'</div></div>'+
     '</div></div>'+
-    '<div class="sec-label">'+t('scriptures')+'</div>'+grid+(window.buildGuideCard?buildGuideCard():'');
+    '<div class="sec-label">'+t('scriptures')+'</div>'+grid+(window.buildGuideCard?buildGuideCard():'')+rc;
 }
 window.selSc=function(sid){S.sid=sid;navTo('books');};
 window.openRC=function(k){
@@ -1587,7 +1587,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">버전 3.2.7</div>'+
+    '<div class="about-ver">버전 3.2.8</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+

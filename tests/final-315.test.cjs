@@ -87,15 +87,15 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.7 final', read('assets/v211.js').includes('3.2.7 (3.1.5 기준 최종본)'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.7') &&
+check('about version 3.2.8 final', read('assets/v211.js').includes('3.2.8 (3.1.5 기준 최종본)'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.8') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.7/30207',
-  read('android/app/build.gradle').includes("'3.2.7'") &&
-  read('android/app/build.gradle').includes("'30207'"));
+check('android version 3.2.8/30208',
+  read('android/app/build.gradle').includes("'3.2.8'") &&
+  read('android/app/build.gradle').includes("'30208'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.7, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.8, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.7', read('sw.js').includes('lds-web-v3.2.7-final315'));
+check('sw version 3.2.8', read('sw.js').includes('lds-web-v3.2.8-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -140,7 +140,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.7'"));
+  desktopPreload.includes("version: '3.2.8'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -166,10 +166,10 @@ check('library notes category removed (not stored)', !finalJs.includes("['notes'
 check('app never shows CORS note, falls back to stored list',
   finalJs.includes('storedAncestor') && finalJs.includes('앱 안에서는 CORS 안내') &&
   finalJs.includes("if (!isWebEnv()) return;"));
-/* v3.2.7: 왼쪽 메뉴 구역·아이콘, 자료실 중복 카드 제거, 교재 차례 링크 */
+/* v3.2.8: 왼쪽 메뉴 구역·아이콘, 자료실 중복 카드 제거, 교재 차례 링크 */
 check('sidebar grouped professional menu',
   index.includes('class="sb-sec">읽기') && index.includes('class="sb-sec">내 기록') &&
-  index.includes('class="sb-sec">설정') && index.includes('class="sb-foot">버전 3.2.7') &&
+  index.includes('class="sb-sec">설정') && index.includes('class="sb-foot">버전 3.2.8') &&
   (index.match(/class="sb-icon"><svg/g) || []).length >= 10);
 check('library duplicate breadcrumb cards filtered',
   finalJs.includes('visibleListPaths') && finalJs.includes("p !== '/study'") &&
@@ -359,7 +359,7 @@ async function runLibraryExecutionChecks() {
     sub6[0].lang === 'kor' && sub6[1].lang === 'eng' &&
     sub6[0].page.doc === true && sub6[1].page.doc === true &&
     sub6[0].page.order.length >= 2 && sub6[1].page.order.length >= 2);
-  /* v3.2.7 실행: 이동 경로 중복 카드가 목록에서 빠진다 */
+  /* v3.2.8 실행: 이동 경로 중복 카드가 목록에서 빠진다 */
   const child6 = await win6.ldsLoadLibraryPage('/study/children', 'kor');
   const vis6 = win6.ldsVisibleLibraryPaths(child6, '/study/children');
   check('exec: library breadcrumb duplicate cards removed',
@@ -373,6 +373,51 @@ async function runLibraryExecutionChecks() {
     !!subList6[0].page && !!subList6[1].page &&
     subList6[0].page.order.length >= 2 && subList6[1].page.order.length >= 2);
 }
+/* v3.2.8: 이전 작업 복원 — 공부 기록·성구 익히기·검색 개선·단축키.
+   KnoWhy·Evidence와 서적 모음은 최종본에 넣지 않는다. */
+for (const p of ['assets/doctrinal-mastery.js', 'assets/search-core.js',
+  'assets/search-update.js', 'assets/p0-study.js', 'assets/memorize.js',
+  'assets/platform.js', 'docs/version-comparison-328.md']) {
+  check('restored exists ' + p, exists(p));
+  check('index loads ' + p, p.startsWith('docs/') || index.includes(p));
+  check('sw caches ' + p, p.startsWith('docs/') || read('sw.js').includes(p));
+}
+check('sidebar study and memorize items',
+  index.includes('id="p0-sb"') && index.includes('id="mem-sb"') &&
+  index.includes('공부 기록') && index.includes('성구 익히기'));
+check('home recent list shown', appJs.includes("buildGuideCard():'')+rc"));
+check('search has no study hub link', !read('assets/search-update.js').includes('study/index'));
+check('comparison doc lists excluded with reasons',
+  read('docs/version-comparison-328.md').includes('넣지 않은 것과 이유') &&
+  read('docs/version-comparison-328.md').includes('KnoWhy'));
+/* 실행 검사: 복원 모듈이 실제로 동작하는지 돌려 본다 */
+const dmSandbox = { window: {} };
+vm.createContext(dmSandbox);
+vm.runInContext(read('assets/doctrinal-mastery.js'), dmSandbox);
+const dm = dmSandbox.window.DoctrinalMastery;
+check('exec: doctrinal mastery 96 entries', !!dm && dm.entries.length === 96);
+const searchCore = require(path.join(root, 'assets/search-core.js'));
+check('exec: search parse phrase and words',
+  JSON.stringify(searchCore.parse('"eternal life" 신앙')) ===
+  JSON.stringify(['eternal life', '신앙']));
+check('exec: search matches all terms',
+  searchCore.matches('신앙과 소망과 사랑', ['신앙', '사랑']) &&
+  !searchCore.matches('신앙과 소망', ['신앙', '사랑']));
+const p0 = require(path.join(root, 'assets/p0-study.js'));
+const p0State = { bm: [{ k: '1-ne__1__7', bid: '1-ne', ch: 1, vn: 7 }],
+  hl: { '1-ne__1__7': 'y' }, nt: { '1-ne__1__7': { text: '메모' } } };
+const p0Records = p0.collectRecords(p0State, {});
+check('exec: study records collect bookmark highlight note',
+  p0Records.length === 1 && p0Records[0].bookmark &&
+  p0Records[0].highlight === 'y' && p0Records[0].note === '메모');
+const p0Imported = p0.importJSON({ bm: [], hl: {}, nt: {} }, {},
+  p0.exportJSON(p0State, {}));
+check('exec: study records json export import merges',
+  !!p0Imported && p0Imported.imported >= 1 &&
+  p0Imported.state.bm.length === 1);
+const mem = require(path.join(root, 'assets/memorize.js'));
+check('exec: memorize module loads', !!mem && typeof mem === 'object');
+
 runLibraryExecutionChecks().then(function () {
   if (failed) { console.error(failed + ' checks failed'); process.exit(1); }
   console.log('All final-315 checks passed');
