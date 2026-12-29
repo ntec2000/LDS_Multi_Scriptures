@@ -4,7 +4,7 @@
  * 배포·비용 결정은 Peter 몫이다. 배포 후 웹 자산에서
  * window.LDS_LIBRARY_RELAY = 'https://<중계주소>' 로 설정하면 자료실이
  * 웹에서도 앱 안에서 한국어 위·영어 아래로 표시된다. */
-const LANGS = /^[a-z]{3}$/;
+const LANGS = /^[a-zA-Z-]{2,24}$/;
 const PATH_OK = /^\/study(?:\/[a-zA-Z0-9_~-][a-zA-Z0-9_.~-]*)*\/?$/;
 
 export default {

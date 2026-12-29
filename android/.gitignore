@@ -1,0 +1,9 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.jks
+*.keystore
+upload-keystore*
+# Web bundle is copied in at build time from the release (see .github/workflows/android-release.yml)
+app/src/main/assets/www/
