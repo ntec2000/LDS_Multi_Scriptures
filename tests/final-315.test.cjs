@@ -123,14 +123,15 @@ check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
 check('body detection not article-only', finalJs.includes('longText >= 2'));
 check('bottom bar 3.1.5 height 52px icons centered', index.includes('--nav-h:52px') &&
-  index.includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
+  index.replaceAll('\r', '').includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
   !index.includes('safe-area-inset-bottom), 10px'));
 const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');
 check('preview shell follows church redirects', previewPages.includes('getHeaderField("Location")') &&
   previewPages.includes('GZIPInputStream') && previewPages.includes('User-Agent'));
 check('android shell follows church redirects', libraryPages.includes('getHeaderField("Location")') &&
   libraryPages.includes('GZIPInputStream'));
-check('shell allows notes path', previewPages.includes('"/notes".equals(path)'));
+check('production shell allows notes path', libraryPages.includes('"/notes".equals(path)'));
+check('preview shell allows notes path', previewPages.includes('"/notes".equals(path)'));
 check('audit doc 319', exists('docs/final-audit-319.md'));
 
 /* 웹·앱·데스크탑 표시 점검 */
