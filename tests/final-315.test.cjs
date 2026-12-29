@@ -87,15 +87,15 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.6 final', read('assets/v211.js').includes('3.2.6 (3.1.5 기준 최종본)'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.6') &&
+check('about version 3.2.7 final', read('assets/v211.js').includes('3.2.7 (3.1.5 기준 최종본)'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.7') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.6/30206',
-  read('android/app/build.gradle').includes("'3.2.6'") &&
-  read('android/app/build.gradle').includes("'30206'"));
+check('android version 3.2.7/30207',
+  read('android/app/build.gradle').includes("'3.2.7'") &&
+  read('android/app/build.gradle').includes("'30207'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
-check('readme final note', read('README.md').includes('최종본 안내 (v3.2.6, 3.1.5 기준 재구성)'));
+check('readme final note', read('README.md').includes('최종본 안내 (v3.2.7, 3.1.5 기준 재구성)'));
 
 /* v3.1.8 디자인: 표지 파일 참조 그대로, 하단 바 세 개 SVG 아이콘 */
 check('cover images still referenced', ['assets/img/logo.png','assets/img/banner.jpg'].every(x=>index.includes(x)));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.6', read('sw.js').includes('lds-web-v3.2.6-final315'));
+check('sw version 3.2.7', read('sw.js').includes('lds-web-v3.2.7-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -140,7 +140,7 @@ check('desktop shell loads final root assets', desktopMain.includes("path.join(r
 check('desktop library bridge main fetch', desktopMain.includes("ipcMain.handle('lds:library-page'") &&
   desktopMain.includes('www.churchofjesuschrist.org'));
 check('desktop preload exposes fetchLibraryPage', desktopPreload.includes('fetchLibraryPage') &&
-  desktopPreload.includes("version: '3.2.6'"));
+  desktopPreload.includes("version: '3.2.7'"));
 check('desktop not misdetected as android', finalJs.includes('window.LDSDesktop.fetchLibraryPage') &&
   finalJs.includes("!window.LDSDesktop"));
 check('web relay hook present', finalJs.includes('LDS_LIBRARY_RELAY'));
@@ -166,6 +166,19 @@ check('library notes category removed (not stored)', !finalJs.includes("['notes'
 check('app never shows CORS note, falls back to stored list',
   finalJs.includes('storedAncestor') && finalJs.includes('앱 안에서는 CORS 안내') &&
   finalJs.includes("if (!isWebEnv()) return;"));
+/* v3.2.7: 왼쪽 메뉴 구역·아이콘, 자료실 중복 카드 제거, 교재 차례 링크 */
+check('sidebar grouped professional menu',
+  index.includes('class="sb-sec">읽기') && index.includes('class="sb-sec">내 기록') &&
+  index.includes('class="sb-sec">설정') && index.includes('class="sb-foot">버전 3.2.7') &&
+  (index.match(/class="sb-icon"><svg/g) || []).length >= 10);
+check('library duplicate breadcrumb cards filtered',
+  finalJs.includes('visibleListPaths') && finalJs.includes("p !== '/study'") &&
+  read('tools/collect-library.cjs').includes("p === '/study'"));
+check('library toc doc uses direct link list',
+  finalJs.includes('isStoredTocDoc') && finalJs.includes('nav[class*="manifest"]') &&
+  read('tools/collect-library.cjs').includes('tocLinks'));
+check('library cards are buttons with titles',
+  finalJs.includes('data-lib-open') && finalJs.includes('bindLibCards'));
 check('ctrl wheel font size', finalJs.includes("addEventListener('wheel'") && finalJs.includes('e.ctrlKey'));
 check('relay server code prepared', exists('relay/worker.js') && exists('relay/README.md'));
 check('audit doc platforms', exists('docs/final-audit-platforms.md'));
@@ -346,6 +359,14 @@ async function runLibraryExecutionChecks() {
     sub6[0].lang === 'kor' && sub6[1].lang === 'eng' &&
     sub6[0].page.doc === true && sub6[1].page.doc === true &&
     sub6[0].page.order.length >= 2 && sub6[1].page.order.length >= 2);
+  /* v3.2.7 실행: 이동 경로 중복 카드가 목록에서 빠진다 */
+  const child6 = await win6.ldsLoadLibraryPage('/study/children', 'kor');
+  const vis6 = win6.ldsVisibleLibraryPaths(child6, '/study/children');
+  check('exec: library breadcrumb duplicate cards removed',
+    !vis6.includes('/study') && !vis6.includes('/study/children') && vis6.length >= 3);
+  check('exec: stored toc doc detected',
+    win6.ldsIsStoredTocDoc({ doc: true, order: ['a','b','c'],
+      parts: { a:{tag:'li',text:'1과'}, b:{tag:'li',text:'2과'}, c:{tag:'li',text:'3과'} } }) === true);
   const subList6 = await win6.ldsLoadLibraryPair(
     '/study/books-and-lessons/seminary', win6.ldsFinalLangs());
   check('exec: library subitem list opens both languages with fetch blocked',

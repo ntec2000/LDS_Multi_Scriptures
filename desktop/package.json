@@ -56,7 +56,7 @@
     "dist": "electron-builder",
     "start": "electron ."
   },
-  "version": "3.2.6",
+  "version": "3.2.7",
   "author": {
     "name": "ntec2000",
     "email": "45743076+ntec2000@users.noreply.github.com"
