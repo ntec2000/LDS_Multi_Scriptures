@@ -67,6 +67,9 @@
     var p = prefs(); if (!(name in p)) return false;
     p[name] = !!value; return writeJSON(PREF_KEY, p);
   }
+  function color(c) {
+    return typeof c === 'string' && /^(y|g|b|p|o|r|pu|cy|lm|sk)$/.test(c) ? c : '';
+  }
   // Collect every personal record against its paragraph ID.
   function collectRecords(state, meta) {
     state = state || {}; meta = meta || allMeta();
@@ -76,11 +79,21 @@
       if (!byKey[key]) byKey[key] = { key: key, paraId: keyToParaId(key), bookmark: false, highlight: '', note: '', tags: [], notebook: '' };
       return byKey[key];
     }
-    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = ((b.bname || b.bid || '') + ' ' + b.ch + ':' + b.vn).trim(); } });
+    function reference(record) {
+      var id = parseParaId(keyToParaId(record.k));
+      if (!id) return '';
+      var name = record.bname || record.bid || id.book;
+      if (String(name).includes('undefined')) name = id.book;
+      return name + ' ' + id.chapter + ':' + id.verse;
+    }
+    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = reference(b); } });
     Object.keys(state.hl || {}).forEach(function (k) { var r = slot(k); if (r) r.highlight = String(state.hl[k] || ''); });
+    Object.keys(state.phl || {}).forEach(function (k) {
+      var r = slot(k); if (r) r.partial = state.phl[k];
+    });
     Object.keys(state.nt || {}).forEach(function (k) {
       var r = slot(k), n = state.nt[k] || {};
-      if (r) { r.note = String(n.text || ''); if (!r.ref) r.ref = ((n.bname || n.bid || '') + ' ' + n.ch + ':' + n.vn).trim(); }
+      if (r) { r.noteColor = color(n.c); r.note = String(n.text || ''); if (!r.ref) r.ref = reference({ k: k, bname: n.bname, bid: n.bid }); }
     });
     Object.keys(meta || {}).forEach(function (k) {
       var r = slot(k); if (!r) return;
@@ -121,6 +134,7 @@
     nextState.bm = Array.isArray(nextState.bm) ? nextState.bm : [];
     nextState.hl = nextState.hl && typeof nextState.hl === 'object' ? nextState.hl : {};
     nextState.nt = nextState.nt && typeof nextState.nt === 'object' ? nextState.nt : {};
+    nextState.phl = nextState.phl || {};
     var imported = 0, skipped = 0;
     data.records.forEach(function (r) {
       if (!r || typeof r !== 'object') { skipped++; return; }
@@ -133,11 +147,25 @@
           bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() });
         changed = true;
       }
-      if (r.highlight && !nextState.hl[key]) {
+      if (color(r.highlight) && !nextState.hl[key]) {
         nextState.hl[key] = String(r.highlight).slice(0, 20); changed = true;
       }
+      if (r.partial && typeof r.partial === 'object') {
+        var partial = nextState.phl[key] || { l1: {}, l2: {} };
+        ['l1', 'l2'].forEach(function (side) {
+          var map = r.partial[side];
+          if (!map || typeof map !== 'object') return;
+          partial[side] = partial[side] || {};
+          Object.keys(map).forEach(function (idx) {
+            if (!/^\d{1,6}$/.test(idx) || !color(map[idx]) || partial[side][idx]) return;
+            partial[side][idx] = map[idx];
+            nextState.phl[key] = partial;
+            changed = true;
+          });
+        });
+      }
       if (r.note && !nextState.nt[key]) {
-        nextState.nt[key] = { text: String(r.note).slice(0, 10000), c: 'y', bid: parsed.book,
+        nextState.nt[key] = { text: String(r.note).slice(0, 10000), c: color(r.noteColor) || 'y', bid: parsed.book,
           ch: parsed.chapter, vn: parsed.verse,
           bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() };
         changed = true;
@@ -150,6 +178,29 @@
       if (changed) imported++; else skipped++;
     });
     return { state: nextState, meta: nextMeta, imported: imported, skipped: skipped };
+  }
+
+  function persistRecords(storage, state, result) {
+    var fields = ['bm', 'hl', 'nt', 'phl'];
+    var undo = [];
+    try {
+      fields.map(function (k) { return ['lds_' + k, result.state[k]]; })
+        .concat([[META_KEY, result.meta]]).forEach(function (entry) {
+          var key = entry[0], previous = storage.getItem(key);
+          storage.setItem(key, JSON.stringify(entry[1]));
+          undo.push([key, previous]);
+        });
+    } catch (error) {
+      undo.reverse().forEach(function (entry) {
+        try {
+          if (entry[1] === null) storage.removeItem(entry[0]);
+          else storage.setItem(entry[0], entry[1]);
+        } catch (ignored) { /* Report failure to the reader below. */ }
+      });
+      return false;
+    }
+    fields.forEach(function (k) { state[k] = result.state[k]; });
+    return true;
   }
 
   function exportText(state, meta) {
@@ -178,7 +229,7 @@
     paraId: paraId, parseParaId: parseParaId, recordKey: recordKey, keyToParaId: keyToParaId,
     normalizeTags: normalizeTags, getMeta: getMeta, setMeta: setMeta, allMeta: allMeta,
     prefs: prefs, setPref: setPref, collectRecords: collectRecords, filterRecords: filterRecords,
-    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText, importJSON: importJSON,
+    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText, importJSON: importJSON, persistRecords: persistRecords,
     dayIndex: dayIndex, todayEntry: todayEntry, META_KEY: META_KEY, PREF_KEY: PREF_KEY
   };
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
@@ -189,6 +240,10 @@
   function kor() { return !root.S || !S.st || S.st.ui !== 'eng'; }
   function L(k, e) { return kor() ? k : e; }
   function download(name, text, type) {
+    if (root.Android && root.location.protocol === 'file:') {
+      if (root.prompt(name, text) !== 'started') root.alert(L('저장 창을 열 수 없습니다.', 'Cannot open file picker.'));
+      return;
+    }
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([text], { type: type || 'text/plain;charset=utf-8' }));
     a.download = name; document.body.appendChild(a); a.click();
@@ -204,19 +259,16 @@
     if (!file) return;
     if (file.size > 5 * 1024 * 1024) { root.alert(L('파일이 너무 큽니다.', 'The file is too large.')); input.value = ''; return; }
     var reader = new FileReader();
+    reader.onerror = function () {
+      input.value = '';
+      root.alert(L('파일을 읽지 못했습니다.', 'Cannot read file.'));
+    };
     reader.onload = function () {
       var result = importJSON(root.S, allMeta(), String(reader.result || ''));
       input.value = '';
       if (!result) { root.alert(L('공부 기록 JSON 파일이 아닙니다.', 'This is not a study-records JSON file.')); return; }
       if (!root.confirm(L('기존 기록을 지우지 않고 가져온 기록을 합칠까요?', 'Merge the imported records without deleting existing records?'))) return;
-      var before = { bm: root.S.bm, hl: root.S.hl, nt: root.S.nt };
-      root.S.bm = result.state.bm; root.S.hl = result.state.hl; root.S.nt = result.state.nt;
-      var saved = true;
-      if (root.savBM && !root.savBM()) saved = false;
-      if (root.savHL && !root.savHL()) saved = false;
-      if (root.savNT && !root.savNT()) saved = false;
-      if (!writeJSON(META_KEY, result.meta)) saved = false;
-      if (!saved) { root.S.bm = before.bm; root.S.hl = before.hl; root.S.nt = before.nt; }
+      var saved = persistRecords(root.localStorage, root.S, result);
       renderStudyScreen();
       root.alert(saved
         ? L('가져오기 완료: ', 'Import complete: ') + result.imported + L('개 합침, ', ' merged, ') + result.skipped + L('개 건너뜀', ' skipped')
