@@ -344,6 +344,17 @@
     });
   }
   function clean(box){
+    box.querySelectorAll('iframe').forEach(function(frame){
+      var src=frame.getAttribute('src')||'';
+      var m=src.match(/(?:youtube\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i);
+      if(!m) return;
+      var id=m[1], card=document.createElement('button');
+      card.type='button'; card.className='lib-video-card';
+      card.setAttribute('data-video-url','https://www.youtube.com/embed/'+id+'?autoplay=1');
+      card.innerHTML='<img loading="lazy" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt=""><span class="lib-video-play">▶</span>';
+      frame.parentNode.replaceChild(card,frame);
+      card.addEventListener('click',function(){ renderWeb(card.getAttribute('data-video-url')); });
+    });
     box.querySelectorAll('script,noscript,link,meta').forEach(function(e){ e.remove(); });
     box.querySelectorAll('img').forEach(function(im){ im.setAttribute('loading', 'lazy'); im.removeAttribute('width'); im.removeAttribute('height'); });
     box.querySelectorAll('video').forEach(function(v){ v.setAttribute('playsinline', ''); v.setAttribute('controls', 'controls'); v.setAttribute('preload', 'metadata'); });
