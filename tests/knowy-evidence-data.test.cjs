@@ -11,7 +11,7 @@ function check(name, ok) {
 function readJson(p) { return JSON.parse(fs.readFileSync(path.join(root, p), 'utf8')); }
 
 const index = readJson('study/data/index.json');
-for (const id of ['knowy-1', 'knowy-2', 'knowy-3', 'evidence-1']) {
+for (const id of ['knowy-1', 'knowy-2', 'knowy-3', 'knowy-4', 'evidence-1', 'evidence-2']) {
   check('index has ' + id, index.articles.some(a => a.id === id));
 }
 check('index keeps knowy-22 target',

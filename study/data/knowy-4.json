@@ -1,0 +1,1048 @@
+{
+  "id": "knowy-4",
+  "kind": "knowy",
+  "number": 4,
+  "sourceUrl": "https://scripturecentral.org/knowhy/did-ancient-israelites-write-in-egyptian",
+  "sourceTitle": "Did Ancient Israelites Write in Egyptian?",
+  "titleKo": "(고대 이스라엘인들은 애굽어로 글을 썼는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.1.2",
+    "morm.9.32"
+  ],
+  "collectedAt": "2026-12-29",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-29",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "As Nephi introduces himself, he explains that he writes using “the learning of the Jews and the language of the Egyptians,” and Moroni later describes this as “reformed Egyptian” (Mormon 9:32–34).",
+      "kor": "니파이는 자신을 소개하면서 “유대인의 학문과 애굽인의 언어”로 기록한다고 설명하고, 모로나이는 나중에 이를 “개정된 애굽어”라고 부른다(몰몬서 9장 32절에서 34절).",
+      "links": [
+        {
+          "text": "Mormon 9:32–34",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/morm/9.32-34?lang=eng#p31",
+          "kind": "external"
+        }
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절과 몰몬서 9장 32절의 교회 공식 한국어 본문 표현(“유대인의 학문과 애굽인의 언어”, “개정된 애굽어”)을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "id": "p3",
+      "eng": "What might be the “reformed Egyptian” or “the learning of the Jews and the language of the Egyptians” employed by Nephi? Substantial evidence suggests that some ancient Israelites used Egyptian writing with Hebrew influences. Here are seven clues.",
+      "kor": "니파이가 사용한 “개정된 애굽어” 또는 “유대인의 학문과 애굽인의 언어”란 무엇이었을까? 상당한 증거는 일부 고대 이스라엘인들이 히브리어의 영향을 받은 애굽 문자를 사용했음을 시사한다. 여기 일곱 가지 단서가 있다.",
+      "blockId": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절과 몰몬서 9장 32절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "id": "p4",
+      "eng": "First, Israelite texts at the time of Lehi employed numbers and signs from an ancient Egyptian script called hieratic.1 There are over 200 samples of hieratic found in the regions of Israel and Judah.2",
+      "kor": "첫째, 리하이 시대의 이스라엘인 문헌은 히에라틱(hieratic)이라 불리는 고대 애굽 문자에서 온 숫자와 기호를 사용했다.1 이스라엘과 유다 지역에서 발견된 히에라틱 표본은 200개가 넘는다.2",
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "Second, LDS scholars John A. Tvedtnes and Stephen D. Ricks3 collected examples of texts written in a Hebrew-related language being transcribed in hieratic Egyptian dating to 600 years before Lehi.4 They also shared an example of Psalms 20:2–6 written in Aramaic translation using Egyptian characters. This example dates to about 400 years after Lehi’s time.5",
+      "kor": "둘째, 후기 성도 학자 존 A. 트베트네스(John A. Tvedtnes)와 스티븐 D. 릭스(Stephen D. Ricks)3는 히브리어와 관련된 언어로 된 문헌이 리하이보다 600년 앞서 히에라틱 애굽 문자로 전사된 사례들을 수집했다.4 그들은 또한 시편 20편 2절에서 6절이 아람어 번역으로 애굽 문자를 사용해 기록된 사례를 제시했는데, 이 사례는 리하이 시대보다 약 400년 뒤의 것이다.5",
+      "footnoteRefs": [
+        "3",
+        "4",
+        "5"
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p6",
+      "eng": "Third, archaeologists have also found Egyptian hieratic writing on broken pieces of pots from an Israelite city dating to Lehi’s time. As scholars explain, “the text … is written in a combination of Egyptian hieratic and Hebrew characters but can be read entirely as Egyptian.”6",
+      "kor": "셋째, 고고학자들은 리하이 시대로 거슬러 올라가는 이스라엘인 도시의 깨진 토기 조각에서도 애굽 히에라틱 문자를 발견했다. 학자들의 설명에 따르면 “그 문헌은 … 애굽 히에라틱 문자와 히브리 문자의 조합으로 쓰였으나, 전적으로 애굽어로 읽을 수 있다.”6",
+      "footnoteRefs": [
+        "6"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p7",
+      "eng": "Fourth, “evidence for the commingling of Hebrew and Egyptian scripts was discovered … in the Sinai Peninsula … [dating to] the sixth and seventh centuries B.C.”7",
+      "kor": "넷째, “히브리 문자와 애굽 문자가 혼합된 증거가 … 시나이 반도에서 … [기원전 6세기와 7세기로 거슬러 올라가는 것으로] 발견되었다.”7",
+      "footnoteRefs": [
+        "7"
+      ],
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "Fifth, a 2012 study by Dr. David Calabro suggests that the use of Egyptian hieratic in ancient Israel “point[s] to the development within Judah of a unified, extensive hieratic tradition,” a tradition which “appears to have been independent of those attested in Egypt during that time.”8",
+      "kor": "다섯째, 데이비드 칼라브로(David Calabro) 박사의 2012년 연구는 고대 이스라엘에서 애굽 히에라틱을 사용한 것이 “유다 안에 통일되고 광범위한 히에라틱 전통이 발전했음을 가리키며”, 그 전통은 “당시 애굽에서 확인되는 전통들과는 독립적이었던 것으로 보인다”고 시사한다.8",
+      "footnoteRefs": [
+        "8"
+      ],
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Sixth, Calabro also notes that, “the use of hieratic signs [in some inscriptions] extends beyond simply inserting them as symbols to substitute for Hebrew words,” but rather retain their Egyptian meanings.9 This is true, even as the order of hieratic signs is “contrary to common Egyptian practice … but in accordance with expected Hebrew word order as well as the probable word order in spoken Egyptian.”10",
+      "kor": "여섯째, 칼라브로는 또한 “[일부 비문에서] 히에라틱 기호의 사용은 단순히 히브리어 단어를 대신하는 상징으로 삽입하는 것을 넘어서며”, 오히려 그 애굽어 의미를 그대로 유지한다고 지적한다.9 이는 히에라틱 기호의 순서가 “일반적인 애굽 관행과는 반대이지만 … 예상되는 히브리어 어순과 구어 애굽어의 개연성 있는 어순에는 부합”하는 경우에도 마찬가지이다.10",
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "blockId": "b10"
+    },
+    {
+      "id": "p10",
+      "eng": "Finally, and most significantly, Calabro explains that one inscription from the Sinai is “the first example of hieratic unilateral signs in [eighth and seventh century BC] Judah.”11 Taken together, the evidence “indicates a widespread presence of scribes educated in this Judahite variety of Egyptian script.”12 Perhaps this is the “learning of the Jews and the language of the Egyptians” referred to by Nephi the scribe/prophet.",
+      "kor": "마지막으로, 가장 중요하게도 칼라브로는 시나이의 비문 하나가 “[기원전 8세기와 7세기] 유다에서 히에라틱 단자음 기호가 나타난 첫 사례”라고 설명한다.11 종합해 보면, 이 증거는 “애굽 문자의 이러한 유다식 변형으로 교육받은 서기들이 널리 존재했음을 나타낸다.”12 어쩌면 이것이 서기이자 선지자인 니파이가 말한 “유대인의 학문과 애굽인의 언어”일 것이다.",
+      "footnoteRefs": [
+        "11",
+        "12"
+      ],
+      "blockId": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "id": "p11",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b12"
+    },
+    {
+      "id": "p12",
+      "eng": "Despite rampant “Egypt-o-mania” in the early nineteenth century, the notion of Jews writing in Egyptian was an unimaginable concept,13 and Joseph Smith was roundly criticized on this point by early Book of Mormon critics.14 In this respect, the Book of Mormon has aged better than its detractors.",
+      "kor": "19세기 초에 “애굽 열풍(Egypt-o-mania)”이 만연했음에도, 유대인들이 애굽어로 글을 썼다는 생각은 상상할 수 없는 개념이었고,13 조셉 스미스는 초기 몰몬경 비판자들에게 이 점에서 혹독한 비판을 받았다.14 이 점에서 몰몬경은 그 비판자들보다 세월을 더 잘 견뎌 왔다.",
+      "footnoteRefs": [
+        "13",
+        "14"
+      ],
+      "blockId": "b14"
+    },
+    {
+      "id": "p13",
+      "eng": "Several LDS researchers have explored the implications these Israelite hieratic texts have for the Book of Mormon. First, John S. Thompson in the 2004 volume Glimpses of Lehi’s Jerusalem, shows that many Egyptian scribes and teachers came to Canaan during the height of the New Kingdom’s power, suggesting that in Lehi’s day, “scribes having a knowledge of Egyptian had existed in the area for quite some time and had maintained a tradition of writing Egyptian.”15",
+      "kor": "여러 후기 성도 연구자들은 이러한 이스라엘인 히에라틱 문헌이 몰몬경에 갖는 함의를 탐구했다. 첫째, 존 S. 톰슨(John S. Thompson)은 2004년 저서 『리하이의 예루살렘 엿보기(Glimpses of Lehi’s Jerusalem)』에서 많은 애굽 서기와 교사들이 신왕국 세력의 절정기에 가나안으로 왔음을 보여 주며, 리하이 시대에 “애굽어를 아는 서기들이 그 지역에 오랫동안 존재해 왔고 애굽어로 글을 쓰는 전통을 유지해 왔다”고 시사한다.15",
+      "footnoteRefs": [
+        "15"
+      ],
+      "blockId": "b15"
+    },
+    {
+      "id": "p14",
+      "eng": "Second, as noted above, Calabro’s analysis pointing to a long standing scribal tradition teaching a “Judahite variety” of Egyptian writing dovetails nicely with Nephi’s statement about “the learning of the Jews and the language of the Egyptians” (1 Nephi 1:2).",
+      "kor": "둘째, 위에서 지적했듯이, 애굽 문자의 “유다식 변형”을 가르치는 오랜 서기 전통을 가리키는 칼라브로의 분석은 “유대인의 학문과 애굽인의 언어”에 대한 니파이의 진술(니파이일서 1장 2절)과 잘 맞아떨어진다.",
+      "links": [
+        {
+          "text": "1 Nephi 1:2",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/1-ne/1.2?lang=eng#p1",
+          "kind": "external"
+        }
+      ],
+      "blockId": "b16",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "id": "p15",
+      "eng": "Third, Neal Rappleye has argued, based on Calabro’s findings, that both Nephi’s writing and script were principally Egyptian, with some Hebrew elements, such as Hebrew word order and scribal practices, mixed in.16",
+      "kor": "셋째, 닐 래플리(Neal Rappleye)는 칼라브로의 연구 결과를 근거로, 니파이의 글과 문자는 주로 애굽식이었고, 히브리어 어순과 서기 관행 같은 일부 히브리어 요소가 섞여 있었다고 주장했다.16",
+      "footnoteRefs": [
+        "16"
+      ],
+      "blockId": "b17"
+    },
+    {
+      "id": "p16",
+      "eng": "As Ricks and Tvedtnes concluded,",
+      "kor": "릭스와 트베트네스가 결론지었듯이,",
+      "blockId": "b18"
+    },
+    {
+      "id": "p17",
+      "eng": "The implication is clear: Scribes or students contemporary or nearly contemporary with Lehi were being trained in both Hebrew and Egyptian writing systems. The use of Egyptian script by Lehi’s descendants now becomes not only plausible, but perfectly reasonable in the light of archaeological discoveries made more than a century after Joseph Smith translated the Book of Mormon.17",
+      "kor": "그 함의는 분명하다. 리하이와 동시대이거나 거의 동시대인 서기나 학생들은 히브리어와 애굽어 문자 체계 모두로 훈련받고 있었다. 리하이의 후손들이 애굽 문자를 사용했다는 것은 이제 개연성이 있을 뿐 아니라, 조셉 스미스가 몰몬경을 번역한 지 한 세기가 넘은 뒤에 이루어진 고고학적 발견에 비추어 볼 때 전적으로 타당해진다.17",
+      "quote": true,
+      "footnoteRefs": [
+        "17"
+      ],
+      "blockId": "b19"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Nephi introduces himself, he explains that he writes using “the learning of the Jews and the language of the Egyptians,” and Moroni later describes this as “reformed Egyptian” (Mormon 9:32–34).",
+      "kor": "니파이는 자신을 소개하면서 “유대인의 학문과 애굽인의 언어”로 기록한다고 설명하고, 모로나이는 나중에 이를 “개정된 애굽어”라고 부른다(몰몬서 9장 32절에서 34절).",
+      "hash": "3490859b1787f81c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Nephi introduces himself, he explains that he writes using “the learning of the Jews and the language of the Egyptians,” and Moroni later describes this as “reformed Egyptian” ("
+        },
+        {
+          "type": "link",
+          "text": "Mormon 9:32–34",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/morm/9.32-34?lang=eng#p31",
+          "kind": "external"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Mormon 9:32–34",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/morm/9.32-34?lang=eng#p31",
+          "kind": "external"
+        }
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절과 몰몬서 9장 32절의 교회 공식 한국어 본문 표현(“유대인의 학문과 애굽인의 언어”, “개정된 애굽어”)을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "What might be the “reformed Egyptian” or “the learning of the Jews and the language of the Egyptians” employed by Nephi? Substantial evidence suggests that some ancient Israelites used Egyptian writing with Hebrew influences. Here are seven clues.",
+      "kor": "니파이가 사용한 “개정된 애굽어” 또는 “유대인의 학문과 애굽인의 언어”란 무엇이었을까? 상당한 증거는 일부 고대 이스라엘인들이 히브리어의 영향을 받은 애굽 문자를 사용했음을 시사한다. 여기 일곱 가지 단서가 있다.",
+      "hash": "836cefd81767c57f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "What might be the “reformed Egyptian” or “the learning of the Jews and the language of the Egyptians” employed by Nephi? Substantial evidence suggests that some ancient Israelites used Egyptian writing with Hebrew influences. Here are seven clues."
+        }
+      ],
+      "id": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절과 몰몬서 9장 32절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "First, Israelite texts at the time of Lehi employed numbers and signs from an ancient Egyptian script called hieratic.1 There are over 200 samples of hieratic found in the regions of Israel and Judah.2",
+      "kor": "첫째, 리하이 시대의 이스라엘인 문헌은 히에라틱(hieratic)이라 불리는 고대 애굽 문자에서 온 숫자와 기호를 사용했다.1 이스라엘과 유다 지역에서 발견된 히에라틱 표본은 200개가 넘는다.2",
+      "hash": "31fb7313cab26026",
+      "segments": [
+        {
+          "type": "text",
+          "text": "First, Israelite texts at the time of Lehi employed numbers and signs from an ancient Egyptian script called hieratic."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " There are over 200 samples of hieratic found in the regions of Israel and Judah."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Second, LDS scholars John A. Tvedtnes and Stephen D. Ricks3 collected examples of texts written in a Hebrew-related language being transcribed in hieratic Egyptian dating to 600 years before Lehi.4 They also shared an example of Psalms 20:2–6 written in Aramaic translation using Egyptian characters. This example dates to about 400 years after Lehi’s time.5",
+      "kor": "둘째, 후기 성도 학자 존 A. 트베트네스(John A. Tvedtnes)와 스티븐 D. 릭스(Stephen D. Ricks)3는 히브리어와 관련된 언어로 된 문헌이 리하이보다 600년 앞서 히에라틱 애굽 문자로 전사된 사례들을 수집했다.4 그들은 또한 시편 20편 2절에서 6절이 아람어 번역으로 애굽 문자를 사용해 기록된 사례를 제시했는데, 이 사례는 리하이 시대보다 약 400년 뒤의 것이다.5",
+      "hash": "2dc893ed9a16b2e2",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Second, LDS scholars John A. Tvedtnes and Stephen D. Ricks"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " collected examples of texts written in a Hebrew-related language being transcribed in hieratic Egyptian dating to 600 years before Lehi."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        },
+        {
+          "type": "text",
+          "text": " They also shared an example of Psalms 20:2–6 written in Aramaic translation using Egyptian characters. This example dates to about 400 years after Lehi’s time."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "footnoteRefs": [
+        "3",
+        "4",
+        "5"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Third, archaeologists have also found Egyptian hieratic writing on broken pieces of pots from an Israelite city dating to Lehi’s time. As scholars explain, “the text … is written in a combination of Egyptian hieratic and Hebrew characters but can be read entirely as Egyptian.”6",
+      "kor": "셋째, 고고학자들은 리하이 시대로 거슬러 올라가는 이스라엘인 도시의 깨진 토기 조각에서도 애굽 히에라틱 문자를 발견했다. 학자들의 설명에 따르면 “그 문헌은 … 애굽 히에라틱 문자와 히브리 문자의 조합으로 쓰였으나, 전적으로 애굽어로 읽을 수 있다.”6",
+      "hash": "ce35aafb37e2a6ed",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Third, archaeologists have also found Egyptian hieratic writing on broken pieces of pots from an Israelite city dating to Lehi’s time. As scholars explain, “the text … is written in a combination of Egyptian hieratic and Hebrew characters but can be read entirely as Egyptian.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        }
+      ],
+      "footnoteRefs": [
+        "6"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_4_did_ancient_israelites_write_hieratic_paleo_69aee21b85/kw_4_did_ancient_israelites_write_hieratic_paleo_69aee21b85.jpg",
+      "alt": {
+        "eng": "Comparison of Egyption Hieratic with Paleo Hebrew",
+        "kor": "애굽 히에라틱 문자와 고대 히브리 문자 비교"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Fourth, “evidence for the commingling of Hebrew and Egyptian scripts was discovered … in the Sinai Peninsula … [dating to] the sixth and seventh centuries B.C.”7",
+      "kor": "넷째, “히브리 문자와 애굽 문자가 혼합된 증거가 … 시나이 반도에서 … [기원전 6세기와 7세기로 거슬러 올라가는 것으로] 발견되었다.”7",
+      "hash": "d6045769f5997d47",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Fourth, “evidence for the commingling of Hebrew and Egyptian scripts was discovered … in the Sinai Peninsula … [dating to] the sixth and seventh centuries B.C.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        }
+      ],
+      "footnoteRefs": [
+        "7"
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Fifth, a 2012 study by Dr. David Calabro suggests that the use of Egyptian hieratic in ancient Israel “point[s] to the development within Judah of a unified, extensive hieratic tradition,” a tradition which “appears to have been independent of those attested in Egypt during that time.”8",
+      "kor": "다섯째, 데이비드 칼라브로(David Calabro) 박사의 2012년 연구는 고대 이스라엘에서 애굽 히에라틱을 사용한 것이 “유다 안에 통일되고 광범위한 히에라틱 전통이 발전했음을 가리키며”, 그 전통은 “당시 애굽에서 확인되는 전통들과는 독립적이었던 것으로 보인다”고 시사한다.8",
+      "hash": "442aa1710a73ebbc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Fifth, a 2012 study by Dr. David Calabro suggests that the use of Egyptian hieratic in ancient Israel “point[s] to the development within Judah of a unified, extensive hieratic tradition,” a tradition which “appears to have been independent of those attested in Egypt during that time.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        }
+      ],
+      "footnoteRefs": [
+        "8"
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Sixth, Calabro also notes that, “the use of hieratic signs [in some inscriptions] extends beyond simply inserting them as symbols to substitute for Hebrew words,” but rather retain their Egyptian meanings.9 This is true, even as the order of hieratic signs is “contrary to common Egyptian practice … but in accordance with expected Hebrew word order as well as the probable word order in spoken Egyptian.”10",
+      "kor": "여섯째, 칼라브로는 또한 “[일부 비문에서] 히에라틱 기호의 사용은 단순히 히브리어 단어를 대신하는 상징으로 삽입하는 것을 넘어서며”, 오히려 그 애굽어 의미를 그대로 유지한다고 지적한다.9 이는 히에라틱 기호의 순서가 “일반적인 애굽 관행과는 반대이지만 … 예상되는 히브리어 어순과 구어 애굽어의 개연성 있는 어순에는 부합”하는 경우에도 마찬가지이다.10",
+      "hash": "f24015edce809b85",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Sixth, Calabro also notes that, “the use of hieratic signs [in some inscriptions] extends beyond simply inserting them as symbols to substitute for Hebrew words,” but rather retain their Egyptian meanings."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        },
+        {
+          "type": "text",
+          "text": " This is true, even as the order of hieratic signs is “contrary to common Egyptian practice … but in accordance with expected Hebrew word order as well as the probable word order in spoken Egyptian.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "10",
+          "footnoteId": "fn10"
+        }
+      ],
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Finally, and most significantly, Calabro explains that one inscription from the Sinai is “the first example of hieratic unilateral signs in [eighth and seventh century BC] Judah.”11 Taken together, the evidence “indicates a widespread presence of scribes educated in this Judahite variety of Egyptian script.”12 Perhaps this is the “learning of the Jews and the language of the Egyptians” referred to by Nephi the scribe/prophet.",
+      "kor": "마지막으로, 가장 중요하게도 칼라브로는 시나이의 비문 하나가 “[기원전 8세기와 7세기] 유다에서 히에라틱 단자음 기호가 나타난 첫 사례”라고 설명한다.11 종합해 보면, 이 증거는 “애굽 문자의 이러한 유다식 변형으로 교육받은 서기들이 널리 존재했음을 나타낸다.”12 어쩌면 이것이 서기이자 선지자인 니파이가 말한 “유대인의 학문과 애굽인의 언어”일 것이다.",
+      "hash": "2c81e3abe76f8332",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Finally, and most significantly, Calabro explains that one inscription from the Sinai is “the first example of hieratic unilateral signs in [eighth and seventh century BC] Judah.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "11",
+          "footnoteId": "fn11"
+        },
+        {
+          "type": "text",
+          "text": " Taken together, the evidence “indicates a widespread presence of scribes educated in this Judahite variety of Egyptian script.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "12",
+          "footnoteId": "fn12"
+        },
+        {
+          "type": "text",
+          "text": " Perhaps this is the “learning of the Jews and the language of the Egyptians” referred to by Nephi the scribe/prophet."
+        }
+      ],
+      "footnoteRefs": [
+        "11",
+        "12"
+      ],
+      "id": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_4_did_ancient_israelites_write_egyptian_large_3c4330f445/kw_4_did_ancient_israelites_write_egyptian_large_3c4330f445.jpg",
+      "alt": {
+        "eng": "Jody Livingston Facsimile",
+        "kor": "조디 리빙스턴(Jody Livingston)의 모사본"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Despite rampant “Egypt-o-mania” in the early nineteenth century, the notion of Jews writing in Egyptian was an unimaginable concept,13 and Joseph Smith was roundly criticized on this point by early Book of Mormon critics.14 In this respect, the Book of Mormon has aged better than its detractors.",
+      "kor": "19세기 초에 “애굽 열풍(Egypt-o-mania)”이 만연했음에도, 유대인들이 애굽어로 글을 썼다는 생각은 상상할 수 없는 개념이었고,13 조셉 스미스는 초기 몰몬경 비판자들에게 이 점에서 혹독한 비판을 받았다.14 이 점에서 몰몬경은 그 비판자들보다 세월을 더 잘 견뎌 왔다.",
+      "hash": "80c0672e356a829d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Despite rampant “Egypt-o-mania” in the early nineteenth century, the notion of Jews writing in Egyptian was an unimaginable concept,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "13",
+          "footnoteId": "fn13"
+        },
+        {
+          "type": "text",
+          "text": " and Joseph Smith was roundly criticized on this point by early Book of Mormon critics."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "14",
+          "footnoteId": "fn14"
+        },
+        {
+          "type": "text",
+          "text": " In this respect, the Book of Mormon has aged better than its detractors."
+        }
+      ],
+      "footnoteRefs": [
+        "13",
+        "14"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Several LDS researchers have explored the implications these Israelite hieratic texts have for the Book of Mormon. First, John S. Thompson in the 2004 volume Glimpses of Lehi’s Jerusalem, shows that many Egyptian scribes and teachers came to Canaan during the height of the New Kingdom’s power, suggesting that in Lehi’s day, “scribes having a knowledge of Egyptian had existed in the area for quite some time and had maintained a tradition of writing Egyptian.”15",
+      "kor": "여러 후기 성도 연구자들은 이러한 이스라엘인 히에라틱 문헌이 몰몬경에 갖는 함의를 탐구했다. 첫째, 존 S. 톰슨(John S. Thompson)은 2004년 저서 『리하이의 예루살렘 엿보기(Glimpses of Lehi’s Jerusalem)』에서 많은 애굽 서기와 교사들이 신왕국 세력의 절정기에 가나안으로 왔음을 보여 주며, 리하이 시대에 “애굽어를 아는 서기들이 그 지역에 오랫동안 존재해 왔고 애굽어로 글을 쓰는 전통을 유지해 왔다”고 시사한다.15",
+      "hash": "0f527bafae89999c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Several LDS researchers have explored the implications these Israelite hieratic texts have for the Book of Mormon. First, John S. Thompson in the 2004 volume "
+        },
+        {
+          "type": "emphasis",
+          "text": "Glimpses of Lehi’s Jerusalem"
+        },
+        {
+          "type": "text",
+          "text": ", shows that many Egyptian scribes and teachers came to Canaan during the height of the New Kingdom’s power, suggesting that in Lehi’s day, “scribes having a knowledge of Egyptian had existed in the area for quite some time and had maintained a tradition of writing Egyptian.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "15",
+          "footnoteId": "fn15"
+        }
+      ],
+      "footnoteRefs": [
+        "15"
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Second, as noted above, Calabro’s analysis pointing to a long standing scribal tradition teaching a “Judahite variety” of Egyptian writing dovetails nicely with Nephi’s statement about “the learning of the Jews and the language of the Egyptians” (1 Nephi 1:2).",
+      "kor": "둘째, 위에서 지적했듯이, 애굽 문자의 “유다식 변형”을 가르치는 오랜 서기 전통을 가리키는 칼라브로의 분석은 “유대인의 학문과 애굽인의 언어”에 대한 니파이의 진술(니파이일서 1장 2절)과 잘 맞아떨어진다.",
+      "hash": "3fe7ddee9eb43b5b",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Second, as noted above, Calabro’s analysis pointing to a long standing scribal tradition teaching a “Judahite variety” of Egyptian writing dovetails nicely with Nephi’s statement about “the "
+        },
+        {
+          "type": "emphasis",
+          "text": "learning "
+        },
+        {
+          "type": "text",
+          "text": "of the Jews and the "
+        },
+        {
+          "type": "emphasis",
+          "text": "language "
+        },
+        {
+          "type": "text",
+          "text": "of the Egyptians” ("
+        },
+        {
+          "type": "link",
+          "text": "1 Nephi 1:2",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/1-ne/1.2?lang=eng#p1",
+          "kind": "external"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 1:2",
+          "url": "https://www.churchofjesuschrist.org/scriptures/bofm/1-ne/1.2?lang=eng#p1",
+          "kind": "external"
+        }
+      ],
+      "id": "b16",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이일서 1장 2절의 교회 공식 한국어 본문 표현을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Third, Neal Rappleye has argued, based on Calabro’s findings, that both Nephi’s writing and script were principally Egyptian, with some Hebrew elements, such as Hebrew word order and scribal practices, mixed in.16",
+      "kor": "셋째, 닐 래플리(Neal Rappleye)는 칼라브로의 연구 결과를 근거로, 니파이의 글과 문자는 주로 애굽식이었고, 히브리어 어순과 서기 관행 같은 일부 히브리어 요소가 섞여 있었다고 주장했다.16",
+      "hash": "114358e0e00a386e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Third, Neal Rappleye has argued, based on Calabro’s findings, that both Nephi’s writing and script were principally Egyptian, with some Hebrew elements, such as Hebrew word order and scribal practices, mixed in."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "16",
+          "footnoteId": "fn16"
+        }
+      ],
+      "footnoteRefs": [
+        "16"
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Ricks and Tvedtnes concluded,",
+      "kor": "릭스와 트베트네스가 결론지었듯이,",
+      "hash": "25f5c166193eb3bb",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Ricks and Tvedtnes concluded,"
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "quote",
+      "eng": "The implication is clear: Scribes or students contemporary or nearly contemporary with Lehi were being trained in both Hebrew and Egyptian writing systems. The use of Egyptian script by Lehi’s descendants now becomes not only plausible, but perfectly reasonable in the light of archaeological discoveries made more than a century after Joseph Smith translated the Book of Mormon.17",
+      "kor": "그 함의는 분명하다. 리하이와 동시대이거나 거의 동시대인 서기나 학생들은 히브리어와 애굽어 문자 체계 모두로 훈련받고 있었다. 리하이의 후손들이 애굽 문자를 사용했다는 것은 이제 개연성이 있을 뿐 아니라, 조셉 스미스가 몰몬경을 번역한 지 한 세기가 넘은 뒤에 이루어진 고고학적 발견에 비추어 볼 때 전적으로 타당해진다.17",
+      "hash": "c95beb2337a56739",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The implication is clear: Scribes or students contemporary or nearly contemporary with Lehi were being trained in both Hebrew and Egyptian writing systems. The use of Egyptian script by Lehi’s descendants now becomes not only plausible, but perfectly reasonable in the light of archaeological discoveries made more than a century after Joseph Smith translated the Book of Mormon."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "17",
+          "footnoteId": "fn17"
+        }
+      ],
+      "footnoteRefs": [
+        "17"
+      ],
+      "id": "b19"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Philip J. King and Lawrence E. Stager, Life in Biblical Israe (Louisville, KY: Westminster John Knox Press, 2001), 311: “Documents from the kingdoms of both Israel and Judah … of the eighth and seventh centuries [BC] contain Egyptian hieratic signs (cursive hieroglyphics) and numerals;” curiously, those hieratic signs “had ceased to be used in Egypt after the tenth century [BC].” (brackets added)",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Life in Biblical Israe",
+          "url": "https://books.google.com/books?id=OtOhypZz_pEC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Stefan Wimmer, Palästiniches Hieratisch: Die Zahl- und Sonderzeichen in der althebräishen Schrift (Wiesbaden: Harraossowitz, 2008), 20.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "John A. Tvedtnes and Stephen D. Ricks, “Jewish and Other Semitic Texts Written in Egyptian Characters,” Journal of Book of Mormon Studies 5/2 (1996): 156–163; reprinted as “Semitic Texts Written in Egyptian Characters,” in Pressing Forward with the Book of Mormon, ed. John W. Welch and Melvin J. Thorne (Provo, UT: FARMS, 1999), 237–243.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Jewish and Other Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-jewish-and-other-semitic-texts-written-egyptian-characters",
+          "kind": "internal"
+        },
+        {
+          "text": "Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Tvedtnes and Ricks, “Semitic Texts Written in Egyptian Characters,” in Pressing Forward, 238: “a number of northwest Semitic texts are included in Egyptian magical papyri. These are mostly incantations that, instead of being translated from the original Semitic language into Egyptian, were merely transcribed in Egyptian hieratic.” The texts in question were written with what Albright termed the “Egyptian Syllabic Orthography,” using standard Egyptian symbols in combinations designed to transliterate Semitic words. In some cases, whole Semitic texts were written in Egyptian script. See Wolfgang Helck, “Asiatische Fremdworte im ägyptischen,” in Die Beziehungen ägyptens zu Vorderasien im 3. und 2. Jahrtausend v. Chr., 2nd ed. (Wiesbaden: Harrassowitz, 1971), 528–29.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Tvedtnes and Ricks, “Semitic Texts,” 239. They comment, “For years, Egyptologists struggled with the text but could make no sense of it. The letters were clear, but they did not form intelligible words in Egyptian. In 1944, Raymond Bowman of the University of Chicago realized that, while the script is Egyptian, the underlying language is Aramaic. … Here, then, we have a Bible passage, in its Aramaic translation, written in late Egyptian characters.” They reference Raymond A. Bowman, “An Aramaic Religious Text in Demotic Script,” Journal of Near Eastern Studies 3 (1944): 219–31.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Semitic Texts",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        },
+        {
+          "text": "An Aramaic Religious Text in Demotic Script",
+          "url": "http://www.jstor.org/stable/542994?seq=1#page_scan_tab_contents",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Tvedtnes and Ricks, “Semitic Texts,” 239.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Semitic Texts",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Tvedtnes and Ricks, “Semitic Texts,” 240–41. On one ostracon, intermixed with Egyptian measures and numbers is the Hebrew ʾălāph&icirc;m (“thousands”) and the Hebrew symbol for shekel (a weight measure). Tvedtnes and Ricks conclude, “At both Arad and Kadesh-Barnea, [Israel] there were, in addition to the ‘combination texts’ discussed, other ostraca written entirely in either Hebrew or Egyptian hieratic.”",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Semitic Texts",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "David Calabro, “The Hieratic Scribal Tradition in Preexilic Judah,” in Evolving Egypt: Innovation, Appropriation, and Reinterpretation in Ancient Egypt, BAR International Series 2397, ed. Kerry Muhlestein and John Gee (Oxford, Eng.: Archaeopress, 2012), 77.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Hieratic Scribal Tradition in Preexilic Judah",
+          "url": "http://www.academia.edu/8029642/The_Hieratic_Scribal_Tradition_in_Preexilic_Judah",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "Calabro, “The Hieratic Scribal Tradition,” 79.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Hieratic Scribal Tradition",
+          "url": "http://www.academia.edu/8029642/The_Hieratic_Scribal_Tradition_in_Preexilic_Judah",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn10",
+      "label": "10",
+      "eng": "Calabro, “The Hieratic Scribal Tradition,” 78.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Hieratic Scribal Tradition",
+          "url": "http://www.academia.edu/8029642/The_Hieratic_Scribal_Tradition_in_Preexilic_Judah",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn11",
+      "label": "11",
+      "eng": "Calabro, “The Hieratic Scribal Tradition,” 81.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Hieratic Scribal Tradition",
+          "url": "http://www.academia.edu/8029642/The_Hieratic_Scribal_Tradition_in_Preexilic_Judah",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn12",
+      "label": "12",
+      "eng": "Calabro, “The Hieratic Scribal Tradition,” 83.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Hieratic Scribal Tradition,” 83.",
+          "url": "http://www.academia.edu/8029642/The_Hieratic_Scribal_Tradition_in_Preexilic_Judah",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn13",
+      "label": "13",
+      "eng": "A search of Rick Grunder’s comprehensive Mormon Parallels: A Bibliographic Source (LaFayette, NY: Rick Grunder – Books, 2008) turns up five sources (on pp. 268, 270, 628, 774–775, and 1612) which he suggests could be the source of this idea. Two of these (pp. 628, 774–775) simply talk about Moses learning Egyptian while in Egypt, and the other three all describe a concept of prophetic writing (such as the Book of Revelation) being “hieroglyphic” in the sense of being highly “symbolic.” Yet, the writings of the Book of Mormon are strikingly lacking in the sorts of highly symbolic prophecies usually associated with this concept.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Mormon Parallels: A Bibliographic Source",
+          "url": "http://www.rickgrunder.com/parallels.htm",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn14",
+      "label": "14",
+      "eng": "Gimel, “Book of Mormon,” The Christian Watchman (Boston) 12/40 (October 7, 1831): “The plates were inscribed in the language of the Egyptians, see page 5. As Nephi was a descendant from Joseph, probably Smith would have us understand, that the Egyptian language was retained in the family of Joseph; of this, however, we have no evidence.” La Roy Sunderland, “Mormonism,” Zion’s Watchman (New York) 3/7 (February 17, 1838): “On p. 16 they say that the ‘records’ about which this book contains so much, were written in ‘the language of our fathers.’ Now, the language of Jacob and all his descendants, was Hebrew, but we have before shown, that the language in which this book professes to have been written, was ‘reformed Egyptian,’ a language which no person ever spake since the world was made.”",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn15",
+      "label": "15",
+      "eng": "John S. Thompson, “Lehi and Egypt,” in Glimpses of Lehi’s Jerusalem, ed. John W. Welch, David Rolph Seely, and Jo Ann H. Seely (Provo, UT: FARMS, 2004), 266–267; see also and Aaron P. Schade, “The Kingdom of Judah: Politics, Prophets, and Scribes in the Late Preexilic Period,” also in Glimpses of Lehi’s Jerusalem, 315–319.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi and Egypt",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-and-egypt",
+          "kind": "internal"
+        },
+        {
+          "text": "The Kingdom of Judah: Politics, Prophets, and Scribes in the Late Preexilic Period",
+          "url": "https://archive.bookofmormoncentral.org/content/kingdom-judah-politics-prophets-and-scribes-late-preexilic-period",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn16",
+      "label": "16",
+      "eng": "Neal Rappleye, “Learning Nephi’s Language: Creating a Context for 1 Nephi 1:2,” Interpreter: A Journal of Mormon Scripture 16 (2015): 151–159.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Learning Nephi’s Language: Creating a Context for 1 Nephi 1:2",
+          "url": "https://archive.bookofmormoncentral.org/content/learning-nephi%E2%80%99s-language-creating-context-1-nephi-12",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn17",
+      "label": "17",
+      "eng": "Tvedtnes and Ricks, “Semitic Texts,” 241.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Semitic Texts",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Neal Rappleye, “Learning Nephi’s Language: Creating a Context for 1 Nephi 1:2,” Interpreter: A Journal of Mormon Scripture 16 (2015): 151–159.",
+      "kor": "",
+      "hash": "711a597d1fded557",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Neal Rappleye, “"
+        },
+        {
+          "type": "link",
+          "text": "Learning Nephi’s Language: Creating a Context for 1 Nephi 1:2",
+          "url": "https://archive.bookofmormoncentral.org/content/learning-nephi%E2%80%99s-language-creating-context-1-nephi-12",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Interpreter: A Journal of Mormon Scripture"
+        },
+        {
+          "type": "text",
+          "text": " 16 (2015): 151–159."
+        }
+      ],
+      "links": [
+        {
+          "text": "Learning Nephi’s Language: Creating a Context for 1 Nephi 1:2",
+          "url": "https://archive.bookofmormoncentral.org/content/learning-nephi%E2%80%99s-language-creating-context-1-nephi-12",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John S. Thompson, “Lehi and Egypt,” in Glimpses of Lehi’s Jerusalem, ed. John W. Welch, David Rolph Seely, and Jo Ann H. Seely (Provo, UT: FARMS, 2004), 259–276.",
+      "kor": "",
+      "hash": "88229df9b57ed567",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John S. Thompson, “"
+        },
+        {
+          "type": "link",
+          "text": "Lehi and Egypt",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-and-egypt",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Glimpses of Lehi’s Jerusalem"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John W. Welch, David Rolph Seely, and Jo Ann H. Seely (Provo, UT: FARMS, 2004), 259–276."
+        }
+      ],
+      "links": [
+        {
+          "text": "Lehi and Egypt",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-and-egypt",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John A. Tvedtnes and Stephen D. Ricks, “Jewish and Other Semitic Texts Written in Egyptian Characters,” Journal of Book of Mormon Studies 5/2 (1996): 156–163; reprinted as “Semitic Texts Written in Egyptian Characters,” in Pressing Forward with the Book of Mormon, ed. John W. Welch and Melvin J. Thorne (Provo, UT: FARMS, 1999), 237–243.",
+      "kor": "",
+      "hash": "c4a956ae54d5aad4",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John A. Tvedtnes and Stephen D. Ricks, “"
+        },
+        {
+          "type": "link",
+          "text": "Jewish and Other Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-jewish-and-other-semitic-texts-written-egyptian-characters",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 5/2 (1996): 156–163; reprinted as “"
+        },
+        {
+          "type": "link",
+          "text": "Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Pressing Forward with the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John W. Welch and Melvin J. Thorne (Provo, UT: FARMS, 1999), 237–243."
+        }
+      ],
+      "links": [
+        {
+          "text": "Jewish and Other Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-jewish-and-other-semitic-texts-written-egyptian-characters",
+          "kind": "furtherReading"
+        },
+        {
+          "text": "Semitic Texts Written in Egyptian Characters",
+          "url": "https://archive.bookofmormoncentral.org/node/286",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

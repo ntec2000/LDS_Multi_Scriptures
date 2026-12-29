@@ -17,6 +17,20 @@
       "file": "evidence-1.json"
     },
     {
+      "id": "evidence-2",
+      "kind": "evidence",
+      "number": 2,
+      "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-earliest-manuscripts",
+      "sourceTitle": "Book of Mormon Evidence: Earliest Manuscripts",
+      "titleKo": "(최초의 원고들)",
+      "refs": [
+        "1-ne.13.29",
+        "alma.41.14"
+      ],
+      "status": "draft",
+      "file": "evidence-2.json"
+    },
+    {
       "id": "knowy-1",
       "kind": "knowy",
       "number": 1,
@@ -56,6 +70,20 @@
       ],
       "status": "draft",
       "file": "knowy-3.json"
+    },
+    {
+      "id": "knowy-4",
+      "kind": "knowy",
+      "number": 4,
+      "sourceUrl": "https://scripturecentral.org/knowhy/did-ancient-israelites-write-in-egyptian",
+      "sourceTitle": "Did Ancient Israelites Write in Egyptian?",
+      "titleKo": "(고대 이스라엘인들은 애굽어로 글을 썼는가?)",
+      "refs": [
+        "1-ne.1.2",
+        "morm.9.32"
+      ],
+      "status": "draft",
+      "file": "knowy-4.json"
     }
   ],
   "targets": [
