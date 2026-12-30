@@ -139,7 +139,8 @@ var LANGS=[
 
 // ── Fonts (첫 번째가 기본값, 10 options including Google Fonts) ──
 var FONTS=[
-  {id:'pre', n:'프리텐다드 (기본)', sample:'가나다 Abc', css:'Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif'},
+  {id:'freesentation', n:'프레젠테이션 (기본)', sample:'가나다 Abc', css:'Freesentation,Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif'},
+  {id:'pre', n:'프리텐다드', sample:'가나다 Abc', css:'Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif'},
   {id:'sys', n:'기기 글꼴 (System)',    sample:'가나다 Abc', css:'-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif'},
   {id:'nng', n:'나눔고딕',         sample:'가나다 Abc', css:'"Nanum Gothic","나눔고딕","Malgun Gothic",sans-serif'},
   {id:'nnm', n:'나눔명조',         sample:'가나다 Abc', css:'"Nanum Myeongjo","나눔명조",Georgia,serif'},
@@ -182,8 +183,8 @@ function loadSt(){
     var n=localStorage.getItem('lds_nt');if(n)S.nt=JSON.parse(n);
     var r=localStorage.getItem('lds_rc');if(r)S.rc=JSON.parse(r);
     var s=localStorage.getItem('lds_st');if(s)S.st=Object.assign({},S.st,JSON.parse(s));
-    // 옛 기본값 'sys'는 사용자가 고른 것이 아니므로 새 기본 글꼴로 바꾼다
-    if(S.st.ff==='sys'&&!S.st.ffSet)S.st.ff='pre';
+    // 사용자가 직접 고르지 않은 옛 기본값은 새 기본 글꼴로 전환한다
+    if((S.st.ff==='sys'||S.st.ff==='pre')&&!S.st.ffSet)S.st.ff='freesentation';
     var p=localStorage.getItem('lds_phl');if(p)S.phl=JSON.parse(p);
     loadLC();
   }catch(e){}
@@ -354,17 +355,6 @@ function applyFsDOM(){
 // HOME
 // ============================================================
 function buildHome(){
-  var rc='';
-  if(S.rc&&S.rc.length){
-    rc='<div class="sec-label">'+t('recent')+'</div><div class="quick-list">';
-    S.rc.slice(0,5).forEach(function(r){
-      rc+='<div class="q-item" onclick="openRC(\''+ea(r.k)+'\')">'+
-        '<img src="'+SCR_IMG[r.sid]+'" style="width:32px;height:42px;object-fit:cover;border-radius:3px;flex-shrink:0" onerror="this.style.display=\'none\'">'+
-        '<div class="qi-txt"><div class="qi-title">'+eh(r.t)+'</div><div class="qi-sub">'+eh(r.s)+'</div></div>'+
-        '<div class="qi-arrow">›</div></div>';
-    });
-    rc+='</div>';
-  }
   var SCRIPS=[
     {id:'bible-ot',kor:'구약전서',   eng:'Old Testament'},
     {id:'bible-nt',kor:'신약전서',   eng:'New Testament'},
@@ -386,7 +376,7 @@ function buildHome(){
     '<img src="assets/img/logo.png" style="width:44px;height:44px;object-fit:contain;border-radius:50%" onerror="this.style.display=\'none\'">'+
     '<div><div class="home-title">'+t('app_title')+'</div></div>'+
     '</div></div>'+
-    '<div class="sec-label">'+t('scriptures')+'</div>'+grid+(window.buildGuideCard?buildGuideCard():'')+rc;
+    '<div class="sec-label">'+t('scriptures')+'</div>'+grid+(window.buildGuideCard?buildGuideCard():'');
 }
 window.selSc=function(sid){S.sid=sid;navTo('books');};
 window.openRC=function(k){
@@ -472,7 +462,7 @@ function buildBooks(){
   (sec.books||[]).forEach(function(b){
     var bn=bookNames(b);
     var cc=b.chapter_count||1;
-    html+='<button class="bk-card" onclick="selBook(\''+ea(b.id)+'\')">'+
+    html+='<button class="bk-card'+(lastPosition(null,S.sid)?.bid===b.id?' last-read':'')+'" onclick="selBook(\''+ea(b.id)+'\')">'+
       '<div class="bk-name">'+eh(bn.p)+'</div>'+
       (bn.s?'<div class="bk-eng">'+eh(bn.s)+'</div>':'')+
       (cc>1?'<div class="bk-cnt">'+cc+t('ch_unit')+'</div>':'')+
@@ -503,7 +493,7 @@ function buildChs(){
   html+='<div class="ch-grid">';
   for(var i=1;i<=nch;i++){
     var hasBm=S.bm.some(function(bm){return bm.bid===b.id&&String(bm.ch)===String(i);});
-    html+='<button class="ch-btn'+(hasBm?' bm':'')+'" onclick="selCh('+i+')">'+i+'</button>';
+    html+='<button class="ch-btn'+(lastPosition(b.id)?.ch===i?' last-read':'')+(hasBm?' bm':'')+'" onclick="selCh('+i+')">'+i+'</button>';
   }
   return html+'</div>';
 }
@@ -526,7 +516,7 @@ function buildVsel(){
     html+='<div style="padding:6px 16px 4px;font-size:12px;color:var(--fg3)">절 바로 이동</div>';
     html+='<div class="ch-grid">';
     for(var i=1;i<=cnt;i++){
-      html+='<button class="ch-btn" onclick="selVerse('+i+')">'+i+'</button>';
+      html+='<button class="ch-btn'+(lastPosition(b.id,S.sid,S.ch)?.vn===i?' last-read':'')+'" onclick="selVerse('+i+')">'+i+'</button>';
     }
     html+='</div>';
   }
@@ -546,6 +536,8 @@ window.selVerse=function(vn){
   }
   doLoadCD(bid,ch,function(v1,v2){
     S.vs={l1:v1,l2:v2};
+    S.pendingVerse=vn||lastPosition(bid,S.sid,ch)?.vn||1;
+    vn=S.pendingVerse;
     addRC(S.sid,S.book,ch);
     navTo('cv');
     if(vn>0){
@@ -990,6 +982,7 @@ function canNext(){if(!S.book)return false;var cc=S.book.chapter_count||1;return
 
 function initCV(){
   var vc=document.getElementById('vc');if(!vc)return;
+  trackPosition(vc);
   var sx=0,sy=0,locked=false;
   vc.addEventListener('touchstart',function(e){if(e.touches.length===1){sx=e.touches[0].clientX;sy=e.touches[0].clientY;locked=false;}},{passive:true});
   vc.addEventListener('touchend',function(e){
@@ -1361,7 +1354,8 @@ window.openSR=function(i){
 // ============================================================
 // SETTINGS
 // ============================================================
-function mkLOpts(sel){return LANGS.map(function(l){return'<option value="'+l.c+'"'+(l.c===sel?' selected':'')+'>'+l.n+'</option>';}).join('');}
+var LANG_FLAGS={kor:'🇰🇷',eng:'🇺🇸',jpn:'🇯🇵',zhs:'🇨🇳',zho:'🇹🇼',tha:'🇹🇭',vie:'🇻🇳',ind:'🇮🇩',msa:'🇲🇾',tgl:'🇵🇭',spa:'🇪🇸',por:'🇵🇹',fra:'🇫🇷',deu:'🇩🇪',ita:'🇮🇹',nld:'🇳🇱',pol:'🇵🇱',ukr:'🇺🇦',rus:'🇷🇺',hun:'🇭🇺',ron:'🇷🇴',ces:'🇨🇿',slk:'🇸🇰',slv:'🇸🇮',hrv:'🇭🇷',bul:'🇧🇬',dan:'🇩🇰',nor:'🇳🇴',swe:'🇸🇪',fin:'🇫🇮',ell:'🇬🇷',afr:'🇿🇦',mri:'🇳🇿',smo:'🇼🇸',tpi:'🇵🇬',ara:'🇸🇦',cat:'🏴',ceb:'🇵🇭'};
+function mkLOpts(sel){return LANGS.map(function(l){return'<option value="'+l.c+'"'+(l.c===sel?' selected':'')+'>'+((LANG_FLAGS[l.c]||'🌐')+' '+l.n)+'</option>';}).join('');}
 var _tL1=null,_tL2=null;
 window.tmpL1=function(v){_tL1=v;};
 window.tmpL2=function(v){_tL2=v;};
@@ -1550,6 +1544,11 @@ window.openHL=function(k){
 };
 
 function buildHistory(){
+  var rows=Object.values(S.reading||{}).sort((a,b)=>b.ts-a.ts);
+  if(rows.length)return '<div class="s-head">'+t('history')+'</div>'+rows.map(function(r){
+    var book=getSection(r.sid)?.books.find(b=>b.id===r.bid);
+    return book?'<button class="bnh-item" style="width:100%;color:inherit;background:transparent" onclick="openHL(\''+ea(r.bid+'__'+r.ch+'__'+r.vn)+'\')">'+eh(new Date(r.ts).toLocaleDateString()+' · '+bookNames(book).p+' '+r.ch+':'+r.vn)+'</button>':'';
+  }).join('');
   var html='<div class="s-head"><span class="s-head-title">🕐 '+t('history')+'</span></div>';
   if(!S.rc||!S.rc.length)return html+'<div class="empty"><div class="empty-icon">🕐</div><div class="empty-txt">'+t('hist_empty')+'</div></div>';
   html+='<div>';
@@ -1587,7 +1586,7 @@ function buildAbout(){
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
     '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">버전 3.2.8</div>'+
+    '<div class="about-ver">버전 3.2.9</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+

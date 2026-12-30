@@ -494,7 +494,7 @@
     else host.insertAdjacentHTML('afterend', '<div style="margin:12px 16px"></div>'),
       host.nextSibling.appendChild(card);
   }
-  function refresh() { sidebarItem(); homeCard(); }
+  function refresh() { sidebarItem(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refresh);
   else refresh();
   if (root.MutationObserver) {

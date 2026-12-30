@@ -366,6 +366,20 @@
     return pageCache[key];
   }
   function readPage(path, lang) {
+    var toc=window.LDS_TOC && window.LDS_TOC[path];
+    if(toc && toc[lang]){
+      var parts={},order=[];
+      toc[lang].forEach(function(r){parts[r[0]]={text:r[1],img:r[2],sec:r[3]};order.push(r[0]);});
+      return Promise.resolve({doc:false,parts:parts,order:order,lang:lang});
+    }
+    if(toc && (/\/group-\d+$/.test(path)||path==='/study/manual/jesus-the-christ'))return Promise.reject(new Error('unavailable'));
+    if(/^\/study\/(general-conference\/\d{4}\/\d{2}\/|manual\/(come-follow-me-for-home-and-church-|jesus-the-christ\/))/.test(path)){
+      return fetchPageHtml(path,lang).then(function(html){
+        var page=parsePage(html,lang,path);
+        if(!usablePage(page,path))throw new Error('empty');
+        return page;
+      }).catch(function(){return fetchStoredPage(path,lang);});
+    }
     return fetchStoredPage(path, lang).then(function (page) {
       if (!usablePage(page, path)) throw new Error('stored-empty');
       if (!isStoredTocDoc(page)) return page;
@@ -405,6 +419,9 @@
   window.ldsLoadLibrarySlot = loadPageSlot;
   /* 제1 자리부터 차례로 불러와 대체 언어가 서로 겹치지 않게 한다 */
   function loadPagePair(path, pair) {
+    if(/^\/study\/manual\/jesus-the-christ(?:\/|$)/.test(path)){
+      return loadPage(path,'eng').then(function(page){return [{page:page,lang:'eng'},null];},function(){return [null,null];});
+    }
     /* 제2 언어를 꺼 두면 제1 언어만 읽는다 */
     if (window.S && S.st && S.st.sl2 === false) {
       return loadPageSlot(path, pair[0], null).then(function (first) { return [first, null]; });
@@ -445,6 +462,12 @@
     var main = tpl.content.querySelector('main') || tpl.content;
     var article = main.querySelector('article[data-content-type][data-uri]');
     var root = article || main;
+    var videoParts = [];
+    root.querySelectorAll('iframe[src],a[href]').forEach(function (el) {
+      var src = el.getAttribute('src') || el.getAttribute('href') || '';
+      var vm = src.match(/(?:youtube\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i);
+      if (vm) videoParts.push(vm[1]);
+    });
     var parts = {}, order = [], links = [], cards = {};
     root.querySelectorAll('nav[data-testid="breadcrumbs"],nav[aria-label],script,style,noscript,form,iframe,svg,.inlineFootnotes,.study-notes,a.note-ref,sup.marker' +
       (article ? '' : ',header,footer'))
@@ -480,7 +503,7 @@
       if (p && p !== '/study' && p !== currentPath &&
           !(currentPath && currentPath.indexOf(p + '/') === 0)) tocLinks[p] = true;
     });
-    if (Object.keys(tocLinks).length >= 3) return listOf(root);
+    if (!article && Object.keys(tocLinks).length >= 3) return listOf(root);
     /* 본문 판정: article 안쪽만이 아니라 main 전체의 문단을 모은다.
        옛 판정은 article+p[id]가 없으면 링크 목록으로 떨어져 본문이 안 나왔다. */
     var seq = {}, i = 0, longText = 0;
@@ -496,7 +519,12 @@
       order.push(id);
     });
     if ((article && order.length >= 2) || longText >= 2 || order.length >= 6) {
-      return { doc: true, parts: parts, order: order, cards: cards, lang: lang };
+      var poster=tpl.content.querySelector('meta[property="og:image"]');
+      var image=poster && poster.getAttribute('content') || '';
+      var streams=html.match(/https:\/\/binary-lookup\.churchofjesuschrist\.org\/v1\/assets\/[a-z0-9_-]+\/(?:360|720|1080)\/default\.mp4/gi)||[];
+      return {doc:true,parts:parts,order:order,cards:cards,lang:lang,
+        poster:/^https:\/\/(?:www|assets)\.churchofjesuschrist\.org\/imgs\//.test(image)?image:'',
+        movie:streams.find(x=>x.includes('/720/'))||streams[0],youtube:videoParts[0]};
     }
     return listOf(root);
   }
@@ -525,17 +553,20 @@
     return rows;
   }
   window.ldsPairParagraphs = pairParagraphs;
-  function officialLink(path, lang, label) {
-    return '<a class="lib-official" href="' + esc(SITE + path + '?lang=' + encodeURIComponent(lang)) +
-      '" target="_blank" rel="noopener noreferrer">' +
-      esc(label) + ' (' + esc(lang) + ') ↗</a>';
-  }
   function catPath(c) { return c[0] === 'notes' ? '/notes' : '/study/' + c[0]; }
   function bindLibCards(scope) {
     if (!scope || !scope.querySelectorAll) return;
+    scope.querySelectorAll('img').forEach(function(img){
+      img.addEventListener('error',function(){img.hidden=true;},{once:true});
+    });
     scope.querySelectorAll('[data-lib-open]').forEach(function (el) {
       el.addEventListener('click', function () {
         window.ldsFinalLibPath(el.getAttribute('data-lib-open'), el.getAttribute('data-lib-name') || '');
+      });
+    });
+    scope.querySelectorAll('[data-video-url]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        if (window.libGo) libGo('web', el.getAttribute('data-video-url'), el.getAttribute('aria-label') || 'Video');
       });
     });
   }
@@ -550,7 +581,7 @@
         '<span class="lib-cover-fallback" aria-hidden="true">✦</span></span>' +
         '<span class="lib-ttl" data-lib-title="' + esc(catPath(c)) + '">' + esc(catLabel(c, pair[0])) + '</span></button>';
     });
-    h += '</div>' + officialLink('/study', pair[0], tx('lib')) + officialLink('/study', pair[1], tx('lib')) + '</div>';
+    h += '</div></div>';
     screen.innerHTML = h;
     bindLibCards(screen);
     /* 공식 자료실 첫 화면에서 표지 그림 주소를 읽어 각 카드에 넣는다 */
@@ -610,6 +641,12 @@
       var fellBack = slots.some(function (slot) { return slot && slot.fallback; });
       if (stillHere ? !stillHere() : (!window.S || S.nav !== 'lib' || S._libTok !== tok)) return;
       var main = pages[0] || pages[1];
+      if(path==='/study/jesus-christ' && main && !main.doc){
+        var book='/study/manual/jesus-the-christ';
+        var eng=window.LDS_LIBRARY_DATA?.['study__jesus-christ'];
+        var item=eng?.pages?.eng?.parts[book];
+        if(item && !main.parts[book])main=Object.assign({},main,{order:main.order.concat(book),parts:Object.assign({},main.parts,{[book]:item})});
+      }
       var other = (pages[0] && pages[1] && pages[1].doc === main.doc) ? pages[1] : null;
       if (!main) {
         /* 앱 안에서는 CORS 안내·링크만 있는 화면을 절대 보여 주지 않는다.
@@ -621,7 +658,6 @@
           return;
         }
         screen.innerHTML = '<div class="lib-wrap"><p style="line-height:1.7">' + esc(tx('webNote')) + '</p>' +
-          officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) +
           '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button></div>';
         return;
       }
@@ -632,12 +668,21 @@
       if (fellBack) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('fallbackLang')) + '</p>';
       if (!other && S.st.sl2 !== false) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('oneLang')) + '</p>';
       if (main.doc) {
+        var media=main.youtube||main.movie?main:(other||main);
+        var poster=main.poster||media.poster||'';
+        if(media.youtube)h+='<iframe class="hero-media" title="YouTube" allowfullscreen src="https://www.youtube-nocookie.com/embed/'+esc(media.youtube)+'"></iframe>';
+        else if(media.movie && path.includes('/general-conference/'))h+='<video class="hero-media" controls playsinline preload="none" poster="'+esc(poster)+'" src="'+esc(media.movie)+'"></video>';
+        else if(poster && path.includes('come-follow-me'))h+='<img class="hero-media" alt="" src="'+esc(poster)+'">';
         var code = function (l) { return l === 'kor' ? 'ko' : l === 'eng' ? 'en' : l; };
         var mainLang = code(pages[0] ? actual[0] : actual[1]), otherLang = code(actual[1]);
         var rows = other ? pairParagraphs(main, other) : main.order.map(function (id) { return [id, null]; });
         rows.forEach(function (row) {
           var p = row[0] && main.parts[row[0]], q = row[1] && other.parts[row[1]];
           if (p) {
+            if (p.video) {
+              h += '<button type="button" class="lib-video-card" data-video-url="https://www.youtube.com/embed/' + esc(p.video) + '?autoplay=1"><img loading="lazy" src="https://i.ytimg.com/vi/' + esc(p.video) + '/hqdefault.jpg" alt=""><span class="lib-video-play">▶</span></button>';
+              return;
+            }
             var tag = /^h[1-6]$/.test(p.tag) ? p.tag : 'p';
             h += '<' + tag + ' lang="' + esc(mainLang) + '">' + esc(p.text) + '</' + tag + '>';
           }
@@ -654,7 +699,20 @@
             ? '<span style="display:block;color:var(--c-l2,#6B3E1F);font-weight:400;font-size:.9em;margin-top:3px">' + esc(q.text) + '</span>' : '';
         };
         var sectioned = main.order.some(function (p) { return main.parts[p].sec; });
-        if (withImg.length >= 3 && !sectioned) {
+        if(withImg.length && (/come-follow-me|general-conference/.test(path))){
+          var section='';
+          h+='<div class="lesson-grid">';
+          visible.forEach(function(p){
+            var item=main.parts[p];
+            if(item.sec && section!==item.sec && !path.includes('/group-')){
+              section=item.sec;h+='<strong style="grid-column:1/-1">'+esc(section)+'</strong>';
+            }
+            h+='<button type="button" data-lib-open="'+esc(p)+'" data-lib-name="'+esc(item.text)+'">'+
+              (item.img?'<img loading="lazy" alt="" src="'+esc(item.img)+'">':'')+
+              '<span>'+esc(item.text)+'</span>'+secondTitle(p)+'</button>';
+          });
+          h+='</div>';
+        } else if (withImg.length >= 3 && !sectioned) {
           h += '<div class="lib-grid">';
           visible.forEach(function (p) {
             h += '<button type="button" class="lib-card" data-lib-open="' + esc(p) +
@@ -676,7 +734,7 @@
           h += '</div>';
         }
       }
-      h += officialLink(path, pair[0], tx('lib')) + officialLink(path, pair[1], tx('lib')) + '</div>';
+      h += '</div>';
       screen.innerHTML = h;
       bindLibCards(screen);
       if (window.ldsApplyScreenZoom) window.ldsApplyScreenZoom();
