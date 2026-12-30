@@ -122,7 +122,7 @@ check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "'
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
 check('body detection not article-only', finalJs.includes('longText >= 2'));
-check('bottom bar centered, compact landscape layout', index.includes('--nav-h:56px') && index.includes('--nav-h:48px') &&
+check('bottom bar 3.1.5 height 52px, compact landscape layout', index.includes('#app{--top-h:56px;--nav-h:52px}') && index.includes('--nav-h:48px') &&
   index.replace(/\r/g,'').includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
   !index.includes('safe-area-inset-bottom), 10px'));
 const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');

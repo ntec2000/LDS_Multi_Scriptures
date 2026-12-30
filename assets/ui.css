@@ -290,3 +290,5 @@ body.dark #lp-ov .lp-ok{background:var(--primary2);border-color:var(--primary2)}
 #screen{scroll-padding-block:12px 30px}
 #nm,#phl-modal,#lp-ov .lp-box{max-height:96%;overflow:auto;overscroll-behavior:contain}
 @media(max-height:480px){#nm .nm-colors{margin-bottom:8px}#nm-ta{min-height:72px;height:18vh}#lp-ov .lp-btns{margin-top:10px}}
+#lib-doc .lesson-grid button>span,.lesson-grid button>span{padding:10px 10px 0;font-size:14.5px;font-weight:600;color:var(--fg)}
+.lesson-grid button>span+span{padding-top:2px;font-size:13px!important;font-weight:400!important;color:var(--c-l2,#6B3E1F)}
