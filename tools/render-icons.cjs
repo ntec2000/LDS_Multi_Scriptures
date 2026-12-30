@@ -10,7 +10,8 @@ const outputs = {'icons/icon-512.png':512,'icons/icon-512-maskable.png':512,
 });
 (async()=>{
   for(const [file,size] of Object.entries(outputs)){
-    const source=file.includes('maskable')?svg.replace('<use href','<g transform="translate(36 36) scale(.86)"><use href').replace('</svg>','</g></svg>'):svg;
+    const source=file.includes('maskable')?svg.replace('<g id="art">','<g id="art" transform="translate(36 36) scale(.86)">'):svg;
     await sharp(Buffer.from(source),{density:288}).resize(size,size).ensureAlpha().png().toFile(file);
   }
+  await sharp('docs/play-store/images/feature-graphic-1024x500.svg').removeAlpha().png().toFile('store/feature-graphic-1024x500.png');
 })();

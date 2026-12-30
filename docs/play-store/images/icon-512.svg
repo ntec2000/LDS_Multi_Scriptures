@@ -1,8 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="96" fill="#1f3a5f"/>
-<path d="M256 140c-34-26-78-34-124-28v252c46-6 90 2 124 28 34-26 78-34 124-28V112c-46-6-90 2-124 28z" fill="#f7f2e7"/>
-<path d="M256 140v252" stroke="#1f3a5f" stroke-width="10"/>
-<g stroke="#8aa0b8" stroke-width="12" stroke-linecap="round">
-<path d="M164 176h60M164 216h60M164 256h60M288 176h60M288 216h60M288 256h60"/></g>
-<text x="256" y="452" text-anchor="middle" font-family="sans-serif" font-size="44" fill="#ffffff">다국어 경전</text>
+<defs>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#113d65"/><stop offset="1" stop-color="#041735"/></linearGradient>
+ <linearGradient id="gold" x2=".18" y2="1"><stop stop-color="#fff1b6"/><stop offset=".6" stop-color="#f2c474"/><stop offset="1" stop-color="#c48e40"/></linearGradient>
+ <linearGradient id="paper"><stop stop-color="#f7e6c3"/><stop offset=".45" stop-color="#fffdf4"/><stop offset="1" stop-color="#eddbb6"/></linearGradient>
+ <path id="leaf" d="M96 276Q173 262 249 310V411Q186 369 96 374Z"/>
+ <path id="binding" d="M74 302V394Q178 386 254 429" fill="none" stroke="url(#gold)" stroke-width="12"/>
+ <path id="wing" d="M130 251V208L143 185L153 129L163 185L176 208V252L184 254V179L196 156L205 99L215 156L227 179V271Q180 252 130 251Z"/>
+</defs>
+<rect width="512" height="512" fill="url(#ink)"/>
+<g id="art">
+ <g fill="url(#gold)">
+  <use href="#wing"/><use href="#wing" transform="translate(512 0) scale(-1 1)"/>
+  <path d="M235 275V148L247 122L256 63L265 122L277 148V275L256 287Z"/>
+ </g>
+ <path d="M153 224V243M205 199V246M256 165V259M307 199V246M359 224V243" stroke="#103354" stroke-width="10" stroke-linecap="round"/>
+ <g fill="url(#paper)"><use href="#leaf"/><use href="#leaf" transform="translate(512 0) scale(-1 1)"/></g>
+ <use href="#binding"/><use href="#binding" transform="translate(512 0) scale(-1 1)"/>
+</g>
 </svg>

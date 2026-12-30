@@ -82,16 +82,16 @@
   var GUIDE = { kor:'설치·사용 안내', eng:'Install & User Guide', jpn:'インストール・使い方' };
   window.openGuideDoc = function(){
     if(window.closeSidebar) closeSidebar();
-    var lang = ({kor:'ko',eng:'en',jpn:'ja'})[ui()] || 'en';
+    var lang = guideLocales[S.st.l1] || guideLocales[ui()] || "en";
     var u; try{ u = new URL('install.html#lang=' + lang, location.href).href; }catch(e){ u = 'install.html#lang=' + lang; }
-    if(window.libGo) libGo('web', u, GUIDE[ui()] || GUIDE.eng);
+    if(window.libGo) libGo('web', u, t('guide_doc'));
   };
   function addGuideItem(){
     if(document.getElementById('sb-guide')) return;
     var nav = document.getElementById('sb-nav'); if(!nav) return;
     var b = document.createElement('button');
     b.className = 'sb-item'; b.id = 'sb-guide'; b.setAttribute('onclick', 'openGuideDoc()');
-    b.innerHTML = '<span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14"/></svg></span><span data-ui="guide_doc">' + (GUIDE[ui()] || GUIDE.eng) + '</span>';
+    b.innerHTML = '<span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14"/></svg></span><span data-ui="guide_doc">' + (t('guide_doc')) + '</span>';
     var about = nav.querySelector('.sb-item[onclick="sbGo(\'about\')"]');
     nav.insertBefore(b, about || null);
   }

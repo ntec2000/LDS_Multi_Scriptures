@@ -1,16 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
 <defs>
- <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#163e69"/><stop offset="1" stop-color="#061c39"/></linearGradient>
- <linearGradient id="gold" x2=".8" y2=".6"><stop stop-color="#ffeab1"/><stop offset="1" stop-color="#d9a854"/></linearGradient>
- <linearGradient id="paper"><stop stop-color="#fffcf4"/><stop offset=".72" stop-color="#fff4d9"/><stop offset="1" stop-color="#ebcd93"/></linearGradient>
- <g id="page">
- <path fill="url(#gold)" d="M76 202l16 5v141q84-3 161 46l3 9Q170 365 76 372Z"/>
- <path fill="url(#paper)" d="M110 167q77 4 137 58v152q-55-41-137-46Z"/>
- </g>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#113d65"/><stop offset="1" stop-color="#041735"/></linearGradient>
+ <linearGradient id="gold" x2=".18" y2="1"><stop stop-color="#fff1b6"/><stop offset=".6" stop-color="#f2c474"/><stop offset="1" stop-color="#c48e40"/></linearGradient>
+ <linearGradient id="paper"><stop stop-color="#f7e6c3"/><stop offset=".45" stop-color="#fffdf4"/><stop offset="1" stop-color="#eddbb6"/></linearGradient>
+ <path id="leaf" d="M96 276Q173 262 249 310V411Q186 369 96 374Z"/>
+ <path id="binding" d="M74 302V394Q178 386 254 429" fill="none" stroke="url(#gold)" stroke-width="12"/>
+ <path id="wing" d="M130 251V208L143 185L153 129L163 185L176 208V252L184 254V179L196 156L205 99L215 156L227 179V271Q180 252 130 251Z"/>
 </defs>
-<path fill="url(#ink)" d="M0 0h512v512H0z"/>
-<use href="#page" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#page"/>
-<use transform="translate(512 0) scale(-1 1)" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#page"/>
-<path fill="url(#gold)" d="M256 76c10 52 15 58 59 68-44 9-50 16-59 60-9-44-15-51-59-60 44-10 49-16 59-68Z"/>
-<path fill="#af7529" d="M338 185q12-4 24-7v90l-12-8-12 16Z"/>
+<rect width="512" height="512" fill="url(#ink)"/>
+<g id="art">
+ <g fill="url(#gold)">
+  <use href="#wing"/><use href="#wing" transform="translate(512 0) scale(-1 1)"/>
+  <path d="M235 275V148L247 122L256 63L265 122L277 148V275L256 287Z"/>
+ </g>
+ <path d="M153 224V243M205 199V246M256 165V259M307 199V246M359 224V243" stroke="#103354" stroke-width="10" stroke-linecap="round"/>
+ <g fill="url(#paper)"><use href="#leaf"/><use href="#leaf" transform="translate(512 0) scale(-1 1)"/></g>
+ <use href="#binding"/><use href="#binding" transform="translate(512 0) scale(-1 1)"/>
+</g>
 </svg>

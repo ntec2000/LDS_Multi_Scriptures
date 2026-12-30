@@ -1,6 +1,6 @@
 (function(){
   'use strict';
-  function L(ko,en){return S.st.ui==='eng'?en:ko;}
+  function L(ko,en){return S.st.ui==='kor'?ko:en;}
   var timer,run=0,page=0,busy=false,scope='all',recent=[];
   try{recent=JSON.parse(localStorage.getItem('lds-search-recent')||'[]');if(!Array.isArray(recent))recent=[];recent=recent.filter(function(x){return typeof x==='string';}).slice(0,8);}catch(e){}
   function recentButtons(){

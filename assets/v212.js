@@ -376,17 +376,17 @@ function T(k){ try{return window.t?window.t(k):k;}catch(e){return k;} }
     ov.id='lp-ov';ov.className='lp-ov';
     ov.onclick=function(e){if(e.target===ov)window.closeLangPicker();};
     ov.innerHTML='<div class="lp-box">'+
-      '<div class="lp-ttl">'+_L('언어 선택','Language','言語選択')+'</div>'+
-      '<label class="lp-lbl" for="lp-l1">'+_L('주 언어','Primary language','主言語')+'</label>'+
+      '<div class="lp-ttl">'+t('lang')+'</div>'+
+      '<label class="lp-lbl" for="lp-l1">'+t('lang1')+'</label>'+
       '<select id="lp-l1" class="lp-sel">'+opts(L1)+'</select>'+
-      '<div class="lp-tgrow"><span class="lp-lbl2" id="lp-secondary">'+_L('보조 언어 함께 보기','Show secondary language','副言語を併記')+'</span>'+
+      '<div class="lp-tgrow"><span class="lp-lbl2" id="lp-secondary">'+t('lang2_show')+'</span>'+
         '<button id="lp-sl2" role="switch" aria-labelledby="lp-secondary" aria-checked="'+SL2+'"  class="lp-tgl'+(SL2?' on':'')+'" onclick="lpTogSL2(this)"></button></div>'+
       '<div id="lp-l2wrap" style="'+(SL2?'':'display:none')+'">'+
-        '<label class="lp-lbl" for="lp-l2">'+_L('보조 언어','Secondary language','副言語')+'</label>'+
+        '<label class="lp-lbl" for="lp-l2">'+t('lang2')+'</label>'+
         '<select id="lp-l2" class="lp-sel">'+opts(L2)+'</select></div>'+
       '<div class="lp-btns">'+
-        '<button class="lp-cancel" onclick="closeLangPicker()">'+_L('취소','Cancel','キャンセル')+'</button>'+
-        '<button class="lp-ok" onclick="lpApply()">'+_L('적용','Apply','適用')+'</button>'+
+        '<button class="lp-cancel" onclick="closeLangPicker()">'+t('close')+'</button>'+
+        '<button class="lp-ok" onclick="lpApply()">'+t('apply')+'</button>'+
       '</div></div>';
     document.body.appendChild(ov);
   };

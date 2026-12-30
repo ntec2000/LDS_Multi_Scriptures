@@ -824,7 +824,7 @@
 
   /* 설치·사용 안내는 앱에 포함된 HTML과 웹에서 같은 파일을 쓴다. */
   function installGuideHtml() {
-    var lang=({kor:'ko',eng:'en',jpn:'ja'})[S.st.ui]||'en';
+    var lang=guideLocales[S.st.l1]||guideLocales[S.st.ui]||"en";
     var theme=['dark','sepia'].includes(S.st.theme)?S.st.theme:'light';
     return '<iframe id="install-guide" title="'+esc(t('guide_doc'))+'" style="display:block;border:0;width:100%;height:100%" src="./install.html#lang='+lang+'&amp;theme='+theme+'"></iframe>';
   }

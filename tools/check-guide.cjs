@@ -10,9 +10,17 @@ const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
  await p.route('https://**',r=>r.abort());
  await p.goto(require('url').pathToFileURL(process.cwd()+'/index.html').href);
  await p.waitForSelector('.sc-img-card');
- for(const [ui,lang,w,h] of [['kor','ko',360,740],['eng','en',320,600],['jpn','ja',740,360]]){
+ const report=await p.evaluate(()=>{
+   window.Android={};
+   openLangPicker();
+   const ids=Array.from(document.querySelectorAll('#lp-l1 option'),x=>x.value);
+   closeLangPicker();
+   return [ids.length,new Set(ids).size,buildShare().includes(distribution.android),distribution.play,LANGS.filter(x=>UI_STRINGS[x.c]).length];
+ });
+ assert.deepEqual(report,[158,158,true,false,9]);
+ for(const [ui,lang,w,h] of [['kor','ko',360,740],['eng','en',320,600],['jpn','ja',740,360],["spa","es",360,740],["por","pt",360,740],["fra","fr",360,740],["deu","de",360,740],["zhs","zh-Hans",360,740],["zho","zh-Hant",360,740]]){
  await p.setViewportSize({width:w,height:h});
- await p.evaluate(ui=>{S.st.ui=ui;applyUI();toggleSidebar()},ui);
+ await p.evaluate(ui=>{S.st.ui=ui;S.st.l1=ui;applyUI();toggleSidebar()},ui);
  await p.click('#sb-guide');
  const f=p.frameLocator('#install-guide');
  await f.locator('h1').waitFor();
@@ -35,6 +43,7 @@ const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
  }
  await f.locator('#next').click();
  await p.waitForTimeout(320);
+ assert.match(await f.locator('article a').getAttribute('href'),/^https:\/\/github.com\/ntec2000\/LDS_Multi_Scriptures\/releases\/tag\//);
  if(process.env.READER_SHOTS)await p.screenshot({path:process.env.READER_SHOTS+'/tour-'+lang+'.png'});
  await f.locator('#contents').click();
  assert.equal(await f.locator('#list button').count(),19);

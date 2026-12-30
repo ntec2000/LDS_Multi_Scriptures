@@ -7,6 +7,7 @@ var FONT_CACHE = 'lds-fonts-v1';
 var CORE = ['assets/reading-position.js','assets/library-toc.js',
   './', 'index.html', 'manifest.webmanifest',
   'assets/data.js', 'assets/hymns_override.js', 'assets/app.js',
+  'assets/distribution.js','assets/locales.js',
   'assets/v211.js', 'assets/v212.js', 'assets/v217.js', 'assets/v300.js', 'assets/v310.js',
   'assets/chapter-meta.js', 'assets/audio-index.js', 'assets/library-data.js', 'assets/library-data-2.js', 'assets/library-data-3.js', 'assets/library-data-4.js', 'assets/v315-final.js', 'assets/doctrinal-mastery.js', 'assets/search-core.js', 'assets/search-update.js',
   'assets/p0-study.js', 'assets/memorize.js', 'assets/platform.js',

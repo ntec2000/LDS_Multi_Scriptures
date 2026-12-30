@@ -233,7 +233,7 @@ function applyTheme(){
   document.body.style.filter=S.st.br!==1?'brightness('+S.st.br+')':'';
 }
 function applyUI(){
-  var locale=S.st.ui==='eng'?1:S.st.ui==='jpn'?2:0;
+  var locale=S.st.ui==='kor'?0:S.st.ui==='jpn'?2:1;
   function label(selector,words,attr){
     document.querySelectorAll(selector).forEach(function(el){
       if(attr)el.setAttribute(attr,words[locale]);else el.textContent=words[locale];
@@ -252,7 +252,7 @@ function applyUI(){
   ['.cp-grid .cd','.nm-colors .nc-dot'].forEach(function(sel){
     document.querySelectorAll(sel).forEach(function(el,i){el.setAttribute('aria-label',names[i]);el.title=names[i];});
   });
-  var labels={kor:['읽기','내 기록','설정','성구 익히기'],eng:['Read','My records','Settings','Memorize'],jpn:['読む','記録','設定','聖句の暗記']}[S.st.ui]||[];
+  var labels={kor:['읽기','내 기록','설정','성구 익히기'],eng:['Read','My records','Settings','Memorize'],jpn:['読む','記録','設定','聖句の暗記']}[S.st.ui]||UI_STRINGS[S.st.ui]?.sections||[];
   document.querySelectorAll('#sb-nav .sb-sec,#mem-sb span:nth-child(2)').forEach(function(el,n){
     el.textContent=labels[[0,1,3,2][n]]||el.textContent;
   });
@@ -400,7 +400,7 @@ function buildHome(){
   var grid='<div class="sc-img-grid">';
   SCRIPS.forEach(function(s){
     var uiL=S.st.ui||'kor';
-    var lbl=uiL==='eng'?s.eng:s.kor;
+    var lbl=uiL==='kor'?s.kor:s.eng;
     grid+='<div class="sc-img-card" onclick="selSc(\''+s.id+'\')">'+
       '<img src="'+SCR_IMG[s.id]+'" class="sc-img" onerror="this.style.display=\'none\'">'+
       '</div>';
@@ -1667,15 +1667,15 @@ function buildAbout(){
 
 function buildShare(){
   var ui=S.st?S.st.ui||'kor':'kor';
-  var title_str=ui==='eng'?'📤 Share App':ui==='jpn'?'📤 アプリ共有':'📤 앱 공유';
-  var heading=ui==='eng'?'Share LDS Multilingual Scriptures':ui==='jpn'?'LDS 多言語経典を共有':'LDS 다국어 경전 공유하기';
-  var desc=ui==='eng'?'Introduce this app to family and friends':ui==='jpn'?'家族や友人にこのアプリを紹介してください':'가족과 친구들에게 이 앱을 소개해 주세요';
-  var share_btn=ui==='eng'?'Share':ui==='jpn'?'共有':'공유하기';
-  var dl_label=ui==='eng'?'📥 App Download Link':ui==='jpn'?'📥 アプリダウンロード':'📥 앱 다운로드 링크';
-  var copy_btn=ui==='eng'?'Copy Link':ui==='jpn'?'リンクをコピー':'링크 복사';
+  var title_str=t('share');
+  var heading=t('share_title');
+  var desc=t('share_desc');
+  var share_btn=t('shr');
+  var dl_label=t('download_link');
+  var copy_btn=t('copy_link');
   var copied_msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
 
-  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
+  var DL_URL=window.Android?distribution.android:distribution.web;
 
   return'<div class="s-head"><span class="s-head-title">'+title_str+'</span></div>'+
     '<div style="padding:30px 20px;text-align:center">'+
@@ -1695,13 +1695,14 @@ function buildShare(){
 }
 window.doShare=function(){
   var ui=S.st?S.st.ui||'kor':'kor';
-  var DL_URL=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
-  var appName='LDS 다국어 경전';
+  var DL_URL=window.Android?distribution.android:distribution.web;
+  var appName=t('app_title');
   var shareText=ui==='eng'
     ?'Try this multilingual LDS scriptures app!\n'+DL_URL
     :ui==='jpn'
     ?'多言語LDS経典アプリをご紹介します！\n'+DL_URL
     :'LDS 다국어 경전 앱을 소개합니다!\n교회 공식 번역본으로 2개 언어를 동시에 읽을 수 있습니다.\n'+DL_URL;
+  if(ui!=='kor'&&ui!=='eng'&&ui!=='jpn')shareText=appName+'\n'+DL_URL;
   if(navigator.share){
     navigator.share({title:appName,text:shareText}).catch(function(){
       copyDlLink();
@@ -1713,9 +1714,9 @@ window.doShare=function(){
   }
 };
 window.copyDlLink=function(){
-  var url=(window.Android?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest':'https://ntec2000.github.io/LDS_Multi_Scriptures/');
+  var url=window.Android?distribution.android:distribution.web;
   var ui=S.st?S.st.ui||'kor':'kor';
-  var msg=ui==='eng'?'Link copied!':ui==='jpn'?'コピーしました':'링크가 복사되었습니다';
+  var msg=t('copied');
   if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){showToast(msg);});}
   else{
     var ta=document.createElement('textarea');ta.value=url;

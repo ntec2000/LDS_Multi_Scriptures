@@ -238,7 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
-  {v:'v3.2.13',d:'2026.12',g:'v3.2',rel:'v3.2.13-test.1',eng:['Interactive 19-page installation and reading guide in Korean, English and Japanese.'],kor:['설치·사용 안내를 19쪽으로 구성했습니다. 목차와 좌우 넘기기, 한국어·영어·일본어 전환을 지원합니다.']},
+  {v:'v3.2.13',d:'2026.12',g:'v3.2',rel:'v3.2.13-test.1',eng:['Interactive 19-page installation and reading guide in nine languages. Updated language list and temple and scripture icon.'],kor:['설치·사용 안내를 19쪽으로 구성했습니다. 목차와 좌우 넘기기, 9개 언어 전환을 지원합니다. 공식 언어 목록과 성전·경전 아이콘을 업데이트했습니다.']},
   {v:'v3.2.12',d:'2026.12',g:'v3.2',rel:'v3.2.12-test.1',eng:['Smaller Android package, on-demand library loading and faster scripture lookup.'],kor:['안드로이드 설치 파일을 줄이고 자료실을 필요할 때 불러옵니다. 성구 위치 검색을 개선했습니다.']},
   {v:'v3.2.11',d:'2026.12',g:'v3.2',rel:'v3.2.11-test.1',eng:['Updated reading controls and language settings. Verse actions and highlight colors open at the bottom.'],kor:['본문 도구와 언어 설정을 다듬었습니다. 구절을 누르면 화면 아래에서 형광펜, 노트, 북마크와 공유를 선택할 수 있습니다.']},
   {v:'v3.2.10',d:'2026.12',g:'v3.2',rel:'v3.2.10-test.1',eng:['New book icon. Redesigned search, settings and navigation. Backup and restore are in Settings.'],kor:['새 경전 아이콘 적용. 검색, 설정, 메뉴 디자인 개선. 백업과 복원을 설정으로 이동했습니다.']},
@@ -330,7 +330,7 @@ var VHIST=[
 function buildAbout(){
   var ui=(S.st&&S.st.ui)||'kor';
   var L=function(o){return ui==='kor'?o.kor:o.eng;}; // jpn falls back to eng
-  var title=ui==='eng'?'About':ui==='jpn'?'情報':'정보';
+  var title=t('about');
   var vh_title=ui==='eng'?'Version History':ui==='jpn'?'バージョン履歴':'버전 이력';
   var dev_label=ui==='eng'?'Developer':ui==='jpn'?'開発者':'개발자';
   var contact_label=ui==='eng'?'Contact':ui==='jpn'?'連絡先':'문의';
