@@ -238,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.2.14',d:'2026.12',g:'v3.2',rel:'v3.2.14-test.1',eng:['Compact book buttons fit more books on screen.'],kor:['각 서의 버튼 크기와 간격을 줄여 한 화면에 더 많은 책을 표시합니다.']},
   {v:'v3.2.13',d:'2026.12',g:'v3.2',rel:'v3.2.13-test.1',eng:['Interactive 19-page installation and reading guide in nine languages. Updated language list and temple and scripture icon.'],kor:['설치·사용 안내를 19쪽으로 구성했습니다. 목차와 좌우 넘기기, 9개 언어 전환을 지원합니다. 공식 언어 목록과 성전·경전 아이콘을 업데이트했습니다.']},
   {v:'v3.2.12',d:'2026.12',g:'v3.2',rel:'v3.2.12-test.1',eng:['Smaller Android package, on-demand library loading and faster scripture lookup.'],kor:['안드로이드 설치 파일을 줄이고 자료실을 필요할 때 불러옵니다. 성구 위치 검색을 개선했습니다.']},
   {v:'v3.2.11',d:'2026.12',g:'v3.2',rel:'v3.2.11-test.1',eng:['Updated reading controls and language settings. Verse actions and highlight colors open at the bottom.'],kor:['본문 도구와 언어 설정을 다듬었습니다. 구절을 누르면 화면 아래에서 형광펜, 노트, 북마크와 공유를 선택할 수 있습니다.']},
@@ -367,7 +368,7 @@ function buildAbout(){
     '<div class="about-wrap">'+
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.13</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.14</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p class="release-heading">'+vh_title+'</p><p style="font-size:14px;line-height:1.65">'+L(VHIST[0])[0]+'</p>'+
     '<details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details></div>'+

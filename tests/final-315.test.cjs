@@ -87,12 +87,12 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.13 final', read('assets/v211.js').includes('3.2.13'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.13') &&
+check('about version 3.2.14 final', read('assets/v211.js').includes('3.2.14'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.14') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.13/30213',
-  read('android/app/build.gradle').includes("'3.2.13'") &&
-  read('android/app/build.gradle').includes("'30213'"));
+check('android version 3.2.14/30214',
+  read('android/app/build.gradle').includes("'3.2.14'") &&
+  read('android/app/build.gradle').includes("'30214'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
 check('readme final note', read('README.md').includes('최종본 안내 (v3.2.8, 3.1.5 기준 재구성)'));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.13', read('sw.js').includes('lds-web-v3.2.13-final315'));
+check('sw version 3.2.14', read('sw.js').includes('lds-web-v3.2.14-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
