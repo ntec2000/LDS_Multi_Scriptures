@@ -233,6 +233,25 @@ function applyTheme(){
   document.body.style.filter=S.st.br!==1?'brightness('+S.st.br+')':'';
 }
 function applyUI(){
+  var locale=S.st.ui==='eng'?1:S.st.ui==='jpn'?2:0;
+  function label(selector,words,attr){
+    document.querySelectorAll(selector).forEach(function(el){
+      if(attr)el.setAttribute(attr,words[locale]);else el.textContent=words[locale];
+    });
+  }
+  var controls=[['언어 선택','Language','言語選択'],['글자 작게','Decrease text size','縮小'],['글자 크게','Increase text size','拡大'],['검색','Search','検索']];
+  controls.forEach(function(words,i){label('#top-bar button:nth-of-type('+(i+1)+')',words,'aria-label');});
+  [['메뉴','Menu','メニュー'],['뒤로','Back','戻る'],['홈','Home','ホーム']].forEach(function(words,i){label('#bottom-bar button:nth-of-type('+(i+1)+')',words,'aria-label');});
+  label('#vp .nm-close,#nm .nm-close',['닫기','Close','閉じる'],'aria-label');
+  label('#cp .cp-clear',['형광 지우기','Clear highlight','マーカーを消す']);
+  label('#cp .cp-close',['닫기','Close','閉じる']);
+  label('#nm .nm-title',['노트 작성','Note','メモ']);
+  label('#nm-ta',['노트를 입력하세요','Write a note','メモを入力'],'placeholder');
+  label('#nm .nm-save',['저장','Save','保存']);
+  var names=['노랑 초록 파랑 분홍 주황 빨강 보라 청록 연두 하늘 없음','Yellow Green Blue Pink Orange Red Purple Mint Lime Sky None','黄 緑 青 桃 橙 赤 紫 ミント ライム 空色 なし'][locale].split(' ');
+  ['.cp-grid .cd','.nm-colors .nc-dot'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el,i){el.setAttribute('aria-label',names[i]);el.title=names[i];});
+  });
   var labels={kor:['읽기','내 기록','설정','성구 익히기'],eng:['Read','My records','Settings','Memorize'],jpn:['読む','記録','設定','聖句の暗記']}[S.st.ui]||[];
   document.querySelectorAll('#sb-nav .sb-sec,#mem-sb span:nth-child(2)').forEach(function(el,n){
     el.textContent=labels[[0,1,3,2][n]]||el.textContent;
@@ -284,7 +303,19 @@ function navTo(scr,p){
   }
   renderScreen();
 }
+window.closeReaderOverlay=function(){
+  if(document.getElementById('lp-ov')){closeLangPicker();return true;}
+  if(document.querySelector('#nm-bg.show')){
+    var box=document.getElementById('nm-ta'),saved=S.nt[S.pvk];
+    if(box.value===(saved?saved.text:'')||confirm(S.st.ui==='kor'?'저장하지 않은 노트를 닫을까요?':S.st.ui==='jpn'?'保存せずに閉じますか？':'Discard unsaved changes?')) closeNM();
+    return true;
+  }
+  if(document.querySelector('#phl-bg.show')){closePHL();return true;}
+  if(document.querySelector('#vp-bg.show')){closeVP();return true;}
+  return false;
+};
 window.goBack=function(){
+  if(window.closeReaderOverlay())return;
   if(S.stk.length>0){
     var p=S.stk.pop();
     S.nav=p.nav;S.sid=p.sid;S.book=p.book;S.ch=p.ch;
@@ -924,8 +955,8 @@ function buildCV(){
     html+='<div class="vi '+hlc+(hasNote?' has-note':'')+(hasPHL?' has-phl':'')+'" id="v'+(i+1)+'" onclick="vpOpen(\''+ea(vk)+'\','+(i+1)+',event)">';
     html+='<div class="vnum" onclick="event.stopPropagation();vpOpen(\''+ea(vk)+'\','+(i+1)+',event)">'+(i+1)+'</div>';
     var isBM=S.bm.some(function(b){return b.k===vk;});
-    var bmIcon=isBM?'<span title="bookmark" style="font-size:13px;margin-left:3px;opacity:.85">🔖</span>':'';
-    var ntIcon=hasNote?'<span title="note" style="font-size:13px;margin-left:2px;opacity:.85;background:'+ndClr+';border-radius:2px;padding:0 2px">📝</span>':'';
+    var bmIcon=isBM?'<span title="bookmark" style="font-size:13px;margin-left:3px;opacity:.85"><svg class="v-mark" viewBox="0 0 20 20"><path d="M5 3h10v14l-5-3-5 3z"/></svg></span>':'';
+    var ntIcon=hasNote?'<span title="note" style="font-size:13px;margin-left:2px;opacity:.85;background:'+ndClr+';border-radius:2px;padding:0 2px"><svg class="v-mark" viewBox="0 0 20 20"><path d="M4 3h12v14H4zM7 7h6m-6 4h4"/></svg></span>':'';
     html+='<div class="vtexts" style="-webkit-user-select:text;user-select:text">';
   
   if(l1[i]){
@@ -968,8 +999,8 @@ function refreshVerseIcons(vk,vn){
   var phL1=phlData&&phlData.l1,phL2=phlData&&phlData.l2;
   var isBM=S.bm.some(function(b){return b.k===vk;});
   var hasNote=!!S.nt[vk];
-  var bmIcon=isBM?'<span style="font-size:13px;margin-left:3px;opacity:.85">🔖</span>':'';
-  var ntIcon=hasNote?'<span style="font-size:13px;margin-left:2px;opacity:.85;background:'+(S.nt[vk]?(HLC[S.nt[vk].c]||'transparent'):'transparent')+';border-radius:2px;padding:0 2px">📝</span>':'';
+  var bmIcon=isBM?'<span style="font-size:13px;margin-left:3px;opacity:.85"><svg class="v-mark" viewBox="0 0 20 20"><path d="M5 3h10v14l-5-3-5 3z"/></svg></span>':'';
+  var ntIcon=hasNote?'<span style="font-size:13px;margin-left:2px;opacity:.85;background:'+(S.nt[vk]?(HLC[S.nt[vk].c]||'transparent'):'transparent')+';border-radius:2px;padding:0 2px"><svg class="v-mark" viewBox="0 0 20 20"><path d="M4 3h12v14H4zM7 7h6m-6 4h4"/></svg></span>':'';
   var hlc=S.hl[vk]?'hl-'+S.hl[vk]:'';
   var hasPHL=!!(phlData&&(Object.keys(phlData.l1||{}).length||Object.keys(phlData.l2||{}).length));
   el.className='vi '+hlc+(hasNote?' has-note':'')+(hasPHL?' has-phl':'');
@@ -1062,14 +1093,9 @@ window.prevCh=function(){chNav(-1);};
 window.vpOpen=function(vk,vn,e){
   S.pvk=vk;S.pvn=vn;
   var bn=S.book?getBN(S.book):{kor:''};
-  var refEl=document.getElementById('vp-ref');if(refEl)refEl.textContent=bn.kor+' '+S.ch+':'+vn;
+  var refEl=document.getElementById('verse-label');if(refEl)refEl.textContent=(S.st.l1==='kor'?bn.kor:bn.eng||bn.kor)+' '+S.ch+':'+vn;
   var vp=document.getElementById('vp');if(!vp)return;
   vp.classList.add('show');document.getElementById('vp-bg').classList.add('show');
-  var cx=(e&&e.clientX)||window.innerWidth/2,cy=(e&&e.clientY)||window.innerHeight/2;
-  var pw=260,ww=window.innerWidth;
-  var lft=Math.max(8,Math.min(cx-pw/2,ww-pw-8));
-  var top=cy-100;if(top<56)top=cy+14;if(top+100>window.innerHeight-60)top=window.innerHeight-165;
-  vp.style.left=lft+'px';vp.style.top=top+'px';
 };
 window.closeVP=function(){
   var vp=document.getElementById('vp');if(vp)vp.classList.remove('show');
@@ -1078,7 +1104,10 @@ window.closeVP=function(){
 };
 window.vpHL=function(){
   var vp=document.getElementById('vp'),cp=document.getElementById('cp');if(!vp||!cp)return;
-  var r=vp.getBoundingClientRect();cp.style.left=r.left+'px';cp.style.top=(r.bottom+6)+'px';
+  cp.querySelectorAll('.cd').forEach(function(btn){
+    var active=!!S.hl[S.pvk]&&btn.dataset.color===S.hl[S.pvk];
+    btn.classList.toggle('selected',active);btn.setAttribute('aria-pressed',String(active));
+  });
   cp.classList.add('show');vp.classList.remove('show');
 };
 window.doHL=function(c){
@@ -1170,22 +1199,22 @@ function showPHLModal(){
     ';cursor:pointer;font-size:14px;color:var(--fg3)">✕</button></div>';
 
   var html='<div class="nm-top">'+
-    '<div class="nm-title">✏️ 부분 형광 — '+eh(ref)+'</div>'+
+    '<div class="nm-title">'+(S.st.ui==='kor'?'부분 형광':S.st.ui==='jpn'?'単語マーカー':'Highlight words')+' · '+eh(ref)+'</div>'+
     '<button class="nm-close" onclick="closePHL()">✕</button></div>';
-  html+='<div style="font-size:12px;color:var(--fg3);margin-bottom:8px">색 선택 후 단어를 탭하세요. ✕ = 지우기</div>';
+  html+='<div style="font-size:12px;color:var(--fg3);margin-bottom:8px">'+(S.st.ui==='kor'?'색을 선택하고 단어를 누르세요. ×를 선택하면 지울 수 있습니다.':S.st.ui==='jpn'?'色を選んで単語をタップします。×で消せます。':'Choose a color and tap a word. Select × to erase.')+'</div>';
   html+=colorsHTML;
 
   if(ps.t1){
-    html+='<div style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:2px">기본 언어</div>';
+    html+='<div style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:2px">'+t('lang1')+'</div>';
     html+=wordsHTML(ps.t1,ps.l1,'l1');
   }
   if(S.st.sl2&&ps.t2){
-    html+='<div style="font-size:12px;font-weight:700;color:var(--fg3);margin-top:6px;margin-bottom:2px">추가 언어</div>';
+    html+='<div style="font-size:12px;font-weight:700;color:var(--fg3);margin-top:6px;margin-bottom:2px">'+t('lang2')+'</div>';
     html+=wordsHTML(ps.t2,ps.l2,'l2');
   }
   html+='<div style="display:flex;gap:8px;margin-top:14px">'+
-    '<button onclick="clearPHL()" style="flex:1;padding:11px;background:var(--bg2);border:1px solid var(--border);border-radius:9px;color:var(--fg3);font-size:13px;cursor:pointer">전체 지우기</button>'+
-    '<button onclick="savePHL()" style="flex:2;padding:11px;background:var(--primary);color:#fff;border:none;border-radius:9px;font-size:14px;font-weight:700;cursor:pointer">✓ 저장</button>'+
+    '<button onclick="clearPHL()" style="flex:1;padding:11px;background:var(--bg2);border:1px solid var(--border);border-radius:9px;color:var(--fg3);font-size:13px;cursor:pointer">'+(S.st.ui==='kor'?'전체 지우기':S.st.ui==='jpn'?'全て消す':'Clear all')+'</button>'+
+    '<button onclick="savePHL()" style="flex:2;padding:11px;background:var(--primary);color:#fff;border:none;border-radius:9px;font-size:14px;font-weight:700;cursor:pointer">'+(S.st.ui==='kor'?'저장':S.st.ui==='jpn'?'保存':'Save')+'</button>'+
     '</div>';
 
   var modal=document.getElementById('phl-modal');
@@ -1416,7 +1445,7 @@ function buildSettings(){
 }
 
 function buildLanguage(){
-  return'<div class="s-head"><span class="s-head-title">🌐 '+t('lang')+'</span></div>'+
+  return'<div class="s-head"><span class="s-head-title">'+t('lang')+'</span></div>'+
     '<div style="padding:12px 16px 0">'+
     '<div style="padding:10px 12px;background:var(--bg2);border-radius:8px;margin-bottom:16px;border-left:3px solid var(--primary2)">'+
     '<div style="font-size:11px;font-weight:700;color:var(--primary2);margin-bottom:4px">📌 '+t('lang_note')+'</div>'+
@@ -1477,7 +1506,7 @@ window.savBr=function(v){S.st.br=parseFloat(v);savST();};
 // BOOKMARKS / NOTES / HIGHLIGHTS / HISTORY
 // ============================================================
 function buildBMs(){
-  var html='<div class="s-head"><span class="s-head-title">🔖 '+t('bookmarks')+'</span></div>';
+  var html='<div class="s-head"><span class="s-head-title">'+t('bookmarks')+'</span></div>';
   if(!S.bm.length)return html+'<div class="empty"><div class="empty-icon">🔖</div><div class="empty-txt">'+t('bm_empty')+'</div></div>';
   html+='<div>';
   S.bm.slice().sort(function(a,b){return b.ts-a.ts;}).forEach(function(bm){
@@ -1497,7 +1526,7 @@ window.openBM=function(k){
 };
 
 function buildNotes(){
-  var html='<div class="s-head"><span class="s-head-title">📝 '+t('notes')+'</span></div>';
+  var html='<div class="s-head"><span class="s-head-title">'+t('notes')+'</span></div>';
   var ks=Object.keys(S.nt);
   if(!ks.length)return html+'<div class="empty"><div class="empty-icon">📝</div><div class="empty-txt">'+t('note_empty')+'</div></div>';
   html+='<div>';
@@ -1520,7 +1549,7 @@ window.openNT=function(k){
 };
 
 function buildHLs(){
-  var html='<div class="s-head"><span class="s-head-title">🎨 '+t('highlights')+'</span></div>';
+  var html='<div class="s-head"><span class="s-head-title">'+t('highlights')+'</span></div>';
   var ks=Object.keys(S.hl);
   if(!ks.length)return html+'<div class="empty"><div class="empty-icon">🎨</div><div class="empty-txt">'+t('hl_empty')+'</div></div>';
   var byC={};
@@ -1556,7 +1585,7 @@ function buildHistory(){
     var book=getSection(r.sid)?.books.find(b=>b.id===r.bid);
     return book?'<button class="bnh-item" style="width:100%;color:inherit;background:transparent" onclick="openHL(\''+ea(r.bid+'__'+r.ch+'__'+r.vn)+'\')">'+eh(new Date(r.ts).toLocaleDateString()+' · '+bookNames(book).p+' '+r.ch+':'+r.vn)+'</button>':'';
   }).join('');
-  var html='<div class="s-head"><span class="s-head-title">🕐 '+t('history')+'</span></div>';
+  var html='<div class="s-head"><span class="s-head-title">'+t('history')+'</span></div>';
   if(!S.rc||!S.rc.length)return html+'<div class="empty"><div class="empty-icon">🕐</div><div class="empty-txt">'+t('hist_empty')+'</div></div>';
   html+='<div>';
   S.rc.forEach(function(r){
@@ -1592,7 +1621,7 @@ function buildAbout(){
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
-    '<div class="about-ver">버전 3.2.10</div>'+
+    '<div class="about-ver">버전 3.2.11</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+

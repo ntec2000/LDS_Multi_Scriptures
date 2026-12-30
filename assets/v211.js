@@ -238,6 +238,7 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.2.11',d:'2026.12',g:'v3.2',rel:'v3.2.11-test.1',eng:['Updated reading controls and language settings. Verse actions and highlight colors open at the bottom.'],kor:['본문 도구와 언어 설정을 다듬었습니다. 구절을 누르면 화면 아래에서 형광펜, 노트, 북마크와 공유를 선택할 수 있습니다.']},
   {v:'v3.2.10',d:'2026.12',g:'v3.2',rel:'v3.2.10-test.1',eng:['New book icon. Redesigned search, settings and navigation. Backup and restore are in Settings.'],kor:['새 경전 아이콘 적용. 검색, 설정, 메뉴 디자인 개선. 백업과 복원을 설정으로 이동했습니다.']},
   {v:'v3.2.9',d:'2026.12',g:'v3.2',rel:'v3.2.9-test.1',eng:['Added reading positions and library contents.'],kor:['마지막 읽은 장·절 표시와 자료실 목차를 추가했습니다.']},
   {v:'v3.2.8',d:'2026.12',g:'v3.2',eng:['Restored earlier study features: continue reading and today passage cards, study records with tags/notebooks and JSON import/export, memorize passages with review schedule, improved search with scope and history, keyboard shortcuts'],kor:['이전 공부 기능 복원: 이어 읽기·오늘의 말씀 카드, 태그·공책 공부 기록과 JSON 가져오기·내보내기, 복습 일정이 있는 성구 익히기, 범위·기록이 있는 검색 개선, 단축키']},
@@ -364,7 +365,7 @@ function buildAbout(){
     '<div class="about-wrap">'+
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.10</div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.11</div>'+
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p class="release-heading">'+vh_title+'</p><p style="font-size:14px;line-height:1.65">'+L(VHIST[0])[0]+'</p>'+
     '<details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details></div>'+

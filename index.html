@@ -528,6 +528,53 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
 .about-wrap details{margin-top:12px;border-top:1px solid var(--border)}
 @media(max-width:355px){.find-wrap,.cfg-grp{padding-inline:12px}.cfg-grp .cfg-sel{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+/* Mobile reader • 3.2.11 */
+#app{--top-h:58px;--nav-h:56px}
+#app #top-bar{gap:4px;padding-inline:8px}
+#top-bar-title{min-width:0;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere;line-height:1.25}
+#top-bar .tbtn{height:46px;min-width:44px;padding:0 8px;display:grid;place-items:center;border:none;background:transparent;border-radius:12px;font-size:15px}
+#top-bar #lang-btn{font-size:13px;letter-spacing:.02em;background:#ffffff16;box-shadow:inset 0 0 0 1px #ffffff38}
+#top-bar .tbtn:active,.bbar-btn:active{background:#ffffff26}
+.bbar-btn svg{width:24px;height:24px}
+#top-bar svg,.vp-act svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#screen{scroll-padding-block:12px 30px}
+#screen .bk-grid,#screen .ch-grid{max-width:720px;margin:auto;padding:16px 14px 28px;gap:10px}
+#screen .bk-grid{grid-template-columns:repeat(auto-fit,minmax(98px,1fr))}
+#screen .bk-card{min-height:88px;padding:12px 6px;overflow-wrap:anywhere;border-radius:13px}
+.bk-name{font-size:14px}.bk-eng,.bk-cnt{font-size:12px;color:var(--fg2)}
+#screen .ch-btn{min-height:46px;border-radius:12px;font-size:17px;font-weight:600}
+#screen .ch-btn.bm:not(.last-read){color:var(--ink-link);border-color:var(--accent)}
+.bnh-item{min-height:64px;align-items:center;overflow-wrap:anywhere}
+.bnh-item button,.nm-close{min-width:44px;min-height:44px}
+.bnh-ref{font-size:15px;color:var(--ink-link)}
+.bnh-note,.bnh-txt{font-size:14px;line-height:1.6}
+#vp-bg.show{background:rgba(4,17,36,.36)}
+#vp,#cp{bottom:0;left:50%;transform:translateX(-50%);width:100%;min-width:0;max-width:520px;max-height:94%;overflow:auto;overscroll-behavior:contain;border-radius:22px 22px 0 0;padding:10px 10px calc(16px + env(safe-area-inset-bottom));background:var(--bg2)}
+#vp-ref{font-size:16px;font-weight:650;color:var(--ink-link);padding:0 8px 8px 12px;display:flex;align-items:center;justify-content:space-between}
+#vp-acts{padding-top:10px;gap:3px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.vp-act{border:none;border-radius:12px;gap:8px;padding:12px 1px;min-width:0;color:var(--ink-link)}
+.vp-act span{font-size:13px;line-height:1.3;overflow-wrap:anywhere;color:var(--fg);max-width:100%}
+.vp-act:active{background:var(--bg3)}
+#cp .cp-grid{grid-template-columns:repeat(5,1fr);gap:10px 4px;justify-items:center;margin:10px auto 18px;max-width:360px}
+.cd,.nc-dot{width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px #10294f26}
+.cd.selected,.nc-dot.sel{outline:2px solid var(--ink-link);outline-offset:2px}
+#cp .cp-clear,#cp .cp-close{min-height:48px;border-radius:12px;flex:1;font-size:15px;font-weight:600}
+#cp .cp-clear{color:var(--fg);background:var(--bg3)}
+.cp-buttons{display:flex;gap:10px}
+#nm,#lp-ov .lp-box{max-height:96%;overflow:auto;overscroll-behavior:contain;padding:12px 16px calc(18px + env(safe-area-inset-bottom))}
+#nm .nm-colors{grid-template-columns:repeat(6,1fr);gap:10px 4px}
+#nm-ta{font-size:16px;min-height:90px;height:18vh;line-height:1.6}
+#nm .nm-save,#lp-ov .lp-ok,#cp .cp-close{background:var(--bar);color:white;border:0;min-height:48px;border-radius:12px}
+#lp-ov .lp-lbl{color:var(--fg2);font-size:14px}
+#lp-ov .lp-sel,#screen select,#lp-ov .lp-btns button{min-height:48px;font-size:16px}
+#lp-ov .lp-tgl:after{content:"";position:absolute;inset:-10px -4px}
+#lp-ov .lp-tgl.on{background:var(--primary2)}
+@media(max-width:359px){#vp-acts{grid-template-columns:repeat(3,minmax(0,1fr))}#nm .nm-colors{grid-template-columns:repeat(5,1fr)}#top-bar-title{font-size:13px}#app #top-bar{gap:1px}}
+@media(max-height:480px){#app{--top-h:48px;--nav-h:48px}#nm .nm-top{margin-bottom:0}#nm .nm-colors{margin-bottom:8px}#lp-ov .lp-btns{margin-top:10px}}
+.v-mark{width:16px;height:16px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.vtexts{min-width:0;overflow-wrap:anywhere}
+#phl-modal{max-width:640px;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+#phl-modal button{min-height:46px}
 </style>
 </head>
 <body>
@@ -568,7 +615,7 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
     <button class="tbtn" id="lang-btn" onclick="openLangPicker()">KOR|ENG</button>
     <button class="tbtn" onclick="adjFs(-1)">A-</button>
     <button class="tbtn" onclick="adjFs(1)">A+</button>
-    <button class="tbtn" onclick="sbGo('search')">🔍</button>
+    <button class="tbtn" onclick="sbGo('search')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
   </div>
 
   <!-- Screen -->
@@ -586,30 +633,30 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
 <div id="vp-bg" onclick="closeVP()"></div>
 <!-- Verse popup -->
 <div id="vp">
-  <div id="vp-ref"></div>
+  <div id="vp-ref"><span id="verse-label"></span><button class="nm-close" onclick="closeVP()">×</button></div>
   <div id="vp-acts">
-    <button class="vp-act" onclick="vpHL()"><span>🎨</span><span data-ui="hl">형광</span></button>
-    <button class="vp-act" onclick="vpNote()"><span>📝</span><span data-ui="note">노트</span></button>
-    <button class="vp-act" onclick="vpBM()"><span>🔖</span><span data-ui="bm">북마크</span></button>
-    <button class="vp-act" onclick="vpPartial()"><span>✏️</span><span data-ui="word_hl">단어</span></button>
-    <button class="vp-act" onclick="vpShare()"><span>📤</span><span data-ui="shr">공유</span></button>
+    <button class="vp-act" onclick="vpHL()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16l4 4 12-12-4-4z M11 9l4 4 M3 21h8"/></svg><span data-ui="hl">형광</span></button>
+    <button class="vp-act" onclick="vpNote()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5v5h5 M9 12h6 M9 16h4"/></svg><span data-ui="note">노트</span></button>
+    <button class="vp-act" onclick="vpBM()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span data-ui="bm">북마크</span></button>
+    <button class="vp-act" onclick="vpPartial()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16L16 4l4 4L8 20l-5 1z M13 7l4 4"/></svg><span data-ui="word_hl">단어</span></button>
+    <button class="vp-act" onclick="vpShare()"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-5 5 5-5 5 5 M5 12H3v9h18v-9h-2"/></svg><span data-ui="shr">공유</span></button>
   </div>
 </div>
 <!-- Color picker -->
 <div id="cp">
   <div class="cp-grid">
-    <div class="cd" style="background:#FFE066" onclick="doHL('y')" title="노랑"></div>
-    <div class="cd" style="background:#7FE082" onclick="doHL('g')" title="초록"></div>
-    <div class="cd" style="background:#87CEEB" onclick="doHL('b')" title="파랑"></div>
-    <div class="cd" style="background:#FFB6C1" onclick="doHL('p')" title="분홍"></div>
-    <div class="cd" style="background:#FFB347" onclick="doHL('o')" title="주황"></div>
-    <div class="cd" style="background:#FF8080" onclick="doHL('r')" title="빨강"></div>
-    <div class="cd" style="background:#C8A2C8" onclick="doHL('pu')" title="보라"></div>
-    <div class="cd" style="background:#7FFFD4" onclick="doHL('cy')" title="청록"></div>
-    <div class="cd" style="background:#ADFF2F" onclick="doHL('lm')" title="연두"></div>
-    <div class="cd" style="background:#B0E2FF" onclick="doHL('sk')" title="하늘"></div>
+    <button class="cd" data-color="y" style="background:#FFE066" onclick="doHL('y')" title="노랑"></button>
+    <button class="cd" data-color="g" style="background:#7FE082" onclick="doHL('g')" title="초록"></button>
+    <button class="cd" data-color="b" style="background:#87CEEB" onclick="doHL('b')" title="파랑"></button>
+    <button class="cd" data-color="p" style="background:#FFB6C1" onclick="doHL('p')" title="분홍"></button>
+    <button class="cd" data-color="o" style="background:#FFB347" onclick="doHL('o')" title="주황"></button>
+    <button class="cd" data-color="r" style="background:#FF8080" onclick="doHL('r')" title="빨강"></button>
+    <button class="cd" data-color="pu" style="background:#C8A2C8" onclick="doHL('pu')" title="보라"></button>
+    <button class="cd" data-color="cy" style="background:#7FFFD4" onclick="doHL('cy')" title="청록"></button>
+    <button class="cd" data-color="lm" style="background:#ADFF2F" onclick="doHL('lm')" title="연두"></button>
+    <button class="cd" data-color="sk" style="background:#B0E2FF" onclick="doHL('sk')" title="하늘"></button>
   </div>
-  <div class="cp-clear" onclick="doHL('')">✕</div>
+  <div class="cp-buttons"><button class="cp-clear" onclick="doHL('')">형광 지우기</button><button class="cp-close" onclick="closeVP()">닫기</button></div>
 </div>
 <!-- Note modal -->
 <div id="nm-bg" onclick="nmBgClick(event)">
@@ -619,17 +666,17 @@ button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px soli
       <button class="nm-close" onclick="closeNM()">✕</button>
     </div>
     <div class="nm-colors">
-      <div class="nc-dot sel" id="nc-y" style="background:#FFE066" onclick="selNC('y',this)"></div>
-      <div class="nc-dot" id="nc-g" style="background:#7FE082" onclick="selNC('g',this)"></div>
-      <div class="nc-dot" id="nc-b" style="background:#87CEEB" onclick="selNC('b',this)"></div>
-      <div class="nc-dot" id="nc-p" style="background:#FFB6C1" onclick="selNC('p',this)"></div>
-      <div class="nc-dot" id="nc-o" style="background:#FFB347" onclick="selNC('o',this)"></div>
-      <div class="nc-dot" id="nc-r" style="background:#FF8080" onclick="selNC('r',this)"></div>
-      <div class="nc-dot" id="nc-pu" style="background:#C8A2C8" onclick="selNC('pu',this)"></div>
-      <div class="nc-dot" id="nc-cy" style="background:#7FFFD4" onclick="selNC('cy',this)"></div>
-      <div class="nc-dot" id="nc-lm" style="background:#ADFF2F" onclick="selNC('lm',this)"></div>
-      <div class="nc-dot" id="nc-sk" style="background:#B0E2FF" onclick="selNC('sk',this)"></div>
-      <div class="nc-dot" id="nc-0" style="background:var(--bg2);border:1px solid var(--border)" onclick="selNC('0',this)">✕</div>
+      <button class="nc-dot sel" id="nc-y" style="background:#FFE066" onclick="selNC('y',this)"></button>
+      <button class="nc-dot" id="nc-g" style="background:#7FE082" onclick="selNC('g',this)"></button>
+      <button class="nc-dot" id="nc-b" style="background:#87CEEB" onclick="selNC('b',this)"></button>
+      <button class="nc-dot" id="nc-p" style="background:#FFB6C1" onclick="selNC('p',this)"></button>
+      <button class="nc-dot" id="nc-o" style="background:#FFB347" onclick="selNC('o',this)"></button>
+      <button class="nc-dot" id="nc-r" style="background:#FF8080" onclick="selNC('r',this)"></button>
+      <button class="nc-dot" id="nc-pu" style="background:#C8A2C8" onclick="selNC('pu',this)"></button>
+      <button class="nc-dot" id="nc-cy" style="background:#7FFFD4" onclick="selNC('cy',this)"></button>
+      <button class="nc-dot" id="nc-lm" style="background:#ADFF2F" onclick="selNC('lm',this)"></button>
+      <button class="nc-dot" id="nc-sk" style="background:#B0E2FF" onclick="selNC('sk',this)"></button>
+      <button class="nc-dot" id="nc-0" style="background:var(--bg2);border:1px solid var(--border)" onclick="selNC('0',this)">✕</button>
     </div>
     <textarea id="nm-ta" placeholder="노트를 입력하세요..."></textarea>
     <button class="nm-save" onclick="saveNM()">저장</button>
