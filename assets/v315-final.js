@@ -154,7 +154,7 @@
             var obj = URL.createObjectURL(b);
             el.src = obj; el.setAttribute('data-src', S._audUrl);
             el.play().then(function () {
-              var btn = document.getElementById('aud-btn'); if (btn) btn.textContent = '⏸';
+              var btn = document.getElementById('aud-btn'); if (btn) btn.innerHTML = uiIcon('pause');
             }).catch(function () { if (oldToggle) oldToggle(); });
           });
         }
@@ -634,7 +634,7 @@
   window.ldsStoredAncestor = storedAncestor;
   function displayPage(path, tok, screen, stillHere, notice) {
     var pair = langs();
-    screen.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
+    screen.innerHTML = '<div class="lib-msg">' + uiIcon('globe') + esc(tx('loading')) + '</div>';
     loadPagePair(path, pair).then(function (slots) {
       var pages = slots.map(function (slot) { return slot && slot.page; });
       var actual = slots.map(function (slot) { return slot && slot.lang; });
@@ -755,7 +755,7 @@
       S._cvReload = true;
       var self = this, args = arguments, bid = S.book.id, ch = S.ch;
       var box = document.getElementById('screen');
-      if (box) box.innerHTML = '<div class="lib-msg">🌐<br>' + esc(tx('loading')) + '</div>';
+      if (box) box.innerHTML = '<div class="lib-msg">' + uiIcon('globe') + esc(tx('loading')) + '</div>';
       doLoadCD(bid, ch, function (v1, v2) {
         if (S.nav === 'cv' && S.book && S.book.id === bid && S.ch === ch) {
           S.vs = { l1: v1, l2: v2 };

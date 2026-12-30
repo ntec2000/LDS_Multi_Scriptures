@@ -62,7 +62,7 @@
   var _bgc = window.buildGuideCard;
   window.buildGuideCard = function(){
     var h = _bgc ? _bgc.apply(this, arguments) : '<div class="sc-img-grid"></div>';
-    var card = '<div class="sc-img-card libcv" onclick="openLibrary()">' + coverSvg() + '</div>';
+    var card = '<div class="sc-img-card libcv" role="button" tabindex="0" onclick="openLibrary()">' + coverSvg() + '</div>';
     // 경전 안내서 표지와 같은 줄(오른쪽 칸)에 배치
     var k = h.lastIndexOf('</div>');
     if(k > 0) h = h.slice(0, k) + card + h.slice(k);

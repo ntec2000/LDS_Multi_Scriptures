@@ -5,10 +5,13 @@
 
 // ── i18n: new keys ──
 Object.assign(UI_STRINGS.kor,{
+  go_verse:'절 바로 이동',note_write:'노트 작성',note_ph:'노트를 입력하세요',note_saved:'노트 저장됨',note_removed:'노트 삭제됨',
+  reload:'다시 불러오기',erase:'지우기',clear_all:'전체 지우기',hl_clear:'형광 지우기',sel_copy:'복사',
+  word_hl_title:'단어 형광',word_hl_help:'색을 고른 뒤 단어를 누르세요.',
   copied:'복사됨',bm_added:'북마크 추가됨',bm_removed:'북마크 제거됨',
   share_copied:'공유 텍스트 복사됨',share_unsupported:'공유가 지원되지 않습니다',
   phl_removed:'부분 형광 제거됨',phl_saved:'부분 형광 저장됨',
-  lang_applied:'✓ 언어 설정이 적용되었습니다',
+  lang_applied:'언어 설정이 적용되었습니다',
   front_matter:'머리글',intro_word:'소개',dc_sections:'각 편 · 공식 선언',
   books_word:'각 서',ch_unit:'장',
   ui_lang_desc:'앱 메뉴·버튼에 표시되는 언어입니다 (경전 언어는 언어 설정 메뉴에서)',
@@ -22,10 +25,13 @@ Object.assign(UI_STRINGS.kor,{
   ver_label:'버전'
 });
 Object.assign(UI_STRINGS.eng,{
+  go_verse:'Go to verse',note_write:'Note',note_ph:'Write a note',note_saved:'Note saved',note_removed:'Note deleted',
+  reload:'Reload',erase:'Erase',clear_all:'Clear all',hl_clear:'Remove highlight',sel_copy:'Copy',
+  word_hl_title:'Highlight words',word_hl_help:'Choose a color, then tap words.',
   copied:'Copied',bm_added:'Bookmark added',bm_removed:'Bookmark removed',
   share_copied:'Copied for sharing',share_unsupported:'Sharing not supported',
   phl_removed:'Highlight removed',phl_saved:'Highlight saved',
-  lang_applied:'✓ Language settings applied',
+  lang_applied:'Language settings applied',
   front_matter:'Front Matter',intro_word:'Introduction',dc_sections:'Sections · Official Declarations',
   books_word:'Books',ch_unit:' ch',
   ui_lang_desc:'The language used for app menus and buttons (scripture language is set in the Language menu)',
@@ -39,10 +45,13 @@ Object.assign(UI_STRINGS.eng,{
   ver_label:'Version'
 });
 Object.assign(UI_STRINGS.jpn,{
+  go_verse:'節へ移動',note_write:'メモ',note_ph:'メモを入力',note_saved:'メモを保存しました',note_removed:'メモを削除しました',
+  reload:'再読み込み',erase:'消去',clear_all:'すべて消去',hl_clear:'マーカーを消す',sel_copy:'コピー',
+  word_hl_title:'単語マーカー',word_hl_help:'色を選んで単語をタップしてください。',
   copied:'コピーしました',bm_added:'ブックマークを追加',bm_removed:'ブックマークを削除',
   share_copied:'共有テキストをコピー',share_unsupported:'共有はサポートされていません',
   phl_removed:'部分マーカーを削除',phl_saved:'部分マーカーを保存',
-  lang_applied:'✓ 言語設定を適用しました',
+  lang_applied:'言語設定を適用しました',
   front_matter:'前付け',intro_word:'紹介',dc_sections:'各章 · 公式の宣言',
   books_word:'各書',ch_unit:'章',
   ui_lang_desc:'アプリのメニュー・ボタンの表示言語です（経典の言語は言語設定で）',
@@ -138,7 +147,7 @@ function ensureAudioEl(){
     var a=document.createElement('audio');a.preload='none';
     a.addEventListener('timeupdate',audUpd);
     a.addEventListener('loadedmetadata',audUpd);
-    a.addEventListener('ended',function(){var b=document.getElementById('aud-btn');if(b)b.textContent='▶';});
+    a.addEventListener('ended',function(){var b=document.getElementById('aud-btn');if(b)b.innerHTML=uiIcon('play');});
     window._audEl=a;document.body.appendChild(a);
   }
   return window._audEl;
@@ -150,23 +159,23 @@ function audUpd(){
   if(sk&&a.duration)sk.value=(a.currentTime/a.duration)*100;
   if(tm)tm.textContent=fmtTime(a.currentTime)+(a.duration?' / '+fmtTime(a.duration):'');
 }
-window.stopAudio=function(){var a=window._audEl;if(a)a.pause();var b=document.getElementById('aud-btn');if(b)b.textContent='▶';};
+window.stopAudio=function(){var a=window._audEl;if(a)a.pause();var b=document.getElementById('aud-btn');if(b)b.innerHTML=uiIcon('play');};
 window.toggleAudio=function(){
   var a=ensureAudioEl(),btn=document.getElementById('aud-btn'),lbl=document.getElementById('aud-lbl');
   if(!S._audUrl)return;
   if(a.getAttribute('data-src')!==S._audUrl){a.src=S._audUrl;a.setAttribute('data-src',S._audUrl);}
   if(a.paused){
     if(lbl)lbl.textContent=t('audio_loading');
-    a.play().then(function(){if(btn)btn.textContent='⏸';if(lbl)lbl.textContent=t('listen');})
+    a.play().then(function(){if(btn)btn.innerHTML=uiIcon('pause');if(lbl)lbl.textContent=t('listen');})
       .catch(function(){if(lbl)lbl.textContent=t('audio_unavailable');});
-  }else{a.pause();if(btn)btn.textContent='▶';}
+  }else{a.pause();if(btn)btn.innerHTML=uiIcon('play');}
 };
 window.seekAudio=function(v){var a=window._audEl;if(!a||!a.duration)return;a.currentTime=(v/100)*a.duration;};
 window.setAudioVariant=function(v){
   S.st.av=v;savST();
   (S._audVariants||[]).forEach(function(x){if(x.variant===v)S._audUrl=x.url;});
   var a=window._audEl;
-  if(a){a.pause();a.removeAttribute('data-src');var btn=document.getElementById('aud-btn');if(btn)btn.textContent='▶';var lbl=document.getElementById('aud-lbl');if(lbl)lbl.textContent=t('listen');}
+  if(a){a.pause();a.removeAttribute('data-src');var btn=document.getElementById('aud-btn');if(btn)btn.innerHTML=uiIcon('play');var lbl=document.getElementById('aud-lbl');if(lbl)lbl.textContent=t('listen');}
 };
 function setupAudio(m1){
   var bar=document.getElementById('audio-box');if(!bar)return;
@@ -177,17 +186,12 @@ function setupAudio(m1){
   S._audUrl=m1.audio[vi].url;
   var vsel='';
   if(m1.audio.length>1){
-    vsel='<select onchange="setAudioVariant(this.value)" style="background:var(--bg);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:12px;padding:4px 6px">'+
+    vsel='<select class="field" aria-label="'+t('listen')+'" onchange="setAudioVariant(this.value)">'+
       m1.audio.map(function(a){return'<option value="'+a.variant+'"'+(a.variant===m1.audio[vi].variant?' selected':'')+'>'+audioVarLabel(a.variant)+'</option>';}).join('')+'</select>';
   }
-  bar.innerHTML='<div style="display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;margin-bottom:14px">'+
-    '<button id="aud-btn" onclick="toggleAudio()" style="width:38px;height:38px;border-radius:50%;background:var(--primary);color:#fff;border:none;font-size:16px;cursor:pointer;flex-shrink:0">▶</button>'+
-    '<div style="display:flex;flex-direction:column;flex:1;gap:3px;min-width:0">'+
-    '<span id="aud-lbl" style="font-size:12px;color:var(--fg)">🔊 '+t('listen')+'</span>'+
-    '<input type="range" id="aud-seek" value="0" min="0" max="100" step="0.1" oninput="seekAudio(this.value)" style="width:100%">'+
-    '</div>'+
-    '<span id="aud-time" style="font-size:11px;color:var(--fg3);flex-shrink:0;min-width:34px;text-align:right">0:00</span>'+
-    vsel+'</div>';
+  bar.innerHTML='<div id="aud-card"><button id="aud-btn" onclick="toggleAudio()" aria-label="'+t('listen')+'">'+uiIcon('play')+'</button>'+
+    '<div><div class="aud-info"><span id="aud-lbl">'+t('listen')+'</span><span id="aud-time">0:00</span></div>'+
+    '<input type="range" id="aud-seek" aria-label="'+t('listen')+'" value="0" min="0" max="100" step="0.1" oninput="seekAudio(this.value)"></div>'+vsel+'</div>';
 }
 
 // ── orchestrator: load meta for current chapter (online) ──
@@ -206,38 +210,24 @@ function loadChapterMeta(){
 
 // ── Font selector: two columns ──
 function buildFontRows(){
-  return'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;padding:4px 0">'+
-    FONTS.map(function(f){
-      return'<button class="font-btn'+(S.st.ff===f.id?' on':'')+'" onclick="setFF(\''+f.id+'\',this)" '+
-        'style="font-family:'+eh(f.css)+';padding:11px 10px;border-radius:9px;width:100%;'+
-        'display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left">'+
-        '<span style="font-size:15px">'+f.sample+'</span>'+
-        '<span style="font-size:13px;color:inherit">'+f.n+'</span></button>';
-    }).join('')+'</div>';
+  return'<div class="font-list">'+FONTS.map(function(f){
+    var on=S.st.ff===f.id;
+    return'<button type="button" class="font-btn'+(on?' on':'')+'" aria-pressed="'+on+'" onclick="setFF(\''+f.id+'\',this)" style="font-family:'+eh(f.css)+'">'+
+      '<span>'+f.sample+'</span><span>'+f.n+'</span></button>';
+  }).join('')+'</div>';
 }
 
 // ── Appearance page: localized ──
 function buildAppearance(){
-  return'<div class="s-head"><span class="s-head-title">🔤 '+t('text_settings')+'</span></div>'+
-    '<div class="cfg-grp">'+
-    '<div class="cfg-sec-ttl">'+t('font_select')+'</div>'+buildFontRows()+
-    '<div class="cfg-sec-ttl">'+t('font_size_lbl')+'</div>'+
-    '<div style="padding:12px 0;display:flex;align-items:center;gap:10px">'+
-    '<button onclick="adjFs(-1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A-</button>'+
-    '<input type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
-    '<button onclick="adjFs(1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A+</button>'+
-    '<span style="width:32px;text-align:right;font-size:14px;color:var(--fg)" id="fs-val">'+S.st.fs+'</span></div>'+
-    '<div class="cfg-sec-ttl">'+t('theme_bg')+'</div><div class="theme-row">'+
-    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">☀️ '+t('light')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">🌙 '+t('dark')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">📜 '+t('sepia')+'</button>'+
-    '</div><div class="cfg-sec-ttl">'+t('brightness')+'</div><div style="padding:10px 0;display:flex;align-items:center;gap:10px">'+
-    '<span>🌑</span><input type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>☀️</span>'+
-    '</div></div>';
+  function group(title,body){return'<section class="group"><h2 class="group-title">'+title+'</h2>'+body+'</section>';}
+  return'<div class="s-head"><h1 class="s-head-title">'+t('text_settings')+'</h1></div><div class="page">'+
+    group(t('theme_bg'),themePick())+group(t('brightness'),brSlider())+
+    group(t('font_size_lbl')+'<span id="fs-val">'+S.st.fs+'</span>',fsSlider())+group(t('font_select'),buildFontRows())+'</div>';
 }
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
+  {v:'v3.2.11',d:'2026.12',g:'v3.2',eng:['Redesigned search, lists, reader controls and settings with one consistent set of buttons and icons.'],kor:['검색, 기록 목록, 본문 도구, 설정 화면의 버튼과 아이콘을 하나의 기준으로 다시 디자인했습니다.']},
   {v:'v3.2.10',d:'2026.12',g:'v3.2',rel:'v3.2.10-test.1',eng:['New book icon. Redesigned search, settings and navigation. Backup and restore are in Settings.'],kor:['새 경전 아이콘 적용. 검색, 설정, 메뉴 디자인 개선. 백업과 복원을 설정으로 이동했습니다.']},
   {v:'v3.2.9',d:'2026.12',g:'v3.2',rel:'v3.2.9-test.1',eng:['Added reading positions and library contents.'],kor:['마지막 읽은 장·절 표시와 자료실 목차를 추가했습니다.']},
   {v:'v3.2.8',d:'2026.12',g:'v3.2',eng:['Restored earlier study features: continue reading and today passage cards, study records with tags/notebooks and JSON import/export, memorize passages with review schedule, improved search with scope and history, keyboard shortcuts'],kor:['이전 공부 기능 복원: 이어 읽기·오늘의 말씀 카드, 태그·공책 공부 기록과 JSON 가져오기·내보내기, 복습 일정이 있는 성구 익히기, 범위·기록이 있는 검색 개선, 단축키']},
@@ -360,34 +350,16 @@ function buildAbout(){
 
   var vh=(window.renderVHist?window.renderVHist(L):'');
 
-  return'<div class="s-head"><span class="s-head-title">'+title+'</span></div>'+
-    '<div class="about-wrap">'+
-    '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
-    '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.10</div>'+
-    '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
-    '<p class="release-heading">'+vh_title+'</p><p style="font-size:14px;line-height:1.65">'+L(VHIST[0])[0]+'</p>'+
-    '<details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details></div>'+
-    '<div class="about-desc" style="text-align:left">'+
-    '<p style="font-weight:700;font-size:15px;margin-bottom:8px;color:var(--fg)">'+bg_title+'</p>'+
-    '<p style="margin-bottom:14px">'+bg_text+'</p>'+
-    '<p style="font-weight:700;margin-bottom:6px">'+(ui==='kor'?'개발 과정':ui==='jpn'?'開発の流れ':'Development')+'</p>'+
-    '<p style="margin-bottom:14px">'+(ui==='kor'?'한국어와 영어 경전을 기기에 담는 기능에서 시작해 문단별 대조와 개인 기록을 추가했습니다. 3.2.9에서는 책별 읽기 위치와 자료실 탐색을 개선했고, 3.2.10에서는 검색과 설정을 정리했습니다.':ui==='jpn'?'韓国語と英語の経典に段落ごとの対訳と記録機能を追加し、3.2.9で読書位置と資料の閲覧、3.2.10で検索と設定を改善しました。':'The offline Korean and English reader gained parallel paragraphs and personal notes. Version 3.2.9 improved reading positions and library navigation. Version 3.2.10 simplifies search and settings.')+'</p>'+
-    '<p style="font-weight:700;font-size:14px;margin-bottom:6px;color:var(--fg)">'+sc_title+'</p>'+
-    '<p style="margin-bottom:14px">'+sc_body+'</p>'+
-    '<p style="font-weight:700;font-size:14px;margin-bottom:6px;color:var(--fg)">'+feat_title+'</p>'+
-    '<p style="margin-bottom:14px">'+feat_body+'</p>'+
-    '</div>'+
-    '<div style="background:var(--bg2);border-radius:10px;padding:12px 14px;margin-bottom:16px;text-align:left">'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+dev_label+'</p>'+
-    '<p style="font-size:13px;color:var(--fg);line-height:1.8">'+devName+'<br><b>Peter S. Choi</b></p>'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin:10px 0 6px">'+contact_label+'</p>'+
-    '<p style="font-size:13px;color:var(--fg)"><a href="mailto:ntec21c@gmail.com" style="color:var(--primary2)">ntec21c@gmail.com</a></p>'+
-    '</div>'+
-    '<div style="background:var(--bg2);border-radius:10px;padding:12px 14px;margin-bottom:16px;text-align:left">'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+tech_title+'</p>'+
-    '<p style="font-size:12px;color:var(--fg);line-height:1.9">'+tech_body+'</p>'+
-    '</div>'+
-    '<div class="about-credit">'+src_label+'</div>'+
-    '</div>';
+  function block(h,body){return'<section class="about-block"><h2>'+h+'</h2><p>'+body+'</p></section>';}
+  function card(h,body){return'<section class="about-block"><div class="card"><h2>'+h+'</h2>'+body+'</div></section>';}
+  return'<div class="s-head"><h1 class="s-head-title">'+title+'</h1></div><div class="page">'+
+    '<div class="brand"><img src="assets/img/logo.png" alt="" onerror="this.style.display=\'none\'"><b>'+t('app_title')+'</b>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.11</div></div>'+
+    card(vh_title,'<p>'+L(VHIST[0])[0]+'</p><details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details>')+
+    block(bg_title,bg_text)+
+    block((ui==='kor'?'개발 과정':ui==='jpn'?'開発の流れ':'Development'),(ui==='kor'?'한국어와 영어 경전을 기기에 담는 기능에서 시작해 문단별 대조와 개인 기록을 추가했습니다. 3.2.9에서는 책별 읽기 위치와 자료실 탐색을 개선했고, 3.2.10에서는 검색과 설정을 정리했습니다.':ui==='jpn'?'韓国語と英語の経典に段落ごとの対訳と記録機能を追加し、3.2.9で読書位置と資料の閲覧、3.2.10で検索と設定を改善しました。':'The offline Korean and English reader gained parallel paragraphs and personal notes. Version 3.2.9 improved reading positions and library navigation. Version 3.2.10 simplifies search and settings.'))+
+    block(sc_title,sc_body)+block(feat_title,feat_body)+
+    card(dev_label,'<p>'+devName+'<br><b>Peter S. Choi</b></p><h2 style="margin-top:16px">'+contact_label+'</h2><p><a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></p>')+
+    card(tech_title,'<p>'+tech_body+'</p>')+
+    '<div class="about-credit">'+src_label+'</div></div>';
 }

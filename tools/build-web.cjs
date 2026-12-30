@@ -9,8 +9,9 @@ const out = path.resolve(process.argv[2] || path.join(root, 'out', 'web'));
 if (out === root || root.startsWith(out + path.sep)) throw new Error('출력 폴더가 저장소를 덮어씁니다: ' + out);
 const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const scripts = [...index.matchAll(/<script src="\.?\/?([^"]+)"/g)].map(m => m[1]);
+const styles = [...index.matchAll(/<link rel="stylesheet" href="\.\/([^"]+)"/g)].map(m => m[1]);
 const entries = ['index.html', 'install.html', 'manifest.webmanifest', 'sw.js', 'icons',
-  'assets/img', 'assets/fonts', ...scripts];
+  'assets/img', 'assets/fonts', ...styles, ...scripts];
 fs.rmSync(out, { recursive: true, force: true });
 for (const e of entries) fs.cpSync(path.join(root, e), path.join(out, e), { recursive: true });
 /* 오프라인 저장 목록에 있는 파일이 빠지지 않았는지 확인한다 */

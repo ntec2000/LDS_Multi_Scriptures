@@ -192,10 +192,10 @@
     if(S.sp) S.sp.title = t || S.sp.title;
     var e = document.getElementById('top-bar-title'); if(e) e.textContent = (S.sp && S.sp.title) || tt('lib');
   }
-  function loadingHtml(){ return '<div class="lib-msg">🌐<br>' + esc(tt('load')) + '</div>'; }
+  function loadingHtml(){ return '<div class="lib-msg">' + uiIcon('globe') + esc(tt('load')) + '</div>'; }
   function showMsg(key){
     var s = sc(); if(!s) return;
-    s.innerHTML = '<div class="lib-msg">' + (key === 'na' ? '📭' : '📶') + '<br>' + esc(tt(key)) +
+    s.innerHTML = '<div class="lib-msg">' + uiIcon(key === 'na' ? 'note' : 'globe') + esc(tt(key)) +
       (key === 'net' ? '<br><button class="lib-btn" onclick="renderScreen()">' + esc(tt('retry')) + '</button>' : '') + '</div>';
   }
   function current(tok){ return window.S && S.nav === 'lib' && S._libTok === tok; }
