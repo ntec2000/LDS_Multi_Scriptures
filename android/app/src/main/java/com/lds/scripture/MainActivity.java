@@ -378,7 +378,8 @@ public class MainActivity extends Activity {
         if (customView != null) { exitFullscreenVideo(); return; }
         if (wv == null) { finish(); return; }
         wv.evaluateJavascript(
-            "(function(){try{if(window.libHandleBack&&window.libHandleBack())return 'h';"
+            "(function(){try{if(window.closeReaderOverlay&&window.closeReaderOverlay())return 'h';"
+            + "if(window.libHandleBack&&window.libHandleBack())return 'h';"
             + "if(window.S&&window.S.sbOpen){window.closeSidebar();return 'h';}"
             + "if(window.S&&window.S.nav&&window.S.nav!=='home'){window.goBack();return 'h';}}"
             + "catch(e){}return 'x';})()",

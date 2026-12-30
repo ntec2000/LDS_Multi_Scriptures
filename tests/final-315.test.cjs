@@ -87,12 +87,12 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.11 final', read('assets/v211.js').includes('3.2.11'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.11') &&
+check('about version 3.2.12 final', read('assets/v211.js').includes('3.2.12'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.12') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.11/30211',
-  read('android/app/build.gradle').includes("'3.2.11'") &&
-  read('android/app/build.gradle').includes("'30211'"));
+check('android version 3.2.12/30212',
+  read('android/app/build.gradle').includes("'3.2.12'") &&
+  read('android/app/build.gradle').includes("'30212'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
 check('readme final note', read('README.md').includes('최종본 안내 (v3.2.8, 3.1.5 기준 재구성)'));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.11', read('sw.js').includes('lds-web-v3.2.11-final315'));
+check('sw version 3.2.12', read('sw.js').includes('lds-web-v3.2.12-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -122,8 +122,8 @@ check('library title shown once', !finalJs.includes('lib-cover-fallback\'>' + "'
 check('guide opens body directly', finalJs.includes('openGuideInto') &&
   !finalJs.includes('guideOpen'));
 check('body detection not article-only', finalJs.includes('longText >= 2'));
-check('bottom bar 3.1.5 height 52px icons centered', index.includes('--nav-h:52px') &&
-  index.includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
+check('bottom bar centered, compact landscape layout', index.includes('--nav-h:56px') && index.includes('--nav-h:48px') &&
+  index.replace(/\r/g,'').includes('#bottom-bar{\n  display:flex;align-items:center;height:var(--nav-h);') &&
   !index.includes('safe-area-inset-bottom), 10px'));
 const previewPages = read('preview/v3.3.0/android/app/src/main/java/com/lds/scripture/LibraryPages.java');
 check('preview shell follows church redirects', previewPages.includes('getHeaderField("Location")') &&

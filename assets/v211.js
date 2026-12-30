@@ -227,7 +227,8 @@ function buildAppearance(){
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
-  {v:'v3.2.11',d:'2026.12',g:'v3.2',eng:['Redesigned search, lists, reader controls and settings with one consistent set of buttons and icons.'],kor:['검색, 기록 목록, 본문 도구, 설정 화면의 버튼과 아이콘을 하나의 기준으로 다시 디자인했습니다.']},
+  {v:'v3.2.12',d:'2026.12',g:'v3.2',eng:['Redesigned search, lists, reader controls and settings with one consistent set of buttons and icons.'],kor:['검색, 기록 목록, 본문 도구, 설정 화면의 버튼과 아이콘을 하나의 기준으로 다시 디자인했습니다.']},
+  {v:'v3.2.11',d:'2026.12',g:'v3.2',rel:'v3.2.11-test.1',eng:['Updated reading controls and language settings. Verse actions and highlight colors open at the bottom.'],kor:['본문 도구와 언어 설정을 다듬었습니다. 구절을 누르면 화면 아래에서 형광펜, 노트, 북마크와 공유를 선택할 수 있습니다.']},
   {v:'v3.2.10',d:'2026.12',g:'v3.2',rel:'v3.2.10-test.1',eng:['New book icon. Redesigned search, settings and navigation. Backup and restore are in Settings.'],kor:['새 경전 아이콘 적용. 검색, 설정, 메뉴 디자인 개선. 백업과 복원을 설정으로 이동했습니다.']},
   {v:'v3.2.9',d:'2026.12',g:'v3.2',rel:'v3.2.9-test.1',eng:['Added reading positions and library contents.'],kor:['마지막 읽은 장·절 표시와 자료실 목차를 추가했습니다.']},
   {v:'v3.2.8',d:'2026.12',g:'v3.2',eng:['Restored earlier study features: continue reading and today passage cards, study records with tags/notebooks and JSON import/export, memorize passages with review schedule, improved search with scope and history, keyboard shortcuts'],kor:['이전 공부 기능 복원: 이어 읽기·오늘의 말씀 카드, 태그·공책 공부 기록과 JSON 가져오기·내보내기, 복습 일정이 있는 성구 익히기, 범위·기록이 있는 검색 개선, 단축키']},
@@ -354,7 +355,7 @@ function buildAbout(){
   function card(h,body){return'<section class="about-block"><div class="card"><h2>'+h+'</h2>'+body+'</div></section>';}
   return'<div class="s-head"><h1 class="s-head-title">'+title+'</h1></div><div class="page">'+
     '<div class="brand"><img src="assets/img/logo.png" alt="" onerror="this.style.display=\'none\'"><b>'+t('app_title')+'</b>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.11</div></div>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.12</div></div>'+
     card(vh_title,'<p>'+L(VHIST[0])[0]+'</p><details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details>')+
     block(bg_title,bg_text)+
     block((ui==='kor'?'개발 과정':ui==='jpn'?'開発の流れ':'Development'),(ui==='kor'?'한국어와 영어 경전을 기기에 담는 기능에서 시작해 문단별 대조와 개인 기록을 추가했습니다. 3.2.9에서는 책별 읽기 위치와 자료실 탐색을 개선했고, 3.2.10에서는 검색과 설정을 정리했습니다.':ui==='jpn'?'韓国語と英語の経典に段落ごとの対訳と記録機能を追加し、3.2.9で読書位置と資料の閲覧、3.2.10で検索と設定を改善しました。':'The offline Korean and English reader gained parallel paragraphs and personal notes. Version 3.2.9 improved reading positions and library navigation. Version 3.2.10 simplifies search and settings.'))+

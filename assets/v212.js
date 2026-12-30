@@ -363,7 +363,7 @@ function T(k){ try{return window.t?window.t(k):k;}catch(e){return k;} }
 
   window.lpTogSL2=function(btn){
     btn.classList.toggle('on');
-    btn.setAttribute('aria-checked',btn.classList.contains('on'));
+    btn.setAttribute('aria-checked',String(btn.classList.contains('on')));
     var w=document.getElementById('lp-l2wrap');
     if(w)w.style.display=btn.classList.contains('on')?'':'none';
   };
@@ -377,12 +377,12 @@ function T(k){ try{return window.t?window.t(k):k;}catch(e){return k;} }
     ov.onclick=function(e){if(e.target===ov)window.closeLangPicker();};
     ov.innerHTML='<div class="lp-box">'+
       '<div class="lp-ttl">'+_L('언어 선택','Language','言語選択')+'</div>'+
-      '<label class="lp-lbl">'+_L('주 언어','Primary language','主言語')+'</label>'+
+      '<label class="lp-lbl" for="lp-l1">'+_L('주 언어','Primary language','主言語')+'</label>'+
       '<select id="lp-l1" class="lp-sel">'+opts(L1)+'</select>'+
-      '<div class="lp-tgrow"><span class="lp-lbl2">'+_L('부 언어 함께 보기','Show secondary language','副言語を併記')+'</span>'+
-        '<button id="lp-sl2" class="lp-tgl'+(SL2?' on':'')+'" role="switch" aria-checked="'+SL2+'" aria-label="'+_L('부 언어 함께 보기','Show secondary language','副言語を併記')+'" onclick="lpTogSL2(this)"></button></div>'+
+      '<div class="lp-tgrow"><span class="lp-lbl2" id="lp-secondary">'+_L('보조 언어 함께 보기','Show secondary language','副言語を併記')+'</span>'+
+        '<button id="lp-sl2" role="switch" aria-labelledby="lp-secondary" aria-checked="'+SL2+'"  class="lp-tgl'+(SL2?' on':'')+'" onclick="lpTogSL2(this)"></button></div>'+
       '<div id="lp-l2wrap" style="'+(SL2?'':'display:none')+'">'+
-        '<label class="lp-lbl">'+_L('부 언어','Secondary language','副言語')+'</label>'+
+        '<label class="lp-lbl" for="lp-l2">'+_L('보조 언어','Secondary language','副言語')+'</label>'+
         '<select id="lp-l2" class="lp-sel">'+opts(L2)+'</select></div>'+
       '<div class="lp-btns">'+
         '<button class="lp-cancel" onclick="closeLangPicker()">'+_L('취소','Cancel','キャンセル')+'</button>'+

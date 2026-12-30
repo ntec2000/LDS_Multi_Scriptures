@@ -234,6 +234,20 @@ function applyTheme(){
   document.body.style.filter=S.st.br!==1?'brightness('+S.st.br+')':'';
 }
 function applyUI(){
+  var locale=S.st.ui==='eng'?1:S.st.ui==='jpn'?2:0;
+  function label(selector,words,attr){
+    document.querySelectorAll(selector).forEach(function(el){
+      if(attr)el.setAttribute(attr,words[locale]);else el.textContent=words[locale];
+    });
+  }
+  var controls=[['언어 선택','Language','言語選択'],['글자 작게','Decrease text size','縮小'],['글자 크게','Increase text size','拡大'],['검색','Search','検索']];
+  document.querySelectorAll('#top-bar button').forEach(function(el,i){if(controls[i])el.setAttribute('aria-label',controls[i][locale]);});
+  [['메뉴','Menu','メニュー'],['뒤로','Back','戻る'],['홈','Home','ホーム']].forEach(function(words,i){label('#bottom-bar button:nth-of-type('+(i+1)+')',words,'aria-label');});
+  label('#vp .nm-close,#nm .nm-close',['닫기','Close','閉じる'],'aria-label');
+  var names=['노랑 초록 파랑 분홍 주황 빨강 보라 청록 연두 하늘 없음','Yellow Green Blue Pink Orange Red Purple Mint Lime Sky None','黄 緑 青 桃 橙 赤 紫 ミント ライム 空色 なし'][locale].split(' ');
+  ['.cp-grid .cd','.nm-colors .nc-dot'].forEach(function(sel){
+    document.querySelectorAll(sel).forEach(function(el,i){el.setAttribute('aria-label',names[i]);el.title=names[i];});
+  });
   var labels={kor:['읽기','내 기록','설정','성구 익히기'],eng:['Read','My records','Settings','Memorize'],jpn:['読む','記録','設定','聖句の暗記']}[S.st.ui]||[];
   document.querySelectorAll('#sb-nav .sb-sec,#mem-sb span:nth-child(2)').forEach(function(el,n){
     el.textContent=labels[[0,1,3,2][n]]||el.textContent;
@@ -285,7 +299,19 @@ function navTo(scr,p){
   }
   renderScreen();
 }
+window.closeReaderOverlay=function(){
+  if(document.getElementById('lp-ov')){closeLangPicker();return true;}
+  if(document.querySelector('#nm-bg.show')){
+    var box=document.getElementById('nm-ta'),saved=S.nt[S.pvk];
+    if(box.value===(saved?saved.text:'')||confirm(S.st.ui==='kor'?'저장하지 않은 노트를 닫을까요?':S.st.ui==='jpn'?'保存せずに閉じますか？':'Discard unsaved changes?')) closeNM();
+    return true;
+  }
+  if(document.querySelector('#phl-bg.show')){closePHL();return true;}
+  if(document.querySelector('#vp-bg.show')){closeVP();return true;}
+  return false;
+};
 window.goBack=function(){
+  if(window.closeReaderOverlay())return;
   if(S.stk.length>0){
     var p=S.stk.pop();
     S.nav=p.nav;S.sid=p.sid;S.book=p.book;S.ch=p.ch;
@@ -1048,14 +1074,9 @@ window.prevCh=function(){chNav(-1);};
 // ============================================================
 window.vpOpen=function(vk,vn,e){
   S.pvk=vk;S.pvn=vn;
-  var refEl=document.getElementById('vp-ref');if(refEl)refEl.textContent=(S.book?bookNames(S.book).p:'')+' '+S.ch+':'+vn;
+  var refEl=document.getElementById('verse-label');if(refEl)refEl.textContent=(S.book?bookNames(S.book).p:'')+' '+S.ch+':'+vn;
   var vp=document.getElementById('vp');if(!vp)return;
   vp.classList.add('show');document.getElementById('vp-bg').classList.add('show');
-  var cx=(e&&e.clientX)||window.innerWidth/2,cy=(e&&e.clientY)||window.innerHeight/2;
-  var ww=window.innerWidth,pw=Math.min(328,ww-16);
-  var lft=Math.max(8,Math.min(cx-pw/2,ww-pw-8));
-  var top=cy-100;if(top<56)top=cy+14;if(top+100>window.innerHeight-60)top=window.innerHeight-165;
-  vp.style.left=lft+'px';vp.style.top=top+'px';
 };
 window.closeVP=function(){
   var vp=document.getElementById('vp');if(vp)vp.classList.remove('show');
@@ -1064,12 +1085,11 @@ window.closeVP=function(){
 };
 window.vpHL=function(){
   var vp=document.getElementById('vp'),cp=document.getElementById('cp');if(!vp||!cp)return;
-  var r=vp.getBoundingClientRect();
+  cp.querySelectorAll('.cd').forEach(function(btn){
+    var active=!!S.hl[S.pvk]&&btn.dataset.color===S.hl[S.pvk];
+    btn.classList.toggle('selected',active);btn.setAttribute('aria-pressed',String(active));
+  });
   cp.classList.add('show');vp.classList.remove('show');
-  /* 화면 아래쪽 절에서도 색 고르기 창이 잘리지 않게 한다 */
-  var limit=document.getElementById('bottom-bar').getBoundingClientRect().top-cp.offsetHeight-8;
-  cp.style.left=Math.max(8,Math.min(r.left+(r.width-cp.offsetWidth)/2,window.innerWidth-cp.offsetWidth-8))+'px';
-  cp.style.top=Math.max(8,Math.min(r.top,limit))+'px';
 };
 window.doHL=function(c){
   if(!S.pvk)return;
@@ -1520,7 +1540,7 @@ function buildAbout(){
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
-    '<div class="about-ver">버전 3.2.11</div>'+
+    '<div class="about-ver">버전 3.2.12</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+
