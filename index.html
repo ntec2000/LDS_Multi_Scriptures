@@ -476,6 +476,58 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .lesson-grid img{width:100%;aspect-ratio:6/5;object-fit:cover}
 .lesson-grid span{display:block;padding:7px 7px 0;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
 #lib-doc .hero-media{width:100%;aspect-ratio:16/9;object-fit:cover;border:0;border-radius:10px;margin-bottom:16px}
+/* Reader controls */
+:root{--ink-link:var(--primary2)}
+body.dark{--ink-link:#b5d4ff}
+button,select,input{font-family:inherit}
+button,select{touch-action:manipulation}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#sb-nav{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+#sb-nav .sb-item{min-height:52px;gap:14px;padding:7px 14px;font-size:16px;font-weight:500}
+#sb-nav .sb-icon{background:none;border:0;box-shadow:none;width:26px;height:28px;flex:0 0 26px;color:#ebcd93}
+#sb-nav .sb-icon svg{width:22px;height:22px}
+.sb-item>.sb-chev:last-child,#sb-guide:after{margin-left:auto;flex:none;color:#a5b9ce;font-size:21px}
+#sb-guide:not(:has(.sb-chev)):after{content:"›"}
+.find-wrap,.cfg-grp,.about-wrap{width:100%;max-width:680px;margin:0 auto;padding:20px 18px 40px}
+.search-tools{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.search-tools label,.cfg-grp .cfg-sec-ttl,.recent-head strong{color:var(--fg2);font-size:14px;font-weight:600;letter-spacing:0;text-transform:none}
+.find-field{display:grid;grid-template-columns:minmax(0,1fr) 48px;align-items:center;background:var(--bg2);border:1px solid var(--border);border-radius:16px;padding:4px;margin-bottom:12px;box-shadow:var(--shadow-sm)}
+.find-field:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px #c9a25a30}
+.find-field input{min-width:0;width:100%;background:none;border:none;outline:none;padding:0 10px;font-size:16px;color:var(--fg);height:48px}
+.find-field button{display:grid;place-items:center;height:48px;border:0;border-radius:12px;color:white;background:var(--bar);cursor:pointer}
+.find-field svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+#search-scope,.cfg-grp .cfg-sel{min-height:48px;border:1px solid var(--border);border-radius:12px;padding:8px 12px;color:var(--fg);background-color:var(--bg2);font-size:15px;max-width:100%}
+#search-scope{width:100%}
+.search-tools p,.find-wrap .search-status{font-size:14px;color:var(--fg2);line-height:1.6}
+.recent-head{display:flex;align-items:center;justify-content:space-between;margin:18px 0 6px;border-top:1px solid var(--border);padding-top:10px}
+.recent-head button{border:none;background:none;color:var(--ink-link);min-height:46px;font-size:14px;padding:0 8px}
+.recent-terms,.record-actions,.search-pages:not([hidden]){display:flex;flex-wrap:wrap;gap:8px}
+.recent-terms button,.record-actions button,.search-pages button,.cfg-grp .font-btn,.cfg-grp .thm-btn,.cfg-grp button[onclick^="adjFs"]{min-height:48px;min-width:48px;padding:10px 14px;color:var(--fg);background:var(--bg2);border:1px solid var(--border);border-radius:12px!important;font-size:15px;font-weight:500;cursor:pointer;overflow-wrap:anywhere}
+.recent-terms button{border-radius:24px!important;max-width:100%;background:var(--bg3)}
+.search-status{margin:22px 0 10px}
+.search-result{display:block;text-align:left;width:100%;background:var(--bg2);border:none;border-bottom:1px solid var(--border);padding:16px}
+.search-result .sr-ref,.search-result .sr-txt{display:block;font-size:16px;line-height:1.6;overflow-wrap:anywhere}
+.search-result .sr-ref{font-size:14px;color:var(--ink-link)}
+.search-pages{margin-top:14px}
+.search-pages button,.record-actions button{flex:1}
+.search-pages button:disabled{opacity:.45}
+.cfg-grp .cfg-sec-ttl{padding-top:22px;margin-bottom:9px}
+.cfg-grp .cfg-row{flex-wrap:wrap;gap:12px;padding:10px 0}
+.cfg-grp input[type=range]{min-width:0;accent-color:var(--ink-link);height:44px;background:linear-gradient(var(--border),var(--border)) center / 100% 4px no-repeat}
+.cfg-grp input[type=range]:focus-visible{outline:2px solid var(--gold)}
+.cfg-grp .font-btn span:last-child{color:var(--fg2)!important}
+.cfg-grp .font-btn.on span:last-child{color:#f6daa5!important}
+.cfg-grp>div[style*="font-size:11px"]{font-size:13px!important;color:var(--fg2)!important;line-height:1.55}
+.cfg-grp .thm-btn,.cfg-grp .font-btn{min-width:0;padding:10px 6px;white-space:normal}
+.cfg-grp .thm-btn.on,.cfg-grp .font-btn.on,.record-actions button:first-child{background:var(--bar);color:#fff;border-color:var(--gold)}
+.cfg-grp button:active,.find-wrap button:active,.bk-card:active,.ch-btn:active{filter:brightness(.88)}
+.about-wrap .about-ver,.about-wrap .release-heading,.about-wrap a{color:var(--ink-link)!important}
+.about-wrap .release-heading,.about-wrap summary{font-weight:650;font-size:16px;cursor:pointer;padding:12px 0}
+.about-wrap p[style*="font-size:1"],.about-wrap div[style*="font-size:11px"]{font-size:14px!important;line-height:1.65!important}
+.about-wrap p[style*="var(--primary2)"]{color:var(--ink-link)!important}
+.about-wrap details{margin-top:12px;border-top:1px solid var(--border)}
+@media(max-width:355px){.find-wrap,.cfg-grp{padding-inline:12px}.cfg-grp .cfg-sel{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -488,7 +540,6 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
       <img class="sb-logo-img" src="assets/img/logo.png" alt="" onerror="this.style.display='none'">
       <div style="min-width:0">
         <div class="sb-logo" data-ui="app_title">LDS 다국어 경전</div>
-        <div class="sb-sub">제1 언어 위 · 제2 언어 아래</div>
       </div>
       <button class="sb-close" onclick="closeSidebar()" aria-label="메뉴 닫기">✕</button>
     </div>
@@ -502,7 +553,6 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
       <button class="sb-item" onclick="sbGo('bookmarks')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-3.5L7 20z"/></svg></span><span data-ui="bookmarks">북마크</span><span class="sb-chev">›</span></button>
       <button class="sb-item" onclick="sbGo('notes')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h6M9 16h6"/></svg></span><span data-ui="notes">노트</span><span class="sb-chev">›</span></button>
       <button class="sb-item" onclick="sbGo('highlights')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L9 18zM14.5 6.5l3 3"/></svg></span><span data-ui="highlights">형광펜</span><span class="sb-chev">›</span></button>
-      <button class="sb-item" id="p0-sb" onclick="p0OpenStudy()"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span><span>공부 기록</span><span class="sb-chev">›</span></button>
       <button class="sb-item" id="mem-sb" onclick="memOpen()"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2 4 4.5.6-3.2 3.1.8 4.5L12 14l-4.1 2.2.8-4.5L5.5 8.6 10 8z"/></svg></span><span>성구 익히기</span><span class="sb-chev">›</span></button>
       <div class="sb-sec">설정</div>
       <button class="sb-item" onclick="sbGo('language')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span><span data-ui="lang">언어 설정</span><span class="sb-chev">›</span></button>
@@ -510,7 +560,6 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
       <button class="sb-item" onclick="sbGo('settings')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span data-ui="settings">설정</span><span class="sb-chev">›</span></button>
       <button class="sb-item" onclick="sbGo('about')"><span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span><span data-ui="about">정보</span><span class="sb-chev">›</span></button>
     </div>
-    <div class="sb-foot">버전 3.2.9 · 3.1.5 기준 최종본</div>
   </div>
 
   <!-- Top bar (chapter view) -->

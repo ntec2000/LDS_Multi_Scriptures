@@ -233,6 +233,10 @@ function applyTheme(){
   document.body.style.filter=S.st.br!==1?'brightness('+S.st.br+')':'';
 }
 function applyUI(){
+  var labels={kor:['읽기','내 기록','설정','성구 익히기'],eng:['Read','My records','Settings','Memorize'],jpn:['読む','記録','設定','聖句の暗記']}[S.st.ui]||[];
+  document.querySelectorAll('#sb-nav .sb-sec,#mem-sb span:nth-child(2)').forEach(function(el,n){
+    el.textContent=labels[[0,1,3,2][n]]||el.textContent;
+  });
   // Update all [data-ui] elements in sidebar/popup with current language
   document.querySelectorAll('[data-ui]').forEach(function(el){
     var k=el.getAttribute('data-ui');
@@ -1379,32 +1383,35 @@ function buildFontRows(){
 }
 
 function buildSettings(){
-  return'<div class="s-head"><span class="s-head-title">⚙️ '+t('settings')+'</span></div>'+
+  return'<div class="s-head"><span class="s-head-title">'+t('settings')+'</span></div>'+
     '<div class="cfg-grp">'+
-    '<div class="cfg-sec-ttl">'+t('ui_lang')+'</div>'+
     '<div style="font-size:11px;color:var(--fg3);padding:0 0 8px">'+t('ui_lang_desc')+'</div>'+
     '<div class="cfg-row"><div class="cfg-lbl">'+t('ui_lang')+'</div>'+
-    '<select class="cfg-sel" onchange="setUI(this.value)">'+
+    '<select class="cfg-sel" aria-label="'+t('ui_lang')+'" onchange="setUI(this.value)">'+
     LANGS.filter(function(l){return !!UI_STRINGS[l.c];}).map(function(l){return'<option value="'+l.c+'"'+(S.st.ui===l.c?' selected':'')+'>'+l.n+'</option>';}).join('')+
     '</select></div>'+
     
     '<div class="cfg-sec-ttl">'+t('theme')+'</div><div class="theme-row">'+
-    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">☀️ '+t('light')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">🌙 '+t('dark')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">📜 '+t('sepia')+'</button>'+
+    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">'+t('light')+'</button>'+
+    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">'+t('dark')+'</button>'+
+    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">'+t('sepia')+'</button>'+
     '</div>'+
     '<div class="cfg-sec-ttl">'+t('brightness')+'</div>'+
     '<div style="padding:10px 0;display:flex;align-items:center;gap:10px">'+
-    '<span>🌑</span><input type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>☀️</span>'+
+    '<span>−</span><input aria-label="'+t('brightness')+'" type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>+</span>'+
     '</div>'+
     '<div class="cfg-sec-ttl">'+t('font')+'</div>'+buildFontRows()+
-    '<div style="padding:6px 0 2px;font-size:11px;color:var(--fg3)">* 나눔/노토/고운/고딕A1 — 인터넷 연결 시 Google Fonts 로드</div>'+
+    '<div style="padding:8px 0;font-size:11px;color:var(--fg2)">'+(S.st.ui==='kor'?'일부 글꼴은 인터넷 연결이 필요합니다.':S.st.ui==='jpn'?'一部のフォントにはインターネット接続が必要です。':'Some fonts require an internet connection.')+'</div>'+
     '<div class="cfg-sec-ttl">'+t('fontsize')+'</div>'+
     '<div style="padding:10px 0;display:flex;align-items:center;gap:10px">'+
     '<button onclick="adjFs(-1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A-</button>'+
-    '<input type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
+    '<input aria-label="'+t('fontsize')+'" type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
     '<button onclick="adjFs(1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A+</button>'+
     '<span style="width:32px;text-align:right;font-size:14px;color:var(--fg)" id="fs-val">'+S.st.fs+'</span></div>'+
+    '<div class="cfg-sec-ttl">'+(S.st.ui==='kor'?'내 기록':S.st.ui==='jpn'?'記録':'My records')+'</div>'+
+    '<div class="record-actions"><button onclick="p0Export(\'json\')">'+(S.st.ui==='kor'?'백업 저장':S.st.ui==='jpn'?'バックアップ':'Back up')+'</button>'+
+    '<button onclick="document.getElementById(\'restore-file\').click()">'+(S.st.ui==='kor'?'백업 복원':S.st.ui==='jpn'?'復元':'Restore')+'</button></div>'+
+    '<input hidden id="restore-file" type="file" accept=".json,application/json" onchange="p0Import(this)">'+
     '</div><div style="height:20px"></div>';
 }
 
@@ -1441,15 +1448,15 @@ function buildAppearance(){
     '<div class="cfg-sec-ttl">글자 크기 (12 – 50px)</div>'+
     '<div style="padding:12px 0;display:flex;align-items:center;gap:10px">'+
     '<button onclick="adjFs(-1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A-</button>'+
-    '<input type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
+    '<input aria-label="'+t('fontsize')+'" type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
     '<button onclick="adjFs(1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A+</button>'+
     '<span style="width:32px;text-align:right;font-size:14px;color:var(--fg)" id="fs-val">'+S.st.fs+'</span></div>'+
     '<div class="cfg-sec-ttl">배경 테마</div><div class="theme-row">'+
-    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">☀️ 밝게</button>'+
-    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">🌙 어둡게</button>'+
-    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">📜 세피아</button>'+
+    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">밝게</button>'+
+    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">어둡게</button>'+
+    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">세피아</button>'+
     '</div><div class="cfg-sec-ttl">밝기</div><div style="padding:10px 0;display:flex;align-items:center;gap:10px">'+
-    '<span>🌑</span><input type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>☀️</span>'+
+    '<span>−</span><input aria-label="'+t('brightness')+'" type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>+</span>'+
     '</div></div>';
 }
 
@@ -1585,8 +1592,7 @@ function buildAbout(){
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
-    '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">버전 3.2.9</div>'+
+    '<div class="about-ver">버전 3.2.10</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+

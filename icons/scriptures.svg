@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#163e69"/><stop offset="1" stop-color="#061c39"/></linearGradient>
+ <linearGradient id="gold" x2=".8" y2=".6"><stop stop-color="#ffeab1"/><stop offset="1" stop-color="#d9a854"/></linearGradient>
+ <linearGradient id="paper"><stop stop-color="#fffcf4"/><stop offset=".72" stop-color="#fff4d9"/><stop offset="1" stop-color="#ebcd93"/></linearGradient>
+ <g id="page">
+ <path fill="url(#gold)" d="M76 202l16 5v141q84-3 161 46l3 9Q170 365 76 372Z"/>
+ <path fill="url(#paper)" d="M110 167q77 4 137 58v152q-55-41-137-46Z"/>
+ </g>
+</defs>
+<path fill="url(#ink)" d="M0 0h512v512H0z"/>
+<use href="#page" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#page"/>
+<use transform="translate(512 0) scale(-1 1)" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#page"/>
+<path fill="url(#gold)" d="M256 76c10 52 15 58 59 68-44 9-50 16-59 60-9-44-15-51-59-60 44-10 49-16 59-68Z"/>
+<path fill="#af7529" d="M338 185q12-4 24-7v90l-12-8-12 16Z"/>
+</svg>

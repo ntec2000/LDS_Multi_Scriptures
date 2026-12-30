@@ -480,18 +480,4 @@
   /* 뒤로가기: 주석 팝업 먼저 닫기 */
   window.libHandleBack = function(){ return closeFn(); };
 
-  /* 사이드 메뉴에 자료실 */
-  function addSidebar(){
-    if(document.getElementById('sb-lib')) return;
-    var nav = document.getElementById('sb-nav'); if(!nav) return;
-    var b = document.createElement('button');
-    b.className = 'sb-item'; b.id = 'sb-lib';
-    b.setAttribute('onclick', 'openLibrary()');
-    b.innerHTML = '<span class="sb-icon">📚</span><span data-ui="library">' + esc(tt('lib')) + '</span>';
-    var items = nav.querySelectorAll('.sb-item');
-    var ref = items.length > 1 ? items[1].nextSibling : null; // 홈·검색 다음
-    nav.insertBefore(b, ref);
-  }
-  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addSidebar); else addSidebar();
-  setTimeout(addSidebar, 600);
 })();

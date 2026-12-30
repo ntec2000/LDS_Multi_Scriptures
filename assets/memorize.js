@@ -463,11 +463,7 @@
         '<div class="qi-txt"><div class="qi-title">' + esc(refLabel(e)) + '</div>' +
         '<div class="qi-sub">' + esc(courseName(e.course)) + ' · ' + esc(statusLabel(r)) + '</div></div></button>';
     });
-    html += '<p style="font-size:12px;opacity:.7;margin:0">' +
-      L('교리 익히기 성구 출처 목록을 사용합니다. 핵심 문구는 넣지 않았으며, 본문은 앱에 있는 공식 언어 본문 그대로입니다. 공식 목록(100개)과의 대조 절차는 docs/doctrinal-mastery-reconciliation.md에 있으며, 핵심 문구 사용 범위는 확인이 남아 있습니다.',
-        'Uses the doctrinal mastery reference list. Key phrases are not included; the text is the bundled official-language text. See docs/doctrinal-mastery-reconciliation.md for the official-list check; key-phrase permission is still pending.') +
-      ' <a href="' + esc((root.DoctrinalMastery && root.DoctrinalMastery.source) || '') + '?lang=' + (kor() ? 'kor' : 'eng') +
-      '" target="_blank" rel="noopener noreferrer">' + L('공식 자료 열기 ↗', 'Open official material ↗') + '</a></p></div>';
+    html += '</div>';
     sc.innerHTML = html;
   }
   function sidebarItem() {

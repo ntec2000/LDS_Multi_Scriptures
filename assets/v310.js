@@ -91,7 +91,7 @@
     var nav = document.getElementById('sb-nav'); if(!nav) return;
     var b = document.createElement('button');
     b.className = 'sb-item'; b.id = 'sb-guide'; b.setAttribute('onclick', 'openGuideDoc()');
-    b.innerHTML = '<span class="sb-icon">📖</span><span data-ui="guide_doc">' + (GUIDE[ui()] || GUIDE.eng) + '</span>';
+    b.innerHTML = '<span class="sb-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14"/></svg></span><span data-ui="guide_doc">' + (GUIDE[ui()] || GUIDE.eng) + '</span>';
     var about = nav.querySelector('.sb-item[onclick="sbGo(\'about\')"]');
     nav.insertBefore(b, about || null);
   }

@@ -280,7 +280,7 @@
       if (!result) { root.alert(L('공부 기록 JSON 파일이 아닙니다.', 'This is not a study-records JSON file.')); return; }
       if (!root.confirm(L('기존 기록을 지우지 않고 가져온 기록을 합칠까요?', 'Merge the imported records without deleting existing records?'))) return;
       var saved = persistRecords(root.localStorage, root.S, result);
-      renderStudyScreen();
+      if(root.S.nav!=='settings') renderStudyScreen();
       root.alert(saved
         ? L('가져오기 완료: ', 'Import complete: ') + result.imported + L('개 합침, ', ' merged, ') + result.skipped + L('개 건너뜀', ' skipped')
         : L('저장에 실패했습니다. 기존 기록을 확인하세요.', 'Save failed. Check your existing records.'));
@@ -393,22 +393,13 @@
     sc.innerHTML = html;
     if (keepFocus) { var q = document.getElementById('p0-q'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }
   }
-  function sidebarItem() {
-    var nav = document.getElementById('sb-nav');
-    if (!nav || document.getElementById('p0-sb')) return;
-    var btn = document.createElement('button');
-    btn.id = 'p0-sb'; btn.className = 'sb-item';
-    btn.innerHTML = '<span class="sb-icon">🗂</span><span>' + L('공부 기록', 'Study records') + '</span>';
-    btn.onclick = root.p0OpenStudy;
-    nav.appendChild(btn);
-  }
   function style() {
     if (document.getElementById('p0-style')) return;
     var s = document.createElement('style'); s.id = 'p0-style';
     s.textContent = 'body.p0-bold #vc .vt1,body.p0-bold #vc .vt2{font-weight:700}body.p0-large #vc .vt1{font-size:22px!important}body.p0-large #vc .vt2{font-size:20px!important}';
     document.head.appendChild(s);
   }
-  function refresh() { style(); sidebarItem(); annotateVerses(); }
+  function refresh() { style(); annotateVerses(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refresh);
   else refresh();
   if (root.MutationObserver) {

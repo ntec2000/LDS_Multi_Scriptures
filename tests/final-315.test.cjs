@@ -87,12 +87,12 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.9 final', read('assets/v211.js').includes('3.2.9 (3.1.5 기준 최종본)'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.9') &&
+check('about version 3.2.10 final', read('assets/v211.js').includes('3.2.10'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.10') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.9/30209',
-  read('android/app/build.gradle').includes("'3.2.9'") &&
-  read('android/app/build.gradle').includes("'30209'"));
+check('android version 3.2.10/30210',
+  read('android/app/build.gradle').includes("'3.2.10'") &&
+  read('android/app/build.gradle').includes("'30210'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
 check('readme final note', read('README.md').includes('최종본 안내 (v3.2.8, 3.1.5 기준 재구성)'));
@@ -110,7 +110,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.9', read('sw.js').includes('lds-web-v3.2.9-final315'));
+check('sw version 3.2.10', read('sw.js').includes('lds-web-v3.2.10-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
@@ -169,8 +169,8 @@ check('app never shows CORS note, falls back to stored list',
 /* v3.2.8: 왼쪽 메뉴 구역·아이콘, 자료실 중복 카드 제거, 교재 차례 링크 */
 check('sidebar grouped professional menu',
   index.includes('class="sb-sec">읽기') && index.includes('class="sb-sec">내 기록') &&
-  index.includes('class="sb-sec">설정') && index.includes('class="sb-foot">버전 3.2.9') &&
-  (index.match(/class="sb-icon"><svg/g) || []).length >= 10);
+  index.includes('class="sb-sec">설정') && !index.includes('class="sb-foot"') &&
+  (index.match(/class="sb-icon"><svg/g) || []).length >= 9);
 check('library duplicate breadcrumb cards filtered',
   finalJs.includes('visibleListPaths') && finalJs.includes("p !== '/study'") &&
   read('tools/collect-library.cjs').includes("p === '/study'"));
@@ -383,9 +383,9 @@ for (const p of ['assets/doctrinal-mastery.js', 'assets/search-core.js',
   check('index loads ' + p, p.startsWith('docs/') || index.includes(p));
   check('sw caches ' + p, p.startsWith('docs/') || read('sw.js').includes(p));
 }
-check('sidebar study and memorize items',
-  index.includes('id="p0-sb"') && index.includes('id="mem-sb"') &&
-  index.includes('공부 기록') && index.includes('성구 익히기'));
+check('simplified sidebar and settings backup',
+  !index.includes('id="p0-sb"') && index.includes('id="mem-sb"') &&
+  !read('assets/v217.js').includes('addSidebar(') && appJs.includes('id="restore-file"'));
 check('home has no recent list', !appJs.includes("buildGuideCard():'')+rc"));
 check('search has no study hub link', !read('assets/search-update.js').includes('study/index'));
 check('comparison doc lists excluded with reasons',
