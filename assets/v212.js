@@ -405,7 +405,10 @@ function T(k){ try{return window.t?window.t(k):k;}catch(e){return k;} }
     if(nav==='cv'&&window.S.book){
       var sc=document.getElementById('screen');
       if(sc)sc.innerHTML='<div class="loading" style="flex-direction:column;gap:10px;padding-top:60px"><div>🌐</div><div style="font-size:13px">'+(window.t?window.t('lang_loading'):'…')+'</div></div>';
-      window.doLoadCD(window.S.book.id,window.S.ch,function(v1,v2){
+      var currentBook=window.S.book,currentChapter=window.S.ch;
+      window.doLoadCD(currentBook.id,currentChapter,function(v1,v2){
+        if(window.S.nav!=='cv'||window.S.book!==currentBook||window.S.ch!==currentChapter||
+           window.S.st.l1!==l1||window.S.st.l2!==l2||window.S.st.sl2!==sl2)return;
         window.S.vs={l1:v1,l2:v2};
         var sc2=document.getElementById('screen');
         if(sc2){sc2.innerHTML=window.buildCV();if(window.initCV)window.initCV();}

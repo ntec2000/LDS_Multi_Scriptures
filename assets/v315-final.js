@@ -301,6 +301,14 @@
   var storedCache = {};
   function storedSlug(path) { return path.replace(/^\//, '').replace(/\//g, '__') || 'study'; }
   function fetchStoredPage(path, lang) {
+    var slug = storedSlug(path);
+    if (window.ldsEnsureStored && window.ldsHasStored(slug)) {
+      return window.ldsEnsureStored(slug).then(function () {
+        var page = window.LDS_LIBRARY_DATA[slug]?.pages?.[lang];
+        if (!page) throw new Error('unavailable');
+        return page;
+      });
+    }
     /* 내장본을 먼저 쓴다. 앱(WebView)에서는 fetch 파일 읽기가 막히거나
        서비스 워커에 가로채여 저장 자료가 안 열리는 일이 있었다(실기기 확인).
        스크립트로 내장한 자료는 fetch 없이 바로 읽힌다. */
@@ -626,10 +634,10 @@
     var data = window.LDS_LIBRARY_DATA || {};
     var p = path;
     while (p && p !== '/') {
-      if (data[storedSlug(p)]) return p;
+      if (data[storedSlug(p)] || window.ldsHasStored?.(storedSlug(p))) return p;
       p = p.replace(/\/[^/]+$/, '');
     }
-    return data[storedSlug('/study')] ? '/study' : null;
+    return data.study || window.ldsHasStored?.('study') ? '/study' : null;
   }
   window.ldsStoredAncestor = storedAncestor;
   function displayPage(path, tok, screen, stillHere, notice) {

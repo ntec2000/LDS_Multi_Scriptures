@@ -9,13 +9,23 @@ const out = path.resolve(process.argv[2] || path.join(root, 'out', 'web'));
 if (out === root || root.startsWith(out + path.sep)) throw new Error('출력 폴더가 저장소를 덮어씁니다: ' + out);
 const index = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const scripts = [...index.matchAll(/<script src="\.?\/?([^"]+)"/g)].map(m => m[1]);
-const entries = ['index.html', 'install.html', 'manifest.webmanifest', 'sw.js', 'icons',
+const android = out === path.join(root,'android/app/src/main/assets/www');
+const entries = android ? [
+  'index.html','install.html','icons/favicon-32.png','assets/fonts',...scripts,
+  ...fs.readdirSync(path.join(root,'assets/img')).filter(name=>name!=='wallpaper.png').map(name=>'assets/img/'+name)
+] : ['index.html', 'install.html', 'manifest.webmanifest', 'sw.js', 'icons',
   'assets/img', 'assets/fonts', ...scripts];
+if (fs.existsSync(out) && fs.readdirSync(out).length && !fs.existsSync(path.join(out,'index.html'))) {
+  throw new Error('Expected an existing web bundle or an empty output directory');
+}
 fs.rmSync(out, { recursive: true, force: true });
 for (const e of entries) fs.cpSync(path.join(root, e), path.join(out, e), { recursive: true });
 /* 오프라인 저장 목록에 있는 파일이 빠지지 않았는지 확인한다 */
+if (android) require('./pack-reader.cjs')(out,scripts);
+else {
 const core = fs.readFileSync(path.join(root, 'sw.js'), 'utf8').match(/var CORE = \[([\s\S]*?)\];/)[1];
 const missing = [...core.matchAll(/'([^']+)'/g)].map(m => m[1])
   .filter(f => f !== './' && !fs.existsSync(path.join(out, f)));
 if (missing.length) throw new Error('빠진 파일: ' + missing.join(', '));
-console.log('web bundle: ' + scripts.length + ' scripts -> ' + out);
+}
+console.log('Reader bundle -> ' + out);

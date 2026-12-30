@@ -760,38 +760,25 @@ function parasToHtml(paras,fs,italic){
 // ============================================================
 // SCRIPTURE DATA
 // ============================================================
+// Share only in-flight requests. Failed lookups stay retryable.
+var pendingChapters=new Map();
 function doLoadCD(bid,ch,cb){
-  var raw=getRawChapter(bid,ch);
-  var l1=S.st.l1,l2=S.st.l2;
-  // Bible(구약·신약)은 추가언어 지원 안됨
-  var isBibleSec=false;
-  // bundled: kor and eng are in data.js
-  var bv1=raw[l1]||null;
-  var bv2=raw[l2]||null;
-  if(!bv1&&!bv2&&l1===l2){
-    var ck0=l1+'__'+bid+'__'+ch;
-    if(S.lc[ck0]){cb(S.lc[ck0],[]);return;}
-    fetchLang(l1,bid,ch).then(function(d){if(d&&d.length)lcPut(ck0,d);cb(S.lc[ck0]||[],[]);}).catch(function(){cb([],[]);});
-    return;
+  var raw=getRawChapter(bid,ch),l1=S.st.l1,l2=S.st.l2;
+  function get(lang){
+    var key=lang+'__'+bid+'__'+ch;
+    if(raw[lang]||S.lc[key])return raw[lang]||S.lc[key];
+    if(!pendingChapters.has(key)){
+      var task=fetchLang(lang,bid,ch).then(function(rows){
+        if(rows&&rows.length)lcPut(key,rows);
+        return rows||[];
+      }).catch(function(){return [];}).finally(function(){pendingChapters.delete(key);});
+      pendingChapters.set(key,task);
+    }
+    return pendingChapters.get(key);
   }
-  var need1=!bv1,need2=!bv2&&S.st.sl2&&l2!==l1&&!isBibleSec;
-  if(!need1&&!need2){cb(bv1||[],bv2||[]);return;}
-
-  var ck1=l1+'__'+bid+'__'+ch;
-  var ck2=l2+'__'+bid+'__'+ch;
-  var proms=[];
-  if(need1&&!S.lc[ck1])proms.push(
-    fetchLang(l1,bid,ch).then(function(d){if(d&&d.length)lcPut(ck1,d);})
-  );
-  if(need2&&!S.lc[ck2])proms.push(
-    fetchLang(l2,bid,ch).then(function(d){if(d&&d.length)lcPut(ck2,d);})
-  );
-
-  Promise.all(proms).then(function(){
-    var v1=bv1||(S.lc[ck1])||[];
-    var v2=bv2||(S.lc[ck2])||[];
-    cb(v1,v2);
-  }).catch(function(){cb(bv1||[],bv2||[]);});
+  var first=get(l1),second=S.st.sl2&&l2!==l1?get(l2):[];
+  if(Array.isArray(first)&&Array.isArray(second)){cb(first,second);return;}
+  Promise.all([first,second]).then(function(pair){cb(pair[0],pair[1]);});
 }
 
 function getRawChapter(bid,ch){
@@ -1309,78 +1296,20 @@ window.nmBgClick=function(e){if(e.target===document.getElementById('nm-bg'))clos
 // ============================================================
 // SEARCH — searches both l1 and l2 bundled text
 // ============================================================
-function buildSearch(){
-  var res='';
-  if(S.srch.res&&S.srch.res.length){
-    res='<div style="padding:6px 16px;font-size:12px;color:var(--fg3)">'+S.srch.res.length+t('results')+'</div>';
-    S.srch.res.forEach(function(r,i){res+='<div class="sr-item" onclick="openSR('+i+')"><div class="sr-ref">'+eh(r.ref)+'</div><div class="sr-txt">'+hlTxt(r.text,S.srch.q)+'</div></div>';});
-  }else if(S.srch.res!==null&&S.srch.q){
-    res='<div class="empty"><div class="empty-icon">🔍</div><div class="empty-txt">'+t('no_content')+'</div></div>';
-  }
-  return'<div class="s-head"><span class="s-head-title">🔍 '+t('search')+'</span></div>'+
-    '<div class="srch-bar"><input type="text" class="srch-in" id="srch-in" placeholder="'+t('search_ph')+'" value="'+eh(S.srch.q)+'" oninput="doSearch(this.value)"/></div>'+res;
-}
+// Search rendering and scanning live in search-update.js.
 function focusSearch(){setTimeout(function(){var e=document.getElementById('srch-in');if(e)try{e.focus();}catch(x){}},200);}
-window.doSearch=function(q){
-  S.srch.q=q;
-  if(!q||q.length<2){S.srch.res=null;updSR();return;}
-  var res=[],ql=q.toLowerCase(),lim=100;
-  outer:for(var si=0;si<(window.SCRIPTURE_SECTIONS||[]).length;si++){
-    var sec=window.SCRIPTURE_SECTIONS[si];
-    for(var bi=0;bi<(sec.books||[]).length;bi++){
-      var b=sec.books[bi],bn=getBN(b);
-      var bd=window.SCRIPTURE_DB[b.id];
-      if(!bd){if(b.id==='dc'||b.id==='od/1'||b.id==='od/2')bd=window.SCRIPTURE_DB['dc'];else continue;}
-      var useKey=(b.id==='od/1'||b.id==='od/2')?b.id:null;
-      var cks=useKey?[useKey]:Object.keys(bd).filter(function(k){return k!=='od/1'&&k!=='od/2';});
-      for(var ci=0;ci<cks.length;ci++){
-        var ck=cks[ci],cd=bd[ck];if(!cd)continue;
-        // Search l1: bundled first, then cache
-        // 검색: UI언어 번들 우선 (kor/eng), 아니면 l1
-        var uiLang=S.st.ui||'kor';
-        var srchLang=(uiLang==='kor'||uiLang==='eng')?uiLang:S.st.l1;
-        var chKey1=srchLang+'__'+b.id+'__'+ck;
-        var vl1=cd[srchLang]||(S.lc[chKey1])||cd.kor||[];
-        // L2도 검색 (UI언어와 다른 경우)
-        var chKey2=S.st.l2+'__'+b.id+'__'+ck;
-        var vl2=(S.st.sl2&&S.st.l2!==srchLang)?(cd[S.st.l2]||(S.lc[chKey2])||[]):[];
-        var seenIdx={};
-        for(var vi=0;vi<vl1.length;vi++){
-          if((vl1[vi]||'').toLowerCase().indexOf(ql)>=0){
-            seenIdx[vi]=true;
-            res.push({ref:bn.kor+' '+(useKey?'':ck+':')+(vi+1),text:vl1[vi],sid:sec.id,book:b,ch:useKey||ck,vn:vi+1});
-            if(res.length>=lim)break outer;
-          }
-        }
-        for(var vi2=0;vi2<vl2.length;vi2++){
-          if(!seenIdx[vi2]&&(vl2[vi2]||'').toLowerCase().indexOf(ql)>=0){
-            res.push({ref:bn.kor+' '+(useKey?'':ck+':')+(vi2+1),text:vl2[vi2],sid:sec.id,book:b,ch:useKey||ck,vn:vi2+1});
-            if(res.length>=lim)break outer;
-          }
-        }
-      }
-    }
-  }
-  S.srch.res=res;updSR();
-};
-function updSR(){
-  var sc=document.getElementById('screen');if(!sc)return;
-  var ex=sc.querySelector('.sr-area');
-  var html='';
-  if(S.srch.res&&S.srch.res.length){
-    html='<div style="padding:6px 16px;font-size:12px;color:var(--fg3)">'+S.srch.res.length+t('results')+'</div>';
-    S.srch.res.forEach(function(r,i){html+='<div class="sr-item" onclick="openSR('+i+')"><div class="sr-ref">'+eh(r.ref)+'</div><div class="sr-txt">'+hlTxt(r.text,S.srch.q)+'</div></div>';});
-  }else if(S.srch.res!==null&&S.srch.q){
-    html='<div class="empty"><div class="empty-icon">🔍</div><div class="empty-txt">'+t('no_content')+'</div></div>';}
-  if(ex){ex.innerHTML=html;}else{var d=document.createElement('div');d.className='sr-area';d.innerHTML=html;sc.appendChild(d);}
-}
-function hlTxt(txt,q){if(!q)return eh(txt);return eh(txt).replace(new RegExp(eh(q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'<span class="sr-hl">$&</span>');}
+var searchOpenId=0;
 window.openSR=function(i){
-  var r=S.srch.res[i];if(!r)return;
-  S.sid=r.sid;S.book=r.book;S.ch=r.ch;
+  var results=S.srch.res,r=results&&results[i];
+  if(!r)return;
+  var id=++searchOpenId,query=S.srch.q;
   doLoadCD(r.book.id,r.ch,function(v1,v2){
-    S.vs={l1:v1,l2:v2};navTo('cv');
-    setTimeout(function(){scrollToVerse(r.vn,true);},300);
+    if(id!==searchOpenId||S.nav!=='search'||S.srch.res!==results||query!==S.srch.q)return;
+    S.vs={l1:v1,l2:v2};
+    navTo('cv',{sid:r.sid,book:r.book,ch:r.ch});
+    setTimeout(function(){
+      if(S.nav==='cv'&&S.book===r.book&&S.ch===r.ch)scrollToVerse(r.vn,true);
+    },300);
   });
 };
 
@@ -1621,7 +1550,7 @@ function buildAbout(){
     '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
     '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
     '<div class="about-name">LDS 다국어 경전</div>'+
-    '<div class="about-ver">버전 3.2.11</div>'+
+    '<div class="about-ver">버전 3.2.12</div>'+
 
     '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
     '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+vh_title+'</p>'+
@@ -1813,6 +1742,15 @@ function addRC(sid,book,ch){
 function getSection(sid){return(window.SCRIPTURE_SECTIONS||[]).find(function(s){return s.id===sid;});}
 // 고른 글꼴을 앱 전체에 적용
 function applyFont(){
+  var remote={nng:'Nanum+Gothic',nnm:'Nanum+Myeongjo',nsr:'Noto+Serif+KR',ga1:'Gothic+A1',gwd:'Gowun+Dodum',gwb:'Gowun+Batang'};
+  var family=remote[S.st.ff];
+  if(typeof family==='string'&&!document.getElementById('font-'+S.st.ff)){
+    var link=document.createElement('link');
+    link.id='font-'+S.st.ff;link.rel='stylesheet';
+    link.href='https://fonts.googleapis.com/css2?family='+family+(S.st.ff==='gwd'?'':':wght@400;700')+'&display=swap';
+    link.onerror=function(){link.remove();};
+    document.head.appendChild(link);
+  }
   var r=document.documentElement.style,css=getFontCss();
   r.setProperty('--app-ff',css);r.setProperty('--lib-ff',css);
 }

@@ -32,7 +32,51 @@
   window.updSR=function(){var el=document.querySelector('.sr-area');var box=document.querySelector('.recent-box');if(box)box.innerHTML=S.srch.q?'':recentButtons();if(el)el.innerHTML=results();};
   window.searchPage=function(d){if(!S.srch.res||!S.srch.res.length)return;page=Math.max(0,Math.min(Math.ceil((S.srch.res||[]).length/30)-1,page+d));updSR();var e=document.querySelector('.sr-area');if(e)e.scrollIntoView({block:'start'});};
   window.doSearch=function(q){clearTimeout(timer);var id=++run;q=String(q||'').slice(0,160);S.srch.q=q;page=0;if(!q.trim()){busy=false;S.srch.res=null;updSR();return;}busy=true;updSR();timer=setTimeout(function(){scan(q,id);},220);};
-  function scan(q,id){var jobs=[],out=[],terms=ScriptureSearch.parse(q);(window.SCRIPTURE_SECTIONS||[]).forEach(function(sec){if(scope!=='all'&&scope!==sec.id)return;(sec.books||[]).forEach(function(b){var bd=SCRIPTURE_DB[b.id]||((b.id==='od/1'||b.id==='od/2')?SCRIPTURE_DB.dc:null);if(!bd)return;var keys=b.id.indexOf('od/')===0?[b.id]:Object.keys(bd).filter(function(k){return k.indexOf('od/')!==0;});keys.forEach(function(ch){jobs.push({sec:sec,b:b,ch:ch,cd:bd[ch]});});});});var pos=0;
-    function chunk(){if(id!==run)return;var end=Math.min(pos+12,jobs.length);for(;pos<end;pos++){var j=jobs[pos];if(!j.cd)continue;var bn=getBN(j.b),names=[bn.kor,bn.eng,j.b.name_kor,j.b.name_eng,j.b.id],ko=j.cd.kor||[],en=j.cd.eng||[];for(var v=0;v<Math.max(ko.length,en.length);v++){var ref=ScriptureSearch.reference(q,names,j.ch,v+1),k=ScriptureSearch.matches(ko[v],terms),e=ScriptureSearch.matches(en[v],terms);if(ref||k||e)out.push({ref:L(bn.kor,bn.eng)+' '+j.ch+':'+(v+1),text:k?ko[v]:(e?en[v]:(ko[v]||en[v])),sid:j.sec.id,book:j.b,ch:j.ch,vn:v+1});}}if(pos<jobs.length){setTimeout(chunk,0);return;}busy=false;S.srch.res=out;recent=[q].concat(recent.filter(function(x){return x!==q;})).slice(0,8);try{localStorage.setItem('lds-search-recent',JSON.stringify(recent));}catch(e){}updSR();}chunk();
+  function scan(q,id){
+    var jobs=[],out=[],ref=ScriptureSearch.parseReference(q);
+    var terms=ScriptureSearch.parse(q).filter(Boolean),pos=0;
+    (window.SCRIPTURE_SECTIONS||[]).forEach(function(sec){
+      if(scope!=='all'&&scope!==sec.id)return;
+      (sec.books||[]).forEach(function(b){
+        var bn=getBN(b);
+        if(ref&&!ScriptureSearch.bookMatches(ref,[bn.kor,bn.eng,b.name_kor,b.name_eng,b.id]))return;
+        var declaration=b.id==='od/1'||b.id==='od/2';
+        var book=SCRIPTURE_DB[b.id]||(declaration?SCRIPTURE_DB.dc:null);
+        if(!book)return;
+        var keys=declaration?[b.id]:ref?[String(ref.chapter)]:Object.keys(book);
+        keys.forEach(function(ch){
+          if(!declaration&&ch.indexOf('od/')===0)return;
+          if(ref&&Number(ch)!==ref.chapter)return;
+          jobs.push({sid:sec.id,b:b,bn:bn,ch:ch,book:book});
+        });
+      });
+    });
+    function chunk(){
+      if(id!==run)return;
+      var until=performance.now()+8;
+      while(pos<jobs.length&&terms.length){
+        var j=jobs[pos++],cd=j.book[j.ch];
+        if(!cd)continue;
+        var ko=cd.kor||[],en=cd.eng||[];
+        var end=Math.max(ko.length,en.length);
+        if(ref)end=Math.min(end,ref.end);
+        for(var v=ref?Math.max(0,ref.start-1):0;v<end;v++){
+          var text;
+          if(ref)text=ko[v]||en[v];
+          else if(ScriptureSearch.matches(ko[v],terms))text=ko[v];
+          else if(ScriptureSearch.matches(en[v],terms))text=en[v];
+          else continue;
+          out.push({ref:L(j.bn.kor,j.bn.eng)+' '+j.ch+':'+(v+1),text:text,
+            sid:j.sid,book:j.b,ch:j.ch,vn:v+1});
+        }
+        if(performance.now()>=until)break;
+      }
+      if(terms.length&&pos<jobs.length){timer=setTimeout(chunk,0);return;}
+      busy=false;S.srch.res=out;
+      recent=[q].concat(recent.filter(function(x){return x!==q;})).slice(0,8);
+      try{localStorage.setItem('lds-search-recent',JSON.stringify(recent));}catch(e){}
+      updSR();
+    }
+    chunk();
   }
 })();
