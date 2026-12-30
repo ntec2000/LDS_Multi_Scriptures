@@ -82,7 +82,7 @@
   var GUIDE = { kor:'설치·사용 안내', eng:'Install & User Guide', jpn:'インストール・使い方' };
   window.openGuideDoc = function(){
     if(window.closeSidebar) closeSidebar();
-    var lang = ui() === 'kor' ? 'ko' : 'en';
+    var lang = ({kor:'ko',eng:'en',jpn:'ja'})[ui()] || 'en';
     var u; try{ u = new URL('install.html#lang=' + lang, location.href).href; }catch(e){ u = 'install.html#lang=' + lang; }
     if(window.libGo) libGo('web', u, GUIDE[ui()] || GUIDE.eng);
   };

@@ -1,277 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>LDS 다국어 경전 — 설치·사용 안내 / Install & User Guide</title>
-<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>설치·사용 안내</title>
 <style>
-:root{--navy:#081D41;--blue:#1a3a6b;--gold:#C5A462;--l1:#1F2D4D;--l2:#6B3E1F;--link:#2F5D62;--bg:#fff;--bg2:#f4f5f8;--bd:#dfe2ea}
+@font-face{font-family:Freesentation;src:url(assets/fonts/Freesentation-Regular.woff2)}
+@font-face{font-family:Freesentation;font-weight:700;src:url(assets/fonts/Freesentation-Bold.woff2)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--l1);background:var(--bg);line-height:1.7;word-break:keep-all;overflow-wrap:break-word}
-header{background:var(--navy);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 16px;text-align:center}
-header .rule{height:1px;background:var(--gold);margin:8px auto;max-width:300px}
-header h1{margin:0;font-size:20px;letter-spacing:1px;color:#F1DDA5;font-weight:700}
-header p{margin:6px 0 0;font-size:12.5px;opacity:.85}
-.tabs{display:flex;position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--bd)}
-.tabs button{flex:1;padding:12px 6px;border:none;background:#fff;font-size:15px;font-weight:700;color:#777;border-bottom:3px solid transparent}
-.tabs button.on{color:var(--blue);border-bottom-color:var(--gold)}
-main{max-width:760px;margin:0 auto;padding:6px 16px calc(40px + env(safe-area-inset-bottom))}
-h2{font-size:18px;color:var(--blue);margin:26px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
-h3{font-size:15.5px;color:var(--l1);margin:18px 0 6px}
-p,li{font-size:15px}
-ol,ul{padding-left:1.35em;margin:6px 0 10px}
-li{margin:5px 0}
-a{color:var(--link);font-weight:600;text-decoration:none}
-.box{background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:10px 0}
-.url{display:block;background:#fff;border:1px dashed var(--gold);border-radius:10px;padding:10px 12px;font-size:15px;word-break:break-all;margin:8px 0}
-.note{border-left:4px solid var(--gold);background:#fbf7ee;padding:9px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:14px;color:var(--l2)}
-.warn{border-left:4px solid #b4572f;background:#fbf1ec;padding:9px 12px;border-radius:0 10px 10px 0;margin:10px 0;font-size:14px;color:#6b2e14}
-table{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}
-th,td{border:1px solid var(--bd);padding:7px 8px;text-align:left;vertical-align:top}
-th{background:var(--bg2);color:var(--blue)}
-.k{display:inline-block;border:1px solid var(--bd);background:#fff;border-radius:6px;padding:0 6px;font-weight:700;font-size:13.5px}
-.lang{display:none}.lang.on{display:block}
-footer{text-align:center;font-size:12px;color:#888;padding:18px 0 6px}
-@media print{.tabs{display:none}.lang{display:block!important;page-break-before:always}.lang:first-of-type{page-break-before:auto}header{padding-top:18px}}
-</style>
-</head>
+:root{--navy:#10294f;--ink:#152b47;--paper:#fbfaf7;--card:white;--line:#dde3ec;--soft:#edf2f9;--muted:#47607b;--link:#13558d;--gold:#e8c37f}
+html[data-theme=dark]{--paper:#0d1320;--card:#16243d;--line:#354560;--ink:#f4f7fe;--muted:#c4d3ec;--soft:#263b5a;--link:#a8d6ff;color-scheme:dark}
+html[data-theme=sepia]{--paper:#f7efdf;--card:#fffaf0;--soft:#efe2c9;--ink:#463620;--line:#ddcfb8;--muted:#685433}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 Freesentation,system-ui,sans-serif;height:100vh;height:100dvh;display:flex;flex-direction:column}
+button,select,a{font:inherit;color:inherit;cursor:pointer;min-height:44px;touch-action:manipulation}
+button,select{border:0;background:transparent;border-radius:10px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d69837;outline-offset:1px}
+button:active{transform:scale(.97)}
+header{color:white;background:var(--navy);padding-top:env(safe-area-inset-top)}
+.row,article,#list{width:min(100%,700px);margin:auto;padding:8px 16px}
+.row{display:flex;align-items:center;gap:10px}
+header strong{flex:1;font-size:18px;line-height:1.18}
+select{background:#ffffff13;border:1px solid #ffffff44;padding:5px 6px;max-width:42%;font-size:15px}
+option{background:var(--card);color:var(--ink)}
+nav{background:var(--card);border-bottom:1px solid var(--line)}
+nav .row{padding-block:2px;justify-content:space-between;color:var(--muted);font-size:15px}
+#contents{color:var(--link);padding:0 5px;font-weight:700}
+#track{height:3px;background:var(--line)}
+#meter{height:100%;background:#bd8b3d;transition:width .25s}
+main{flex:1;overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom}
+h1,h2{font-size:clamp(22px,5vw,30px);line-height:1.24;margin:13px 0 18px;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere}
+#diagram{display:flex;align-items:stretch;gap:4px;background:linear-gradient(118deg,#10294f,#1d4872);padding:12px 8px;border-radius:16px;margin-bottom:14px}
+#diagram button{min-width:0;flex:1;font-size:14px;color:#eaf3ff;line-height:1.25;padding:9px 2px;overflow-wrap:anywhere;position:relative}
+#diagram button+button:before{content:'›';position:absolute;left:-6px;top:30%;color:#e8c37f;font-size:19px}
+#diagram b{display:block;font:600 22px/1.35 system-ui;margin-bottom:5px;color:var(--gold)}
+#diagram svg{vertical-align:middle;width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+#diagram button.active span{font-weight:700}
+.steps button div{flex:1;min-width:0;word-break:keep-all;overflow-wrap:anywhere}
+#diagram button.active{background:#ffffff16;box-shadow:inset 0 0 0 1px #f6d497}
+#diagram button.active b{animation:rise .3s}
+.steps button,#list button{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);border-radius:0;overflow-wrap:anywhere}
+.steps button.active{border-radius:12px;background:var(--soft);border-color:transparent}
+.steps span,#list span{background:var(--soft);flex:0 0 27px;color:var(--muted);font-size:14px;line-height:27px;text-align:center;border-radius:50%;font-weight:700}
+.steps button.active span,#list button[aria-current=page] span{background:var(--navy);color:var(--gold)}
+#list button{align-items:center;padding:10px 6px}
+#list button:after{content:'›';margin-left:auto;color:var(--muted)}
+a{display:inline-flex;align-items:center;color:var(--link);margin:8px 0;font-weight:700}
+footer{border-top:1px solid var(--line);background:var(--card);padding-bottom:env(safe-area-inset-bottom)}
+footer button{flex:1;padding:8px;background:var(--soft);font-weight:700}
+#next{background:var(--navy);color:white}
+button:disabled{opacity:.45;cursor:default}
+.animate{animation:rise .24s ease-out}
+@keyframes rise{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(min-width:620px) and (max-height:540px){article{display:grid;grid-template-columns:38% 1fr;column-gap:16px}#diagram{grid-column:1;align-self:start;flex-direction:column}#diagram button+button:before{display:none}.steps{grid-column:2;grid-row:1/4}#diagram b{display:inline;margin-right:10px}}
+@media(max-height:450px){header .row,footer .row{padding-block:2px}nav .row{min-height:36px}h1{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
 <body>
-<header>
-  <div class="rule"></div>
-  <h1>LDS 다국어 경전 · Multilingual Scriptures</h1>
-  <div class="rule"></div>
-  <p>설치·사용 안내서 / Installation &amp; User Guide — v3.1.5</p>
-</header>
-<div class="tabs" role="tablist">
-  <button id="t-ko" class="on" onclick="setLang('ko')">한국어</button>
-  <button id="t-en" onclick="setLang('en')">English</button>
-</div>
-<main>
-
-<!-- ======================= 한국어 ======================= -->
-<section id="ko" class="lang on" lang="ko">
-  <h2>1. 앱 소개</h2>
-  <p>LDS 다국어 경전은 예수 그리스도 후기성도 교회의 경전을 <b>교회 공식 번역본</b>으로, 두 언어를 함께 읽을 수 있는 앱입니다. 교회 공식 사이트의 <b>자료실</b>(와서 나를 따르라, 리아호나 등 잡지, 교재, 연차 대회, 찬송가, 영상)도 앱 안에서 볼 수 있습니다.</p>
-  <table>
-    <tr><th>기기</th><th>설치 방식</th><th>받는 곳</th></tr>
-    <tr><td>아이폰·아이패드</td><td>웹 앱 (사파리 ‘홈 화면에 추가’)</td><td><a href="https://ntec2000.github.io/LDS_Multi_Scriptures/">ntec2000.github.io/LDS_Multi_Scriptures</a></td></tr>
-    <tr><td>안드로이드</td><td>설치 파일(APK)</td><td><a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">GitHub 최신 릴리스</a></td></tr>
-    <tr><td>PC (크롬·엣지)</td><td>웹 앱 (주소창의 설치 아이콘) 또는 브라우저에서 바로 사용</td><td>위 웹 주소와 동일</td></tr>
-  </table>
-  <div class="note">앱스토어·플레이 스토어에는 등록되어 있지 않습니다. 위 주소에서만 받으실 수 있습니다.</div>
-
-  <h2>2. 아이폰·아이패드 설치</h2>
-  <span class="url">https://ntec2000.github.io/LDS_Multi_Scriptures/</span>
-  <ol>
-    <li>아이폰에서 <b>사파리(Safari)</b>를 열고 위 주소로 들어갑니다. (카카오톡 등에서 링크를 받은 경우 오른쪽 아래 메뉴의 <b>‘Safari로 열기’</b>를 누르십시오.)</li>
-    <li>화면이 모두 열릴 때까지 기다립니다. 처음 한 번은 내장 경전 데이터(약 14MB)를 저장하므로 <b>와이파이</b> 연결을 권장합니다.</li>
-    <li>사파리 아래쪽(아이패드는 위쪽)의 <b>공유 버튼</b> <span class="k">⬆︎</span>을 누릅니다.</li>
-    <li>목록을 아래로 내려 <b>‘홈 화면에 추가’</b>를 누릅니다.</li>
-    <li>이름(‘LDS 경전’)을 확인하고 오른쪽 위 <b>‘추가’</b>를 누릅니다.</li>
-    <li>홈 화면에 생긴 <b>LDS 경전 아이콘</b>으로 실행합니다. 주소창 없이 앱처럼 전체 화면으로 열립니다.</li>
-  </ol>
-  <div class="note">아이폰 iOS 16.4 이상에서는 크롬 등 다른 브라우저의 공유 메뉴에서도 ‘홈 화면에 추가’가 가능합니다. 가장 안정적인 것은 사파리입니다.</div>
-  <h3>아이폰 사용 시 알아두실 점</h3>
-  <ul>
-    <li><b>오프라인:</b> 한 번 실행한 뒤에는 한국어·영어 경전을 인터넷 없이 읽을 수 있습니다. 자료실·다른 언어 경전·찬송가·영상은 인터넷이 필요합니다.</li>
-    <li><b>업데이트:</b> 인터넷에 연결된 상태로 실행하면 자동으로 최신 버전이 적용됩니다. 별도 설치가 필요 없습니다.</li>
-    <li><b>저장 자료:</b> 북마크·노트·형광펜·설정은 그 아이폰 안에만 저장됩니다. <b>홈 화면 아이콘을 삭제하면 함께 지워집니다.</b></li>
-    <li><b>종료:</b> 웹 앱은 앱 안에서 종료할 수 없어 종료(✕) 버튼이 없습니다. 홈 화면으로 나가면 됩니다.</li>
-    <li><b>찬송가:</b> 찬송가 페이지를 열 때 교회 사이트의 쿠키 동의 창이 나타날 수 있습니다. 동의하면 악보를 볼 수 있습니다.</li>
-    <li><b>음성 듣기:</b> 화면을 끄거나 다른 앱으로 전환하면 재생이 멈출 수 있습니다.</li>
-  </ul>
-
-  <h2>3. 안드로이드 설치·업데이트</h2>
-  <ol>
-    <li>휴대폰에서 <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">GitHub 최신 릴리스</a>를 엽니다.</li>
-    <li><b>Assets</b>에서 <b>lds-scripture-v(버전).apk</b> 파일을 눌러 내려받습니다.</li>
-    <li>다운로드 완료 알림 또는 ‘파일’ 앱에서 APK를 누릅니다.</li>
-    <li>‘출처를 알 수 없는 앱’ 안내가 나오면 <b>설정 → 이 출처 허용</b>을 켜고 돌아와 <b>설치</b>를 누릅니다.</li>
-    <li>이미 설치되어 있으면 <b>업데이트</b>로 덮어쓰기 설치됩니다. 북마크·노트·형광펜·설정은 그대로 유지됩니다.</li>
-  </ol>
-  <div class="note">이전 버전도 GitHub 릴리스 목록에 모두 보존되어 있습니다.</div>
-
-  <h2>4. PC에서 사용</h2>
-  <ol>
-    <li>크롬 또는 엣지에서 웹 주소를 엽니다.</li>
-    <li>주소창 오른쪽의 <b>설치 아이콘</b>(⊕ 또는 컴퓨터 모양)을 누르면 앱처럼 설치됩니다. 설치하지 않고 브라우저에서 바로 써도 됩니다.</li>
-  </ol>
-
-  <h2>5. 기본 사용법</h2>
-  <h3>경전 읽기</h3>
-  <ul>
-    <li>홈 화면에서 경전 표지(구약·신약·몰몬경·교리와 성약·값진 진주)를 눌러 책 → 장을 선택합니다.</li>
-    <li>장 화면에서 좌우로 밀면 이전·다음 장으로 이동합니다.</li>
-    <li>주언어는 <span style="color:var(--l1);font-weight:700">짙은 남색</span>, 보조언어는 <span style="color:var(--l2);font-weight:700">진한 갈색</span>으로 표시됩니다.</li>
-    <li>절을 누르면 형광펜·노트·북마크·공유 메뉴가 나옵니다.</li>
-  </ul>
-  <h3>언어</h3>
-  <ul>
-    <li>상단 메뉴의 언어 버튼(예: KOR|ENG)을 눌러 주언어·보조언어를 바꿉니다. 교회 공식 사이트가 지원하는 154개 언어를 고를 수 있습니다.</li>
-    <li>한국어·영어는 앱에 내장되어 있고, 다른 언어는 교회 공식 사이트에서 불러옵니다.</li>
-  </ul>
-  <h3>글꼴·글자 크기·테마</h3>
-  <ul>
-    <li>두 손가락으로 벌리거나 오므리면 글자 크기가 바뀝니다(핀치 줌). 상단 메뉴의 A−/A+로도 조정할 수 있습니다.</li>
-    <li>메뉴 → 설정에서 글꼴(9종), 밝게·어둡게·세피아 테마, 밝기를 바꿉니다.</li>
-  </ul>
-  <h3>자료실</h3>
-  <ul>
-    <li>홈 화면의 <b>자료실</b> 표지(또는 메뉴 → 자료실)를 누릅니다.</li>
-    <li>분류 → 항목 → 목차 → 문서 순서로 이동합니다. 문서는 문단마다 주언어·보조언어로 표시됩니다.</li>
-    <li>본문의 경전 링크를 누르면 앱의 경전 화면 해당 절로 이동합니다. 주석 번호를 누르면 주석이 표시됩니다.</li>
-    <li>찬송가는 주언어 찬송가집의 교회 공식 페이지가 열리며, ‘PDF Sheet Music’을 누르면 악보가 표시됩니다.</li>
-  </ul>
-  <h3>그 밖의 기능</h3>
-  <ul>
-    <li>검색, 경전 안내서, 기록(최근 읽은 장), 북마크·노트·형광펜 목록, 앱 공유</li>
-    <li>메뉴 → 정보에서 버전과 개발 히스토리(버전별 GitHub 링크)를 볼 수 있습니다.</li>
-  </ul>
-
-  <h2>6. 문제 해결</h2>
-  <table>
-    <tr><th>증상</th><th>해결 방법</th></tr>
-    <tr><td>‘인터넷 연결이 필요합니다’</td><td>자료실·다른 언어·찬송가·영상은 인터넷이 필요합니다. 연결 후 ‘다시 시도’를 누르십시오.</td></tr>
-    <tr><td>아이폰에서 새 버전이 반영되지 않음</td><td>인터넷에 연결된 상태로 앱을 완전히 닫았다가(앱 전환 화면에서 위로 밀기) 다시 여십시오.</td></tr>
-    <tr><td>아이폰에서 ‘홈 화면에 추가’가 보이지 않음</td><td>사파리에서 열었는지 확인하고, 공유 목록을 아래로 끝까지 내려 보십시오.</td></tr>
-    <tr><td>안드로이드 설치가 막힘</td><td>설정 → 보안(또는 앱) → ‘출처를 알 수 없는 앱 설치’에서 사용 중인 브라우저·파일 앱을 허용하십시오.</td></tr>
-    <tr><td>찬송가 악보가 가려짐</td><td>교회 사이트의 쿠키 동의 창에서 동의를 누르십시오.</td></tr>
-  </table>
-
-  <h2>7. 정보</h2>
-  <ul>
-    <li>경전·자료 출처: churchofjesuschrist.org (예수 그리스도 후기성도 교회 공식 사이트)</li>
-    <li>버전 기록·내려받기: <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases">GitHub 릴리스</a></li>
-    <li>문의: <a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></li>
-  </ul>
-</section>
-
-<!-- ======================= English ======================= -->
-<section id="en" class="lang" lang="en">
-  <h2>1. About the app</h2>
-  <p>LDS Multilingual Scriptures lets you read the scriptures of The Church of Jesus Christ of Latter-day Saints in <b>official Church translations</b>, two languages side by side. The Church’s <b>Gospel Library</b> (Come, Follow Me, Liahona and other magazines, manuals, general conference, hymns and videos) is also available inside the app.</p>
-  <table>
-    <tr><th>Device</th><th>Install type</th><th>Where</th></tr>
-    <tr><td>iPhone / iPad</td><td>Web app (Safari “Add to Home Screen”)</td><td><a href="https://ntec2000.github.io/LDS_Multi_Scriptures/">ntec2000.github.io/LDS_Multi_Scriptures</a></td></tr>
-    <tr><td>Android</td><td>Install file (APK)</td><td><a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">Latest GitHub release</a></td></tr>
-    <tr><td>PC (Chrome / Edge)</td><td>Web app (install icon in the address bar) or use directly in the browser</td><td>Same web address</td></tr>
-  </table>
-  <div class="note">The app is not listed on the App Store or Google Play. Please download it only from the addresses above.</div>
-
-  <h2>2. Install on iPhone / iPad</h2>
-  <span class="url">https://ntec2000.github.io/LDS_Multi_Scriptures/</span>
-  <ol>
-    <li>Open <b>Safari</b> on your iPhone and go to the address above. (If you received the link in a messaging app, choose <b>“Open in Safari”</b> from its menu.)</li>
-    <li>Wait until the page has fully loaded. The first visit saves the built-in scripture data (about 14 MB), so <b>Wi-Fi</b> is recommended.</li>
-    <li>Tap the <b>Share</b> button <span class="k">⬆︎</span> at the bottom of Safari (top on iPad).</li>
-    <li>Scroll down and tap <b>“Add to Home Screen”</b>.</li>
-    <li>Check the name (“LDS 경전”) and tap <b>“Add”</b> in the top-right corner.</li>
-    <li>Launch it from the new <b>LDS icon</b> on your Home Screen. It opens full-screen like an app, without the address bar.</li>
-  </ol>
-  <div class="note">On iOS 16.4 or later, “Add to Home Screen” is also available from the share menu of other browsers such as Chrome. Safari is the most reliable.</div>
-  <h3>Good to know on iPhone</h3>
-  <ul>
-    <li><b>Offline:</b> after the first launch, Korean and English scriptures can be read without internet. The Library, other languages, hymns and videos need internet.</li>
-    <li><b>Updates:</b> the latest version is applied automatically when the app is opened online. No reinstall is needed.</li>
-    <li><b>Your data:</b> bookmarks, notes, highlights and settings are stored only on that iPhone. <b>Deleting the Home Screen icon also deletes them.</b></li>
-    <li><b>Closing:</b> a web app cannot close itself, so there is no exit (✕) button. Just go back to the Home Screen.</li>
-    <li><b>Hymns:</b> a cookie consent banner from the Church site may appear when a hymn page opens. Accept it to view the sheet music.</li>
-    <li><b>Audio:</b> playback may stop when the screen turns off or you switch apps.</li>
-  </ul>
-
-  <h2>3. Install / update on Android</h2>
-  <ol>
-    <li>On your phone, open the <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest">latest GitHub release</a>.</li>
-    <li>Under <b>Assets</b>, tap <b>lds-scripture-v(version).apk</b> to download it.</li>
-    <li>Tap the APK from the download notification or the Files app.</li>
-    <li>If “Install unknown apps” appears, open <b>Settings → Allow from this source</b>, go back and tap <b>Install</b>.</li>
-    <li>If the app is already installed, it is <b>updated</b> in place. Bookmarks, notes, highlights and settings are kept.</li>
-  </ol>
-  <div class="note">All previous versions remain available in the GitHub release list.</div>
-
-  <h2>4. Use on a PC</h2>
-  <ol>
-    <li>Open the web address in Chrome or Edge.</li>
-    <li>Click the <b>install icon</b> at the right of the address bar to install it like an app, or simply use it in the browser.</li>
-  </ol>
-
-  <h2>5. Basic use</h2>
-  <h3>Reading scriptures</h3>
-  <ul>
-    <li>On the home screen, tap a scripture cover (Old Testament, New Testament, Book of Mormon, Doctrine and Covenants, Pearl of Great Price), then a book and a chapter.</li>
-    <li>Swipe left or right on a chapter to move to the previous or next chapter.</li>
-    <li>The primary language is shown in <span style="color:var(--l1);font-weight:700">deep navy</span>, the secondary language in <span style="color:var(--l2);font-weight:700">dark brown</span>.</li>
-    <li>Tap a verse for highlight, note, bookmark and share.</li>
-  </ul>
-  <h3>Languages</h3>
-  <ul>
-    <li>Tap the language button in the top bar (e.g. KOR|ENG) to change the primary and secondary languages. All 154 languages supported by the official Church site are available.</li>
-    <li>Korean and English are built in; other languages are loaded from the official Church site.</li>
-  </ul>
-  <h3>Font, size and theme</h3>
-  <ul>
-    <li>Pinch with two fingers to change the text size, or use A−/A+ in the top bar.</li>
-    <li>Menu → Settings: font (9 choices), light / dark / sepia theme, brightness.</li>
-  </ul>
-  <h3>Library</h3>
-  <ul>
-    <li>Tap the <b>Library</b> cover on the home screen (or Menu → Library).</li>
-    <li>Browse category → item → contents → document. Documents show each paragraph in the primary and secondary language.</li>
-    <li>Scripture links in the text open the verse in the app’s scripture reader. Tap a footnote number to see the footnote.</li>
-    <li>Hymns open the official Church hymn page of your primary language; tap “PDF Sheet Music” to see the score.</li>
-  </ul>
-  <h3>Other features</h3>
-  <ul>
-    <li>Search, Guide to the Scriptures, history (recently read), bookmark / note / highlight lists, share app</li>
-    <li>Menu → About shows the version and development history (with GitHub links for each version).</li>
-  </ul>
-
-  <h2>6. Troubleshooting</h2>
-  <table>
-    <tr><th>Problem</th><th>What to do</th></tr>
-    <tr><td>“Internet connection required”</td><td>The Library, other languages, hymns and videos need internet. Connect and tap “Retry”.</td></tr>
-    <tr><td>New version not shown on iPhone</td><td>While online, close the app completely (swipe it up in the app switcher) and open it again.</td></tr>
-    <tr><td>“Add to Home Screen” is missing</td><td>Make sure the page is open in Safari and scroll to the bottom of the share list.</td></tr>
-    <tr><td>Android blocks the install</td><td>Settings → Security (or Apps) → “Install unknown apps”: allow the browser or Files app you use.</td></tr>
-    <tr><td>Sheet music is covered</td><td>Accept the cookie consent banner of the Church site.</td></tr>
-  </table>
-
-  <h2>7. Information</h2>
-  <ul>
-    <li>Scripture and content source: churchofjesuschrist.org (official site of The Church of Jesus Christ of Latter-day Saints)</li>
-    <li>Version history and downloads: <a href="https://github.com/ntec2000/LDS_Multi_Scriptures/releases">GitHub releases</a></li>
-    <li>Contact: <a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></li>
-  </ul>
-</section>
-
-<footer>LDS 다국어 경전 · LDS Multilingual Scriptures — v3.1.5</footer>
-</main>
+<header><div class="row"><strong id="heading"></strong><select id="language" aria-label="언어 / Language / 言語"><option value="ko">한국어</option><option value="en">English</option><option value="ja">日本語</option></select></div></header>
+<nav><div class="row"><button id="contents" aria-expanded="false"></button><span id="topic"></span><b id="number" aria-live="polite"></b></div><div id="track"><div id="meter"></div></div></nav>
+<main id="pane"></main>
+<footer><div class="row"><button id="prev"></button><button id="next"></button></div></footer>
 <script>
-function setLang(l){
-  document.getElementById('ko').classList.toggle('on', l === 'ko');
-  document.getElementById('en').classList.toggle('on', l === 'en');
-  document.getElementById('t-ko').classList.toggle('on', l === 'ko');
-  document.getElementById('t-en').classList.toggle('on', l === 'en');
-  document.documentElement.lang = l;
-  try{ window.scrollTo(0, 0); }catch(e){}
+'use strict';
+const pages=[
+[["home","처음 사용하는 분께","Getting started","はじめに"],["안내서 둘러보기","아래의 다음을 누르거나 화면을 왼쪽으로 밀어 한 장씩 넘기세요.","위쪽 목차에서 궁금한 기능으로 바로 이동하세요. 단계별 설명을 누르면 그림에서 해당 순서가 강조됩니다.","오른쪽 위에서 안내 언어를 바꿔 보세요. 경전의 주 언어와 보조 언어는 바뀌지 않습니다."],["Explore the guide","Tap Next below or swipe left to turn a page. Swipe right to go back.","Use Contents to jump to a topic. Tap a step to highlight it in the diagram.","Change the guide language at the top right. Your scripture language choices stay the same."],["ガイドの使い方","下の「次へ」を押すか、左にスワイプして進みます。右にスワイプすると戻ります。","目次から読みたい項目に移動できます。手順を押すと図の該当箇所が強調されます。","右上でガイドの言語を切り替えられます。聖典の言語設定は変わりません。"],[["목차","단계","언어"],["Contents","Steps","Language"],["目次","手順","言語"]],["☰","1 2 3","文"]],
+[["download","설치 파일","Android APK","APK"],["안드로이드 설치","휴대전화에서 아래 GitHub 배포 목록을 열고 설치할 버전을 선택하세요. 테스트판은 시험 배포 표시를 확인하세요.","Assets에서 이름이 .apk로 끝나는 파일을 누르세요. 소스 코드 압축 파일은 설치용이 아닙니다.","다운로드가 완료되면 내 파일의 다운로드 폴더에서 APK를 열고 설치를 누르세요. 출처나 경고가 의심스러우면 중단하세요."],["Install on Android","Open the GitHub releases below on your phone. Choose a version and check whether it is marked Pre-release.","Under Assets, tap the file ending in .apk. The source code archives cannot install the app.","When the download finishes, open the APK in Downloads and tap Install. Stop if the source or a warning looks suspicious."],["Android にインストール","下の GitHub 配布一覧でバージョンを選び、試験版には Pre-release の表示があることを確認します。","Assets の中で .apk で終わるファイルを押します。ソースコードの圧縮ファイルは使いません。","完了後、ダウンロードフォルダで APK を開き「インストール」を押します。配布元や警告に不安がある場合は中止してください。"],[["배포 목록","파일 선택","설치"],["Releases","File","Install"],["配布一覧","ファイル","インストール"]],["01",".apk","↓"]],
+[["update","업데이트","Updates","更新"],["기록을 지키며 업데이트","기존 앱의 설정에서 먼저 백업을 저장하세요. 파일이 실제로 만들어졌는지 확인하세요.","새 APK를 열어 업데이트라고 표시되는지 확인하세요. 별도 설치가 뜨거나 서명이 다르면 중단하고 기존 앱을 유지하세요.","업데이트 후 북마크와 노트를 열어 보세요. 장애가 생겨도 먼저 앱을 삭제하거나 저장 데이터를 지우지 마세요."],["Update without losing notes","In the installed app, save a backup in Settings. Check that the file exists.","Open the new APK and look for Update. If it offers a separate install or reports a signature mismatch, stop and keep the old app.","After updating, check Bookmarks and Notes. If something is missing, keep the app and its data intact."],["記録を守って更新","今のアプリの設定からバックアップを保存し、ファイルができたことを確認します。","新しい APK を開き「更新」と表示されるか確認します。別アプリのインストールや署名エラーが出たら中止します。","更新後にブックマークとメモを確認します。問題があってもアプリや保存データを削除しないでください。"],[["백업","업데이트","기록 확인"],["Backup","Update","Check"],["保存","更新","確認"]],["↓","↻","✓"]],
+[["web","웹 사용","Web","ウェブ"],["아이폰과 컴퓨터에서 열기","아이폰이나 아이패드는 Safari에서 아래 웹 앱을 여세요. 안드로이드 설치 파일은 필요 없습니다.","공유 메뉴의 홈 화면에 추가를 선택하고 이름을 확인한 뒤 추가하세요. 항목이 숨겨져 있으면 동작 목록을 펼치세요.","컴퓨터는 웹 앱을 북마크하세요. 브라우저와 안드로이드 앱의 기록은 자동으로 합쳐지지 않습니다."],["Use an iPhone, iPad or computer","On an iPhone or iPad, open the web app below in Safari. No APK is needed.","In Share, choose Add to Home Screen, check the name and tap Add. Expand the actions list if needed.","On a computer, bookmark the web app. Browser records do not automatically sync with the Android app."],["iPhone・iPad・パソコン","iPhone や iPad では下のウェブアプリを Safari で開きます。APK は不要です。","共有から「ホーム画面に追加」を選び、名前を確認して追加します。見当たらない場合は操作一覧を展開します。","パソコンではウェブアプリをブックマークします。ブラウザと Android アプリの記録は自動同期されません。"],[["웹 앱","홈에 추가","북마크"],["Web app","Add","Bookmark"],["ウェブ","追加","登録"]],["◎","＋","☆"]],
+[["books","홈","Home","ホーム"],["표지에서 경전 고르기","첫 화면에서 구약전서, 신약전서, 몰몬경, 교리와 성약, 값진 진주 중 읽을 표지를 누르세요.","예를 들어 신약전서를 선택한 뒤 요한복음을 찾으세요. 긴 목록은 위로 밀어 더 볼 수 있습니다.","하단 왼쪽은 메뉴, 가운데는 뒤로, 오른쪽 집 모양은 홈입니다. 자료실 표지는 첫 화면 아래에 있습니다."],["Choose a book","On Home, tap Old Testament, New Testament, Book of Mormon, Doctrine and Covenants or Pearl of Great Price.","For example, open the New Testament and find John. Swipe up to see more books.","The bottom controls are Menu, Back and Home from left to right. Scroll down on Home for the Library cover."],["表紙から聖典を選ぶ","ホームで旧約聖書、新約聖書、モルモン書、教義と聖約、高価な真珠から選びます。","例えば新約聖書を開き、ヨハネによる福音書を探します。上にスワイプすると続きが見られます。","下のボタンは左からメニュー、戻る、ホームです。資料室の表紙はホームの下にあります。"],[["표지","책 선택","홈으로"],["Covers","Books","Home"],["表紙","書","ホーム"]],["Ⅰ","Ⅱ","⌂"]],
+[["chapter","장과 절","Chapter","章と節"],["원하는 절로 바로 가기","요한복음의 장 목록에서 3을 누르세요. 다음 화면의 숫자는 절 번호입니다.","16을 누르면 3장 16절로 이동합니다. 처음부터 읽으려면 맨 위의 전체 읽기를 선택하세요.","나중에 같은 책을 열면 마지막으로 본 장의 테두리를 찾으세요. 테두리는 완독 여부가 아니라 마지막 위치를 뜻합니다."],["Jump to a verse","In John, tap chapter 3. The next grid shows verse numbers.","Tap 16 for John 3:16. To start at verse 1, choose the whole chapter button above the grid.","When you return, look for the outlined chapter. It marks your last position, not a completed chapter."],["節に直接移動","ヨハネによる福音書で第3章を選びます。次の数字は節番号です。","16 を押すと第3章16節に移動します。最初から読むときは上部の章全体を読むボタンを押します。","同じ書を開くと、最後に見た章に枠が付きます。読了の印ではありません。"],[["장 선택","절 선택","마지막 위치"],["Chapter","Verse","Position"],["章","節","位置"]],["3","16","3:16"]],
+[["language","언어","Language","言語"],["두 언어로 읽기","본문 위의 KOR│ENG처럼 표시된 언어 버튼을 누르세요. 표시는 현재 선택에 따라 달라집니다.","주 언어를 먼저 고르고 보조 언어 함께 보기를 켜세요. 두 번째 목록에서 비교할 언어를 고르세요.","적용을 누르면 주 언어 아래에 보조 언어가 나옵니다. 공식 자료가 없거나 연결이 끊기면 일부 언어가 표시되지 않을 수 있습니다."],["Read in two languages","Tap the language codes above the text, such as KOR│ENG. The codes reflect your choices.","Pick the primary language, turn on Show secondary language and select another language below.","Tap Apply. The secondary text follows the primary text where available. Some languages need an internet connection."],["二つの言語で読む","本文上部の KOR│ENG などの言語ボタンを押します。表示は現在の設定で変わります。","主言語を選び「副言語を併記」をオンにして、下の一覧で副言語を選びます。","「適用」を押すと主言語の下に副言語が表示されます。公式資料や接続状況によって表示できない場合があります。"],[["언어 버튼","보조 언어","적용"],["Languages","Secondary","Apply"],["言語","副言語","適用"]],["KOR","ENG","✓"]],
+[["type","화면 설정","Display","表示"],["편안한 글자와 배경","읽는 화면 위에서 A−는 글자를 줄이고 A+는 키웁니다. 한 번씩 눌러 알맞은 크기를 찾으세요.","메뉴에서 설정을 열고 밝게, 어둡게, 세피아 중 하나를 선택하세요. 밝기 막대를 움직여 눈에 편하게 맞추세요.","글꼴 미리보기에서 원하는 글꼴을 누르세요. 앱 표시 언어를 바꾸면 메뉴와 다음에 여는 안내서의 언어도 바뀝니다."],["Adjust the reading screen","Tap A− or A+ above the chapter to decrease or increase text size one step at a time.","Open Settings from the menu. Choose Light, Dark or Sepia and adjust the brightness slider.","Choose a font from the samples. Changing the app language changes menus and the language used next time you open this guide."],["読みやすく調整","本文上の A− で文字を小さく、A+ で大きくできます。","メニューの設定でライト、ダーク、セピアから選び、明るさを調整します。","見本からフォントを選びます。アプリの表示言語を変更すると、次に開くガイドの言語も変わります。"],[["글자 크기","테마","글꼴"],["Size","Theme","Font"],["サイズ","テーマ","書体"]],["A+","◐","Aa"]],
+[["audio","듣기","Audio","音声"],["경전 낭독 듣기","듣고 싶은 언어를 주 언어로 선택한 다음 장을 여세요. 낭독 자료가 있는 장은 위에 재생 막대가 나옵니다.","삼각형을 눌러 시작하고 다시 눌러 멈추세요. 재생 중에는 막대의 손잡이를 옮겨 원하는 부분을 들으세요.","재생되지 않으면 인터넷과 휴대전화의 미디어 음량을 확인하세요. 장이나 언어에 따라 음원이 없을 수 있습니다."],["Listen to a chapter","Choose the narration language as primary and open a chapter. Look for a player above the text when audio is available.","Tap the triangle to play and tap again to pause. Move the slider to replay a passage.","Check your connection and media volume if playback fails. Some chapters and languages have no recording."],["朗読を聴く","聴きたい言語を主言語にして章を開きます。音声がある場合は本文の上にプレーヤーが表示されます。","三角のボタンで再生し、もう一度押すと一時停止します。つまみで位置を変更できます。","再生できない場合は接続とメディア音量を確認します。章や言語によっては音声がありません。"],[["주 언어","재생","음량"],["Primary","Play","Volume"],["主言語","再生","音量"]],["A","▷","▂▅▇"]],
+[["search","검색","Search","検索"],["단어와 성구 검색","돋보기를 누르고 요한복음 3:16 또는 John 3:16을 입력하세요. 여러 절은 John 3:16-18처럼 적으세요.","신앙 소망처럼 띄어 쓰면 두 단어가 모두 있는 절을 찾습니다. 정확한 문구는 \"영생\"처럼 큰따옴표로 묶으세요.","내장 한국어·영어 경전에서 검색 범위를 골라 결과를 좁히고 원하는 절을 누르세요. 검색창을 비우면 최근 검색어를 다시 선택하거나 지울 수 있습니다."],["Find words or verses","Tap the magnifier. Enter John 3:16 for one verse or John 3:16-18 for a range.","Enter faith hope to find verses containing both words. Use double quotes for an exact phrase, such as \"eternal life\".","Choose a search scope, then tap a result. Clear the input to reuse or delete recent searches. Search covers bundled Korean and English text."],["語句と聖句の検索","虫眼鏡を押し、John 3:16 または範囲を示す John 3:16-18 を入力します。","faith hope で両方を含む節を検索します。完全一致には \"eternal life\" のように引用符を使います。","検索範囲を選んで結果を押します。入力を消すと検索履歴を選択・削除できます。検索対象は内蔵の韓国語と英語です。"],[["성구","문구","범위"],["Verse","Phrase","Scope"],["聖句","語句","範囲"]],["3:16","“ ”","≡"]],
+[["mark","형광펜","Highlights","マーカー"],["절과 단어에 색칠하기","본문이나 절 번호를 누르세요. 아래 도구에서 형광을 고르고 색을 누르면 절 전체가 표시됩니다.","단어만 표시하려면 구절을 다시 누르고 단어를 선택하세요. 색과 단어를 차례로 누른 뒤 저장하세요.","절 전체 색은 형광 지우기로 지우세요. 단어 색은 단어 화면에서 ×를 고르고 해당 단어를 누른 뒤 저장하세요."],["Highlight a verse or word","Tap a verse or its number. Choose Color and tap a swatch to mark the whole verse.","For individual words, tap the verse, choose Word, pick a color, tap words and save.","Clear highlight removes the verse color. For words, choose × in the word tool, tap the marked word and save."],["節や語句に色を付ける","本文か節番号を押し「色付け」から色を選ぶと節全体に色が付きます。","語句だけの場合は節を押して単語のツールを選び、色と単語を押して保存します。","節の色は「マーカーを消す」で消せます。単語は × を選んで該当する語を押し、保存します。"],[["절 전체","단어","지우기"],["Verse","Word","Clear"],["節","語句","消す"]],["▰","Ab","×"]],
+[["note","노트","Notes","メモ"],["구절에 노트 남기기","구절을 누르고 노트를 선택하세요. 색을 고르고 떠오른 생각을 입력하세요.","저장을 누르세요. 같은 구절에서 노트를 다시 열면 내용을 수정할 수 있습니다.","메뉴의 노트에서 기록을 모아 보고 항목을 누르면 해당 구절로 돌아갑니다."],["Keep a verse note","Tap a verse, choose Note, select a color and write your thoughts.","Tap Save. Open Note on the same verse to edit it later.","Open Notes from the menu to see your collection. Tap an entry to return to its verse."],["節にメモを残す","節を押して「メモ」を選び、色を決めて気づいたことを書きます。","「保存」を押します。同じ節のメモを開くと編集できます。","メニューのメモ一覧で項目を押すと、元の節に戻ります。"],[["작성","저장","다시 열기"],["Write","Save","Open"],["入力","保存","開く"]],["✎","✓","≡"]],
+[["bookmark","북마크","Bookmarks","ブックマーク"],["보관하고 다시 찾기","구절을 누르고 북마크를 선택하세요. 같은 구절에서 다시 누르면 북마크가 해제됩니다.","왼쪽 아래 메뉴에서 북마크를 열고 저장한 항목을 누르세요. 최근에 읽은 곳은 기록에서 찾을 수 있습니다.","다른 사람에게 보낼 때는 구절의 공유를 누르고 공유할 내용과 받는 사람을 확인하세요."],["Save and find a verse","Tap a verse and select Bookmark. Tap the same action again to remove it.","Open Bookmarks in the lower left menu and select an entry. Use History to find recent reading positions.","To send a verse, choose Share on that verse. Check the text and recipient before sending."],["聖句を記録して開く","節を押してブックマークを選びます。同じ操作で解除できます。","左下のメニューでブックマークを開き、項目を選びます。最近読んだ場所は履歴から探せます。","節の「共有」を選び、送信前に内容と宛先を確認します。"],[["추가","목록","공유"],["Add","List","Share"],["追加","一覧","共有"]],["＋","☰","↗"]],
+[["memory","성구 익히기","Memorize","暗記"],["성구를 기억하는 연습","메뉴에서 성구 익히기를 여세요. 처음에는 전체를 선택하고 연습할 성구를 고르세요.","플래시 카드로 읽고 빈칸 채우기나 출처 맞히기로 기억을 확인하세요.","결과를 기록하고 다음에는 오늘 복습을 확인하세요. 연습 진도는 이 기기에 저장됩니다."],["Practice a passage","Open Memorize from the menu. Start with All and choose a passage.","Read a flash card, then try Fill in blanks or Guess the reference.","Record your result. Return to Due today for review. Practice progress is stored on this device."],["聖句を覚える","メニューの聖句の暗記を開き、最初は全項目から練習する聖句を選びます。","カードで読み、穴埋めや出典当てで覚えた内容を確かめます。","結果を記録し、次は今日の復習を開きます。進捗はこの端末に保存されます。"],[["목록","연습","복습"],["Select","Practice","Review"],["選択","練習","復習"]],["☰","A…","↻"]],
+[["library","자료실","Library","資料室"],["교회 자료와 경전 안내서","홈에서 아래로 내려 자료실 표지를 누르세요. 분류별 표지에서 원하는 교재나 잡지를 선택하세요.","목차에서 항목을 누르세요. 두 언어의 공식 본문이 모두 있으면 문단별로 비교할 수 있습니다.","경전 용어를 찾을 때는 홈의 경전 안내서 표지를 누르세요. 항목을 열고 연결된 성구를 선택하세요."],["Explore the Library","Scroll down on Home and tap the Library cover. Choose a category, then a manual or magazine.","Tap an item in the contents. Compare paragraphs when both official language versions are available.","For scripture terms, open Guide to the Scriptures on Home. Choose a topic and follow a scripture reference."],["資料室と聖句ガイド","ホームを下にスクロールして資料室の表紙を押し、分類から教材や雑誌を選びます。","目次で項目を選びます。両言語の公式本文があれば段落ごとに比較できます。","用語はホームの聖句ガイドで調べます。項目を開き、関連する聖句を選びます。"],[["자료실","목차","안내서"],["Library","Contents","Guide"],["資料室","目次","ガイド"]],["▤","☰","↗"]],
+[["study","주간 학습","Weekly study","週間学習"],["와서 나를 따르라","자료실에서 와서 나를 따르라를 누르세요. 표지의 연도와 경전 이름을 보고 학습 교재를 선택하세요.","월별 표지가 보이면 해당 월을 열고 날짜와 성구 범위로 공과를 찾으세요. 목록형 교재는 주차를 바로 선택하세요.","주간 본문을 읽고 연결된 성구를 여세요. 이전 화면으로 돌아갈 때는 하단 가운데 화살표를 누르세요."],["Come, Follow Me","Choose Come, Follow Me in the Library. Check the year and scripture on the manual cover.","Open a month if shown and find the lesson by date and scripture range. In a list, pick the week directly.","Read the lesson and follow scripture references. Use the middle arrow below to return."],["『わたしに従ってきなさい』","資料室で『わたしに従ってきなさい』を開き、表紙の年度と聖典を確認します。","月別の場合は月を開き、日付や聖句の範囲から課を探します。一覧では週を直接選びます。","その週の課を読み、関連聖句を開きます。下の中央の矢印で戻ります。"],[["연도","월 선택","주간 공과"],["Year","Month","Lesson"],["年度","月","課"]],["01","02","03"]],
+[["video","연차 대회","Conference","総大会"],["말씀과 영상 보기","자료실에서 연차 대회를 선택하고 연도와 개최 월을 고르세요.","연사 사진이나 말씀 제목을 누르세요. 영상이 제공되면 상단 재생 버튼으로 시청할 수 있습니다.","아래로 내려 말씀을 읽으세요. 영상이 없거나 재생되지 않으면 본문을 먼저 읽고 연결 상태를 확인하세요."],["Conference talks","Open General Conference in the Library and select the year and month.","Tap a speaker thumbnail or talk title. When video is available, use the play control at the top.","Scroll down for the talk text. If the video is unavailable, read the text and check your connection."],["総大会の説教と動画","資料室で総大会を開き、開催年と月を選びます。","話者の写真か題名を押します。動画がある場合は上部の再生ボタンを押します。","下にスクロールして本文を読みます。動画が再生できないときは本文を先に読み、接続を確認します。"],[["대회","영상","본문"],["Conference","Video","Text"],["大会","動画","本文"]],["▦","▷","≡"]],
+[["backup","기록 백업","Backup","バックアップ"],["백업 파일 저장과 복원","메뉴의 설정 아래쪽 내 기록에서 백업 저장을 누르세요. 파일 이름과 저장 위치를 확인하세요.","JSON 파일에는 노트 등 개인 기록이 담깁니다. 본인만 접근할 수 있는 위치에 보관하세요. 전체 앱 설정을 복제하는 파일은 아닙니다.","복원하려면 백업 복원을 누르고 저장한 JSON 파일을 고르세요. 합치기를 확인한 뒤 가져온 수와 건너뛴 수를 살펴보세요."],["Back up and restore","Open Settings and find My records near the bottom. Tap Back up and check the file name and location.","Keep the JSON file private because it includes personal notes. It does not copy every app setting.","Tap Restore, choose your saved JSON file and confirm the merge. Check how many records were imported or skipped."],["記録の保存と復元","設定の下にある記録からバックアップを押し、ファイル名と保存先を確認します。","JSON ファイルには個人のメモが含まれます。安全に保管してください。全設定を複製するものではありません。","復元を押して保存した JSON を選びます。統合を確認し、取り込んだ件数とスキップした件数を確認します。"],[["저장","파일 보관","복원"],["Save","File","Restore"],["保存","保管","復元"]],["↓","JSON","↑"]],
+[["help","문제 해결","Help","トラブル対処"],["막힐 때 확인할 사항","다운로드가 멈춘 것 같으면 브라우저의 다운로드 목록을 확인하세요. 완료 전에는 파일을 열지 마세요.","자료실이 비면 인터넷을 확인하고 다시 여세요. 내장 한국어·영어 경전은 오프라인에서도 읽을 수 있습니다.","메뉴의 정보에서 버전을 확인하세요. 문의할 때는 문제가 생긴 화면과 순서를 알려 주세요. 개인 노트와 비밀번호는 가리세요."],["When something goes wrong","Check the browser download list if a transfer seems stuck. Open the file only after completion.","If the Library is empty, check your connection and reopen it. Bundled Korean and English scriptures work offline.","Find your version in About. When reporting a problem, include the screen and steps. Hide personal notes and passwords."],["困ったときは","ダウンロードが止まったように見えたらブラウザの一覧を確認し、完了後にファイルを開きます。","資料室が空の場合は接続を確認して開き直します。内蔵の韓国語と英語の聖典はオフラインで読めます。","情報画面でバージョンを確認します。問い合わせには画面と手順を添え、個人のメモやパスワードは隠してください。"],[["다운로드","연결","정보"],["Download","Network","About"],["ダウンロード","接続","情報"]],["↓","◎","ⓘ"]]
+];
+const marks={
+ '☰':'M3 5h18M3 12h18M3 19h18','↓':'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5',
+ '↑':'M12 16V3M6 9l6-6 6 6M4 16v5h16v-5',
+ '↻':'M20 11a8 8 0 1 0-2 7M20 4v7h-7',
+ '✓':'M4 12l5 5L20 6','⌂':'M2 11l10-8 10 8M5 9v12h14V9M10 21v-7h4v7',
+ '☆':'M6 3h12v18l-6-4-6 4z','▷':'M6 3l14 9-14 9z',
+ '✎':'M4 16L16 4l4 4L8 20l-5 1z M13 7l4 4',
+ '≡':'M8 5h13M8 12h13M8 19h13M3 5h.3M3 12h.3M3 19h.3',
+ '↗':'M5 19 19 5M6 5h13v13','▦':'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ '▤':'M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14',
+ '▰':'M4 16l4 4 12-12-4-4z M11 9l4 4 M3 21h8',
+ '◐':'M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12',
+ '＋':'M12 3v18M3 12h18','×':'M5 5l14 14M5 19 19 5',
+ 'ⓘ':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v6M12 7v.5',
+ '◎':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-7 9 0 18 7-9 0-18',
+ 'Ⅰ':'M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14',
+ 'Ⅱ':'M4 3h16v18H4zM8 8h8M8 12h6',
+ '▂▅▇':'M4 10h4l5-5v14l-5-5H4zM16 9q3 3 0 6M19 6q6 6 0 12'
+};
+function draw(tab,symbol){
+  const icon=el(tab,'b');
+  icon.setAttribute('aria-hidden','true');
+  if(!marks[symbol]){icon.textContent=symbol;return;}
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');
+  svg.setAttribute('viewBox','0 0 24 24');
+  path.setAttribute('d',marks[symbol]);
+  svg.appendChild(path);icon.appendChild(svg);
 }
-(function(){
-  var q = (location.search || '') + (location.hash || '');
-  var m = q.match(/lang=(en|ko|eng|kor)/);
-  if(m){ setLang(/en/.test(m[1]) ? 'en' : 'ko'); return; }
-  if(/^en/i.test(navigator.language || '') && !/^ko/i.test(navigator.language || '')) setLang('en');
-})();
-// 링크: 앱(안드로이드) 안에서는 외부 브라우저로 열기
-document.addEventListener('click', function(e){
-  var a = e.target.closest && e.target.closest('a[href^="http"]'); if(!a) return;
-  try{
-    var P = window.parent;
-    if(P && P !== window && P.Android && P.Android.openUrl){ e.preventDefault(); P.Android.openUrl(a.href); return; }
-  }catch(err){}
-  if(window.parent && window.parent !== window){ e.preventDefault(); window.open(a.href, '_blank'); }
+const controls=[
+ ['설치·사용 안내','목차','이전','다음','처음으로','안내로 돌아가기','GitHub 배포 목록','웹 앱 열기'],
+ ['Install & User Guide','Contents','Back','Next','Start over','Return to guide','GitHub releases','Open web app'],
+ ['インストール・使い方','目次','前へ','次へ','最初へ','ガイドへ戻る','GitHub 配布一覧','ウェブアプリを開く']
+];
+const $=id=>document.getElementById(id),pane=$('pane');
+const params=new URLSearchParams(location.hash.slice(1));
+let lang=({ko:0,kor:0,en:1,eng:1,ja:2,jpn:2})[params.get('lang')]??({ko:0,ja:2}[navigator.language.slice(0,2)]??1);
+if(!Number.isInteger(lang))lang=1;
+let page=0,step=0,listing=false;
+const theme=params.get('theme');
+if(['dark','sepia'].includes(theme))document.documentElement.dataset.theme=theme;
+function el(parent,tag,text){
+  const node=document.createElement(tag);
+  if(text)node.textContent=text;
+  parent.appendChild(node);return node;
+}
+function jump(index){
+  page=Math.min(Math.max(0,index),pages.length-1);step=0;listing=false;render();
+}
+function showStep(index){
+  step=index;
+  for(const group of pane.querySelectorAll('#diagram,.steps')){
+    Array.from(group.children).forEach((button,i)=>{
+      button.classList.toggle('active',i===step);
+      button.setAttribute('aria-pressed',String(i===step));
+    });
+  }
+}
+function render(){
+  const t=controls[lang],data=pages[page],row=data[lang+1];
+  $('language').selectedIndex=lang;
+  document.documentElement.lang=$('language').value;
+  document.title=$('heading').textContent=t[0];
+  $('contents').textContent=listing?'× '+t[5]:'☰ '+t[1];
+  $('contents').setAttribute('aria-expanded',String(listing));
+  $('topic').textContent=listing?'':data[0][lang+1];
+  $('number').textContent=(page+1)+' / '+pages.length;
+  $('meter').style.width=(page+1)*100/pages.length+'%';
+  $('prev').parentElement.parentElement.hidden=listing;
+  $('prev').disabled=page===0;
+  $('prev').textContent='‹  '+t[2];
+  $('next').textContent=(page===pages.length-1?t[4]:t[3])+'  ›';
+  pane.replaceChildren();
+  if(listing){
+    const list=el(pane,'div');list.id='list';
+    el(list,'h2',t[1]);
+    pages.forEach((p,i)=>{
+      const b=el(list,'button');el(b,'span',String(i+1));el(b,'strong',p[lang+1][0]);
+      if(i===page)b.setAttribute('aria-current','page');
+      b.onclick=()=>jump(i);
+    });
+  }else{
+    const article=el(pane,'article');article.className='animate';
+    const title=el(article,'h1',row[0]);title.tabIndex=-1;
+    const diagram=el(article,'div');diagram.id='diagram';
+    const steps=el(article,'div');steps.className='steps';
+    data[4][lang].forEach((name,i)=>{
+      const tab=el(diagram,'button');draw(tab,data[5][i]);el(tab,'span',name);
+      const b=el(steps,'button');el(b,'span',String(i+1));el(b,'div',row[i+1]);
+      b.onclick=()=>showStep(i);
+      tab.onclick=()=>{showStep(i);b.scrollIntoView({block:'nearest'});};
+    });
+    showStep(step);
+    if(page===1||page===3){
+      const a=el(article,'a',t[page===1?6:7]+' ↗');
+      a.href=page===1?'https://github.com/ntec2000/LDS_Multi_Scriptures/releases':'https://ntec2000.github.io/LDS_Multi_Scriptures/';
+      a.target='_blank';a.rel='noopener noreferrer';
+    }
+  }
+  pane.scrollTop=0;
+  $('number').setAttribute('aria-label',(page+1)+' / '+pages.length+' '+row[0]);
+}
+$('language').onchange=e=>{lang=e.target.selectedIndex;render();};
+$('contents').onclick=()=>{listing=!listing;render();};
+$('prev').onclick=()=>jump(page-1);
+$('next').onclick=()=>jump((page+1)%pages.length);
+let start;
+pane.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null;},{passive:true});
+pane.addEventListener('touchcancel',()=>start=null);
+pane.addEventListener('touchend',e=>{
+  if(!start||listing)return;
+  const end=e.changedTouches[0],dx=end.clientX-start.clientX,dy=end.clientY-start.clientY;
+  start=null;
+  if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)jump(page+(dx<0?1:-1));
+},{passive:true});
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT'||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(listing&&e.key==='Escape')$('contents').click();
+  if(!listing&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();jump(page+(e.key==='ArrowRight'?1:-1));}
 });
-</script>
-</body>
-</html>
+render();
+</script></body></html>

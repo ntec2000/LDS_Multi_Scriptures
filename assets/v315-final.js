@@ -776,12 +776,13 @@
     if (!window.S || S.nav !== 'lib') return prevRender.apply(this, arguments);
     var uri = (S.sp && S.sp.uri) || 'col:/';
     if (/^web:/.test(uri)) {
-      /* 설치 안내: APK 자산에 install.html이 빠져 오류 화면이 나오던 것을
-         앱 안에 내장한 안내로 표시한다. */
       if (uri.indexOf('install.html') >= 0) {
-        var scr = document.getElementById('screen');
-        if (window.showTopBar) showTopBar(tx('installGuide'));
-        if (scr) { scr.innerHTML = installGuideHtml(); scr.scrollTop = 0; }
+        if(window.stopAudio)stopAudio();
+        if(window.libCloseFn)libCloseFn();
+        S._libTok=(S._libTok||0)+1;
+        hideTopBar();
+        var scr=document.getElementById('screen');
+        if(scr){scr.innerHTML=installGuideHtml();scr.scrollTop=0;}
         return;
       }
       return prevRender.apply(this, arguments);
@@ -821,31 +822,11 @@
     openGuideInto(document.getElementById('guide-topic-body'));
   };
 
-  /* 설치·사용 안내 내장본 (외부 파일 없이 앱 안에서 열림) */
+  /* 설치·사용 안내는 앱에 포함된 HTML과 웹에서 같은 파일을 쓴다. */
   function installGuideHtml() {
-    var kor = langs()[0] === 'kor';
-    var rows = kor ? [
-      ['설치', '다운로드한 APK 파일을 눌러 설치하세요. 안전 경고가 나오면 설치를 허용하세요.'],
-      ['경전 읽기', '홈에서 경전을 고르고 책과 장을 누르세요. 기본은 한국어 위·영어 아래로 문단별 표시됩니다.'],
-      ['언어 설정', '메뉴의 언어 설정에서 제1 언어와 제2 언어를 바꿀 수 있습니다.'],
-      ['글자 크기', '두 손가락으로 오므리고 펴면 모든 화면에서 글자 크기가 바뀝니다. 상단 A-·A+ 버튼도 쓸 수 있습니다.'],
-      ['음성 듣기', '장 화면의 재생 버튼을 누르세요. 처음 들을 때는 인터넷이 필요하고, 한 번 들은 음성은 기기에 저장됩니다.'],
-      ['자료실', '메뉴의 자료실에서 교회 공식 자료를 제1 언어 위·제2 언어 아래로 볼 수 있습니다.'],
-      ['기록', '북마크·노트·형광펜·기록은 이 기기에만 저장됩니다.']
-    ] : [
-      ['Install', 'Tap the downloaded APK file to install. Allow installation if a safety warning appears.'],
-      ['Reading', 'Choose a book of scripture on Home, then a book and chapter. By default Korean is shown above English, paragraph by paragraph.'],
-      ['Languages', 'Change the first and second languages in Language settings in the menu.'],
-      ['Font size', 'Pinch with two fingers on any screen to change the font size, or use the A- and A+ buttons at the top.'],
-      ['Audio', 'Tap play on a chapter screen. The first listen needs internet; audio you have heard is stored on the device.'],
-      ['Library', 'Open Library in the menu to read official Church materials with the first language above the second.'],
-      ['Records', 'Bookmarks, notes, highlights and history are stored only on this device.']
-    ];
-    var h = '<div class="lib-wrap" style="line-height:1.7">';
-    rows.forEach(function (r) {
-      h += '<h3 style="margin:18px 0 6px">' + esc(r[0]) + '</h3><p style="margin:0">' + esc(r[1]) + '</p>';
-    });
-    return h + '</div>';
+    var lang=({kor:'ko',eng:'en',jpn:'ja'})[S.st.ui]||'en';
+    var theme=['dark','sepia'].includes(S.st.theme)?S.st.theme:'light';
+    return '<iframe id="install-guide" title="'+esc(t('guide_doc'))+'" style="display:block;border:0;width:100%;height:100%" src="./install.html#lang='+lang+'&amp;theme='+theme+'"></iframe>';
   }
 
   /* 소개·정적 페이지 등 옛 API 페이지: 빈 화면 대신 공식 페이지 직접 열기 */
@@ -878,7 +859,7 @@
       var doc = document.getElementById('lib-doc');
       if (doc) doc.style.fontSize = fs + 'px';
       /* 본문(cv)과 자료실 본문(lib-doc)은 글자 크기를 직접 바꾸고(배율까지 걸면 두 번 커진다), 나머지 화면은 화면 전체 배율로 키운다 */
-      scr.style.zoom = (S.nav === 'cv' || doc) ? '' : String(fs / 18);
+      scr.style.zoom = (S.nav === 'cv' || doc || scr.querySelector('#install-guide')) ? '' : String(fs / 18);
     }
     window.ldsApplyScreenZoom = applyZoom;
     var prevRenderAll = window.renderScreen;
