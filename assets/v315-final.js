@@ -408,7 +408,9 @@
       });
       function tryNext(i) {
         if (i >= cands.length) return Promise.resolve(null);
-        return fetchStoredPage(path, cands[i]).then(function (page) {
+        /* 월별 공과 묶음은 저장 자료가 아니라 목차(LDS_TOC)에만 있다 */
+        var toc = window.LDS_TOC && window.LDS_TOC[path];
+        return (toc && toc[cands[i]] ? loadPage : fetchStoredPage)(path, cands[i]).then(function (page) {
           if (!usablePage(page, path)) throw new Error('stored-empty');
           return { page: page, lang: cands[i], fallback: true };
         }).catch(function () { return tryNext(i + 1); });

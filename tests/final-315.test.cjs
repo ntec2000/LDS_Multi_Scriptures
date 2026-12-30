@@ -108,6 +108,8 @@ check('bar gradient and gold line', index.includes('--bar:linear-gradient') && i
 check('readable verse line height', index.includes('.vt1{line-height:1.68'));
 check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
+check('month groups fall back to bundled kor/eng lists', finalJs.includes('toc && toc[cands[i]] ? loadPage : fetchStoredPage'));
+check('retired reading aids no longer lock text size', read('assets/p0-study.js').includes('function retirePrefs()'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
 check('sw version 3.2.12', read('sw.js').includes('lds-web-v3.2.12-final315'));

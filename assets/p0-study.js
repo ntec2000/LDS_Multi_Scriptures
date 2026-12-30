@@ -399,9 +399,18 @@
     s.textContent = 'body.p0-bold #vc .vt1,body.p0-bold #vc .vt2{font-weight:700}body.p0-large #vc .vt1{font-size:22px!important}body.p0-large #vc .vt2{font-size:20px!important}';
     document.head.appendChild(s);
   }
+  /* 읽기 도움(큰 글씨·굵게·문단 번호)을 끄던 화면이 메뉴에서 빠졌다. 켜 둔 채로 남아
+     글자 크기 설정을 막지 않게, 한 번만 큰 글씨를 일반 글자 크기로 옮기고 끈다. */
+  function retirePrefs() {
+    var done = PREF_KEY + '_retired', p = prefs();
+    if (!root.S || !S.st || readJSON(done, false) || !writeJSON(done, true)) return;
+    if (p.large) { S.st.fs = Math.max(S.st.fs || 16, 22); savST(); }
+    if (p.large || p.bold || p.showPara) writeJSON(PREF_KEY, {});
+  }
   function refresh() { style(); annotateVerses(); }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refresh);
-  else refresh();
+  function start() { retirePrefs(); refresh(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
   if (root.MutationObserver) {
     var timer = null;
     new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(refresh, 60); })
