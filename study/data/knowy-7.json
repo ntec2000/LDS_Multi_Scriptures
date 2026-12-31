@@ -1,0 +1,506 @@
+{
+  "id": "knowy-7",
+  "kind": "knowy",
+  "number": 7,
+  "sourceUrl": "https://scripturecentral.org/knowhy/did-jerusalem-have-walls-around-it",
+  "sourceTitle": "Did Jerusalem Have Walls Around It?",
+  "titleKo": "(예루살렘 주위에는 성벽이 있었는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.4.4"
+  ],
+  "collectedAt": "2026-12-29",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-29",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "During the initial stage of translation of the Book of Mormon in the winter of 1827–1828, Joseph Smith’s wife Emma would often write for him as he translated. Later in life, on multiple occasions, Emma would tell the story of the time Joseph was startled by the mention of walls surrounding Jerusalem at the time of Lehi.",
+      "kor": "1827년에서 1828년 겨울 몰몬경 번역의 초기 단계에서, 조셉 스미스의 아내 에머는 그가 번역할 때 종종 그를 위해 글을 썼다. 말년에 에머는 여러 차례, 리하이 시대에 예루살렘을 둘러싼 성벽이 언급되어 조셉이 깜짝 놀랐던 때의 이야기를 들려주곤 했다.",
+      "blockId": "b2"
+    },
+    {
+      "id": "p3",
+      "eng": "Edmund C. Briggs reported the most dramatic version of the story, as he heard it from Emma in 1856.",
+      "kor": "에드먼드 C. 브릭스(Edmund C. Briggs)는 1856년 에머에게서 들은 대로 그 이야기의 가장 극적인 판본을 보고했다.",
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "[O]ne time while he was translating he stopped suddenly, pale as a sheet, and said, “Emma, did Jerusalem have walls around it?” When I answered “Yes,” he replied “Oh! I was afraid I had been deceived.” He had such limited knowledge of history at that time that he did not even know that Jerusalem was surrounded by walls.1",
+      "kor": "[어]느 날 그가 번역하고 있을 때 갑자기 멈추더니, 종잇장처럼 창백해져서 말했습니다. “에머, 예루살렘 주위에는 성벽이 있었소?” 제가 “네”라고 답하자 그는 “오! 저는 속은 줄 알았소”라고 답했습니다. 당시 그는 역사에 대한 지식이 너무 제한적이어서 예루살렘이 성벽으로 둘러싸여 있었다는 것조차 알지 못했습니다.1",
+      "quote": true,
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "In another account, she said, “He had not read the Bible enough to know that there were walls around Jerusalem,” she remembered in 1877, “and he came and asked me if there were walls around the city of Jerusalem.”2",
+      "kor": "또 다른 기록에서 그녀는 이렇게 말했다. “그는 예루살렘 주위에 성벽이 있었다는 것을 알 만큼 성경을 충분히 읽지 못했습니다.” 그녀는 1877년에 회상했다. “그리고 그는 제게 와서 예루살렘 성 주위에 성벽이 있었는지 물었습니다.”2",
+      "footnoteRefs": [
+        "2"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "David Whitmer, too, later recalled in 1885 “that at the time [of translation] Smith did not even know that Jerusalem was a walled city.”3 David likely heard the story from Emma since he was not close to the Smith family until 1829, during the final stages of the translation.",
+      "kor": "데이비드 휘트머도 나중에 1885년에 “[번역] 당시 스미스는 예루살렘이 성벽으로 둘러싸인 도시였다는 것조차 알지 못했다”고 회상했다.3 데이비드는 1829년 번역의 마지막 단계에 이르기까지 스미스 가족과 가깝지 않았으므로, 그 이야기를 에머에게서 들었을 가능성이 크다.",
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "The Why",
+      "kor": "✅그 이유 (Why)",
+      "heading": true,
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "What significance can be drawn from Emma’s recollection? From these early sources, it is clear that Joseph’s closest contemporaries, including his own wife, considered this to be evidence that Joseph was not well enough informed on historical and biblical matters to write the Book of Mormon.",
+      "kor": "에머의 회상에서 어떤 의미를 끌어낼 수 있을까? 이 초기 자료들에서 분명한 것은, 그의 아내를 비롯한 조셉의 가장 가까운 동시대인들이 이를 조셉이 몰몬경을 쓸 만큼 역사와 성경 문제에 충분히 밝지 못했다는 증거로 여겼다는 점이다.",
+      "blockId": "b10"
+    },
+    {
+      "id": "p9",
+      "eng": "John W. Welch, who collected the primary sources on the translation, explained, these “accounts … focus on the point that Joseph Smith was poorly equipped educationally to produce the Book of Mormon.”4",
+      "kor": "번역에 관한 일차 자료를 수집한 존 W. 웰치(John W. Welch)는 이 “기록들이 … 조셉 스미스가 몰몬경을 만들어 내기에 교육적으로 형편없이 갖추어져 있었다는 점에 초점을 맞춘다”고 설명했다.4",
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b11"
+    },
+    {
+      "id": "p10",
+      "eng": "God often magnifies the abilities of his servants far beyond their capabilities, just as he did for Joseph during the translation of the Book of Mormon.",
+      "kor": "하나님은 종종 당신의 종들의 능력을 그들의 역량 훨씬 너머로 확대하시며, 몰몬경 번역 동안 조셉에게도 그렇게 하셨다.",
+      "blockId": "b12"
+    },
+    {
+      "id": "p11",
+      "eng": "Daniel C. Peterson, another scholar who studied these Book of Mormon translation accounts, has raised another, equally intriguing point, which this and similar evidence from the translation period further suggests: Joseph himself was sometimes surprised by the content of the book. “It seems to have been a text that was new and strange to him,” Peterson remarked. The text was “something external to himself,” and “there were parts of the text that he did not understand.”5",
+      "kor": "몰몬경 번역 기록을 연구한 또 다른 학자 대니얼 C. 피터슨(Daniel C. Peterson)은 이 증거와 번역 시기의 비슷한 증거가 더욱 시사하는, 그에 못지않게 흥미로운 또 다른 점을 제기했다. 조셉 자신도 때때로 그 책의 내용에 놀랐다는 것이다. “그것은 그에게 새롭고 낯선 본문인 것으로 보인다”고 피터슨은 말했다. 그 본문은 “그 자신 밖에 있는 어떤 것”이었고, “그가 이해하지 못하는 부분들이 있었다.”5",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b14"
+    },
+    {
+      "id": "p12",
+      "eng": "The fact that the details of the book were new to Joseph is an indication that he was not the author of the text, but that rather he learned as he translated by divine means.",
+      "kor": "그 책의 세부 사항이 조셉에게 새로웠다는 사실은 그가 그 본문의 저자가 아니라, 오히려 신성한 방법으로 번역하면서 배웠다는 표시이다.",
+      "blockId": "b15"
+    },
+    {
+      "id": "p13",
+      "eng": "Just as it was for Joseph, much of revelation is unveiling, opening, and enlarging new information. Revelation helps us see things we haven’t noticed before though they are perfectly obvious once they are brought to our attention.",
+      "kor": "조셉에게 그랬듯이, 계시의 상당 부분은 새로운 정보를 드러내고, 열고, 확장하는 것이다. 계시는 우리가 주목하지 못했던 것들을 보게 도와주며, 그것들은 일단 우리 주의를 끌면 완벽하게 명백하다.",
+      "blockId": "b16"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "During the initial stage of translation of the Book of Mormon in the winter of 1827–1828, Joseph Smith’s wife Emma would often write for him as he translated. Later in life, on multiple occasions, Emma would tell the story of the time Joseph was startled by the mention of walls surrounding Jerusalem at the time of Lehi.",
+      "kor": "1827년에서 1828년 겨울 몰몬경 번역의 초기 단계에서, 조셉 스미스의 아내 에머는 그가 번역할 때 종종 그를 위해 글을 썼다. 말년에 에머는 여러 차례, 리하이 시대에 예루살렘을 둘러싼 성벽이 언급되어 조셉이 깜짝 놀랐던 때의 이야기를 들려주곤 했다.",
+      "hash": "f58e7d0edd9a2f53",
+      "segments": [
+        {
+          "type": "text",
+          "text": "During the initial stage of translation of the Book of Mormon in the winter of 1827–1828, Joseph Smith’s wife Emma would often write for him as he translated. Later in life, on multiple occasions, Emma would tell the story of the time Joseph was startled by the mention of walls surrounding Jerusalem at the time of Lehi."
+        }
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Edmund C. Briggs reported the most dramatic version of the story, as he heard it from Emma in 1856.",
+      "kor": "에드먼드 C. 브릭스(Edmund C. Briggs)는 1856년 에머에게서 들은 대로 그 이야기의 가장 극적인 판본을 보고했다.",
+      "hash": "147ebfaa8158e1c8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Edmund C. Briggs reported the most dramatic version of the story, as he heard it from Emma in 1856."
+        }
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "quote",
+      "eng": "[O]ne time while he was translating he stopped suddenly, pale as a sheet, and said, “Emma, did Jerusalem have walls around it?” When I answered “Yes,” he replied “Oh! I was afraid I had been deceived.” He had such limited knowledge of history at that time that he did not even know that Jerusalem was surrounded by walls.1",
+      "kor": "[어]느 날 그가 번역하고 있을 때 갑자기 멈추더니, 종잇장처럼 창백해져서 말했습니다. “에머, 예루살렘 주위에는 성벽이 있었소?” 제가 “네”라고 답하자 그는 “오! 저는 속은 줄 알았소”라고 답했습니다. 당시 그는 역사에 대한 지식이 너무 제한적이어서 예루살렘이 성벽으로 둘러싸여 있었다는 것조차 알지 못했습니다.1",
+      "hash": "9d244d4da24d37e3",
+      "segments": [
+        {
+          "type": "text",
+          "text": "[O]ne time while he was translating he stopped suddenly, pale as a sheet, and said, “Emma, did Jerusalem have walls around it?” When I answered “Yes,” he replied “Oh! I was afraid I had been deceived.” He had such limited knowledge of history at that time that he did not even know that Jerusalem was surrounded by walls."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_7_did_jerusalem_have_walls_hezekiah_wall_8f8b27c170/kw_7_did_jerusalem_have_walls_hezekiah_wall_8f8b27c170.jpg",
+      "alt": {
+        "eng": "Walls of Jerusalem",
+        "kor": "예루살렘 성벽"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In another account, she said, “He had not read the Bible enough to know that there were walls around Jerusalem,” she remembered in 1877, “and he came and asked me if there were walls around the city of Jerusalem.”2",
+      "kor": "또 다른 기록에서 그녀는 이렇게 말했다. “그는 예루살렘 주위에 성벽이 있었다는 것을 알 만큼 성경을 충분히 읽지 못했습니다.” 그녀는 1877년에 회상했다. “그리고 그는 제게 와서 예루살렘 성 주위에 성벽이 있었는지 물었습니다.”2",
+      "hash": "15bfffe64e91c8c5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In another account, she said, “He had not read the Bible enough to know that there were walls around Jerusalem,” she remembered in 1877, “and he came and asked me if there were walls around the city of Jerusalem.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "David Whitmer, too, later recalled in 1885 “that at the time [of translation] Smith did not even know that Jerusalem was a walled city.”3 David likely heard the story from Emma since he was not close to the Smith family until 1829, during the final stages of the translation.",
+      "kor": "데이비드 휘트머도 나중에 1885년에 “[번역] 당시 스미스는 예루살렘이 성벽으로 둘러싸인 도시였다는 것조차 알지 못했다”고 회상했다.3 데이비드는 1829년 번역의 마지막 단계에 이르기까지 스미스 가족과 가깝지 않았으므로, 그 이야기를 에머에게서 들었을 가능성이 크다.",
+      "hash": "87b7eb3415a9a97b",
+      "segments": [
+        {
+          "type": "text",
+          "text": "David Whitmer, too, later recalled in 1885 “that at the time [of translation] Smith did not even know that Jerusalem was a walled city.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " David likely heard the story from Emma since he was not close to the Smith family until 1829, during the final stages of the translation."
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅그 이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_7_did_jerusalem_have_walls_lehis_jerusalem_walls_9c4f0831a2/kw_7_did_jerusalem_have_walls_lehis_jerusalem_walls_9c4f0831a2.jpg",
+      "alt": {
+        "eng": "Jerusalem Walls Top View",
+        "kor": "위에서 본 예루살렘 성벽"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "What significance can be drawn from Emma’s recollection? From these early sources, it is clear that Joseph’s closest contemporaries, including his own wife, considered this to be evidence that Joseph was not well enough informed on historical and biblical matters to write the Book of Mormon.",
+      "kor": "에머의 회상에서 어떤 의미를 끌어낼 수 있을까? 이 초기 자료들에서 분명한 것은, 그의 아내를 비롯한 조셉의 가장 가까운 동시대인들이 이를 조셉이 몰몬경을 쓸 만큼 역사와 성경 문제에 충분히 밝지 못했다는 증거로 여겼다는 점이다.",
+      "hash": "e8a69bf69216778f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "What significance can be drawn from Emma’s recollection? From these early sources, it is clear that Joseph’s closest contemporaries, including his own wife, considered this to be evidence that Joseph was not well enough informed on historical and biblical matters to write the Book of Mormon."
+        }
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch, who collected the primary sources on the translation, explained, these “accounts … focus on the point that Joseph Smith was poorly equipped educationally to produce the Book of Mormon.”4",
+      "kor": "번역에 관한 일차 자료를 수집한 존 W. 웰치(John W. Welch)는 이 “기록들이 … 조셉 스미스가 몰몬경을 만들어 내기에 교육적으로 형편없이 갖추어져 있었다는 점에 초점을 맞춘다”고 설명했다.4",
+      "hash": "85ea4ca4893fb363",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch, who collected the primary sources on the translation, explained, these “accounts … focus on the point that Joseph Smith was poorly equipped educationally to produce the Book of Mormon.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "paragraph",
+      "eng": "God often magnifies the abilities of his servants far beyond their capabilities, just as he did for Joseph during the translation of the Book of Mormon.",
+      "kor": "하나님은 종종 당신의 종들의 능력을 그들의 역량 훨씬 너머로 확대하시며, 몰몬경 번역 동안 조셉에게도 그렇게 하셨다.",
+      "hash": "d8f47d04518b46b9",
+      "segments": [
+        {
+          "type": "text",
+          "text": "God often magnifies the abilities of his servants far beyond their capabilities, just as he did for Joseph during the translation of the Book of Mormon."
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_7_did_jerusalem_have_walls_walls2_e98dea9f97/kw_7_did_jerusalem_have_walls_walls2_e98dea9f97.jpg",
+      "alt": {
+        "eng": "Jerusalem View",
+        "kor": "예루살렘 전경"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, another scholar who studied these Book of Mormon translation accounts, has raised another, equally intriguing point, which this and similar evidence from the translation period further suggests: Joseph himself was sometimes surprised by the content of the book. “It seems to have been a text that was new and strange to him,” Peterson remarked. The text was “something external to himself,” and “there were parts of the text that he did not understand.”5",
+      "kor": "몰몬경 번역 기록을 연구한 또 다른 학자 대니얼 C. 피터슨(Daniel C. Peterson)은 이 증거와 번역 시기의 비슷한 증거가 더욱 시사하는, 그에 못지않게 흥미로운 또 다른 점을 제기했다. 조셉 자신도 때때로 그 책의 내용에 놀랐다는 것이다. “그것은 그에게 새롭고 낯선 본문인 것으로 보인다”고 피터슨은 말했다. 그 본문은 “그 자신 밖에 있는 어떤 것”이었고, “그가 이해하지 못하는 부분들이 있었다.”5",
+      "hash": "440a3b0735b7857c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, another scholar who studied these Book of Mormon translation accounts, has raised another, equally intriguing point, which this and similar evidence from the translation period further suggests: Joseph himself was sometimes surprised by the content of the book. “It seems to have been a text that was new and strange to him,” Peterson remarked. The text was “something external to himself,” and “there were parts of the text that he did not understand.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The fact that the details of the book were new to Joseph is an indication that he was not the author of the text, but that rather he learned as he translated by divine means.",
+      "kor": "그 책의 세부 사항이 조셉에게 새로웠다는 사실은 그가 그 본문의 저자가 아니라, 오히려 신성한 방법으로 번역하면서 배웠다는 표시이다.",
+      "hash": "22579234c66a7e8e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The fact that the details of the book were new to Joseph is an indication that he was not the author of the text, but that rather he learned as he translated by divine means."
+        }
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Just as it was for Joseph, much of revelation is unveiling, opening, and enlarging new information. Revelation helps us see things we haven’t noticed before though they are perfectly obvious once they are brought to our attention.",
+      "kor": "조셉에게 그랬듯이, 계시의 상당 부분은 새로운 정보를 드러내고, 열고, 확장하는 것이다. 계시는 우리가 주목하지 못했던 것들을 보게 도와주며, 그것들은 일단 우리 주의를 끌면 완벽하게 명백하다.",
+      "hash": "d9c23f4c0b170a54",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Just as it was for Joseph, much of revelation is unveiling, opening, and enlarging new information. Revelation helps us see things we haven’t noticed before though they are perfectly obvious once they are brought to our attention."
+        }
+      ],
+      "id": "b16"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Edmund C. Briggs, “A Visit to Nauvoo in 1856,” Journal of History 9 (October 1916): 454; transcribed in Opening the Heavens: Accounts of Divine Manifestations, 1820–1844, ed. John Welch with Erick B. Carlson (Salt Lake City/Provo, UT: Deseret Book and BYU Press, 2005), 129 (document 38). Briggs also related this story as an aside in “Interview with David Whitmer,” Saints’ Herald 31 (June 21, 1884): 396–397; quoted in Welch, “The Miraculous Translation of the Book of Mormon,” in Opening the Heavens, 106 n.23.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Nels Madsen, “Visit to Mrs. Emma Smith Bidamon,” 1931, Church Archives; transcribed in John W. Welch, “The Miraculous Translation of the Book of Mormon,” in Opening the Heavens, 130 (document 40).",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "“The Book of Mormon,” Chicago Tribune, (December 17, 1885): 3; cf. M.J. Hubble, interview, November 13, 1886; both transcribed in Opening the Heavens, 154, 156 (documents 93 and 95). Also see “The Golden Tables,” Chicago Times (August 7, 1875): 1; quoted in Welch, “The Miraculous Translation of the Book of Mormon,” 86.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Welch, “The Miraculous Translation of the Book of Mormon,” 86.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Daniel C. Peterson, “Editor’s Introduction—Not So Easily Dismissed: Some Fact for Which Counterexplanations of the Book of Mormon Will Need to Account,” FARMS Review 17/2 (2005): xxii, xxi.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch, \"The Miraculous Translation of the Book of Mormon,\" in Opening the Heavens: Accounts of Divine Manifestations, 1820–1844, ed. John Welch with Erick B. Carlson (Salt Lake City/Provo, UT: Desesret Book and BYU Press, 2005), 77–117.",
+      "kor": "",
+      "hash": "fdf032a7c34c3e4c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch, \"The Miraculous Translation of the Book of Mormon,\" in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Opening the Heavens: Accounts of Divine Manifestations, 1820–1844"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John Welch with Erick B. Carlson (Salt Lake City/Provo, UT: Desesret Book and BYU Press, 2005), 77–117."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, \"What the Manuscripts and the Eyewitnesses Tell Us about the Translation of the Book of Mormon,\" in Uncovering the Original Text of the Book of Mormon: History and Findings of the Critical Text Project, ed. M. Gerald Bradford and Alison V.P. Coutts (Provo, Ut.: FARMS, 2002), 67–70.",
+      "kor": "",
+      "hash": "63537b33dd39cac3",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, \"What the Manuscripts and the Eyewitnesses Tell Us about the Translation of the Book of Mormon,\" in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Uncovering the Original Text of the Book of Mormon: History and Findings of the Critical Text Project"
+        },
+        {
+          "type": "text",
+          "text": ", ed. M. Gerald Bradford and Alison V.P. Coutts (Provo, Ut.: FARMS, 2002), 67–70."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, \"Editor's Introduction—Not So Easily Dismissed: Some Fact for Which Counterexplanations of the Book of Mormon Will Need to Account,\" FARMS Review 17, no. 2 (2005): xi–xlix.",
+      "kor": "",
+      "hash": "cd22708c73151618",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, \""
+        },
+        {
+          "type": "link",
+          "text": "Editor's Introduction—Not So Easily Dismissed: Some Fact for Which Counterexplanations of the Book of Mormon Will Need to Account",
+          "url": "https://archive.bookofmormoncentral.org/content/editors-introduction%E2%80%94not-so-easily-dismissed-some-facts-which-counterexplanations-book",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",\" "
+        },
+        {
+          "type": "emphasis",
+          "text": "FARMS Review"
+        },
+        {
+          "type": "text",
+          "text": " 17, no. 2 (2005): xi–xlix."
+        }
+      ],
+      "links": [
+        {
+          "text": "Editor's Introduction—Not So Easily Dismissed: Some Fact for Which Counterexplanations of the Book of Mormon Will Need to Account",
+          "url": "https://archive.bookofmormoncentral.org/content/editors-introduction%E2%80%94not-so-easily-dismissed-some-facts-which-counterexplanations-book",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

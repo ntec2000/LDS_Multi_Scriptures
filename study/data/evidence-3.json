@@ -1,0 +1,2396 @@
+{
+  "id": "evidence-3",
+  "kind": "evidence",
+  "number": 3,
+  "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-doubled-sealed-and-witnessed-documents",
+  "sourceTitle": "Book of Mormon Evidence: Doubled, Sealed, and Witnessed Documents",
+  "titleKo": "(몰몬경 증거: 이중·봉인·증인 문서)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "2-ne.27.6",
+    "ether.3.21",
+    "ether.4.1",
+    "ether.5.1"
+  ],
+  "collectedAt": "2026-12-30",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-30",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 예레미야 32장, 에스겔 2장, 니파이후서 27장 인용 부분은 교회 공식 한국어 경전 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "Ancient Doubled Documents",
+      "kor": "✅고대의 이중 문서 (Ancient Doubled Documents)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "In antiquity, the practice of “doubling” a document (creating a second copy of it for safekeeping) was widespread and could be used in a variety of official or legal contexts.1 The earliest known instances of this phenomenon are found in cuneiform legal tablets from Mesopotamia, showing up in the textual record as early as 2900 BC.2",
+      "kor": "고대에 문서를 “이중으로 만드는” 관행(보관을 위해 두 번째 사본을 만드는 것)은 널리 퍼져 있었고 다양한 공식·법적 맥락에서 사용될 수 있었다.1 이 현상의 가장 이른 알려진 사례는 메소포타미아의 설형문자 법률 점토판에서 발견되며, 기원전 2900년만큼 이른 시기의 문자 기록에 나타난다.2",
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "blockId": "b2"
+    },
+    {
+      "id": "p3",
+      "eng": "The first part of these documents was typically impressed into clay with a wood or reed stylus. But because “it would have been easy to add or subtract from the contract before it dried out, a second lump of clay was formed into a case tablet” which was folded around the first tablet.3 In these examples, the seal and inscription of the second document were verbatim copies of those on the first, so if any dispute arose about the contents of the outer tablet, it could be broken open and then compared with the inner one.4",
+      "kor": "이 문서들의 첫 부분은 보통 나무나 갈대 첨필로 진흙에 새겨졌다. 그러나 “마르기 전에 계약에 내용을 더하거나 빼기가 쉬웠을 것이므로, 두 번째 진흙 덩어리를 케이스 점토판으로 만들어” 첫 점토판을 감싸 접었다.3 이 사례들에서 두 번째 문서의 인장과 비문은 첫 번째 것의 글자 그대로의 사본이었으므로, 바깥 점토판의 내용에 대해 분쟁이 생기면 그것을 깨서 열어 안쪽 것과 비교할 수 있었다.4",
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p4",
+      "eng": "Similar doubling practices using a variety of materials were later used in other literary cultures. As explained by ancient legal scholar John W. Welch, “Double documents could be inscribed in various fashions on papyrus, parchment, metal tablets, or clay-case tablets. Although the particular details of implementation varied to suit the available writing media and sealing materials, the underlying concepts remained essentially the same.”5 The secondary document often contained the exact same content as the primary or sealed document, but in many cases the secondary or outer document was shorter, functioning as an abridgment of the sealed portion.6",
+      "kor": "다양한 재료를 사용하는 비슷한 이중화 관행이 나중에 다른 문자 문화에서도 사용되었다. 고대 법률 학자 존 더블유 웰치(John W. Welch)가 설명했듯이, “이중 문서는 파피루스, 양피지, 금속판, 또는 진흙 케이스 점토판에 다양한 방식으로 새겨질 수 있었다. 실행의 구체적인 세부 사항은 이용 가능한 기록 매체와 봉인 재료에 맞게 달라졌지만, 근본 개념은 본질적으로 같았다.”5 두 번째 문서는 종종 주 문서 또는 봉인된 문서와 정확히 같은 내용을 담았지만, 많은 경우 두 번째 또는 바깥 문서는 더 짧아서 봉인된 부분의 요약본 역할을 했다.6",
+      "footnoteRefs": [
+        "5",
+        "6"
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p5",
+      "eng": "Knowledge of doubled documents comes from both archaeological remains and textual evidence.7 A key example derived from textual data can be seen in the writings of the prophet Jeremiah. To reinforce his prophecies about the eventual revitalization of Israel (despite the impending Babylonian invasion), Jeremiah purchased a field in the land of Benjamin. He described the legal deed for this purchase as being composed of two parts—one part “sealed” and the other part “open”:",
+      "kor": "이중 문서에 대한 지식은 고고학적 유물과 문자 증거 모두에서 온다.7 문자 자료에서 얻은 핵심 사례는 선지자 예레미야의 기록에서 볼 수 있다. 다가오는 바벨론 침공에도 불구하고 이스라엘이 결국 다시 살아날 것이라는 자기 예언을 강화하기 위해, 예레미야는 베냐민 땅의 밭을 샀다. 그는 이 매입의 법적 증서가 두 부분으로 이루어져 있다고 설명했다. 한 부분은 “봉인”되었고 다른 부분은 “공개”되어 있었다.",
+      "footnoteRefs": [
+        "7"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "So I took the evidence of the purchase, both that which was sealed according to the law and custom, and that which was open . . . Thus saith the Lord of hosts, the God of Israel; Take these evidences, this evidence of the purchase, both which is sealed, and this evidence which is open; and put them in an earthen vessel, that they may continue many days. (Jeremiah 32:11–14)",
+      "kor": "법과 규례대로 인봉하고 인봉치 아니한 매매 증서를 내가 취하여 … 만군의 여호와 이스라엘의 하나님이 이같이 말씀하시기를 너는 이 증서 곧 인봉하고 인봉치 않은 매매 증서를 취하여 토기에 담아 많은 날 동안 보존케 하라 (예레미야 32장 11절에서 14절)",
+      "quote": true,
+      "links": [
+        {
+          "text": "Jeremiah 32:11–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32.11-14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32.11"
+        }
+      ],
+      "blockId": "b7",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 예레미야 32장 11절과 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "jer.32.11-14"
+    },
+    {
+      "id": "p7",
+      "eng": "Although many questions remain about the exact nature of Jeremiah’s deed,8 it shows that doubled documents were a part of the Israelite textual and legal culture as early as the sixth century BC. Another biblical example of what appears to have been a doubled document, with writing on the inside and the outside, comes from Ezekiel 2:9–10: “And when I looked, behold, an hand was sent unto me; and, lo, a roll of a book was therein; And he spread it before me; and it was written within and without: and there was written therein lamentations, and mourning, and woe.” Eventually, the practice of doubling documents “expanded into the Hellenistic world and throughout the Roman Empire.”9",
+      "kor": "예레미야 증서의 정확한 성격에 대해 많은 의문이 남아 있지만,8 그것은 이중 문서가 기원전 6세기만큼 이른 시기에도 이스라엘인의 문자·법률 문화의 일부였음을 보여 준다. 안과 밖에 글이 있는 이중 문서로 보이는 또 다른 성경 사례는 에스겔 2장 9절에서 10절에서 온다. “내가 보니 한 손이 나를 향하여 펴지고 그 손에 두루마리 책이 있더라 그가 그것을 내 앞에 펴시니 그 안팎에 글이 있는데 애가와 애곡과 재앙의 말이 기록되었더라.” 결국 문서를 이중으로 만드는 관행은 “헬레니즘 세계와 로마 제국 전역으로 확장되었다.”9",
+      "links": [
+        {
+          "text": "Ezekiel 2:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/2.9-10?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "ezek.2.9"
+        }
+      ],
+      "footnoteRefs": [
+        "8",
+        "9"
+      ],
+      "blockId": "b8",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 에스겔 2장 9절에서 10절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "ezek.2.9-10"
+    },
+    {
+      "id": "p8",
+      "eng": "Ancient Sealed Documents",
+      "kor": "✅고대의 봉인된 문서 (Ancient Sealed Documents)",
+      "heading": true,
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Jeremiah referred to one part of his deed as being “sealed.” The prophet Isaiah also spoke of a “book that is sealed” (Isaiah 29:11). John the Revelator mentioned seven seals in his apocalyptic visions (Revelation 5:1–4). Sealed documents are also well attested in the Dead Sea Scrolls, Jewish legends, pseudepigraphic writings, and ancient repositories from various times and locations.10",
+      "kor": "예레미야는 자기 증서의 한 부분을 “봉인”되었다고 했다. 선지자 이사야도 “봉해진 책”에 대해 말했다(이사야 29장 11절). 계시자 요한은 묵시적 환상에서 일곱 인봉을 언급했다(요한계시록 5장 1절에서 4절). 봉인된 문서는 사해 두루마리, 유대 전설, 위경 기록, 그리고 여러 시대와 장소의 고대 보관소에서도 잘 확인된다.10",
+      "links": [
+        {
+          "text": "Isaiah 29:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/29.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "isa.29.11"
+        },
+        {
+          "text": "Revelation 5:1–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5.1-4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "rev.5.1"
+        }
+      ],
+      "footnoteRefs": [
+        "10"
+      ],
+      "blockId": "b11"
+    },
+    {
+      "id": "p10",
+      "eng": "The manner of sealing or enclosing clay documents by enfolding one over the other has already been discussed. As for texts written on papyrus or parchment, Welch has described them as having a fairly standard method of sealing:",
+      "kor": "진흙 문서를 서로 감싸 접어 봉인하거나 싸는 방식은 이미 논의했다. 파피루스나 양피지에 쓴 본문에 대해서는, 웰치가 상당히 표준적인 봉인 방식을 가지고 있었다고 설명했다.",
+      "blockId": "b12"
+    },
+    {
+      "id": "p11",
+      "eng": "Typically, these documents have a horizontal slit from the edge of the papyrus to the middle, between the two texts. The top half was rolled to the middle and then folded across the slit. Three holes were punched from the slit to the other side, thin papyrus bands were threaded through these holes and wrapped around the rolled-up and folded-over upper portion of the document, and on these bands the seals (wax or clay impressions) of the participants were affixed. In other cases the documents were just rolled down from the top without a slit and fold, and the top half was then sealed. … The use of three seals was common, but sometimes four or two are also found.11",
+      "kor": "일반적으로 이 문서들은 두 본문 사이에서 파피루스 가장자리부터 가운데까지 가로로 찢긴 틈이 있다. 위쪽 절반을 가운데까지 말아 그 틈을 가로질러 접었다. 틈에서 반대쪽까지 구멍 세 개를 뚫고, 얇은 파피루스 띠를 이 구멍들에 꿰어 말아 접은 문서 위쪽 부분을 감았으며, 이 띠 위에 참여자들의 인장(밀랍이나 진흙 압인)을 붙였다. 다른 경우에는 문서를 틈과 접기 없이 위에서 그냥 말아 내리고 위쪽 절반을 봉인했다. … 인장 세 개를 사용하는 것이 흔했지만, 때로는 네 개나 두 개도 발견된다.11",
+      "quote": true,
+      "footnoteRefs": [
+        "11"
+      ],
+      "blockId": "b13"
+    },
+    {
+      "id": "p12",
+      "eng": "Although functionally similar, metal documents necessitated different methods of sealing. One intriguing and particularly well-preserved example comes from a set of bronze Roman plates that were donated to the library at Brigham Young University. The plates contain a military diploma which grants the rights and privileges of Roman citizenship to the recipient. Concerning the manner of their construction, Welch and Lambert write:",
+      "kor": "기능적으로는 비슷했지만, 금속 문서는 다른 봉인 방식을 필요로 했다. 흥미롭고 특히 잘 보존된 한 사례는 브리검 영 대학교 도서관에 기증된 한 벌의 청동 로마 판에서 온다. 그 판에는 받는 사람에게 로마 시민권의 권리와 특권을 부여하는 군사 증서가 들어 있다. 그 제작 방식에 대해 웰치와 램버트는 이렇게 쓴다.",
+      "blockId": "b15"
+    },
+    {
+      "id": "p13",
+      "eng": "On the back of plate 2, running down the middle of the witnesses’ names is a two- to three-centimeter vertical band that has unique patination and preservation. This area is where the seal fastened the two plates together. Wire strands were strung through two holes punched along the center line of each tablet. The wire was then twisted together to fasten the plates tight to each other. Over the knots of wire binding the plates together, wax was poured, “on which the witnesses impressed their seals. A half-cylindrical bronze seal was soldered over the wax for protection.”12",
+      "kor": "2번 판 뒷면, 증인 이름들의 가운데를 따라 아래로 이어지는 2~3센티미터 너비의 세로 띠는 독특한 녹청과 보존 상태를 보인다. 이곳은 인장이 두 판을 함께 고정하던 자리이다. 각 점토판의 중심선을 따라 뚫은 두 구멍에 철사 가닥을 꿰었다. 그런 다음 철사를 함께 비틀어 판들을 서로 단단히 고정했다. 판들을 묶은 철사 매듭 위에 밀랍을 부었고, “그 위에 증인들이 자기 인장을 눌렀다. 보호를 위해 반원통형 청동 인장 덮개를 밀랍 위에 납땜했다.”12",
+      "quote": true,
+      "footnoteRefs": [
+        "12"
+      ],
+      "blockId": "b16"
+    },
+    {
+      "id": "p14",
+      "eng": "These types of Roman military diplomas are abundantly attested,13 demonstrating that the sealing of metal documents must have been widely known in antiquity. Although the “practice of documenting citizenship on a bronze tablet first appeared in 89 BC,”14 there is reason to believe that the “documents written on tabulae were traditional creations far older than the imperial dates of the surviving examples would suggest.”15",
+      "kor": "이런 종류의 로마 군사 증서는 풍부하게 확인되며,13 금속 문서의 봉인이 고대에 널리 알려졌음에 틀림없음을 입증한다. “청동판에 시민권을 문서화하는 관행이 기원전 89년에 처음 나타났”지만,14 “판(tabulae)에 쓴 문서는 남아 있는 사례들의 제국 시대 연대가 시사하는 것보다 훨씬 오래된 전통적 창작물이었다”고 믿을 이유가 있다.15",
+      "footnoteRefs": [
+        "13",
+        "14",
+        "15"
+      ],
+      "blockId": "b18"
+    },
+    {
+      "id": "p15",
+      "eng": "Ancient Witnessed Documents",
+      "kor": "✅고대의 증인 문서 (Ancient Witnessed Documents)",
+      "heading": true,
+      "blockId": "b20"
+    },
+    {
+      "id": "p16",
+      "eng": "The names of seven witnesses are found at the conclusion of the aforementioned Roman military diploma.16 Similar witness signatures can be seen on doubled and sealed documents from a variety of cultures, languages, and textual media.17 For example, an Assyrian clay tablet from 651 BC has twelve names listed.18 “In Egypt it was common to use five or, most often, six witnesses.”19 And “in most Jewish texts three witnesses were common, and normally not more than seven seem to have been used.”20 The witnesses’ signatures “are typically found on the back of the document, on the sealed part in early times, and on the open part in later times.”21",
+      "kor": "앞서 말한 로마 군사 증서의 결론 부분에는 일곱 증인의 이름이 있다.16 비슷한 증인 서명은 다양한 문화, 언어, 문자 매체의 이중·봉인 문서에서 볼 수 있다.17 예를 들어 기원전 651년의 아시리아 진흙 점토판에는 이름 열두 개가 열거되어 있다.18 “애굽에서는 증인 다섯 명, 또는 가장 흔히 여섯 명을 사용하는 것이 일반적이었다.”19 그리고 “대부분의 유대인 본문에서는 증인 세 명이 일반적이었고, 보통 일곱 명을 넘지 않았던 것으로 보인다.”20 증인의 서명은 “일반적으로 문서 뒷면, 초기에는 봉인된 부분에, 후기에는 공개된 부분에 있다.”21",
+      "footnoteRefs": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "blockId": "b21"
+    },
+    {
+      "id": "p17",
+      "eng": "Welch has noted that the “functions of witnesses could vary”:22",
+      "kor": "웰치는 “증인의 기능은 다양할 수 있었다”고 지적했다.22",
+      "footnoteRefs": [
+        "22"
+      ],
+      "blockId": "b22"
+    },
+    {
+      "id": "p18",
+      "eng": "In some cases (demotic and Mishnaic) all of the witnesses attested to the entire document, whereas in other Jewish cases one witness affirmed each line of text (after each line on the recto a witness signed on the verso). Some witnesses testified to the execution of the document or formation of the contract; others certified the correctness of the content of the document.23",
+      "kor": "어떤 경우(민중 문자와 미슈나)에는 모든 증인이 문서 전체를 증명했지만, 다른 유대인 사례에서는 한 증인이 본문의 각 줄을 확인했다(앞면의 각 줄 뒤에서 증인이 뒷면에 서명했다). 어떤 증인은 문서의 실행이나 계약의 형성을 증언했고, 다른 증인은 문서 내용의 정확성을 인증했다.23",
+      "quote": true,
+      "footnoteRefs": [
+        "23"
+      ],
+      "blockId": "b23"
+    },
+    {
+      "id": "p19",
+      "eng": "Doubled, Sealed, and Witnessed Documents in the Book of Mormon",
+      "kor": "✅몰몬경의 이중·봉인·증인 문서 (Doubled, Sealed, and Witnessed Documents in the Book of Mormon)",
+      "heading": true,
+      "blockId": "b24"
+    },
+    {
+      "id": "p20",
+      "eng": "A sealed record is mentioned in the Lord’s instructions to the brother of Jared in Ether 3 and in Moroni’s account in Ether 4–5. Moroni even commented on the sealing and witnesses of the Book of Mormon specifically.24 However, Nephi’s statements about the coming forth of the Book of Mormon in 2 Nephi 27 most closely resemble known examples of doubled, sealed, and witnessed documents from antiquity.25 This may be due to his direct familiarity with this Old World practice.",
+      "kor": "봉인된 기록은 이더서 3장에서 야렛의 형제에게 주신 주의 지시와 이더서 4장에서 5장의 모로나이 기록에서 언급된다. 모로나이는 몰몬경의 봉인과 증인에 대해 구체적으로 언급하기도 했다.24 그러나 니파이후서 27장에서 몰몬경의 나아옴에 대한 니파이의 말씀은 고대의 알려진 이중·봉인·증인 문서 사례와 가장 가깝게 닮았다.25 이는 그가 이 구세계 관행을 직접 알고 있었기 때문일 수 있다.",
+      "links": [
+        {
+          "text": "Ether 3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        },
+        {
+          "text": "Ether 4–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4"
+        }
+      ],
+      "footnoteRefs": [
+        "24",
+        "25"
+      ],
+      "blockId": "b25"
+    },
+    {
+      "id": "p21",
+      "eng": "Nephi prophesied that “the book shall be delivered unto a man, and he shall deliver the words of the book … unto another; But the words which are sealed he shall not deliver” (2 Nephi 27:9–10). This indicates that, like the deed spoken of by Jeremiah, the Nephite record was a two-part document, with one part being sealed and the other open. This is reaffirmed later in the same chapter: “wherefore thou shalt read the words which I shall give unto thee. Touch not the things which are sealed” (vv. 20–21). Eyewitnesses of the Book of Mormon affirmed that a portion of the plates was indeed sealed and could not be opened, just as Nephi prophesied.26",
+      "kor": "니파이는 이렇게 예언했다. “그 책이 한 사람에게 전해지리니, 그가 … 그 책의 말씀을 전할 것이요, 그는 이 말씀을 다른 자에게 전하리라. 그러나 봉해진 말씀은 그가 전하지 아니할 것이요”(니파이후서 27장 9절에서 10절). 이는 예레미야가 말한 증서처럼 니파이인 기록이 두 부분 문서로서, 한 부분은 봉인되고 다른 부분은 공개되었음을 나타낸다. 이는 같은 장 뒤에서 다시 확인된다. “그런즉 너는 내가 네게 줄 말씀을 읽을지니라. 봉해진 것에는 손대지 말라”(20절에서 21절). 몰몬경의 목격자들은 판의 한 부분이 실제로 봉인되어 열 수 없었다고 확인했는데, 이는 니파이가 예언한 그대로였다.26",
+      "links": [
+        {
+          "text": "2 Nephi 27:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.9-10?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.9"
+        },
+        {
+          "text": "vv. 20–21",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.20-21?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.20"
+        }
+      ],
+      "footnoteRefs": [
+        "26"
+      ],
+      "blockId": "b26",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 9절에서 10절과 20절에서 21절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "2-ne.27.9-10"
+    },
+    {
+      "id": "p22",
+      "eng": "The sealed portion, however, will not remain sealed forever. Nephi predicted that eventually “the day cometh that the words of the book which were sealed shall be read upon the house tops; and they shall be read by the power of Christ” (2 Nephi 27:11). As explained by Welch, this suggests that “Christ, as judge, maker, and sealer of the document, would have the authority to open and disclose the sealed text.”27 Presumably, the sealed portion will help validate the contents of the unsealed portion, just as the sealed portion of an ancient text could be called upon to settle any dispute about its unsealed contents. Nephi never specified how the sealed portion of the Book of Mormon relates to what Joseph Smith would be given power to translate, but there is some reason to believe that the two parts hold similarities.28",
+      "kor": "그러나 봉인된 부분은 영원히 봉인된 채로 남아 있지 않을 것이다. 니파이는 결국 “봉해졌던 바 책의 말씀이 지붕 위에서 읽혀질 날이 오나니, 그 말씀이 그리스도의 권능에 의해 읽혀질 것”이라고 예언했다(니파이후서 27장 11절). 웰치가 설명했듯이, 이는 “그리스도께서 문서의 재판관, 제작자, 봉인자로서 봉인된 본문을 열고 공개할 권한을 가지실 것”을 시사한다.27 아마도 봉인된 부분은, 고대 본문의 봉인된 부분이 봉인되지 않은 내용에 대한 분쟁을 해결하기 위해 불려 올 수 있었던 것처럼, 봉인되지 않은 부분의 내용을 입증하는 데 도움이 될 것이다. 니파이는 몰몬경의 봉인된 부분이 조셉 스미스가 번역할 권능을 받을 것과 어떻게 관련되는지 구체적으로 말하지 않았지만, 두 부분이 유사성을 지닌다고 믿을 약간의 이유가 있다.28",
+      "links": [
+        {
+          "text": "2 Nephi 27:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.11"
+        }
+      ],
+      "footnoteRefs": [
+        "27",
+        "28"
+      ],
+      "blockId": "b28",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "2-ne.27.11"
+    },
+    {
+      "id": "p23",
+      "eng": "Nephi also affirmed that witnesses would certify the divine authority of the Book of Mormon, specifically stating that “three witnesses shall behold it, by the power of God, … and they shall testify to the truth of the book and the things therein” (2 Nephi 27:12). Nephi even hinted of more witnesses to come, declaring that “in the mouth of as many witnesses as seemeth him good will [God] establish his word” (v. 14). Welch comments,",
+      "kor": "니파이는 또한 증인들이 몰몬경의 신성한 권위를 인증할 것이라고 확인하며, 구체적으로 이렇게 말했다. “세 증인이 하나님의 권능에 의해 그것을 볼 것이며, 그들은 책과 그 안에 있는 것들의 참됨을 증거하리라”(니파이후서 27장 12절). 니파이는 더 많은 증인이 올 것까지 암시하며 이렇게 선언했다. “그가 보시기에 좋으신 만큼 많은 증인들의 입으로 자기의 말씀을 확증하시리니”(14절). 웰치는 이렇게 논평한다.",
+      "links": [
+        {
+          "text": "2 Nephi 27:12",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.12?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.12"
+        },
+        {
+          "text": "v. 14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        }
+      ],
+      "blockId": "b29",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 12절과 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "2-ne.27.12"
+    },
+    {
+      "id": "p24",
+      "eng": "As in the ancient practice, the total number of witnesses mentioned by Nephi was not rigidly fixed, although he gives assurances that more than the required minimum of three would be provided. The testimonies of the Three and Eight Witnesses appeared at the back of the first edition of the Book of Mormon, just as the signatures of witnesses stood at the end of ancient documents, marking the conclusion of the document.29",
+      "kor": "고대 관행에서처럼 니파이가 언급한 증인의 총수는 엄격히 고정되지 않았지만, 그는 요구되는 최소 세 명보다 더 많이 제공될 것이라는 확신을 준다. 세 증인과 여덟 증인의 증언은 몰몬경 초판 뒷부분에 나타났는데, 이는 증인의 서명이 고대 문서의 끝에 서서 문서의 결론을 표시하던 것과 같다.29",
+      "quote": true,
+      "footnoteRefs": [
+        "29"
+      ],
+      "blockId": "b30"
+    },
+    {
+      "id": "p25",
+      "eng": "Nephi invoked a curse on any who would reject the words of the book, signaling that it was an official, divinely commissioned record and that its contents are binding: “wo be unto him that rejecteth the word of God!” (2 Nephi 27:14). According to Welch, part of the binding nature of the document resulted from the signature of the witnesses:",
+      "kor": "니파이는 그 책의 말씀을 거부하는 자에게 저주를 선언하여, 그것이 공식적이고 신성하게 위임된 기록이며 그 내용이 구속력이 있음을 알렸다. “하나님의 말씀을 저버리는 자에게 화 있을진저!”(니파이후서 27장 14절). 웰치에 따르면, 문서의 구속력 있는 성격의 일부는 증인의 서명에서 비롯되었다.",
+      "links": [
+        {
+          "text": "2 Nephi 27:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        }
+      ],
+      "blockId": "b32",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "2-ne.27.14"
+    },
+    {
+      "id": "p26",
+      "eng": "Unwitnessed statements could be disregarded at one’s own discretion, but witnessed documents were far more authoritative. Disregarding them was tantamount to rejecting the validity of the entire legal system and of the deity in whose name the witnesses swore; thus, rejecting sworn testimony would amount to a denial of the whole word of God, warranting the curse.30",
+      "kor": "증인이 없는 진술은 자기 재량으로 무시할 수 있었지만, 증인이 있는 문서는 훨씬 더 권위가 있었다. 그것을 무시하는 것은 전체 법률 체계와 증인들이 그 이름으로 맹세한 신의 유효성을 거부하는 것과 같았다. 따라서 맹세한 증언을 거부하는 것은 하나님의 말씀 전체를 부인하는 것이 되어 저주를 받을 만했다.30",
+      "quote": true,
+      "footnoteRefs": [
+        "30"
+      ],
+      "blockId": "b33"
+    },
+    {
+      "id": "p27",
+      "eng": "Conclusion",
+      "kor": "✅결론 (Conclusion)",
+      "heading": true,
+      "blockId": "b34"
+    },
+    {
+      "id": "p28",
+      "eng": "As the above similarities demonstrate, there are good reasons to believe that the prophet Nephi was \"familiar with the Israelite legal practice of using double documents or deeds and that he instructed his posterity to construct the Nephite record in a fashion that would conform with that tradition. His discussion in 2 Nephi 27 not only expands on Isaiah 29 but also draws on Jeremiah 32 or the general tradition of doubled, witnessed documentation, one part of which was sealed and the other left open.\"31",
+      "kor": "위 유사성이 입증하듯이, 선지자 니파이가 “이중 문서나 증서를 사용하는 이스라엘인의 법률 관행을 알고 있었고, 자기 후손에게 그 전통에 맞게 니파이인 기록을 만들라고 지시했다고 믿을 좋은 이유가 있다. 니파이후서 27장의 그의 논의는 이사야 29장을 확장할 뿐 아니라 예레미야 32장이나, 한 부분은 봉인되고 다른 부분은 공개된 이중·증인 문서의 일반 전통을 끌어온다.”31",
+      "links": [
+        {
+          "text": "2 Nephi 27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27"
+        },
+        {
+          "text": "Jeremiah 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32"
+        }
+      ],
+      "footnoteRefs": [
+        "31"
+      ],
+      "blockId": "b35"
+    },
+    {
+      "id": "p29",
+      "eng": "The plausibility of such a conclusion is strengthened by the fact that the Book of Mormon contains the type of content that was deemed worthy of such formalities. Welch notes,",
+      "kor": "그런 결론의 개연성은 몰몬경이 그런 형식을 받을 만하다고 여겨진 종류의 내용을 담고 있다는 사실로 강화된다. 웰치는 이렇게 지적한다.",
+      "blockId": "b37"
+    },
+    {
+      "id": "p30",
+      "eng": "the Book of Mormon is indeed a binding document, a legal warning, a proclamation, a testament, covenant, and contract. Its provisions are about covenants of the Lord. It has much to do with rights of land possession, and it contains the terms and conditions that the owner of the land of promise requires those who occupy that land to obey. In other words, the religious and secular spheres were not widely separated in antiquity, and the Book of Mormon presents sacred materials often by using legalistic forms or concepts. These factors may well explain why Nephi would associate this legal form, typically used for legal contracts, with the final presentation of the Nephite records.32",
+      "kor": "몰몬경은 참으로 구속력 있는 문서, 법적 경고, 선포, 유언, 성약, 계약이다. 그 조항은 주님의 성약에 관한 것이다. 그것은 토지 소유권과 많은 관련이 있으며, 약속의 땅 소유자가 지켜야 하는 조건을 담고 있다. 다시 말해, 고대에는 종교 영역과 세속 영역이 널리 분리되지 않았고, 몰몬경은 종종 법률적 형식을 사용하여 신성한 자료를 제시한다. 이런 요인은 니파이가 보통 법률 계약에 사용되던 이 법률 형식을 니파이인 기록의 최종 제시와 연결한 이유를 잘 설명할 수 있다.32",
+      "quote": true,
+      "footnoteRefs": [
+        "32"
+      ],
+      "blockId": "b38"
+    },
+    {
+      "id": "p31",
+      "eng": "Finally, it is noteworthy that doubled, sealed, and witnessed documents are found anciently on metal plates—the specific medium upon which the Book Mormon was written—and that few examples of such documents were known prior to 1829.33 “Because the majority of known plates have been discovered in the last one hundred years,” concluded Welch and Lambert, “most serious scholarship on Roman bronze military diplomas could not have begun until the twentieth century—making these artifacts virtu&shy;ally unknown in Joseph Smith’s day.”34",
+      "kor": "마지막으로, 이중·봉인·증인 문서가 고대에 금속판에서 발견된다는 점이 주목할 만하다. 이는 몰몬경이 기록된 바로 그 매체이며, 그런 문서의 사례는 1829년 이전에는 거의 알려지지 않았다.33 웰치와 램버트는 이렇게 결론지었다. “알려진 판의 대부분이 지난 백 년 동안 발견되었기 때문에, 로마 청동 군사 증서에 대한 대부분의 진지한 학문 연구는 20세기까지 시작될 수 없었으며, 이 유물들은 조셉 스미스 시대에는 사실상 알려지지 않았다.”34",
+      "footnoteRefs": [
+        "33",
+        "34"
+      ],
+      "blockId": "b39"
+    },
+    {
+      "id": "p32",
+      "eng": "Relevant Scriptures",
+      "kor": "✅관련 경전 (Relevant Scriptures)",
+      "heading": true,
+      "blockId": "b40"
+    },
+    {
+      "id": "p33",
+      "eng": "2 Nephi 27:6–24",
+      "kor": "니파이후서 27장 6절에서 24절",
+      "links": [
+        {
+          "text": "2 Nephi 27:6–24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.6-24?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.6"
+        }
+      ],
+      "blockId": "b41"
+    },
+    {
+      "id": "p34",
+      "eng": "Ether 3:21–28",
+      "kor": "이더서 3장 21절에서 28절",
+      "links": [
+        {
+          "text": "Ether 3:21–28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        }
+      ],
+      "blockId": "b42"
+    },
+    {
+      "id": "p35",
+      "eng": "Ether 4:1–5",
+      "kor": "이더서 4장 1절에서 5절",
+      "links": [
+        {
+          "text": "Ether 4:1–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4.1-5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4.1"
+        }
+      ],
+      "blockId": "b43"
+    },
+    {
+      "id": "p36",
+      "eng": "Ether 5",
+      "kor": "이더서 5장",
+      "links": [
+        {
+          "text": "Ether 5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.5"
+        }
+      ],
+      "blockId": "b44"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "Ancient Doubled Documents",
+      "kor": "✅고대의 이중 문서 (Ancient Doubled Documents)",
+      "hash": "4f4ef065bec1e352",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Ancient Doubled Documents"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In antiquity, the practice of “doubling” a document (creating a second copy of it for safekeeping) was widespread and could be used in a variety of official or legal contexts.1 The earliest known instances of this phenomenon are found in cuneiform legal tablets from Mesopotamia, showing up in the textual record as early as 2900 BC.2",
+      "kor": "고대에 문서를 “이중으로 만드는” 관행(보관을 위해 두 번째 사본을 만드는 것)은 널리 퍼져 있었고 다양한 공식·법적 맥락에서 사용될 수 있었다.1 이 현상의 가장 이른 알려진 사례는 메소포타미아의 설형문자 법률 점토판에서 발견되며, 기원전 2900년만큼 이른 시기의 문자 기록에 나타난다.2",
+      "hash": "86990d42466157cd",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In antiquity, the practice of “doubling” a document (creating a second copy of it for safekeeping) was widespread and could be used in a variety of official or legal contexts."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " The earliest known instances of this phenomenon are found in cuneiform legal tablets from Mesopotamia, showing up in the textual record as early as 2900 BC."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_1_2894a148e8/Sealed_Documents_1_2894a148e8.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Encased cuneiform tablet. Image via Wikipedia.",
+        "kor": "케이스에 든 설형문자 점토판. 이미지 출처 위키백과."
+      },
+      "credit": {
+        "eng": "Image via Wikipedia",
+        "kor": "이미지 출처 위키백과"
+      },
+      "width": 300,
+      "height": 479,
+      "id": "b3"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The first part of these documents was typically impressed into clay with a wood or reed stylus. But because “it would have been easy to add or subtract from the contract before it dried out, a second lump of clay was formed into a case tablet” which was folded around the first tablet.3 In these examples, the seal and inscription of the second document were verbatim copies of those on the first, so if any dispute arose about the contents of the outer tablet, it could be broken open and then compared with the inner one.4",
+      "kor": "이 문서들의 첫 부분은 보통 나무나 갈대 첨필로 진흙에 새겨졌다. 그러나 “마르기 전에 계약에 내용을 더하거나 빼기가 쉬웠을 것이므로, 두 번째 진흙 덩어리를 케이스 점토판으로 만들어” 첫 점토판을 감싸 접었다.3 이 사례들에서 두 번째 문서의 인장과 비문은 첫 번째 것의 글자 그대로의 사본이었으므로, 바깥 점토판의 내용에 대해 분쟁이 생기면 그것을 깨서 열어 안쪽 것과 비교할 수 있었다.4",
+      "hash": "0cb0eb5b82d336c7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The first part of these documents was typically impressed into clay with a wood or reed stylus. But because “it would have been easy to add or subtract from the contract before it dried out, a second lump of clay was formed into a case tablet” which was folded around the first tablet."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " In these examples, the seal and inscription of the second document were verbatim copies of those on the first, so if any dispute arose about the contents of the outer tablet, it could be broken open and then compared with the inner one."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Similar doubling practices using a variety of materials were later used in other literary cultures. As explained by ancient legal scholar John W. Welch, “Double documents could be inscribed in various fashions on papyrus, parchment, metal tablets, or clay-case tablets. Although the particular details of implementation varied to suit the available writing media and sealing materials, the underlying concepts remained essentially the same.”5 The secondary document often contained the exact same content as the primary or sealed document, but in many cases the secondary or outer document was shorter, functioning as an abridgment of the sealed portion.6",
+      "kor": "다양한 재료를 사용하는 비슷한 이중화 관행이 나중에 다른 문자 문화에서도 사용되었다. 고대 법률 학자 존 더블유 웰치(John W. Welch)가 설명했듯이, “이중 문서는 파피루스, 양피지, 금속판, 또는 진흙 케이스 점토판에 다양한 방식으로 새겨질 수 있었다. 실행의 구체적인 세부 사항은 이용 가능한 기록 매체와 봉인 재료에 맞게 달라졌지만, 근본 개념은 본질적으로 같았다.”5 두 번째 문서는 종종 주 문서 또는 봉인된 문서와 정확히 같은 내용을 담았지만, 많은 경우 두 번째 또는 바깥 문서는 더 짧아서 봉인된 부분의 요약본 역할을 했다.6",
+      "hash": "a10eeb9ab13ee893",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Similar doubling practices using a variety of materials were later used in other literary cultures. As explained by ancient legal scholar John W. Welch, “Double documents could be inscribed in various fashions on papyrus, parchment, metal tablets, or clay-case tablets. Although the particular details of implementation varied to suit the available writing media and sealing materials, the underlying concepts remained essentially the same.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        },
+        {
+          "type": "text",
+          "text": " The secondary document often contained the exact same content as the primary or sealed document, but in many cases the secondary or outer document was shorter, functioning as an abridgment of the sealed portion."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        }
+      ],
+      "footnoteRefs": [
+        "5",
+        "6"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Knowledge of doubled documents comes from both archaeological remains and textual evidence.7 A key example derived from textual data can be seen in the writings of the prophet Jeremiah. To reinforce his prophecies about the eventual revitalization of Israel (despite the impending Babylonian invasion), Jeremiah purchased a field in the land of Benjamin. He described the legal deed for this purchase as being composed of two parts—one part “sealed” and the other part “open”:",
+      "kor": "이중 문서에 대한 지식은 고고학적 유물과 문자 증거 모두에서 온다.7 문자 자료에서 얻은 핵심 사례는 선지자 예레미야의 기록에서 볼 수 있다. 다가오는 바벨론 침공에도 불구하고 이스라엘이 결국 다시 살아날 것이라는 자기 예언을 강화하기 위해, 예레미야는 베냐민 땅의 밭을 샀다. 그는 이 매입의 법적 증서가 두 부분으로 이루어져 있다고 설명했다. 한 부분은 “봉인”되었고 다른 부분은 “공개”되어 있었다.",
+      "hash": "22d288b9f79ac77e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Knowledge of doubled documents comes from both archaeological remains and textual evidence."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        },
+        {
+          "type": "text",
+          "text": " A key example derived from textual data can be seen in the writings of the prophet Jeremiah. To reinforce his prophecies about the eventual revitalization of Israel (despite the impending Babylonian invasion), Jeremiah purchased a field in the land of Benjamin. He described the legal deed for this purchase as being composed of two parts—one part “sealed” and the other part “open”:"
+        }
+      ],
+      "footnoteRefs": [
+        "7"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "quote",
+      "eng": "So I took the evidence of the purchase, both that which was sealed according to the law and custom, and that which was open . . . Thus saith the Lord of hosts, the God of Israel; Take these evidences, this evidence of the purchase, both which is sealed, and this evidence which is open; and put them in an earthen vessel, that they may continue many days. (Jeremiah 32:11–14)",
+      "kor": "법과 규례대로 인봉하고 인봉치 아니한 매매 증서를 내가 취하여 … 만군의 여호와 이스라엘의 하나님이 이같이 말씀하시기를 너는 이 증서 곧 인봉하고 인봉치 않은 매매 증서를 취하여 토기에 담아 많은 날 동안 보존케 하라 (예레미야 32장 11절에서 14절)",
+      "hash": "fab50e0fd03c7b36",
+      "segments": [
+        {
+          "type": "text",
+          "text": "So I took the evidence of the purchase, "
+        },
+        {
+          "type": "emphasis",
+          "text": "both that which was sealed according to the law and custom, and that which was open"
+        },
+        {
+          "type": "text",
+          "text": " . . . Thus saith the Lord of hosts, the God of Israel; Take these evidences, this evidence of the purchase, "
+        },
+        {
+          "type": "emphasis",
+          "text": "both which is sealed, and this evidence which is open"
+        },
+        {
+          "type": "text",
+          "text": "; and put them in an earthen vessel, that they may continue many days. ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Jeremiah 32:11–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32.11-14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32.11"
+        },
+        {
+          "type": "text",
+          "text": ")"
+        }
+      ],
+      "links": [
+        {
+          "text": "Jeremiah 32:11–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32.11-14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32.11"
+        }
+      ],
+      "id": "b7",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 예레미야 32장 11절과 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Although many questions remain about the exact nature of Jeremiah’s deed,8 it shows that doubled documents were a part of the Israelite textual and legal culture as early as the sixth century BC. Another biblical example of what appears to have been a doubled document, with writing on the inside and the outside, comes from Ezekiel 2:9–10: “And when I looked, behold, an hand was sent unto me; and, lo, a roll of a book was therein; And he spread it before me; and it was written within and without: and there was written therein lamentations, and mourning, and woe.” Eventually, the practice of doubling documents “expanded into the Hellenistic world and throughout the Roman Empire.”9",
+      "kor": "예레미야 증서의 정확한 성격에 대해 많은 의문이 남아 있지만,8 그것은 이중 문서가 기원전 6세기만큼 이른 시기에도 이스라엘인의 문자·법률 문화의 일부였음을 보여 준다. 안과 밖에 글이 있는 이중 문서로 보이는 또 다른 성경 사례는 에스겔 2장 9절에서 10절에서 온다. “내가 보니 한 손이 나를 향하여 펴지고 그 손에 두루마리 책이 있더라 그가 그것을 내 앞에 펴시니 그 안팎에 글이 있는데 애가와 애곡과 재앙의 말이 기록되었더라.” 결국 문서를 이중으로 만드는 관행은 “헬레니즘 세계와 로마 제국 전역으로 확장되었다.”9",
+      "hash": "17d66fca1f075ffc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Although many questions remain about the exact nature of Jeremiah’s deed,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        },
+        {
+          "type": "text",
+          "text": " it shows that doubled documents were a part of the Israelite textual and legal culture as early as the sixth century BC. Another biblical example of what appears to have been a doubled document, with writing on the inside and the outside, comes from "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Ezekiel 2:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/2.9-10?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "ezek.2.9"
+        },
+        {
+          "type": "text",
+          "text": ": “And when I looked, behold, an hand was sent unto me; and, lo, a roll of a book was therein; And he spread it before me; and "
+        },
+        {
+          "type": "emphasis",
+          "text": "it was written within and without"
+        },
+        {
+          "type": "text",
+          "text": ": and there was written therein lamentations, and mourning, and woe.” Eventually, the practice of doubling documents “expanded into the Hellenistic world and throughout the Roman Empire.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        }
+      ],
+      "links": [
+        {
+          "text": "Ezekiel 2:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/2.9-10?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "ezek.2.9"
+        }
+      ],
+      "footnoteRefs": [
+        "8",
+        "9"
+      ],
+      "id": "b8",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 에스겔 2장 9절에서 10절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "heading",
+      "eng": "Ancient Sealed Documents",
+      "kor": "✅고대의 봉인된 문서 (Ancient Sealed Documents)",
+      "hash": "4303233903376e80",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Ancient Sealed Documents"
+        }
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_2_32ad7616a6/Sealed_Documents_2_32ad7616a6.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Image from the BYU seals display. Online at http://exhibits.lib.byu.edu/romanplates/index.html.",
+        "kor": "브리검 영 대학교 인장 전시 이미지. http://exhibits.lib.byu.edu/romanplates/index.html 에서 온라인으로 볼 수 있다."
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "width": 421,
+      "height": 280,
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Jeremiah referred to one part of his deed as being “sealed.” The prophet Isaiah also spoke of a “book that is sealed” (Isaiah 29:11). John the Revelator mentioned seven seals in his apocalyptic visions (Revelation 5:1–4). Sealed documents are also well attested in the Dead Sea Scrolls, Jewish legends, pseudepigraphic writings, and ancient repositories from various times and locations.10",
+      "kor": "예레미야는 자기 증서의 한 부분을 “봉인”되었다고 했다. 선지자 이사야도 “봉해진 책”에 대해 말했다(이사야 29장 11절). 계시자 요한은 묵시적 환상에서 일곱 인봉을 언급했다(요한계시록 5장 1절에서 4절). 봉인된 문서는 사해 두루마리, 유대 전설, 위경 기록, 그리고 여러 시대와 장소의 고대 보관소에서도 잘 확인된다.10",
+      "hash": "d14a65e08b3f70e7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeremiah referred to one part of his deed as being “sealed.” The prophet Isaiah also spoke of a “book that is sealed” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Isaiah 29:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/29.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "isa.29.11"
+        },
+        {
+          "type": "text",
+          "text": "). John the Revelator mentioned seven seals in his apocalyptic visions ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Revelation 5:1–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5.1-4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "rev.5.1"
+        },
+        {
+          "type": "text",
+          "text": "). Sealed documents are also well attested in the Dead Sea Scrolls, Jewish legends, pseudepigraphic writings, and ancient repositories from various times and locations."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "10",
+          "footnoteId": "fn10"
+        }
+      ],
+      "links": [
+        {
+          "text": "Isaiah 29:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/29.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "isa.29.11"
+        },
+        {
+          "text": "Revelation 5:1–4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/5.1-4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "rev.5.1"
+        }
+      ],
+      "footnoteRefs": [
+        "10"
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The manner of sealing or enclosing clay documents by enfolding one over the other has already been discussed. As for texts written on papyrus or parchment, Welch has described them as having a fairly standard method of sealing:",
+      "kor": "진흙 문서를 서로 감싸 접어 봉인하거나 싸는 방식은 이미 논의했다. 파피루스나 양피지에 쓴 본문에 대해서는, 웰치가 상당히 표준적인 봉인 방식을 가지고 있었다고 설명했다.",
+      "hash": "e0cc2e74742222fa",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The manner of sealing or enclosing clay documents by enfolding one over the other has already been discussed. As for texts written on papyrus or parchment, Welch has described them as having a fairly standard method of sealing:"
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "quote",
+      "eng": "Typically, these documents have a horizontal slit from the edge of the papyrus to the middle, between the two texts. The top half was rolled to the middle and then folded across the slit. Three holes were punched from the slit to the other side, thin papyrus bands were threaded through these holes and wrapped around the rolled-up and folded-over upper portion of the document, and on these bands the seals (wax or clay impressions) of the participants were affixed. In other cases the documents were just rolled down from the top without a slit and fold, and the top half was then sealed. … The use of three seals was common, but sometimes four or two are also found.11",
+      "kor": "일반적으로 이 문서들은 두 본문 사이에서 파피루스 가장자리부터 가운데까지 가로로 찢긴 틈이 있다. 위쪽 절반을 가운데까지 말아 그 틈을 가로질러 접었다. 틈에서 반대쪽까지 구멍 세 개를 뚫고, 얇은 파피루스 띠를 이 구멍들에 꿰어 말아 접은 문서 위쪽 부분을 감았으며, 이 띠 위에 참여자들의 인장(밀랍이나 진흙 압인)을 붙였다. 다른 경우에는 문서를 틈과 접기 없이 위에서 그냥 말아 내리고 위쪽 절반을 봉인했다. … 인장 세 개를 사용하는 것이 흔했지만, 때로는 네 개나 두 개도 발견된다.11",
+      "hash": "3abbd0883a8f8bfb",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Typically, these documents have a horizontal slit from the edge of the papyrus to the middle, between the two texts. The top half was rolled to the middle and then folded across the slit. Three holes were punched from the slit to the other side, thin papyrus bands were threaded through these holes and wrapped around the rolled-up and folded-over upper portion of the document, and on these bands the seals (wax or clay impressions) of the participants were affixed. In other cases the documents were just rolled down from the top without a slit and fold, and the top half was then sealed. … The use of three seals was common, but sometimes four or two are also found."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "11",
+          "footnoteId": "fn11"
+        }
+      ],
+      "footnoteRefs": [
+        "11"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_3_13cb310594/Sealed_Documents_3_13cb310594.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "width": 700,
+      "height": 1487,
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Although functionally similar, metal documents necessitated different methods of sealing. One intriguing and particularly well-preserved example comes from a set of bronze Roman plates that were donated to the library at Brigham Young University. The plates contain a military diploma which grants the rights and privileges of Roman citizenship to the recipient. Concerning the manner of their construction, Welch and Lambert write:",
+      "kor": "기능적으로는 비슷했지만, 금속 문서는 다른 봉인 방식을 필요로 했다. 흥미롭고 특히 잘 보존된 한 사례는 브리검 영 대학교 도서관에 기증된 한 벌의 청동 로마 판에서 온다. 그 판에는 받는 사람에게 로마 시민권의 권리와 특권을 부여하는 군사 증서가 들어 있다. 그 제작 방식에 대해 웰치와 램버트는 이렇게 쓴다.",
+      "hash": "08732de4e38e917c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Although functionally similar, metal documents necessitated different methods of sealing. One intriguing and particularly well-preserved example comes from a set of bronze Roman plates that were donated to the library at Brigham Young University. The plates contain a military diploma which grants the rights and privileges of Roman citizenship to the recipient. Concerning the manner of their construction, Welch and Lambert write:"
+        }
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "quote",
+      "eng": "On the back of plate 2, running down the middle of the witnesses’ names is a two- to three-centimeter vertical band that has unique patination and preservation. This area is where the seal fastened the two plates together. Wire strands were strung through two holes punched along the center line of each tablet. The wire was then twisted together to fasten the plates tight to each other. Over the knots of wire binding the plates together, wax was poured, “on which the witnesses impressed their seals. A half-cylindrical bronze seal was soldered over the wax for protection.”12",
+      "kor": "2번 판 뒷면, 증인 이름들의 가운데를 따라 아래로 이어지는 2~3센티미터 너비의 세로 띠는 독특한 녹청과 보존 상태를 보인다. 이곳은 인장이 두 판을 함께 고정하던 자리이다. 각 점토판의 중심선을 따라 뚫은 두 구멍에 철사 가닥을 꿰었다. 그런 다음 철사를 함께 비틀어 판들을 서로 단단히 고정했다. 판들을 묶은 철사 매듭 위에 밀랍을 부었고, “그 위에 증인들이 자기 인장을 눌렀다. 보호를 위해 반원통형 청동 인장 덮개를 밀랍 위에 납땜했다.”12",
+      "hash": "66dbc2fd30dfede0",
+      "segments": [
+        {
+          "type": "text",
+          "text": "On the back of plate 2, running down the middle of the witnesses’ names is a two- to three-centimeter vertical band that has unique patination and preservation. This area is where the seal fastened the two plates together. Wire strands were strung through two holes punched along the center line of each tablet. The wire was then twisted together to fasten the plates tight to each other. Over the knots of wire binding the plates together, wax was poured, “on which the witnesses impressed their seals. A half-cylindrical bronze seal was soldered over the wax for protection.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "12",
+          "footnoteId": "fn12"
+        }
+      ],
+      "footnoteRefs": [
+        "12"
+      ],
+      "id": "b16"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_6_eb88c6759f/Sealed_Documents_6_eb88c6759f.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 58.",
+        "kor": "이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 58."
+      },
+      "credit": {
+        "eng": "Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 58",
+        "kor": "이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 58"
+      },
+      "width": 492,
+      "height": 624,
+      "id": "b17"
+    },
+    {
+      "type": "paragraph",
+      "eng": "These types of Roman military diplomas are abundantly attested,13 demonstrating that the sealing of metal documents must have been widely known in antiquity. Although the “practice of documenting citizenship on a bronze tablet first appeared in 89 BC,”14 there is reason to believe that the “documents written on tabulae were traditional creations far older than the imperial dates of the surviving examples would suggest.”15",
+      "kor": "이런 종류의 로마 군사 증서는 풍부하게 확인되며,13 금속 문서의 봉인이 고대에 널리 알려졌음에 틀림없음을 입증한다. “청동판에 시민권을 문서화하는 관행이 기원전 89년에 처음 나타났”지만,14 “판(tabulae)에 쓴 문서는 남아 있는 사례들의 제국 시대 연대가 시사하는 것보다 훨씬 오래된 전통적 창작물이었다”고 믿을 이유가 있다.15",
+      "hash": "5c6513ccadbd000d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "These types of Roman military diplomas are abundantly attested,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "13",
+          "footnoteId": "fn13"
+        },
+        {
+          "type": "text",
+          "text": " demonstrating that the sealing of metal documents must have been widely known in antiquity. Although the “practice of documenting citizenship on a bronze tablet first appeared in 89 BC,”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "14",
+          "footnoteId": "fn14"
+        },
+        {
+          "type": "text",
+          "text": " there is reason to believe that the “documents written on "
+        },
+        {
+          "type": "emphasis",
+          "text": "tabulae"
+        },
+        {
+          "type": "text",
+          "text": " were traditional creations far older than the imperial dates of the surviving examples would suggest.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "15",
+          "footnoteId": "fn15"
+        }
+      ],
+      "footnoteRefs": [
+        "13",
+        "14",
+        "15"
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_5_3_01623ddf06/Sealed_Documents_5_3_01623ddf06.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Sides A and B of bronze Roman plates, awarding citizenship and other honors to retiring soliders. Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 65–66.",
+        "kor": "은퇴하는 군인들에게 시민권과 다른 영예를 수여하는 청동 로마 판의 A면과 B면. 이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 65–66."
+      },
+      "credit": {
+        "eng": "Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 65–66",
+        "kor": "이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 65–66"
+      },
+      "width": 750,
+      "height": 517,
+      "id": "b19"
+    },
+    {
+      "type": "heading",
+      "eng": "Ancient Witnessed Documents",
+      "kor": "✅고대의 증인 문서 (Ancient Witnessed Documents)",
+      "hash": "a4846280d7c226bd",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Ancient Witnessed Documents"
+        }
+      ],
+      "id": "b20"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The names of seven witnesses are found at the conclusion of the aforementioned Roman military diploma.16 Similar witness signatures can be seen on doubled and sealed documents from a variety of cultures, languages, and textual media.17 For example, an Assyrian clay tablet from 651 BC has twelve names listed.18 “In Egypt it was common to use five or, most often, six witnesses.”19 And “in most Jewish texts three witnesses were common, and normally not more than seven seem to have been used.”20 The witnesses’ signatures “are typically found on the back of the document, on the sealed part in early times, and on the open part in later times.”21",
+      "kor": "앞서 말한 로마 군사 증서의 결론 부분에는 일곱 증인의 이름이 있다.16 비슷한 증인 서명은 다양한 문화, 언어, 문자 매체의 이중·봉인 문서에서 볼 수 있다.17 예를 들어 기원전 651년의 아시리아 진흙 점토판에는 이름 열두 개가 열거되어 있다.18 “애굽에서는 증인 다섯 명, 또는 가장 흔히 여섯 명을 사용하는 것이 일반적이었다.”19 그리고 “대부분의 유대인 본문에서는 증인 세 명이 일반적이었고, 보통 일곱 명을 넘지 않았던 것으로 보인다.”20 증인의 서명은 “일반적으로 문서 뒷면, 초기에는 봉인된 부분에, 후기에는 공개된 부분에 있다.”21",
+      "hash": "bc3860671e2dfea6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The names of seven witnesses are found at the conclusion of the aforementioned Roman military diploma."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "16",
+          "footnoteId": "fn16"
+        },
+        {
+          "type": "text",
+          "text": " Similar witness signatures can be seen on doubled and sealed documents from a variety of cultures, languages, and textual media."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "17",
+          "footnoteId": "fn17"
+        },
+        {
+          "type": "text",
+          "text": " For example, an Assyrian clay tablet from 651 BC has twelve names listed."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "18",
+          "footnoteId": "fn18"
+        },
+        {
+          "type": "text",
+          "text": " “In Egypt it was common to use five or, most often, six witnesses.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "19",
+          "footnoteId": "fn19"
+        },
+        {
+          "type": "text",
+          "text": " And “in most Jewish texts three witnesses were common, and normally not more than seven seem to have been used.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "20",
+          "footnoteId": "fn20"
+        },
+        {
+          "type": "text",
+          "text": " The witnesses’ signatures “are typically found on the back of the document, on the sealed part in early times, and on the open part in later times.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "21",
+          "footnoteId": "fn21"
+        }
+      ],
+      "footnoteRefs": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "id": "b21"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Welch has noted that the “functions of witnesses could vary”:22",
+      "kor": "웰치는 “증인의 기능은 다양할 수 있었다”고 지적했다.22",
+      "hash": "e09040f5a4699132",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Welch has noted that the “functions of witnesses could vary”:"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "22",
+          "footnoteId": "fn22"
+        }
+      ],
+      "footnoteRefs": [
+        "22"
+      ],
+      "id": "b22"
+    },
+    {
+      "type": "quote",
+      "eng": "In some cases (demotic and Mishnaic) all of the witnesses attested to the entire document, whereas in other Jewish cases one witness affirmed each line of text (after each line on the recto a witness signed on the verso). Some witnesses testified to the execution of the document or formation of the contract; others certified the correctness of the content of the document.23",
+      "kor": "어떤 경우(민중 문자와 미슈나)에는 모든 증인이 문서 전체를 증명했지만, 다른 유대인 사례에서는 한 증인이 본문의 각 줄을 확인했다(앞면의 각 줄 뒤에서 증인이 뒷면에 서명했다). 어떤 증인은 문서의 실행이나 계약의 형성을 증언했고, 다른 증인은 문서 내용의 정확성을 인증했다.23",
+      "hash": "a690262f2955a1b9",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In some cases (demotic and Mishnaic) all of the witnesses attested to the entire document, whereas in other Jewish cases one witness affirmed each line of text (after each line on the recto a witness signed on the verso). Some witnesses testified to the execution of the document or formation of the contract; others certified the correctness of the content of the document."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "23",
+          "footnoteId": "fn23"
+        }
+      ],
+      "footnoteRefs": [
+        "23"
+      ],
+      "id": "b23"
+    },
+    {
+      "type": "heading",
+      "eng": "Doubled, Sealed, and Witnessed Documents in the Book of Mormon",
+      "kor": "✅몰몬경의 이중·봉인·증인 문서 (Doubled, Sealed, and Witnessed Documents in the Book of Mormon)",
+      "hash": "30d53227aa1fcac9",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Doubled, Sealed, and Witnessed Documents in the Book of Mormon"
+        }
+      ],
+      "id": "b24"
+    },
+    {
+      "type": "paragraph",
+      "eng": "A sealed record is mentioned in the Lord’s instructions to the brother of Jared in Ether 3 and in Moroni’s account in Ether 4–5. Moroni even commented on the sealing and witnesses of the Book of Mormon specifically.24 However, Nephi’s statements about the coming forth of the Book of Mormon in 2 Nephi 27 most closely resemble known examples of doubled, sealed, and witnessed documents from antiquity.25 This may be due to his direct familiarity with this Old World practice.",
+      "kor": "봉인된 기록은 이더서 3장에서 야렛의 형제에게 주신 주의 지시와 이더서 4장에서 5장의 모로나이 기록에서 언급된다. 모로나이는 몰몬경의 봉인과 증인에 대해 구체적으로 언급하기도 했다.24 그러나 니파이후서 27장에서 몰몬경의 나아옴에 대한 니파이의 말씀은 고대의 알려진 이중·봉인·증인 문서 사례와 가장 가깝게 닮았다.25 이는 그가 이 구세계 관행을 직접 알고 있었기 때문일 수 있다.",
+      "hash": "20aedaf954f46e01",
+      "segments": [
+        {
+          "type": "text",
+          "text": "A sealed record is mentioned in the Lord’s instructions to the brother of Jared in "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Ether 3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        },
+        {
+          "type": "text",
+          "text": " and in Moroni’s account in "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Ether 4–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4"
+        },
+        {
+          "type": "text",
+          "text": ". Moroni even commented on the sealing and witnesses of the Book of Mormon specifically."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "24",
+          "footnoteId": "fn24"
+        },
+        {
+          "type": "text",
+          "text": " However, Nephi’s statements about the coming forth of the Book of Mormon in 2 Nephi 27 most closely resemble known examples of doubled, sealed, and witnessed documents from antiquity."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "25",
+          "footnoteId": "fn25"
+        },
+        {
+          "type": "text",
+          "text": " This may be due to his direct familiarity with this Old World practice."
+        }
+      ],
+      "links": [
+        {
+          "text": "Ether 3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        },
+        {
+          "text": "Ether 4–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4"
+        }
+      ],
+      "footnoteRefs": [
+        "24",
+        "25"
+      ],
+      "id": "b25"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Nephi prophesied that “the book shall be delivered unto a man, and he shall deliver the words of the book … unto another; But the words which are sealed he shall not deliver” (2 Nephi 27:9–10). This indicates that, like the deed spoken of by Jeremiah, the Nephite record was a two-part document, with one part being sealed and the other open. This is reaffirmed later in the same chapter: “wherefore thou shalt read the words which I shall give unto thee. Touch not the things which are sealed” (vv. 20–21). Eyewitnesses of the Book of Mormon affirmed that a portion of the plates was indeed sealed and could not be opened, just as Nephi prophesied.26",
+      "kor": "니파이는 이렇게 예언했다. “그 책이 한 사람에게 전해지리니, 그가 … 그 책의 말씀을 전할 것이요, 그는 이 말씀을 다른 자에게 전하리라. 그러나 봉해진 말씀은 그가 전하지 아니할 것이요”(니파이후서 27장 9절에서 10절). 이는 예레미야가 말한 증서처럼 니파이인 기록이 두 부분 문서로서, 한 부분은 봉인되고 다른 부분은 공개되었음을 나타낸다. 이는 같은 장 뒤에서 다시 확인된다. “그런즉 너는 내가 네게 줄 말씀을 읽을지니라. 봉해진 것에는 손대지 말라”(20절에서 21절). 몰몬경의 목격자들은 판의 한 부분이 실제로 봉인되어 열 수 없었다고 확인했는데, 이는 니파이가 예언한 그대로였다.26",
+      "hash": "e8c5cdea7fa8b142",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nephi prophesied that “the book shall be delivered unto a man, and he shall deliver the words of the book … unto another; But the words which are sealed he shall not deliver” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.9-10?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.9"
+        },
+        {
+          "type": "text",
+          "text": "). This indicates that, like the deed spoken of by Jeremiah, the Nephite record was a two-part document, with one part being sealed and the other open. This is reaffirmed later in the same chapter: “wherefore thou shalt read the words which I shall give unto thee. Touch not the things which are sealed” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "vv. 20–21",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.20-21?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.20"
+        },
+        {
+          "type": "text",
+          "text": "). Eyewitnesses of the Book of Mormon affirmed that a portion of the plates was indeed sealed and could not be opened, just as Nephi prophesied."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "26",
+          "footnoteId": "fn26"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27:9–10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.9-10?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.9"
+        },
+        {
+          "text": "vv. 20–21",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.20-21?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.20"
+        }
+      ],
+      "footnoteRefs": [
+        "26"
+      ],
+      "id": "b26",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 9절에서 10절과 20절에서 21절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_7_1274138aac/Sealed_Documents_7_1274138aac.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Replica of the gold plates by David Baird. Photograph by Daniel Smith.",
+        "kor": "데이비드 베어드가 만든 금판 복제품. 다니엘 스미스 촬영."
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "width": 750,
+      "height": 500,
+      "id": "b27"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The sealed portion, however, will not remain sealed forever. Nephi predicted that eventually “the day cometh that the words of the book which were sealed shall be read upon the house tops; and they shall be read by the power of Christ” (2 Nephi 27:11). As explained by Welch, this suggests that “Christ, as judge, maker, and sealer of the document, would have the authority to open and disclose the sealed text.”27 Presumably, the sealed portion will help validate the contents of the unsealed portion, just as the sealed portion of an ancient text could be called upon to settle any dispute about its unsealed contents. Nephi never specified how the sealed portion of the Book of Mormon relates to what Joseph Smith would be given power to translate, but there is some reason to believe that the two parts hold similarities.28",
+      "kor": "그러나 봉인된 부분은 영원히 봉인된 채로 남아 있지 않을 것이다. 니파이는 결국 “봉해졌던 바 책의 말씀이 지붕 위에서 읽혀질 날이 오나니, 그 말씀이 그리스도의 권능에 의해 읽혀질 것”이라고 예언했다(니파이후서 27장 11절). 웰치가 설명했듯이, 이는 “그리스도께서 문서의 재판관, 제작자, 봉인자로서 봉인된 본문을 열고 공개할 권한을 가지실 것”을 시사한다.27 아마도 봉인된 부분은, 고대 본문의 봉인된 부분이 봉인되지 않은 내용에 대한 분쟁을 해결하기 위해 불려 올 수 있었던 것처럼, 봉인되지 않은 부분의 내용을 입증하는 데 도움이 될 것이다. 니파이는 몰몬경의 봉인된 부분이 조셉 스미스가 번역할 권능을 받을 것과 어떻게 관련되는지 구체적으로 말하지 않았지만, 두 부분이 유사성을 지닌다고 믿을 약간의 이유가 있다.28",
+      "hash": "fc2aee4131ff074e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The sealed portion, however, will not remain sealed forever. Nephi predicted that eventually “the day cometh that the words of the book which were sealed shall be read upon the house tops; and they shall be read by the power of Christ” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.11"
+        },
+        {
+          "type": "text",
+          "text": "). As explained by Welch, this suggests that “Christ, as judge, maker, and sealer of the document, would have the authority to open and disclose the sealed text.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "27",
+          "footnoteId": "fn27"
+        },
+        {
+          "type": "text",
+          "text": " Presumably, the sealed portion will help validate the contents of the unsealed portion, just as the sealed portion of an ancient text could be called upon to settle any dispute about its unsealed contents. Nephi never specified how the sealed portion of the Book of Mormon relates to what Joseph Smith would be given power to translate, but there is some reason to believe that the two parts hold similarities."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "28",
+          "footnoteId": "fn28"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.11?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.11"
+        }
+      ],
+      "footnoteRefs": [
+        "27",
+        "28"
+      ],
+      "id": "b28",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Nephi also affirmed that witnesses would certify the divine authority of the Book of Mormon, specifically stating that “three witnesses shall behold it, by the power of God, … and they shall testify to the truth of the book and the things therein” (2 Nephi 27:12). Nephi even hinted of more witnesses to come, declaring that “in the mouth of as many witnesses as seemeth him good will [God] establish his word” (v. 14). Welch comments,",
+      "kor": "니파이는 또한 증인들이 몰몬경의 신성한 권위를 인증할 것이라고 확인하며, 구체적으로 이렇게 말했다. “세 증인이 하나님의 권능에 의해 그것을 볼 것이며, 그들은 책과 그 안에 있는 것들의 참됨을 증거하리라”(니파이후서 27장 12절). 니파이는 더 많은 증인이 올 것까지 암시하며 이렇게 선언했다. “그가 보시기에 좋으신 만큼 많은 증인들의 입으로 자기의 말씀을 확증하시리니”(14절). 웰치는 이렇게 논평한다.",
+      "hash": "ffe4c42247e49818",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nephi also affirmed that witnesses would certify the divine authority of the Book of Mormon, specifically stating that “three witnesses shall behold it, by the power of God, … and they shall testify to the truth of the book and the things therein” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27:12",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.12?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.12"
+        },
+        {
+          "type": "text",
+          "text": "). Nephi even hinted of more witnesses to come, declaring that “in the mouth of as many witnesses as seemeth him good will [God] establish his word” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "v. 14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        },
+        {
+          "type": "text",
+          "text": "). Welch comments,"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27:12",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.12?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.12"
+        },
+        {
+          "text": "v. 14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        }
+      ],
+      "id": "b29",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 12절과 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "quote",
+      "eng": "As in the ancient practice, the total number of witnesses mentioned by Nephi was not rigidly fixed, although he gives assurances that more than the required minimum of three would be provided. The testimonies of the Three and Eight Witnesses appeared at the back of the first edition of the Book of Mormon, just as the signatures of witnesses stood at the end of ancient documents, marking the conclusion of the document.29",
+      "kor": "고대 관행에서처럼 니파이가 언급한 증인의 총수는 엄격히 고정되지 않았지만, 그는 요구되는 최소 세 명보다 더 많이 제공될 것이라는 확신을 준다. 세 증인과 여덟 증인의 증언은 몰몬경 초판 뒷부분에 나타났는데, 이는 증인의 서명이 고대 문서의 끝에 서서 문서의 결론을 표시하던 것과 같다.29",
+      "hash": "2a5869dc7c1a0d4e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As in the ancient practice, the total number of witnesses mentioned by Nephi was not rigidly fixed, although he gives assurances that more than the required minimum of three would be provided. The testimonies of the Three and Eight Witnesses appeared at the back of the first edition of the Book of Mormon, just as the signatures of witnesses stood at the end of ancient documents, marking the conclusion of the document."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "29",
+          "footnoteId": "fn29"
+        }
+      ],
+      "footnoteRefs": [
+        "29"
+      ],
+      "id": "b30"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_9_644588da68/Sealed_Documents_9_644588da68.jpg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Side D of the ancient bronze Roman plates, containing the names of seven witnesses. Image via Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 68.",
+        "kor": "일곱 증인의 이름을 담은 고대 청동 로마 판의 D면. 이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 68."
+      },
+      "credit": {
+        "eng": "Image via Image via John W. Welch and Kelsey D. Lambert, \"Two Ancient Roman Plates,\" BYU Studies 45, no. 2 (2006): 68",
+        "kor": "이미지 출처 존 더블유 웰치와 켈시 디 램버트, “두 고대 로마 판”, 『브리검 영 대학교 연구』 45, no. 2 (2006): 68"
+      },
+      "width": 694,
+      "height": 537,
+      "id": "b31"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Nephi invoked a curse on any who would reject the words of the book, signaling that it was an official, divinely commissioned record and that its contents are binding: “wo be unto him that rejecteth the word of God!” (2 Nephi 27:14). According to Welch, part of the binding nature of the document resulted from the signature of the witnesses:",
+      "kor": "니파이는 그 책의 말씀을 거부하는 자에게 저주를 선언하여, 그것이 공식적이고 신성하게 위임된 기록이며 그 내용이 구속력이 있음을 알렸다. “하나님의 말씀을 저버리는 자에게 화 있을진저!”(니파이후서 27장 14절). 웰치에 따르면, 문서의 구속력 있는 성격의 일부는 증인의 서명에서 비롯되었다.",
+      "hash": "0961e40ad4228102",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nephi invoked a curse on any who would reject the words of the book, signaling that it was an official, divinely commissioned record and that its contents are binding: “wo be unto him that rejecteth the word of God!” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        },
+        {
+          "type": "text",
+          "text": "). According to Welch, part of the binding nature of the document resulted from the signature of the witnesses:"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.14?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.14"
+        }
+      ],
+      "id": "b32",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 27장 14절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "quote",
+      "eng": "Unwitnessed statements could be disregarded at one’s own discretion, but witnessed documents were far more authoritative. Disregarding them was tantamount to rejecting the validity of the entire legal system and of the deity in whose name the witnesses swore; thus, rejecting sworn testimony would amount to a denial of the whole word of God, warranting the curse.30",
+      "kor": "증인이 없는 진술은 자기 재량으로 무시할 수 있었지만, 증인이 있는 문서는 훨씬 더 권위가 있었다. 그것을 무시하는 것은 전체 법률 체계와 증인들이 그 이름으로 맹세한 신의 유효성을 거부하는 것과 같았다. 따라서 맹세한 증언을 거부하는 것은 하나님의 말씀 전체를 부인하는 것이 되어 저주를 받을 만했다.30",
+      "hash": "9c5b02c5a9052cd5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Unwitnessed statements could be disregarded at one’s own discretion, but witnessed documents were far more authoritative. Disregarding them was tantamount to rejecting the validity of the entire legal system and of the deity in whose name the witnesses swore; thus, rejecting sworn testimony would amount to a denial of the whole word of God, warranting the curse."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "30",
+          "footnoteId": "fn30"
+        }
+      ],
+      "footnoteRefs": [
+        "30"
+      ],
+      "id": "b33"
+    },
+    {
+      "type": "heading",
+      "eng": "Conclusion",
+      "kor": "✅결론 (Conclusion)",
+      "hash": "89db2ad881f29c18",
+      "segments": [
+        {
+          "type": "emphasis",
+          "text": "Conclusion"
+        }
+      ],
+      "id": "b34"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As the above similarities demonstrate, there are good reasons to believe that the prophet Nephi was \"familiar with the Israelite legal practice of using double documents or deeds and that he instructed his posterity to construct the Nephite record in a fashion that would conform with that tradition. His discussion in 2 Nephi 27 not only expands on Isaiah 29 but also draws on Jeremiah 32 or the general tradition of doubled, witnessed documentation, one part of which was sealed and the other left open.\"31",
+      "kor": "위 유사성이 입증하듯이, 선지자 니파이가 “이중 문서나 증서를 사용하는 이스라엘인의 법률 관행을 알고 있었고, 자기 후손에게 그 전통에 맞게 니파이인 기록을 만들라고 지시했다고 믿을 좋은 이유가 있다. 니파이후서 27장의 그의 논의는 이사야 29장을 확장할 뿐 아니라 예레미야 32장이나, 한 부분은 봉인되고 다른 부분은 공개된 이중·증인 문서의 일반 전통을 끌어온다.”31",
+      "hash": "4982b3e99a1bcb52",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As the above similarities demonstrate, there are good reasons to believe that the prophet Nephi was \"familiar with the Israelite legal practice of using double documents or deeds and that he instructed his posterity to construct the Nephite record in a fashion that would conform with that tradition. His discussion in "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27"
+        },
+        {
+          "type": "text",
+          "text": " not only expands on Isaiah 29 but also draws on "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Jeremiah 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32"
+        },
+        {
+          "type": "text",
+          "text": " or the general tradition of doubled, witnessed documentation, one part of which was sealed and the other left open.\""
+        },
+        {
+          "type": "footnoteRef",
+          "label": "31",
+          "footnoteId": "fn31"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27"
+        },
+        {
+          "text": "Jeremiah 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "jer.32"
+        }
+      ],
+      "footnoteRefs": [
+        "31"
+      ],
+      "id": "b35"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/Sealed_Documents_8_6ce429df28/Sealed_Documents_8_6ce429df28.jpeg",
+      "alt": {
+        "eng": "",
+        "kor": ""
+      },
+      "caption": {
+        "eng": "Nephi Creating Metal Plates. Image via churchofjesuschrist.org.",
+        "kor": "금속판을 만드는 니파이. 이미지 출처 churchofjesuschrist.org."
+      },
+      "credit": {
+        "eng": "Image via churchofjesuschrist.org",
+        "kor": "이미지 출처 churchofjesuschrist.org"
+      },
+      "width": 750,
+      "height": 500,
+      "id": "b36"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The plausibility of such a conclusion is strengthened by the fact that the Book of Mormon contains the type of content that was deemed worthy of such formalities. Welch notes,",
+      "kor": "그런 결론의 개연성은 몰몬경이 그런 형식을 받을 만하다고 여겨진 종류의 내용을 담고 있다는 사실로 강화된다. 웰치는 이렇게 지적한다.",
+      "hash": "f7d27c6ce1fa0e04",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The plausibility of such a conclusion is strengthened by the fact that the Book of Mormon contains the "
+        },
+        {
+          "type": "emphasis",
+          "text": "type"
+        },
+        {
+          "type": "text",
+          "text": " of content that was deemed worthy of such formalities. Welch notes,"
+        }
+      ],
+      "id": "b37"
+    },
+    {
+      "type": "quote",
+      "eng": "the Book of Mormon is indeed a binding document, a legal warning, a proclamation, a testament, covenant, and contract. Its provisions are about covenants of the Lord. It has much to do with rights of land possession, and it contains the terms and conditions that the owner of the land of promise requires those who occupy that land to obey. In other words, the religious and secular spheres were not widely separated in antiquity, and the Book of Mormon presents sacred materials often by using legalistic forms or concepts. These factors may well explain why Nephi would associate this legal form, typically used for legal contracts, with the final presentation of the Nephite records.32",
+      "kor": "몰몬경은 참으로 구속력 있는 문서, 법적 경고, 선포, 유언, 성약, 계약이다. 그 조항은 주님의 성약에 관한 것이다. 그것은 토지 소유권과 많은 관련이 있으며, 약속의 땅 소유자가 지켜야 하는 조건을 담고 있다. 다시 말해, 고대에는 종교 영역과 세속 영역이 널리 분리되지 않았고, 몰몬경은 종종 법률적 형식을 사용하여 신성한 자료를 제시한다. 이런 요인은 니파이가 보통 법률 계약에 사용되던 이 법률 형식을 니파이인 기록의 최종 제시와 연결한 이유를 잘 설명할 수 있다.32",
+      "hash": "03d17b4613ced95b",
+      "segments": [
+        {
+          "type": "text",
+          "text": "the Book of Mormon is indeed a binding document, a legal warning, a proclamation, a testament, covenant, and contract. Its provisions are about covenants of the Lord. It has much to do with rights of land possession, and it contains the terms and conditions that the owner of the land of promise requires those who occupy that land to obey. In other words, the religious and secular spheres were not widely separated in antiquity, and the Book of Mormon presents sacred materials often by using legalistic forms or concepts. These factors may well explain why Nephi would associate this legal form, typically used for legal contracts, with the final presentation of the Nephite records."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "32",
+          "footnoteId": "fn32"
+        }
+      ],
+      "footnoteRefs": [
+        "32"
+      ],
+      "id": "b38"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Finally, it is noteworthy that doubled, sealed, and witnessed documents are found anciently on metal plates—the specific medium upon which the Book Mormon was written—and that few examples of such documents were known prior to 1829.33 “Because the majority of known plates have been discovered in the last one hundred years,” concluded Welch and Lambert, “most serious scholarship on Roman bronze military diplomas could not have begun until the twentieth century—making these artifacts virtu&shy;ally unknown in Joseph Smith’s day.”34",
+      "kor": "마지막으로, 이중·봉인·증인 문서가 고대에 금속판에서 발견된다는 점이 주목할 만하다. 이는 몰몬경이 기록된 바로 그 매체이며, 그런 문서의 사례는 1829년 이전에는 거의 알려지지 않았다.33 웰치와 램버트는 이렇게 결론지었다. “알려진 판의 대부분이 지난 백 년 동안 발견되었기 때문에, 로마 청동 군사 증서에 대한 대부분의 진지한 학문 연구는 20세기까지 시작될 수 없었으며, 이 유물들은 조셉 스미스 시대에는 사실상 알려지지 않았다.”34",
+      "hash": "2e978afc55b5f158",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Finally, it is noteworthy that doubled, sealed, and witnessed documents are found anciently on metal plates—the specific medium upon which the Book Mormon was written—and that few examples of such documents were known prior to 1829."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "33",
+          "footnoteId": "fn33"
+        },
+        {
+          "type": "text",
+          "text": " “Because the majority of known plates have been discovered in the last one hundred years,” concluded Welch and Lambert, “most serious scholarship on Roman bronze military diplomas could not have begun until the twentieth century—making these artifacts virtu&shy;ally unknown in Joseph Smith’s day.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "34",
+          "footnoteId": "fn34"
+        }
+      ],
+      "footnoteRefs": [
+        "33",
+        "34"
+      ],
+      "id": "b39"
+    },
+    {
+      "type": "heading",
+      "eng": "Relevant Scriptures",
+      "kor": "✅관련 경전 (Relevant Scriptures)",
+      "hash": "1d7656ef6a93c624",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Relevant Scriptures"
+        }
+      ],
+      "id": "b40"
+    },
+    {
+      "type": "paragraph",
+      "eng": "2 Nephi 27:6–24",
+      "kor": "니파이후서 27장 6절에서 24절",
+      "hash": "a39b2f706f500998",
+      "segments": [
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 27:6–24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.6-24?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.6"
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 27:6–24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/27.6-24?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "2-ne.27.6"
+        }
+      ],
+      "id": "b41"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Ether 3:21–28",
+      "kor": "이더서 3장 21절에서 28절",
+      "hash": "3471719a8c42f02b",
+      "segments": [
+        {
+          "type": "scriptureRef",
+          "text": "Ether 3:21–28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        }
+      ],
+      "links": [
+        {
+          "text": "Ether 3:21–28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3.21-28?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.3.21"
+        }
+      ],
+      "id": "b42"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Ether 4:1–5",
+      "kor": "이더서 4장 1절에서 5절",
+      "hash": "a8819185c6c72c5b",
+      "segments": [
+        {
+          "type": "scriptureRef",
+          "text": "Ether 4:1–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4.1-5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4.1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Ether 4:1–5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/4.1-5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.4.1"
+        }
+      ],
+      "id": "b43"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Ether 5",
+      "kor": "이더서 5장",
+      "hash": "30bc96d677cc8063",
+      "segments": [
+        {
+          "type": "scriptureRef",
+          "text": "Ether 5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.5"
+        }
+      ],
+      "links": [
+        {
+          "text": "Ether 5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/5?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ether.5"
+        }
+      ],
+      "id": "b44"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "John W. Welch, “Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon,” in Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson, ed. Davis Bitton (Provo, UT: FARMS, 1998), 410.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 413.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 415. Welch further explains, “Surprisingly, the clay of the inner tablet did not adhere to the outer tablet; both copies were preserved. During the drying process both tablets shrank, again providing security because any attempt to replace the outer envelope with new clay would result in damage to the inner tablet from the moisture” (p. 415).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 398: “In a world without copy machines or county recorders’ offices, the use of double documentation in this fashion made very good sense in preventing fraud or alteration of documents.”",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 436.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 400: “Abridgments typically reduced the main text by a factor of three or four. Ten lines in one text were reduced to three; twenty lines in another text were shortened to five. In these cases the abridged text served as a working summary or general identification of the main contents of the transaction, so the shortened text would only prevent falsification of the main document in a limited number of cases” (figure and footnote silently omitted).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 396–418.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 392–395.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 396.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn10",
+      "label": "10",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 418–421. See also John A. Tvedtnes, “Sealed Books,” in The Book of Mormon and Other Hidden Books: “Out of Darkness Unto Light” (Provo, UT: FARMS, 2000), 59–73.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        },
+        {
+          "text": "Sealed Books",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-books",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn11",
+      "label": "11",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 401. References to figures and footnotes silently omitted.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn12",
+      "label": "12",
+      "eng": "John W. Welch and Kelsey D. Lambert, “Two Ancient Roman Plates,” BYU Studies 45, no. 2 (2006): 56.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn13",
+      "label": "13",
+      "eng": "Welch and Lambert, “Two Ancient Roman Plates,” 71: “In a growing bibliography available on the BYU Studies web site, there are over 150 entries of scholarly books and articles on Roman military diplomas that document more than 1,000 discoveries of plates or fragments.”",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn14",
+      "label": "14",
+      "eng": "Welch and Lambert, “Two Ancient Roman Plates,” 64.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn15",
+      "label": "15",
+      "eng": "Elizabeth A. Meyer, Legitimacy and Law in the Roman World: Tabulae in Roman Belief and Practice (New York, NY: Cambridge University Press, 2004), 9, 22; as cited in Welch and Lambert, “Two Ancient Roman Plates,” 64.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn16",
+      "label": "16",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 404.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn17",
+      "label": "17",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 404–407.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn18",
+      "label": "18",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 404.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn19",
+      "label": "19",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 404.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn20",
+      "label": "20",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 404.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn21",
+      "label": "21",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 407.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn22",
+      "label": "22",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 406.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn23",
+      "label": "23",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 406–407.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn24",
+      "label": "24",
+      "eng": "See Welch, “Doubled, Sealed, Witnessed Documents,” 430–431.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn25",
+      "label": "25",
+      "eng": "For a comparison of these different textual statements, see John W. Welch and Gregory J. Welch, “Sealed or Sealed-Up Documents,” in Charting the Book of Mormon: Visual Aids for Personal Study and Teaching (Provo, UT: FARMS, 1999), chart 118.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Sealed or Sealed-Up Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-or-sealed%E2%80%93-documents",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn26",
+      "label": "26",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 434.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn27",
+      "label": "27",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 424.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn28",
+      "label": "28",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 425–426.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn29",
+      "label": "29",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 429.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn30",
+      "label": "30",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 425.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn31",
+      "label": "31",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 435.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn32",
+      "label": "32",
+      "eng": "Welch, “Doubled, Sealed, Witnessed Documents,” 427.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn33",
+      "label": "33",
+      "eng": "Welch and Lambert, “Two Ancient Roman Plates,” 73.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn34",
+      "label": "34",
+      "eng": "Welch and Lambert, “Two Ancient Roman Plates,” 73.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch and Kelsey D. Lambert, “Two Ancient Roman Plates,” BYU Studies 45, no. 2 (2006): 55–76.",
+      "kor": "존 더블유 웰치(John W. Welch)와 켈시 디 램버트(Kelsey D. Lambert), “두 고대 로마 판(Two Ancient Roman Plates)”, 『브리검 영 대학교 연구(BYU Studies)』 45, no. 2 (2006): 55–76.",
+      "hash": "e76ddfe0222ff12e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch and Kelsey D. Lambert, “"
+        },
+        {
+          "type": "link",
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "BYU Studies"
+        },
+        {
+          "type": "text",
+          "text": " 45, no. 2 (2006): 55–76."
+        }
+      ],
+      "links": [
+        {
+          "text": "Two Ancient Roman Plates",
+          "url": "http://www.archive.bookofmormoncentral.org/node/120",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John A. Tvedtnes, “Sealed Books,” in The Book of Mormon and Other Hidden Books: “Out of Darkness Unto Light” (Provo, UT: FARMS, 2000), 59–73.",
+      "kor": "존 에이 트베트네스(John A. Tvedtnes), “봉인된 책들(Sealed Books)”, 『몰몬경과 기타 숨겨진 책들: “어둠에서 빛으로”(The Book of Mormon and Other Hidden Books: “Out of Darkness Unto Light”)』 (프로보, 유타: FARMS, 2000), 59–73.",
+      "hash": "ac1c016bca357592",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John A. Tvedtnes, “"
+        },
+        {
+          "type": "link",
+          "text": "Sealed Books",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-books",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "The Book of Mormon and Other Hidden Books: “Out of Darkness Unto Light”"
+        },
+        {
+          "type": "text",
+          "text": " (Provo, UT: FARMS, 2000), 59–73."
+        }
+      ],
+      "links": [
+        {
+          "text": "Sealed Books",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-books",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch and Gregory J. Welch, “Sealed or Sealed-Up Documents,” in Charting the Book of Mormon: Visual Aids for Personal Study and Teaching (Provo, UT: FARMS, 1999), chart 118.",
+      "kor": "존 더블유 웰치(John W. Welch)와 그레고리 제이 웰치(Gregory J. Welch), “봉인되거나 봉인된 문서(Sealed or Sealed-Up Documents)”, 『몰몬경 도표화: 개인 공부와 가르침을 위한 시각 자료(Charting the Book of Mormon: Visual Aids for Personal Study and Teaching)』 (프로보, 유타: FARMS, 1999), 도표 118.",
+      "hash": "85c7f1f17e31b03d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch and Gregory J. Welch, “"
+        },
+        {
+          "type": "link",
+          "text": "Sealed or Sealed-Up Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-or-sealed%E2%80%93-documents",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Charting the Book of Mormon: Visual Aids for Personal Study and Teaching "
+        },
+        {
+          "type": "text",
+          "text": "(Provo, UT: FARMS, 1999), chart 118."
+        }
+      ],
+      "links": [
+        {
+          "text": "Sealed or Sealed-Up Documents",
+          "url": "https://archive.bookofmormoncentral.org/content/sealed-or-sealed%E2%80%93-documents",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch, “Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon,” in Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson, ed. Davis Bitton (Provo, UT: FARMS, 1998), 391–444.",
+      "kor": "존 더블유 웰치(John W. Welch), “이중·봉인·증인 문서: 고대 세계에서 몰몬경까지(Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon)”, 『몰몬, 경전, 고대 세계: 존 엘 소렌슨 기념 연구(Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson)』, 데이비스 비튼 편집 (프로보, 유타: FARMS, 1998), 391–444.",
+      "hash": "cebc11d7f46bb64a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch, “"
+        },
+        {
+          "type": "link",
+          "text": "Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson"
+        },
+        {
+          "type": "text",
+          "text": ", ed. Davis Bitton (Provo, UT: FARMS, 1998), 391–444."
+        }
+      ],
+      "links": [
+        {
+          "text": "Doubled, Sealed, Witnessed Documents: From the Ancient World to the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/doubled-sealed-witnessed-documents-ancient-world-book-mormon",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

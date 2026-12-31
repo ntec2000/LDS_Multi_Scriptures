@@ -1,6 +1,6 @@
 # KnoWhy·Evidence 축적 진행 현황
 
-- 갱신일: 2026-12-29
+- 갱신일: 2026-12-30
 - 전체 범위: KnoWhy #1~#878, Evidence #1~#566 (확인일 기준, 빠진 번호 가능)
 - 저장 위치: `study/data/` (글마다 JSON 한 파일, 목록은 `index.json`)
 - 최종본 앱 화면에는 아직 넣지 않는다. 업그레이드 때 연결한다.
@@ -17,8 +17,8 @@
 
 | 구분 | 전체(최대) | 수집됨 | 번역 초안 | 검수 완료 |
 | --- | --- | --- | --- | --- |
-| KnoWhy | 878 | 4 | 4 | 0 |
-| Evidence | 566 | 2 | 2 | 0 |
+| KnoWhy | 878 | 10 | 10 | 0 |
+| Evidence | 566 | 3 | 3 | 0 |
 
 ## 완료한 묶음
 
@@ -99,13 +99,97 @@
 - `node tests/knowy-evidence-data.test.cjs` 실행해 전부 통과했다.
   `tests/final-315.test.cjs`는 이 로컬 폴더에 없어 실행하지 못했다.
 
+### 4묶음 (2026-12-29) KnoWhy #5·#6·#7
+
+- Evidence #3은 이번에 특정하지 못했다. 후보로 확인한
+  "An Unfamiliar Text"는 페이지 번호가 #107, "Rapid Translation"은
+  #13, "No Notes or Reference Materials"는 #108,
+  "Mosiah-First Translation"은 #86이라 수집 도구가 저장을 거부했다.
+  그래서 이번 묶음은 KnoWhy 3편으로 진행했고, Evidence #3 특정은
+  다음 묶음에서 목록 기준으로 다시 확인한다.
+- KnoWhy #5 "Did Lehi Use the Poetry of the Ancient Bedouin?"
+  (리하이는 고대 베두인의 시를 사용했는가?)
+  - 파일: `study/data/knowy-5.json`, 문단 23개(목록 7항목 포함),
+    그림 2개(설명 번역), 각주 10개,
+    연결 구절 니파이일서 2장 9절·10절
+  - 경전 인용(니파이일서 2장 9절에서 10절, 이사야 48장 18절)은
+    교회 공식 한국어 본문 표현을 가져왔다(`officialKorean: true`).
+    검수 때 공식 사이트 본문과 대조한다.
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- KnoWhy #6 "Why Does Nephi Always Go Down to the Wilderness and Up
+  to Jerusalem?" (니파이는 왜 항상 광야로 내려가고 예루살렘으로
+  올라가는가?)
+  - 파일: `study/data/knowy-6.json`, 문단 20개, 그림 3개(설명 번역),
+    각주 4개, 연결 구절 니파이일서 3장 4절
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- KnoWhy #7 "Did Jerusalem Have Walls Around It?"
+  (예루살렘 주위에는 성벽이 있었는가?)
+  - 파일: `study/data/knowy-7.json`, 문단 13개, 그림 3개(설명 번역),
+    각주 5개, 연결 구절 니파이일서 4장 4절
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- 각주 한국어 번역은 아직 비워 두었다(status: collected).
+- 검사에서 목록 덩어리(항목 7개)를 문단 수와 비교하는 방식이
+  잘못되어 KnoWhy #5가 실패했다. 목록 항목까지 세도록
+  `tests/knowy-evidence-data.test.cjs`를 고쳤다.
+- `node tests/knowy-evidence-data.test.cjs`와
+  `node tests/final-315.test.cjs`를 저장소 전체 복사본에서 실행해
+  모두 통과했다.
+
+### 5묶음 (2026-12-30) KnoWhy #8 + Evidence #3
+
+- Evidence #3의 공식 주소를 특정했다. Scripture Central Evidence 목록에서
+  번호 3으로 걸러 확인했고, 글 페이지 머리말 "Evidence #3"로 확정했다.
+  - Evidence #3 "Book of Mormon Evidence: Doubled, Sealed, and Witnessed
+    Documents" (몰몬경 증거: 이중·봉인·증인 문서)
+  - 파일: `study/data/evidence-3.json`, 문단 36개, 그림 8개(설명·출처 번역),
+    각주 34개, 연결 구절 니파이후서 27장 6절, 이더서 3장 21절·4장 1절·5장 1절
+  - 예레미야 32장, 에스겔 2장, 니파이후서 27장 인용은 교회 공식 한국어
+    경전 본문을 그대로 넣었다(`officialKorean: true`).
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- KnoWhy #8 "Were Any Ancient Israelite Women Named Sariah?"
+  (고대 이스라엘 여성 중 사레이아라는 이름이 있었는가?)
+  - 파일: `study/data/knowy-8.json`, 문단 10개, 그림 3개, 각주 6개,
+    연결 구절 니파이전서 2장 5절·5장 1절·8장 14절
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- 각주 한국어 번역은 아직 비워 두었다(status: collected).
+- `node tests/knowy-evidence-data.test.cjs`와
+  `node tests/final-315.test.cjs`를 실행해 모두 통과했다(로컬 저장소 복사본).
+
+### 6묶음 (2026-12-30) KnoWhy #9·#10 (Evidence #4 미특정)
+
+- Evidence #4는 이번에도 특정하지 못했다. 후보로 확인한
+  "Offering Sacrifices Outside of Jerusalem"은 페이지 번호가 #120,
+  "White and Light Fruit"는 #74, "Empty Stone Box"는 #452,
+  "D-Shaped Rings"는 #305라 수집 도구가 저장을 거부했다.
+  Evidence 목록 페이지는 본문이 자바스크립트로 그려져 번호로 거른
+  결과를 이 환경에서 읽지 못했다. 그래서 이번 묶음은 KnoWhy 2편으로
+  진행했고, Evidence #4 특정은 다음 묶음에서 목록 기준으로 다시
+  확인한다.
+- KnoWhy #9 "How Could Lehi Offer Sacrifices Outside of Jerusalem?"
+  (리하이는 어떻게 예루살렘 밖에서 희생을 드릴 수 있었는가?)
+  - 파일: `study/data/knowy-9.json`, 문단 19개, 그림 2개(설명 번역),
+    각주 9개, 연결 구절 니파이이전서 7장 22절·2장 6절·7절
+  - 경전 인용(니파이이전서 2장 6절에서 7절, 7장 22절, 5장 7절)은
+    교회 공식 한국어 본문 표현을 가져왔다(`officialKorean: true`).
+    검수 때 공식 사이트 본문과 대조한다.
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- KnoWhy #10 "What Fruit is White?" (어떤 열매가 흰가?)
+  - 파일: `study/data/knowy-10.json`, 문단 10개, 그림 2개(설명 번역),
+    각주 6개, 연결 구절 니파이이전서 8장 11절
+  - 경전 인용(니파이이전서 8장 11절)은 교회 공식 한국어 본문을
+    그대로 넣었다(`officialKorean: true`). 검수 때 대조한다.
+  - 상태: 번역 초안(draft), 사람 검수 필요.
+- 각주 한국어 번역은 아직 비워 두었다(status: collected).
+- `node tests/knowy-evidence-data.test.cjs`와
+  `node tests/final-315.test.cjs`를 실행해 모두 통과했다(로컬 저장소 복사본).
+
 ## 수집 대기
 
 - KnoWhy #22 (제목 초벌 번역만 저장, 순서가 오면 수집)
 
 ## 다음 묶음 순서
 
-1. KnoWhy #5 + Evidence #3
+1. KnoWhy #11 + Evidence #4 (특정 후 수집, 그다음 Evidence #5)
 2. 이후 번호 순서대로. 없는 번호는 "없음"으로 적고 건너뛴다.
 3. 새 글이 나오면 전체 범위를 갱신한다.
 

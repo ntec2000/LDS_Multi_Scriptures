@@ -1,0 +1,983 @@
+{
+  "id": "knowy-9",
+  "kind": "knowy",
+  "number": 9,
+  "sourceUrl": "https://scripturecentral.org/knowhy/how-could-lehi-offer-sacrifices-outside-of-jerusalem",
+  "sourceTitle": "How Could Lehi Offer Sacrifices Outside of Jerusalem?",
+  "titleKo": "(리하이는 어떻게 예루살렘 밖에서 희생을 드릴 수 있었는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.7.22",
+    "1-ne.2.6",
+    "1-ne.2.7"
+  ],
+  "collectedAt": "2026-12-30",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-30",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이이전서 2장 6절에서 7절, 7장 22절, 5장 7절 인용 부분은 교회 공식 한국어 경전 본문 표현을 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 실리·브라운 등 고유명사 표기는 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "When Lehi and his family fled Jerusalem they “traveled three days in the wilderness” before Lehi “pitched his tent in a valley by the side of a river of water.” Thereupon Lehi “built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God” (1 Nephi 2:6–7; cf. Exodus 20:25).1",
+      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행”한 뒤 리하이가 “물이 있는 강가의 한 골짜기에 그의 장막을 쳤”다. 그러고 나서 리하이는 “돌로 제단을 쌓고 주께 헌물을 드리며, 주 우리 하나님께 감사를 드렸”다(니파이이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
+      "links": [
+        {
+          "text": "1 Nephi 2:6–7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.6-7?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.6"
+        },
+        {
+          "text": "Exodus 20:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "ex.20.25"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteRef": "1-ne.2.6-7"
+    },
+    {
+      "id": "p3",
+      "eng": "Some time later, after Nephi and his brothers had returned from retrieving the brass plates from Laban, Lehi and his family gave \"thanks unto the Lord their God; and they did offer sacrifice and burnt offerings unto him” for their safe return (1 Nephi 7:22).",
+      "kor": "얼마 뒤, 니파이와 그의 형들이 레이밴에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸고, 그에게 희생과 번제를 드렸”다(니파이이전서 7장 22절).",
+      "links": [
+        {
+          "text": "1 Nephi 7:22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7.22?lang=eng#p21",
+          "kind": "scriptureRef",
+          "ref": "1-ne.7.22"
+        }
+      ],
+      "blockId": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteRef": "1-ne.7.22"
+    },
+    {
+      "id": "p4",
+      "eng": "Lehi offering sacrifices outside the confines of the Jerusalem temple seems to be in violation of a commandment given in Deuteronomy 12, which has been interpreted by some as stipulating that sacrifices are only to be offered at the temple in Jerusalem (cf. Deuteronomy 12: 5–6, 10–11, 13–14). If this is so, then the Book of Mormon would appear to contradict the biblical record, which might call into question the authenticity of Lehi and his family as being strict in keeping the Law of Moses.",
+      "kor": "리하이가 예루살렘 성전 경계 밖에서 희생을 드린 것은 신명기 12장에 주어진 계명을 어긴 것처럼 보인다. 어떤 이들은 이 계명을 희생은 예루살렘 성전에서만 드려야 한다는 규정으로 해석해 왔다(신명기 12장 5절에서 6절, 10절에서 11절, 13절에서 14절 참조). 만일 그렇다면 몰몬경은 성경 기록과 모순되는 것처럼 보일 것이며, 이는 리하이와 그의 가족이 모세의 율법을 엄격히 지켰다는 진정성에 의문을 제기할 수 있다.",
+      "links": [
+        {
+          "text": "Deuteronomy 12: 5–6, 10–11, 13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/12.5-6,10-11,13-14?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "deut.12.5"
+        }
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "Although this reading is understandable, BYU professor David Rolph Seely has challenged this approach by noting a number of points.2",
+      "kor": "이러한 해석은 이해할 만하지만, 브리검 영 대학교 교수 데이비드 롤프 실리(David Rolph Seely)는 몇 가지 점을 지적하며 이 접근에 이의를 제기했다.2",
+      "footnoteRefs": [
+        "2"
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p6",
+      "eng": "First, according to Seely, it is possible that “Deuteronomy 12 did not intend to eliminate all sacrifice away from the main sanctuary.” In fact, “altars and sacrifice and even other temples continued at various places” outside of Jerusalem, which is unquestionably verified by archaeology.3",
+      "kor": "첫째, 실리에 따르면 “신명기 12장은 주요 성소 밖의 모든 희생을 없애려는 의도가 아니었을” 가능성이 있다. 실제로 예루살렘 밖 “여러 곳에서 제단과 희생, 심지어 다른 성전까지 계속되었”으며, 이는 고고학으로 의심할 여지 없이 확인된다.3",
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p7",
+      "eng": "Second, “Melchizedek Priesthood holders were not bound by the centralization of worship as prescribed by Deuteronomy 12,” which would make sense in the case of Lehi, a non-Levite (1 Nephi 5:14). “The fact that the patriarchs of old, officiating with Melchizedek Priesthood authority, built altars and offered sacrifice in various locations,” argued Seely, “suggest that the centralized worship prescribed in Deuteronomy was either misunderstood or was part of the lower law—a temporary law—that was fulfilled with the atonement of Jesus Christ.”4",
+      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
+      "links": [
+        {
+          "text": "1 Nephi 5:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.14"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p8",
+      "eng": "Third, and finally, “Deuteronomy 12 may have been interpreted anciently as applying only to the land of Israel.”5",
+      "kor": "셋째, 마지막으로 “신명기 12장은 고대에 이스라엘 땅에만 적용되는 것으로 해석되었을 수 있다.”5",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "As Seely noted, one of the texts of the Dead Sea Scrolls, the Temple Scroll (11QT),6 specifically noted that sacrifices were not to be offered outside of Jerusalem within a three days’ journey. As such “the building of an altar and the offering of sacrifice were allowed only outside the radius of a three days' journey from the temple in Jerusalem. To put the matter differently, sacrifices beyond the three-day limit were acceptable under the law of Moses.”7",
+      "kor": "실리가 지적했듯이 사해 두루마리 중 하나인 성전 두루마리(11QT)6는 예루살렘에서 사흘 길 안에서는 희생을 드려서는 안 된다고 구체적으로 밝혔다. 따라서 “제단을 쌓고 희생을 드리는 것은 예루살렘 성전에서 사흘 길 반경 밖에서만 허용되었다. 달리 말하면, 사흘 한계 밖의 희생은 모세의 율법 아래에서 허용되었다.”7",
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "blockId": "b10"
+    },
+    {
+      "id": "p10",
+      "eng": "Latter-day Saint scholar S. Kent Brown has also explored the nature of Lehi’s sacrifices and concluded that Lehi offered both “peace offerings” for the family’s safety and “burnt offerings” for the family’s sins. Concerning the “peace offering,” Brown explained that “in all of its forms this offering was an occasion for rejoicing, a happy state that Nephi highlights for us when recounting the mood of Lehi’s sacrifice after the sons returned with the brass plates: ‘Their joy was full’\" (1 Nephi 5:7).",
+      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨이 충만하였더라’는 말에서 드러난다”고 설명했다(니파이이전서 5장 7절).",
+      "links": [
+        {
+          "text": "1 Nephi 5:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.7"
+        }
+      ],
+      "blockId": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteRef": "1-ne.5.7"
+    },
+    {
+      "id": "p11",
+      "eng": "This last observation emphasizes the importance for Lehi of remembering to give thanks to the Lord even out of what must have been, at that point, very precious food in his meager provisions.8",
+      "kor": "이 마지막 관찰은, 그 당시 보잘것없는 양식 중에서도 매우 귀했을 음식으로까지 주께 감사를 드리는 것을 잊지 않는 일이 리하이에게 얼마나 중요했는지를 강조한다.8",
+      "footnoteRefs": [
+        "8"
+      ],
+      "blockId": "b12"
+    },
+    {
+      "id": "p12",
+      "eng": "With regard to the “burnt offerings,” Brown concluded,",
+      "kor": "“번제”에 관해 브라운은 이렇게 결론지었다.",
+      "blockId": "b13"
+    },
+    {
+      "id": "p13",
+      "eng": "Lehi was bringing to the altar sacrifices that would atone for sin, sin that would stain the camp and those within it. In each case, one can readily detect sin in the prior behavior of family members whether it took the form of complaining, family jousts, or the taking of human life. Here, Lehi sought to free his extended family from the taint of unworthiness so that he and they would be able to carry out the purposes of the Lord.9",
+      "kor": "리하이는 죄를 속죄할 희생을 제단에 가져오고 있었다. 그 죄는 진영과 그 안에 있는 자들을 더럽힐 죄였다. 각 경우에 가족 구성원들의 이전 행동에서 죄를 쉽게 발견할 수 있는데, 그것이 불평이든, 가족 간의 다툼이든, 사람의 생명을 빼앗는 일이든 마찬가지였다. 여기서 리하이는 자기 대가족을 합당하지 않음의 오점으로부터 자유롭게 하여, 그와 그들이 주의 목적을 수행할 수 있게 하려 했다.9",
+      "quote": true,
+      "footnoteRefs": [
+        "9"
+      ],
+      "blockId": "b14"
+    },
+    {
+      "id": "p14",
+      "eng": "It appears that the Book of Mormon actually responds well to the nuances of the ancient Israelite sacrificial ordinances, suggesting that, instead of contradicting the biblical record, the Nephite record actually harmonizes quite well with it.",
+      "kor": "몰몬경은 실제로 고대 이스라엘 희생 의식의 미묘한 차이들에 잘 부응하는 것으로 보이며, 이는 니파이인 기록이 성경 기록과 모순되기는커녕 실제로 그것과 아주 잘 조화를 이룸을 시사한다.",
+      "blockId": "b16"
+    },
+    {
+      "id": "p15",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b17"
+    },
+    {
+      "id": "p16",
+      "eng": "Now it becomes clear why Lehi would offer sacrifices as he left the land of Jerusalem. From the research provided by Professor Seely, it would appear that Lehi understood the book of Deuteronomy to allow sacrifices, especially thanksgiving sacrifices, at various locations.",
+      "kor": "이제 리하이가 예루살렘 땅을 떠날 때 왜 희생을 드렸는지 분명해진다. 실리 교수의 연구에 따르면, 리하이는 신명기가 여러 곳에서 희생, 특히 감사 희생을 허용하는 것으로 이해했던 것으로 보인다.",
+      "blockId": "b18"
+    },
+    {
+      "id": "p17",
+      "eng": "Moreover, the fact that Lehi was three days away from Jerusalem may have placed him, in any event, beyond the regulated sphere of the Temple in Jerusalem, as evidence from the Dead Sea Scrolls arguably confirms. Thus, Lehi set an important example for his family in living the law promptly and conscientiously.",
+      "kor": "게다가 리하이가 예루살렘에서 사흘 떨어져 있었다는 사실은, 어쨌든 그를 예루살렘 성전의 규제 범위 밖에 두었을 수 있으며, 사해 두루마리의 증거가 이를 뒷받침한다고 볼 수 있다. 그리하여 리하이는 율법을 신속하고 성실하게 사는 중요한 모범을 가족에게 보였다.",
+      "blockId": "b19"
+    },
+    {
+      "id": "p18",
+      "eng": "By offering sacrifices, Lehi and his family were fulfilling not only the Law of Moses, but also a duty that comes from God’s law of gratitude (Psalm 100; D&C 46:32). In some cases, the law of giving thanks to God may override technical rules of sacrificial performances. That Nephi twice made special mention of his father’s sacrifices, even in spite of his perilous and uncertain circumstances, would indicate that both of them were acutely aware of the importance of showing thanks and gratitude to God for his blessings. All this shows that for Nephi and Lehi, the law of sacrifice was made for man, and not man for the law of sacrifice (cf. Mark 2:27).",
+      "kor": "희생을 드림으로써 리하이와 그의 가족은 모세의 율법뿐 아니라, 하나님의 감사 율법에서 오는 의무도 이행하고 있었다(시편 100편, 교리와 성약 46편 32절). 어떤 경우에 하나님께 감사드리는 율법은 희생 집행의 기술적인 규칙보다 우선할 수 있다. 니파이가 위험하고 불확실한 상황에도 불구하고 아버지의 희생을 두 번이나 특별히 언급한 것은, 그들 두 사람 모두 하나님의 축복에 감사와 고마움을 표하는 일의 중요성을 예민하게 알고 있었음을 나타낸다. 이 모든 것은 니파이와 리하이에게 희생의 율법이 사람을 위해 만들어졌지, 사람이 희생의 율법을 위해 만들어진 것이 아님을 보여 준다(마가복음 2장 27절 참조).",
+      "links": [
+        {
+          "text": "Psalm 100",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/100?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ps.100"
+        },
+        {
+          "text": "D&C 46:32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/46.32?lang=eng#p31",
+          "kind": "scriptureRef",
+          "ref": "dc.46.32"
+        },
+        {
+          "text": "Mark 2:27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2.27?lang=eng#p26",
+          "kind": "scriptureRef",
+          "ref": "mark.2.27"
+        }
+      ],
+      "blockId": "b20"
+    },
+    {
+      "id": "p19",
+      "eng": "For these many reasons, Lehi would not and did not fail to make sacrifices when he arrived safely at his first camp south of Jerusalem.",
+      "kor": "이러한 많은 이유로, 리하이는 예루살렘 남쪽 첫 진영에 무사히 도착했을 때 희생을 드리는 일을 소홀히 하지 않았고, 실제로 소홀히 하지 않았다.",
+      "blockId": "b21"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "When Lehi and his family fled Jerusalem they “traveled three days in the wilderness” before Lehi “pitched his tent in a valley by the side of a river of water.” Thereupon Lehi “built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God” (1 Nephi 2:6–7; cf. Exodus 20:25).1",
+      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행”한 뒤 리하이가 “물이 있는 강가의 한 골짜기에 그의 장막을 쳤”다. 그러고 나서 리하이는 “돌로 제단을 쌓고 주께 헌물을 드리며, 주 우리 하나님께 감사를 드렸”다(니파이이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
+      "hash": "bcc8b209bbdd1f21",
+      "segments": [
+        {
+          "type": "text",
+          "text": "When Lehi and his family fled Jerusalem they “traveled three days in the wilderness” before Lehi “pitched his tent in a valley by the side of a river of water.” Thereupon Lehi “built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 2:6–7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.6-7?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.6"
+        },
+        {
+          "type": "text",
+          "text": "; cf. "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Exodus 20:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "ex.20.25"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 2:6–7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.6-7?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.6"
+        },
+        {
+          "text": "Exodus 20:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "ex.20.25"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Some time later, after Nephi and his brothers had returned from retrieving the brass plates from Laban, Lehi and his family gave \"thanks unto the Lord their God; and they did offer sacrifice and burnt offerings unto him” for their safe return (1 Nephi 7:22).",
+      "kor": "얼마 뒤, 니파이와 그의 형들이 레이밴에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸고, 그에게 희생과 번제를 드렸”다(니파이이전서 7장 22절).",
+      "hash": "edfe303c63fd4db7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Some time later, after Nephi and his brothers had returned from retrieving the brass plates from Laban, Lehi and his family gave \"thanks unto the Lord their God; and they did offer sacrifice and burnt offerings unto him” for their safe return ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 7:22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7.22?lang=eng#p21",
+          "kind": "scriptureRef",
+          "ref": "1-ne.7.22"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 7:22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7.22?lang=eng#p21",
+          "kind": "scriptureRef",
+          "ref": "1-ne.7.22"
+        }
+      ],
+      "id": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Lehi offering sacrifices outside the confines of the Jerusalem temple seems to be in violation of a commandment given in Deuteronomy 12, which has been interpreted by some as stipulating that sacrifices are only to be offered at the temple in Jerusalem (cf. Deuteronomy 12: 5–6, 10–11, 13–14). If this is so, then the Book of Mormon would appear to contradict the biblical record, which might call into question the authenticity of Lehi and his family as being strict in keeping the Law of Moses.",
+      "kor": "리하이가 예루살렘 성전 경계 밖에서 희생을 드린 것은 신명기 12장에 주어진 계명을 어긴 것처럼 보인다. 어떤 이들은 이 계명을 희생은 예루살렘 성전에서만 드려야 한다는 규정으로 해석해 왔다(신명기 12장 5절에서 6절, 10절에서 11절, 13절에서 14절 참조). 만일 그렇다면 몰몬경은 성경 기록과 모순되는 것처럼 보일 것이며, 이는 리하이와 그의 가족이 모세의 율법을 엄격히 지켰다는 진정성에 의문을 제기할 수 있다.",
+      "hash": "ffbc1cb06db16443",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lehi offering sacrifices outside the confines of the Jerusalem temple seems to be in violation of a commandment given in Deuteronomy 12, which has been interpreted by some as stipulating that sacrifices are only to be offered at the temple in Jerusalem (cf. "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Deuteronomy 12: 5–6, 10–11, 13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/12.5-6,10-11,13-14?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "deut.12.5"
+        },
+        {
+          "type": "text",
+          "text": "). If this is so, then the Book of Mormon would appear to contradict the biblical record, which might call into question the authenticity of Lehi and his family as being strict in keeping the Law of Moses."
+        }
+      ],
+      "links": [
+        {
+          "text": "Deuteronomy 12: 5–6, 10–11, 13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/12.5-6,10-11,13-14?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "deut.12.5"
+        }
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Although this reading is understandable, BYU professor David Rolph Seely has challenged this approach by noting a number of points.2",
+      "kor": "이러한 해석은 이해할 만하지만, 브리검 영 대학교 교수 데이비드 롤프 실리(David Rolph Seely)는 몇 가지 점을 지적하며 이 접근에 이의를 제기했다.2",
+      "hash": "6b1d1036884bd8c6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Although this reading is understandable, BYU professor David Rolph Seely has challenged this approach by noting a number of points."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "First, according to Seely, it is possible that “Deuteronomy 12 did not intend to eliminate all sacrifice away from the main sanctuary.” In fact, “altars and sacrifice and even other temples continued at various places” outside of Jerusalem, which is unquestionably verified by archaeology.3",
+      "kor": "첫째, 실리에 따르면 “신명기 12장은 주요 성소 밖의 모든 희생을 없애려는 의도가 아니었을” 가능성이 있다. 실제로 예루살렘 밖 “여러 곳에서 제단과 희생, 심지어 다른 성전까지 계속되었”으며, 이는 고고학으로 의심할 여지 없이 확인된다.3",
+      "hash": "d6a045a31954f428",
+      "segments": [
+        {
+          "type": "text",
+          "text": "First, according to Seely, it is possible that “Deuteronomy 12 did not intend to eliminate all sacrifice away from the main sanctuary.” In fact, “altars and sacrifice and even other temples continued at various places” outside of Jerusalem, which is unquestionably verified by archaeology."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Second, “Melchizedek Priesthood holders were not bound by the centralization of worship as prescribed by Deuteronomy 12,” which would make sense in the case of Lehi, a non-Levite (1 Nephi 5:14). “The fact that the patriarchs of old, officiating with Melchizedek Priesthood authority, built altars and offered sacrifice in various locations,” argued Seely, “suggest that the centralized worship prescribed in Deuteronomy was either misunderstood or was part of the lower law—a temporary law—that was fulfilled with the atonement of Jesus Christ.”4",
+      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
+      "hash": "c7736b634f6ed3b1",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Second, “Melchizedek Priesthood holders were not bound by the centralization of worship as prescribed by Deuteronomy 12,” which would make sense in the case of Lehi, a non-Levite ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 5:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.14"
+        },
+        {
+          "type": "text",
+          "text": "). “The fact that the patriarchs of old, officiating with Melchizedek Priesthood authority, built altars and offered sacrifice in various locations,” argued Seely, “suggest that the centralized worship prescribed in Deuteronomy was either misunderstood or was part of the lower law—a temporary law—that was fulfilled with the atonement of Jesus Christ.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 5:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.14"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_9_how_could_lehi_offer_sacrifices_temple_scroll_44df4e6b31/kw_9_how_could_lehi_offer_sacrifices_temple_scroll_44df4e6b31.jpg",
+      "alt": {
+        "eng": "Temple Scroll",
+        "kor": "성전 두루마리"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b8"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Third, and finally, “Deuteronomy 12 may have been interpreted anciently as applying only to the land of Israel.”5",
+      "kor": "셋째, 마지막으로 “신명기 12장은 고대에 이스라엘 땅에만 적용되는 것으로 해석되었을 수 있다.”5",
+      "hash": "ab03de586faa8f2f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Third, and finally, “Deuteronomy 12 may have been interpreted anciently as applying only to the land of Israel.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Seely noted, one of the texts of the Dead Sea Scrolls, the Temple Scroll (11QT),6 specifically noted that sacrifices were not to be offered outside of Jerusalem within a three days’ journey. As such “the building of an altar and the offering of sacrifice were allowed only outside the radius of a three days' journey from the temple in Jerusalem. To put the matter differently, sacrifices beyond the three-day limit were acceptable under the law of Moses.”7",
+      "kor": "실리가 지적했듯이 사해 두루마리 중 하나인 성전 두루마리(11QT)6는 예루살렘에서 사흘 길 안에서는 희생을 드려서는 안 된다고 구체적으로 밝혔다. 따라서 “제단을 쌓고 희생을 드리는 것은 예루살렘 성전에서 사흘 길 반경 밖에서만 허용되었다. 달리 말하면, 사흘 한계 밖의 희생은 모세의 율법 아래에서 허용되었다.”7",
+      "hash": "08c8352c79ef42b3",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Seely noted, one of the texts of the Dead Sea Scrolls, the Temple Scroll (11QT),"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        },
+        {
+          "type": "text",
+          "text": " specifically noted that sacrifices were not to be offered outside of Jerusalem within a three days’ journey. As such “the building of an altar and the offering of sacrifice were allowed only outside the radius of a three days' journey from the temple in Jerusalem. To put the matter differently, sacrifices beyond the three-day limit were acceptable under the law of Moses.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        }
+      ],
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Latter-day Saint scholar S. Kent Brown has also explored the nature of Lehi’s sacrifices and concluded that Lehi offered both “peace offerings” for the family’s safety and “burnt offerings” for the family’s sins. Concerning the “peace offering,” Brown explained that “in all of its forms this offering was an occasion for rejoicing, a happy state that Nephi highlights for us when recounting the mood of Lehi’s sacrifice after the sons returned with the brass plates: ‘Their joy was full’\" (1 Nephi 5:7).",
+      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨이 충만하였더라’는 말에서 드러난다”고 설명했다(니파이이전서 5장 7절).",
+      "hash": "4964bd3f2edb07dc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Latter-day Saint scholar S. Kent Brown has also explored the nature of Lehi’s sacrifices and concluded that Lehi offered both “peace offerings” for the family’s safety and “burnt offerings” for the family’s sins. Concerning the “peace offering,” Brown explained that “in all of its forms this offering was an occasion for rejoicing, a happy state that Nephi highlights for us when recounting the mood of Lehi’s sacrifice after the sons returned with the brass plates: ‘Their joy was full’\" ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 5:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.7"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 5:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.7"
+        }
+      ],
+      "id": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "This last observation emphasizes the importance for Lehi of remembering to give thanks to the Lord even out of what must have been, at that point, very precious food in his meager provisions.8",
+      "kor": "이 마지막 관찰은, 그 당시 보잘것없는 양식 중에서도 매우 귀했을 음식으로까지 주께 감사를 드리는 것을 잊지 않는 일이 리하이에게 얼마나 중요했는지를 강조한다.8",
+      "hash": "8c2d9b2bcfbecd74",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This last observation emphasizes the importance for Lehi of remembering to give thanks to the Lord even out of what must have been, at that point, very precious food in his meager provisions."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        }
+      ],
+      "footnoteRefs": [
+        "8"
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "With regard to the “burnt offerings,” Brown concluded,",
+      "kor": "“번제”에 관해 브라운은 이렇게 결론지었다.",
+      "hash": "c7d8dd8696ca1f19",
+      "segments": [
+        {
+          "type": "text",
+          "text": "With regard to the “burnt offerings,” Brown concluded,"
+        }
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "quote",
+      "eng": "Lehi was bringing to the altar sacrifices that would atone for sin, sin that would stain the camp and those within it. In each case, one can readily detect sin in the prior behavior of family members whether it took the form of complaining, family jousts, or the taking of human life. Here, Lehi sought to free his extended family from the taint of unworthiness so that he and they would be able to carry out the purposes of the Lord.9",
+      "kor": "리하이는 죄를 속죄할 희생을 제단에 가져오고 있었다. 그 죄는 진영과 그 안에 있는 자들을 더럽힐 죄였다. 각 경우에 가족 구성원들의 이전 행동에서 죄를 쉽게 발견할 수 있는데, 그것이 불평이든, 가족 간의 다툼이든, 사람의 생명을 빼앗는 일이든 마찬가지였다. 여기서 리하이는 자기 대가족을 합당하지 않음의 오점으로부터 자유롭게 하여, 그와 그들이 주의 목적을 수행할 수 있게 하려 했다.9",
+      "hash": "9799c6955e6f7899",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lehi was bringing to the altar sacrifices that would atone for sin, sin that would stain the camp and those within it. In each case, one can readily detect sin in the prior behavior of family members whether it took the form of complaining, family jousts, or the taking of human life. Here, Lehi sought to free his extended family from the taint of unworthiness so that he and they would be able to carry out the purposes of the Lord."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        }
+      ],
+      "footnoteRefs": [
+        "9"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_9_how_could_lehi_offer_sacrifices_lehi_altar_511fda3f9a/kw_9_how_could_lehi_offer_sacrifices_lehi_altar_511fda3f9a.jpg",
+      "alt": {
+        "eng": "Lehi Offering Sacrifices At An Altar",
+        "kor": "제단에서 희생을 드리는 리하이"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b15"
+    },
+    {
+      "type": "paragraph",
+      "eng": "It appears that the Book of Mormon actually responds well to the nuances of the ancient Israelite sacrificial ordinances, suggesting that, instead of contradicting the biblical record, the Nephite record actually harmonizes quite well with it.",
+      "kor": "몰몬경은 실제로 고대 이스라엘 희생 의식의 미묘한 차이들에 잘 부응하는 것으로 보이며, 이는 니파이인 기록이 성경 기록과 모순되기는커녕 실제로 그것과 아주 잘 조화를 이룸을 시사한다.",
+      "hash": "b7a38ef951c9c8f1",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It appears that the Book of Mormon actually responds well to the nuances of the ancient Israelite sacrificial ordinances, suggesting that, instead of contradicting the biblical record, the Nephite record actually harmonizes quite well with it."
+        }
+      ],
+      "id": "b16"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Now it becomes clear why Lehi would offer sacrifices as he left the land of Jerusalem. From the research provided by Professor Seely, it would appear that Lehi understood the book of Deuteronomy to allow sacrifices, especially thanksgiving sacrifices, at various locations.",
+      "kor": "이제 리하이가 예루살렘 땅을 떠날 때 왜 희생을 드렸는지 분명해진다. 실리 교수의 연구에 따르면, 리하이는 신명기가 여러 곳에서 희생, 특히 감사 희생을 허용하는 것으로 이해했던 것으로 보인다.",
+      "hash": "71d2e7abe4dfe169",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Now it becomes clear "
+        },
+        {
+          "type": "emphasis",
+          "text": "why"
+        },
+        {
+          "type": "text",
+          "text": " Lehi would offer sacrifices as he left the land of Jerusalem. From the research provided by Professor Seely, it would appear that Lehi understood the book of Deuteronomy to allow sacrifices, especially thanksgiving sacrifices, at various locations."
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Moreover, the fact that Lehi was three days away from Jerusalem may have placed him, in any event, beyond the regulated sphere of the Temple in Jerusalem, as evidence from the Dead Sea Scrolls arguably confirms. Thus, Lehi set an important example for his family in living the law promptly and conscientiously.",
+      "kor": "게다가 리하이가 예루살렘에서 사흘 떨어져 있었다는 사실은, 어쨌든 그를 예루살렘 성전의 규제 범위 밖에 두었을 수 있으며, 사해 두루마리의 증거가 이를 뒷받침한다고 볼 수 있다. 그리하여 리하이는 율법을 신속하고 성실하게 사는 중요한 모범을 가족에게 보였다.",
+      "hash": "706b0056fb0e0638",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Moreover, the fact that Lehi was three days away from Jerusalem may have placed him, in any event, beyond the regulated sphere of the Temple in Jerusalem, as evidence from the Dead Sea Scrolls arguably confirms. Thus, Lehi set an important example for his family in living the law promptly and conscientiously."
+        }
+      ],
+      "id": "b19"
+    },
+    {
+      "type": "paragraph",
+      "eng": "By offering sacrifices, Lehi and his family were fulfilling not only the Law of Moses, but also a duty that comes from God’s law of gratitude (Psalm 100; D&C 46:32). In some cases, the law of giving thanks to God may override technical rules of sacrificial performances. That Nephi twice made special mention of his father’s sacrifices, even in spite of his perilous and uncertain circumstances, would indicate that both of them were acutely aware of the importance of showing thanks and gratitude to God for his blessings. All this shows that for Nephi and Lehi, the law of sacrifice was made for man, and not man for the law of sacrifice (cf. Mark 2:27).",
+      "kor": "희생을 드림으로써 리하이와 그의 가족은 모세의 율법뿐 아니라, 하나님의 감사 율법에서 오는 의무도 이행하고 있었다(시편 100편, 교리와 성약 46편 32절). 어떤 경우에 하나님께 감사드리는 율법은 희생 집행의 기술적인 규칙보다 우선할 수 있다. 니파이가 위험하고 불확실한 상황에도 불구하고 아버지의 희생을 두 번이나 특별히 언급한 것은, 그들 두 사람 모두 하나님의 축복에 감사와 고마움을 표하는 일의 중요성을 예민하게 알고 있었음을 나타낸다. 이 모든 것은 니파이와 리하이에게 희생의 율법이 사람을 위해 만들어졌지, 사람이 희생의 율법을 위해 만들어진 것이 아님을 보여 준다(마가복음 2장 27절 참조).",
+      "hash": "1820316a9f302541",
+      "segments": [
+        {
+          "type": "text",
+          "text": "By offering sacrifices, Lehi and his family were fulfilling not only the Law of Moses, but also a duty that comes from God’s law of gratitude ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Psalm 100",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/100?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ps.100"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "D&C 46:32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/46.32?lang=eng#p31",
+          "kind": "scriptureRef",
+          "ref": "dc.46.32"
+        },
+        {
+          "type": "text",
+          "text": "). In some cases, the law of giving thanks to God may override technical rules of sacrificial performances. That Nephi "
+        },
+        {
+          "type": "emphasis",
+          "text": "twice "
+        },
+        {
+          "type": "text",
+          "text": "made special mention of his father’s sacrifices, even in spite of his perilous and uncertain circumstances, would indicate that both of them were acutely aware of the importance of showing thanks and gratitude to God for his blessings. All this shows that for Nephi and Lehi, the law of sacrifice was made for man, and not man for the law of sacrifice (cf. "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Mark 2:27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2.27?lang=eng#p26",
+          "kind": "scriptureRef",
+          "ref": "mark.2.27"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Psalm 100",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/100?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "ps.100"
+        },
+        {
+          "text": "D&C 46:32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/46.32?lang=eng#p31",
+          "kind": "scriptureRef",
+          "ref": "dc.46.32"
+        },
+        {
+          "text": "Mark 2:27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/2.27?lang=eng#p26",
+          "kind": "scriptureRef",
+          "ref": "mark.2.27"
+        }
+      ],
+      "id": "b20"
+    },
+    {
+      "type": "paragraph",
+      "eng": "For these many reasons, Lehi would not and did not fail to make sacrifices when he arrived safely at his first camp south of Jerusalem.",
+      "kor": "이러한 많은 이유로, 리하이는 예루살렘 남쪽 첫 진영에 무사히 도착했을 때 희생을 드리는 일을 소홀히 하지 않았고, 실제로 소홀히 하지 않았다.",
+      "hash": "975ff925bdd77065",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For these many reasons, Lehi would not and did not fail to make sacrifices when he arrived safely at his first camp south of Jerusalem."
+        }
+      ],
+      "id": "b21"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Hugh Nibley has pointed out that this action by Lehi is consistent with ancient Semitic practice. See Hugh Nibley, An Approach to the Book of Mormon, The Collected Works of Hugh Nibley: Volume 6 (Provo: Deseret Book and FARMS, 1988), 245–46;",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "David Rolph Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” Journal of Book of Mormon Studies 10, no. 1 (2001): 62–69, 80.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” 66; On temples and cult sites outside of Jerusalem, see generally Philip J. King and Lawrence E. Stager, Life in Biblical Israel (Louisville, Kentucky: Westminster John Knox Press, 2001), 330–340.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "internal"
+        },
+        {
+          "text": "Life in Biblical Israel",
+          "url": "https://books.google.com/books?id=OtOhypZz_pEC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” 67–68.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” 68.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "The relevant passage from 11QT (11Q19 52:13–15) specifically reads, “You shall not slaughter a clean ox or sheep or goat in all your towns, near to my temple (within) a distance of a three-days’ journey; nay, but inside my temple you shall slaughter it, making it a burnt offering or a peace offering.” Donald W. Parry and Emanuel Tov, The Dead Sea Scrolls Reader: Volume I (Leiden/Boston: Brill, 2013), 689—99.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” 69.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "S. Kent Brown, “What Were Those Sacrifices Offered by Lehi?” in From Jerusalem to Zarahemla: Literary and Historical Studies of the Book of Mormon (Provo, UT: Religious Studies Center, Brigham Young University, 1998), 2.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "What Were Those Sacrifices Offered by Lehi?",
+          "url": "https://archive.bookofmormoncentral.org/content/what-were-those-sacrifices-offered-lehi",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "Brown, “What Were Those Sacrifices Offered by Lehi?” 6.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "What Were Those Sacrifices Offered by Lehi",
+          "url": "https://archive.bookofmormoncentral.org/content/what-were-those-sacrifices-offered-lehi",
+          "kind": "internal"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "David Rolph Seely, “Lehi’s Altar and Sacrifice in the Wilderness,” Journal of Book of Mormon Studies 10/1 (2001): 62–69, 80.",
+      "kor": "데이비드 롤프 실리(David Rolph Seely), “광야에서 리하이의 제단과 희생(Lehi’s Altar and Sacrifice in the Wilderness)”, 『몰몬경 연구 저널(Journal of Book of Mormon Studies)』 10/1 (2001): 62–69, 80.",
+      "hash": "054d8c8f3943dd64",
+      "segments": [
+        {
+          "type": "text",
+          "text": "David Rolph Seely, “"
+        },
+        {
+          "type": "link",
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 10/1 (2001): 62–69, 80."
+        }
+      ],
+      "links": [
+        {
+          "text": "Lehi’s Altar and Sacrifice in the Wilderness",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi%E2%80%99s-altar-and-sacrifice-wilderness",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "S. Kent Brown, “What Were Those Sacrifices Offered by Lehi?” in From Jerusalem to Zarahemla: Literary and Historical Studies of the Book of Mormon (Provo, UT: Religious Studies Center, Brigham Young University, 1998), 1–8.",
+      "kor": "에스 켄트 브라운(S. Kent Brown), “리하이가 드린 그 희생은 무엇이었는가?(What Were Those Sacrifices Offered by Lehi?)”, 『예루살렘에서 제이라헤믈라까지: 몰몬경의 문학적·역사적 연구(From Jerusalem to Zarahemla: Literary and Historical Studies of the Book of Mormon)』 (프로보, 유타: 종교연구센터, 브리검 영 대학교, 1998), 1–8.",
+      "hash": "4b1440531b81664f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "S. Kent Brown, “"
+        },
+        {
+          "type": "link",
+          "text": "What Were Those Sacrifices Offered by Lehi?",
+          "url": "https://archive.bookofmormoncentral.org/content/what-were-those-sacrifices-offered-lehi",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": "” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "From Jerusalem to Zarahemla: Literary and Historical Studies of the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": " (Provo, UT: Religious Studies Center, Brigham Young University, 1998), 1–8."
+        }
+      ],
+      "links": [
+        {
+          "text": "What Were Those Sacrifices Offered by Lehi?",
+          "url": "https://archive.bookofmormoncentral.org/content/what-were-those-sacrifices-offered-lehi",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

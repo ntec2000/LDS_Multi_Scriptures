@@ -1,0 +1,881 @@
+{
+  "id": "knowy-8",
+  "kind": "knowy",
+  "number": 8,
+  "sourceUrl": "https://scripturecentral.org/knowhy/were-any-ancient-israelite-women-named-sariah",
+  "sourceTitle": "Were Any Ancient Israelite Women Named Sariah?",
+  "titleKo": "(고대 이스라엘 여성 중 사레이아라는 이름이 있었는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.2.5",
+    "1-ne.5.1",
+    "1-ne.8.14"
+  ],
+  "collectedAt": "2026-12-30",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-30",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 채드윅·트베트네스 등 고유명사 표기는 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "The Book of Mormon introduces Sariah, Lehi’s wife and Nephi’s mother, in 1 Nephi 2. Sariah is mentioned by name four times (1 Nephi 2:5; 5:1, 6; 8:14). As one of the few named women in the Book of Mormon, Sariah’s character and role in the narrative has garnered considerable attention by readers.1 Beautifully, the name Sariah means “Yahweh is prince” and would've been pronounced either sar-yah or sar-yahu in ancient Hebrew.",
+      "kor": "몰몬경은 니파이전서 2장에서 리하이의 아내이자 니파이의 어머니인 사레이아를 소개한다. 사레이아는 이름으로 네 번 언급된다(니파이전서 2장 5절, 5장 1절과 6절, 8장 14절). 몰몬경에서 이름이 나오는 몇 안 되는 여성 중 한 사람으로서, 사레이아의 성격과 이야기 속 역할은 독자들의 상당한 관심을 받아 왔다.1 아름답게도 사레이아라는 이름은 “여호와는 왕자이시다”라는 뜻이며, 고대 히브리어로는 사르야(sar-yah) 또는 사르야후(sar-yahu)로 발음되었을 것이다.",
+      "links": [
+        {
+          "text": "1 Nephi 2:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.5"
+        },
+        {
+          "text": "5:1, 6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.1,6?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.1"
+        },
+        {
+          "text": "8:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.14"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b2"
+    },
+    {
+      "id": "p3",
+      "eng": "Significantly, Book of Mormon scholars have discovered that “Sariah” is an authentic ancient Semitic feminine name. In the early 1990s, Dr. Jeffrey R. Chadwick demonstrated that the name “Sariah” also appears in ancient Aramaic (a Semitic language related to Hebrew) papyri discovered in Egypt.2",
+      "kor": "주목할 만하게도 몰몬경 학자들은 “사레이아”가 실제 고대 셈족 여성 이름임을 발견했다. 1990년대 초, 제프리 알 채드윅(Jeffrey R. Chadwick) 박사는 “사레이아”라는 이름이 애굽에서 발견된 고대 아람어(히브리어와 관련된 셈어) 파피루스에도 나타난다는 것을 입증했다.2",
+      "footnoteRefs": [
+        "2"
+      ],
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "“The Hebrew name Sariah, spelled sryh, has been identified in a reconstructed form as the name of a Jewish woman living at Elephantine in Upper Egypt during the fifth century B.C,” Chadwick noted.",
+      "kor": "채드윅은 이렇게 지적했다. “sryh로 철자되는 히브리어 이름 사레이아는, 기원전 5세기 상애굽의 엘레판티네에 살던 한 유대인 여성의 이름으로 복원된 형태에서 확인되었다.”",
+      "blockId": "b5"
+    },
+    {
+      "id": "p5",
+      "eng": "Although “the language of the document is Aramaic,” a language closely related to Hebrew, the translators of the papyri “specify that the names are Hebrew.”3 This should not come as a surprise, as Jews from Israel migrated into Egypt before and after the time of Lehi, bringing with them their particular cultural habits (including names and religious traditions) to that part of the world.",
+      "kor": "“문서의 언어는 아람어”로서 히브리어와 가까운 언어이지만, 파피루스의 번역자들은 “이름들이 히브리어임”을 명시한다.3 이는 놀랄 일이 아닌데, 이스라엘의 유대인들이 리하이 시대 전후로 애굽으로 이주하면서 자기들의 특별한 문화 습관(이름과 종교 전통 포함)을 그 지역으로 가져갔기 때문이다.",
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "For added measure, on the basis of “Iron Age [circa 1300–700 BC] seals and clay bullae” Chadwick argues that “rather than [the spelling of the male name Seraiah], the Book of Mormon Sariah spelling would more correctly represent the name of our lady of Elephantine.”4",
+      "kor": "덧붙여 채드윅은 “철기 시대[기원전 약 1300–700년] 인장과 진흙 불라(bullae)”에 근거하여 “[남성 이름 세라야의 철자]보다는 몰몬경의 사레이아 철자가 우리 엘레판티네 여인의 이름을 더 정확히 나타낼 것”이라고 주장한다.4",
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "What is all the more significant is that “previous to its discovery as a woman’s name at Elephantine, Sariah was known from the Bible as a male name, transliterated Seraiah in English, though spelled the same in Hebrew...the name seems to have been common in the time of Jeremiah, a contemporary of Lehi and his wife Sariah (see Jeremiah 36:26; 40:8; 51:59, 61; 52:24), and is attested on seals and bullae of that time period.”5",
+      "kor": "더욱 중요한 것은, “엘레판티네에서 여성 이름으로 발견되기 전에는, 사레이아는 성경에서 남성 이름으로 알려져 있었으며, 히브리어 철자는 같지만 영어로는 세라야(Seraiah)로 음역되었다… 그 이름은 리하이와 그의 아내 사레이아의 동시대인인 예레미야 시대에 흔했던 것으로 보이며(예레미야 36장 26절, 40장 8절, 51장 59절과 61절, 52장 24절 참조), 그 시대의 인장과 불라에서도 확인된다”는 점이다.5",
+      "links": [
+        {
+          "text": "Jeremiah 36:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/36.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "jer.36.26"
+        },
+        {
+          "text": "40:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.40.8"
+        },
+        {
+          "text": "51:59, 61",
+          "url": "http://www.churchofjesuschrist.org/study/scriptures/ot/jer/51.59,61?lang=eng#p58",
+          "kind": "scriptureRef",
+          "ref": "jer.51.59"
+        },
+        {
+          "text": "52:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "jer.52.24"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b9"
+    },
+    {
+      "id": "p8",
+      "eng": "While the name (or an English variant thereof) was only attested in the Bible as a masculine name, the discovery of the Elephantine papyri firmly demonstrates that “Sariah” is an authentic Hebrew feminine name.",
+      "kor": "그 이름(또는 그 영어 변형)은 성경에서는 남성 이름으로만 확인되었지만, 엘레판티네 파피루스의 발견은 “사레이아”가 실제 히브리어 여성 이름임을 확고히 입증한다.",
+      "blockId": "b10"
+    },
+    {
+      "id": "p9",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b11"
+    },
+    {
+      "id": "p10",
+      "eng": "The Book of Mormon has been vindicated in two major ways with this evidence. First, it has been vindicated in its use of Sariah as a personal Semitic name shortly before and after the Jewish exile of the 6th century BC. Second, and more importantly, the Book of Mormon has been vindicated in presenting Sariah as a feminine personal name. “That we can now identify . . . the Jewish/Hebrew name Sariah in the Elephantine Papyri,” Chadwick concludes, “represents [a] significant step forward in corroborating the authenticity of [a] heretofore unique Book of Mormon name.”6 That this evidence was only available long after Joseph Smith published the Book of Mormon makes this corroboration all the more convincing.",
+      "kor": "몰몬경은 이 증거로 두 가지 주요 면에서 정당성을 입증받았다. 첫째, 기원전 6세기 유대인 유배 직전과 직후에 사레이아를 개인 셈족 이름으로 사용한 점에서 입증받았다. 둘째, 더 중요하게는 사레이아를 여성 개인 이름으로 제시한 점에서 입증받았다. 채드윅은 이렇게 결론짓는다. “이제 엘레판티네 파피루스에서 유대인/히브리어 이름 사레이아를 확인할 수 있다는 것은, 지금까지 독특했던 몰몬경 이름의 진정성을 뒷받침하는 [한] 중요한 진전을 나타낸다.”6 이 증거가 조셉 스미스가 몰몬경을 출판한 지 한참 뒤에야 이용할 수 있게 되었다는 점이 이 뒷받침을 더욱 설득력 있게 만든다.",
+      "footnoteRefs": [
+        "6"
+      ],
+      "blockId": "b13"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The Book of Mormon introduces Sariah, Lehi’s wife and Nephi’s mother, in 1 Nephi 2. Sariah is mentioned by name four times (1 Nephi 2:5; 5:1, 6; 8:14). As one of the few named women in the Book of Mormon, Sariah’s character and role in the narrative has garnered considerable attention by readers.1 Beautifully, the name Sariah means “Yahweh is prince” and would've been pronounced either sar-yah or sar-yahu in ancient Hebrew.",
+      "kor": "몰몬경은 니파이전서 2장에서 리하이의 아내이자 니파이의 어머니인 사레이아를 소개한다. 사레이아는 이름으로 네 번 언급된다(니파이전서 2장 5절, 5장 1절과 6절, 8장 14절). 몰몬경에서 이름이 나오는 몇 안 되는 여성 중 한 사람으로서, 사레이아의 성격과 이야기 속 역할은 독자들의 상당한 관심을 받아 왔다.1 아름답게도 사레이아라는 이름은 “여호와는 왕자이시다”라는 뜻이며, 고대 히브리어로는 사르야(sar-yah) 또는 사르야후(sar-yahu)로 발음되었을 것이다.",
+      "hash": "4d7237fe4c270481",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Book of Mormon introduces Sariah, Lehi’s wife and Nephi’s mother, in 1 Nephi 2. Sariah is mentioned by name four times ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 2:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.5"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "5:1, 6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.1,6?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.1"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "8:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.14"
+        },
+        {
+          "type": "text",
+          "text": "). As one of the few named women in the Book of Mormon, Sariah’s character and role in the narrative has garnered considerable attention by readers."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " Beautifully, the name Sariah means “Yahweh is prince” and would've been pronounced either "
+        },
+        {
+          "type": "emphasis",
+          "text": "sar-yah"
+        },
+        {
+          "type": "text",
+          "text": " or "
+        },
+        {
+          "type": "emphasis",
+          "text": "sar-yahu"
+        },
+        {
+          "type": "text",
+          "text": " in ancient Hebrew."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 2:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.2.5"
+        },
+        {
+          "text": "5:1, 6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5.1,6?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "1-ne.5.1"
+        },
+        {
+          "text": "8:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.14"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Significantly, Book of Mormon scholars have discovered that “Sariah” is an authentic ancient Semitic feminine name. In the early 1990s, Dr. Jeffrey R. Chadwick demonstrated that the name “Sariah” also appears in ancient Aramaic (a Semitic language related to Hebrew) papyri discovered in Egypt.2",
+      "kor": "주목할 만하게도 몰몬경 학자들은 “사레이아”가 실제 고대 셈족 여성 이름임을 발견했다. 1990년대 초, 제프리 알 채드윅(Jeffrey R. Chadwick) 박사는 “사레이아”라는 이름이 애굽에서 발견된 고대 아람어(히브리어와 관련된 셈어) 파피루스에도 나타난다는 것을 입증했다.2",
+      "hash": "d352af21b1eb5837",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Significantly, Book of Mormon scholars have discovered that “Sariah” is an authentic ancient Semitic feminine name. In the early 1990s, Dr. Jeffrey R. Chadwick demonstrated that the name “Sariah” also appears in ancient Aramaic (a Semitic language related to Hebrew) papyri discovered in Egypt."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_8_were_any_ancient_israelite_sariah_52dc1e54e4/kw_8_were_any_ancient_israelite_sariah_52dc1e54e4.jpg",
+      "alt": {
+        "eng": "Sariah Hebrew",
+        "kor": "사레이아 히브리어"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "“The Hebrew name Sariah, spelled sryh, has been identified in a reconstructed form as the name of a Jewish woman living at Elephantine in Upper Egypt during the fifth century B.C,” Chadwick noted.",
+      "kor": "채드윅은 이렇게 지적했다. “sryh로 철자되는 히브리어 이름 사레이아는, 기원전 5세기 상애굽의 엘레판티네에 살던 한 유대인 여성의 이름으로 복원된 형태에서 확인되었다.”",
+      "hash": "8d853eaa4ef382fd",
+      "segments": [
+        {
+          "type": "text",
+          "text": "“The Hebrew name Sariah, spelled "
+        },
+        {
+          "type": "emphasis",
+          "text": "sryh"
+        },
+        {
+          "type": "text",
+          "text": ", has been identified in a reconstructed form as the name of a Jewish woman living at Elephantine in Upper Egypt during the fifth century B.C,” Chadwick noted."
+        }
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Although “the language of the document is Aramaic,” a language closely related to Hebrew, the translators of the papyri “specify that the names are Hebrew.”3 This should not come as a surprise, as Jews from Israel migrated into Egypt before and after the time of Lehi, bringing with them their particular cultural habits (including names and religious traditions) to that part of the world.",
+      "kor": "“문서의 언어는 아람어”로서 히브리어와 가까운 언어이지만, 파피루스의 번역자들은 “이름들이 히브리어임”을 명시한다.3 이는 놀랄 일이 아닌데, 이스라엘의 유대인들이 리하이 시대 전후로 애굽으로 이주하면서 자기들의 특별한 문화 습관(이름과 종교 전통 포함)을 그 지역으로 가져갔기 때문이다.",
+      "hash": "d9f974b7536033e7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Although “the language of the document is Aramaic,” a language closely related to Hebrew, the translators of the papyri “specify that the names are Hebrew.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " This should not come as a surprise, as Jews from Israel migrated into Egypt before and after the time of Lehi, bringing with them their particular cultural habits (including names and religious traditions) to that part of the world."
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "For added measure, on the basis of “Iron Age [circa 1300–700 BC] seals and clay bullae” Chadwick argues that “rather than [the spelling of the male name Seraiah], the Book of Mormon Sariah spelling would more correctly represent the name of our lady of Elephantine.”4",
+      "kor": "덧붙여 채드윅은 “철기 시대[기원전 약 1300–700년] 인장과 진흙 불라(bullae)”에 근거하여 “[남성 이름 세라야의 철자]보다는 몰몬경의 사레이아 철자가 우리 엘레판티네 여인의 이름을 더 정확히 나타낼 것”이라고 주장한다.4",
+      "hash": "c3d640f2ffd290ae",
+      "segments": [
+        {
+          "type": "text",
+          "text": "For added measure, on the basis of “Iron Age [circa 1300–700 BC] seals and clay bullae” Chadwick argues that “rather than [the spelling of the male name Seraiah], the Book of Mormon Sariah spelling would more correctly represent the name of our lady of Elephantine.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_8_were_any_ancient_israelite_elephantine_papyri_996118bba5/kw_8_were_any_ancient_israelite_elephantine_papyri_996118bba5.jpg",
+      "alt": {
+        "eng": "Papyri",
+        "kor": "파피루스"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b8"
+    },
+    {
+      "type": "paragraph",
+      "eng": "What is all the more significant is that “previous to its discovery as a woman’s name at Elephantine, Sariah was known from the Bible as a male name, transliterated Seraiah in English, though spelled the same in Hebrew...the name seems to have been common in the time of Jeremiah, a contemporary of Lehi and his wife Sariah (see Jeremiah 36:26; 40:8; 51:59, 61; 52:24), and is attested on seals and bullae of that time period.”5",
+      "kor": "더욱 중요한 것은, “엘레판티네에서 여성 이름으로 발견되기 전에는, 사레이아는 성경에서 남성 이름으로 알려져 있었으며, 히브리어 철자는 같지만 영어로는 세라야(Seraiah)로 음역되었다… 그 이름은 리하이와 그의 아내 사레이아의 동시대인인 예레미야 시대에 흔했던 것으로 보이며(예레미야 36장 26절, 40장 8절, 51장 59절과 61절, 52장 24절 참조), 그 시대의 인장과 불라에서도 확인된다”는 점이다.5",
+      "hash": "dfaa385e9b91cadd",
+      "segments": [
+        {
+          "type": "text",
+          "text": "What is all the more significant is that “previous to its discovery as a woman’s name at Elephantine, Sariah was known from the Bible as a male name, transliterated Seraiah in English, though spelled the same in Hebrew...the name seems to have been common in the time of Jeremiah, a contemporary of Lehi and his wife Sariah (see "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Jeremiah 36:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/36.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "jer.36.26"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "40:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.40.8"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "51:59, 61",
+          "url": "http://www.churchofjesuschrist.org/study/scriptures/ot/jer/51.59,61?lang=eng#p58",
+          "kind": "scriptureRef",
+          "ref": "jer.51.59"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "52:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "jer.52.24"
+        },
+        {
+          "type": "text",
+          "text": "), and is attested on seals and bullae of that time period.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "links": [
+        {
+          "text": "Jeremiah 36:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/36.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "jer.36.26"
+        },
+        {
+          "text": "40:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.40.8"
+        },
+        {
+          "text": "51:59, 61",
+          "url": "http://www.churchofjesuschrist.org/study/scriptures/ot/jer/51.59,61?lang=eng#p58",
+          "kind": "scriptureRef",
+          "ref": "jer.51.59"
+        },
+        {
+          "text": "52:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "jer.52.24"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "While the name (or an English variant thereof) was only attested in the Bible as a masculine name, the discovery of the Elephantine papyri firmly demonstrates that “Sariah” is an authentic Hebrew feminine name.",
+      "kor": "그 이름(또는 그 영어 변형)은 성경에서는 남성 이름으로만 확인되었지만, 엘레판티네 파피루스의 발견은 “사레이아”가 실제 히브리어 여성 이름임을 확고히 입증한다.",
+      "hash": "6d0350c7fab8bc06",
+      "segments": [
+        {
+          "type": "text",
+          "text": "While the name (or an English variant thereof) was only attested in the Bible as a masculine name, the discovery of the Elephantine papyri firmly demonstrates that “Sariah” is an authentic Hebrew feminine name."
+        }
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_8_were_any_ancient_israelite_elephantine_1f20eb0d3d/kw_8_were_any_ancient_israelite_elephantine_1f20eb0d3d.jpg",
+      "alt": {
+        "eng": "Ancient Israelite Elephantine",
+        "kor": "고대 이스라엘인, 엘레판티네"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The Book of Mormon has been vindicated in two major ways with this evidence. First, it has been vindicated in its use of Sariah as a personal Semitic name shortly before and after the Jewish exile of the 6th century BC. Second, and more importantly, the Book of Mormon has been vindicated in presenting Sariah as a feminine personal name. “That we can now identify . . . the Jewish/Hebrew name Sariah in the Elephantine Papyri,” Chadwick concludes, “represents [a] significant step forward in corroborating the authenticity of [a] heretofore unique Book of Mormon name.”6 That this evidence was only available long after Joseph Smith published the Book of Mormon makes this corroboration all the more convincing.",
+      "kor": "몰몬경은 이 증거로 두 가지 주요 면에서 정당성을 입증받았다. 첫째, 기원전 6세기 유대인 유배 직전과 직후에 사레이아를 개인 셈족 이름으로 사용한 점에서 입증받았다. 둘째, 더 중요하게는 사레이아를 여성 개인 이름으로 제시한 점에서 입증받았다. 채드윅은 이렇게 결론짓는다. “이제 엘레판티네 파피루스에서 유대인/히브리어 이름 사레이아를 확인할 수 있다는 것은, 지금까지 독특했던 몰몬경 이름의 진정성을 뒷받침하는 [한] 중요한 진전을 나타낸다.”6 이 증거가 조셉 스미스가 몰몬경을 출판한 지 한참 뒤에야 이용할 수 있게 되었다는 점이 이 뒷받침을 더욱 설득력 있게 만든다.",
+      "hash": "2eb6535498a7e5c5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Book of Mormon has been vindicated in two major ways with this evidence. First, it has been vindicated in its use of Sariah as a personal Semitic name shortly before and after the Jewish exile of the 6th century BC. Second, and more importantly, the Book of Mormon has been vindicated in presenting Sariah as a "
+        },
+        {
+          "type": "emphasis",
+          "text": "feminine"
+        },
+        {
+          "type": "text",
+          "text": " personal name. “That we can now identify . . . the Jewish/Hebrew name Sariah in the Elephantine Papyri,” Chadwick concludes, “represents [a] significant step forward in corroborating the authenticity of [a] heretofore unique Book of Mormon name.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        },
+        {
+          "type": "text",
+          "text": " That this evidence was only available long after Joseph Smith published the Book of Mormon makes this corroboration all the more convincing."
+        }
+      ],
+      "footnoteRefs": [
+        "6"
+      ],
+      "id": "b13"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "See for example Camille Fronk. “Desert Epiphany: Sariah and the Women in 1 Nephi,” Journal of Book of Mormon Studies 9, no. 2 (2000): 4–15, 80; Grant Hardy, Understanding the Book of Mormon: A Reader’s Guide (New York, N.Y.: Oxford University Press, 2010), 21–23.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Desert Epiphany: Sariah and the Women in 1 Nephi",
+          "url": "https://archive.bookofmormoncentral.org/content/desert-epiphany-sariah-and-women-1-nephi",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Jeffrey R. Chadwick, “Notes and Communications: Sariah in the Elephantine Papyri,” Journal of Book of Mormon Studies 2/2 (1993): 196–200; “The Names Lehi and Sariah—Language and Meaning,” Journal of Book of Mormon Studies 9/1 (2000): 32–34, 77; John A. Tvedtnes, John Gee, and Matthew Roper, “Book of Mormon Names Attested in Ancient Hebrew Inscriptions,” Journal of Book of Mormon Studies 9/1 (2000): 40–51, 78–79, esp. 43. See also Jeffrey R. Chadwick, “Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea,” Journal of the Book of Mormon and Other Restoration Scripture 19/1 (2010): 14–21.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Notes and Communications: Sariah in the Elephantine Papyri",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-sariah-elephantine-papyri",
+          "kind": "internal"
+        },
+        {
+          "text": "The Names Lehi and Sariah—Language and Meaning",
+          "url": "https://archive.bookofmormoncentral.org/content/names-lehi-and-sariah%E2%80%94language-and-meaning",
+          "kind": "internal"
+        },
+        {
+          "text": "Book of Mormon Names Attested in Ancient Hebrew Inscriptions",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-names-attested-ancient-hebrew-inscriptions",
+          "kind": "internal"
+        },
+        {
+          "text": "Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-samaria-papyri-and-ostracon-shore-red-sea",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "Chadwick, “The Names Lehi and Sariah—Language and Meaning,” 34.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Names Lehi and Sariah—Language and Meaning",
+          "url": "https://archive.bookofmormoncentral.org/content/names-lehi-and-sariah%E2%80%94language-and-meaning",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Chadwick, “Sariah in the Elephantine Papyri” 198.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Sariah in the Elephantine Papyri",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-sariah-elephantine-papyri",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Tvedtnes, Gee, and Roper, “Book of Mormon Names Attested in Ancient Hebrew Inscriptions,” 43.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Book of Mormon Names Attested in Ancient Hebrew Inscriptions",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-names-attested-ancient-hebrew-inscriptions",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Chadwick, “Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea,” 20, original in plural.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-samaria-papyri-and-ostracon-shore-red-sea",
+          "kind": "internal"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "The Book of Mormon Onomasticon project is dedicated to looking at “the proper names in the Book of Mormon” in order to provide a “unique and useful tool for the study of the peoples of that book and make possible new insights for understanding” the text. The project has a discussion of the name Sariah at https://onoma.lib.byu.edu/onoma/index.php/SARIAH.",
+      "kor": "몰몬경 인명 연구 프로젝트(The Book of Mormon Onomasticon project)는 “몰몬경의 고유 이름”을 살펴보아 “그 책의 백성을 연구하는 독특하고 유용한 도구를 제공하고 본문에 대한 새로운 통찰을 가능하게” 하는 데 힘쓰고 있다. 이 프로젝트에는 https://onoma.lib.byu.edu/onoma/index.php/SARIAH 에 사레이아라는 이름에 대한 논의가 있다.",
+      "hash": "8fd53d1b7bd35016",
+      "segments": [
+        {
+          "type": "link",
+          "text": "The Book of Mormon Onomasticon project",
+          "url": "https://onoma.lib.byu.edu",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": " is dedicated to looking at “the proper names in the Book of Mormon” in order to provide a “unique and useful tool for the study of the peoples of that book and make possible new insights for understanding” the text. The project has a discussion of the name Sariah at "
+        },
+        {
+          "type": "link",
+          "text": "https://onoma.lib.byu.edu/onoma/index.php/SARIAH",
+          "url": "https://onoma.lib.byu.edu/onoma/index.php/SARIAH",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Book of Mormon Onomasticon project",
+          "url": "https://onoma.lib.byu.edu",
+          "kind": "furtherReading"
+        },
+        {
+          "text": "https://onoma.lib.byu.edu/onoma/index.php/SARIAH",
+          "url": "https://onoma.lib.byu.edu/onoma/index.php/SARIAH",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Jeffrey R. Chadwick, “Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea,” Journal of the Book of Mormon and Other Restoration Scripture 19, no. 1 (2010): 14–21.",
+      "kor": "제프리 알 채드윅(Jeffrey R. Chadwick), “사마리아 파피루스와 홍해 기슭의 도편에 나타난 리하이(Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea)”, 『몰몬경 및 기타 회복 경전 저널(Journal of the Book of Mormon and Other Restoration Scripture)』 19, no. 1 (2010): 14–21.",
+      "hash": "2c9fddcc633978c7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeffrey R. Chadwick, “"
+        },
+        {
+          "type": "link",
+          "text": "Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-samaria-papyri-and-ostracon-shore-red-sea",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of the "
+        },
+        {
+          "type": "emphasis",
+          "text": "Book of Mormon and Other Restoration Scripture"
+        },
+        {
+          "type": "text",
+          "text": " 19, no. 1 (2010): 14–21."
+        }
+      ],
+      "links": [
+        {
+          "text": "Lehi in the Samaria Papyri and on an Ostracon from the Shore of the Red Sea",
+          "url": "https://archive.bookofmormoncentral.org/content/lehi-samaria-papyri-and-ostracon-shore-red-sea",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Camille Fronk, “Desert Epiphany: Sariah and the Women in 1 Nephi,\" Journal of Book of Mormon Studies 9, no. 2 (2000): 4–15, 80.",
+      "kor": "카미유 프롱크(Camille Fronk), “사막의 현현: 사레이아와 니파이전서의 여성들(Desert Epiphany: Sariah and the Women in 1 Nephi)”, 『몰몬경 연구 저널(Journal of Book of Mormon Studies)』 9, no. 2 (2000): 4–15, 80.",
+      "hash": "dc467a97744e612a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Camille Fronk, “"
+        },
+        {
+          "type": "link",
+          "text": "Desert Epiphany: Sariah and the Women in 1 Nephi",
+          "url": "https://archive.bookofmormoncentral.org/content/desert-epiphany-sariah-and-women-1-nephi",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",\" "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 9, no. 2 (2000): 4–15, 80."
+        }
+      ],
+      "links": [
+        {
+          "text": "Desert Epiphany: Sariah and the Women in 1 Nephi",
+          "url": "https://archive.bookofmormoncentral.org/content/desert-epiphany-sariah-and-women-1-nephi",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Jeffrey R. Chadwick, “The Names of Lehi and Sariah—Language and Meaning,” Journal of Book of Mormon Studies 9, no. 1 (2000): 32–34, 77.",
+      "kor": "제프리 알 채드윅(Jeffrey R. Chadwick), “리하이와 사레이아의 이름—언어와 의미(The Names of Lehi and Sariah—Language and Meaning)”, 『몰몬경 연구 저널(Journal of Book of Mormon Studies)』 9, no. 1 (2000): 32–34, 77.",
+      "hash": "e6cef6b3a4224802",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeffrey R. Chadwick, “"
+        },
+        {
+          "type": "link",
+          "text": "The Names of Lehi and Sariah—Language and Meaning",
+          "url": "https://archive.bookofmormoncentral.org/content/names-lehi-and-sariah%E2%80%94language-and-meaning",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 9, no. 1 (2000): 32–34, 77."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Names of Lehi and Sariah—Language and Meaning",
+          "url": "https://archive.bookofmormoncentral.org/content/names-lehi-and-sariah%E2%80%94language-and-meaning",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John A. Tvedtnes, John Gee, and Matthew Roper, “Book of Mormon Names Attested in Ancient Hebrew Inscriptions,” Journal of Book of Mormon Studies 9, no. 1 (2000): 40-51, 78-79.",
+      "kor": "존 에이 트베트네스(John A. Tvedtnes), 존 기(John Gee), 매슈 로퍼(Matthew Roper), “고대 히브리어 비문에서 확인되는 몰몬경 이름들(Book of Mormon Names Attested in Ancient Hebrew Inscriptions)”, 『몰몬경 연구 저널(Journal of Book of Mormon Studies)』 9, no. 1 (2000): 40-51, 78-79.",
+      "hash": "4d9d55fd6c5d9fe7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John A. Tvedtnes, John Gee, and Matthew Roper, “"
+        },
+        {
+          "type": "link",
+          "text": "Book of Mormon Names Attested in Ancient Hebrew Inscriptions",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-names-attested-ancient-hebrew-inscriptions",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies "
+        },
+        {
+          "type": "text",
+          "text": "9, no. 1 (2000): 40-51, 78-79."
+        }
+      ],
+      "links": [
+        {
+          "text": "Book of Mormon Names Attested in Ancient Hebrew Inscriptions",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-names-attested-ancient-hebrew-inscriptions",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Jeffrey R. Chadwick, “Notes and Communications: Sariah in the Elephantine Papyri,” Journal of Book of Mormon Studies 2, no. 2 (1993): 196–200.",
+      "kor": "제프리 알 채드윅(Jeffrey R. Chadwick), “주석과 통신: 엘레판티네 파피루스의 사레이아(Notes and Communications: Sariah in the Elephantine Papyri)”, 『몰몬경 연구 저널(Journal of Book of Mormon Studies)』 2, no. 2 (1993): 196–200.",
+      "hash": "866eb0d5affe93f8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Jeffrey R. Chadwick, “"
+        },
+        {
+          "type": "link",
+          "text": "Notes and Communications: Sariah in the Elephantine Papyri",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-sariah-elephantine-papyri",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 2, no. 2 (1993): 196–200."
+        }
+      ],
+      "links": [
+        {
+          "text": "Notes and Communications: Sariah in the Elephantine Papyri",
+          "url": "https://archive.bookofmormoncentral.org/content/notes-and-communications-sariah-elephantine-papyri",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}

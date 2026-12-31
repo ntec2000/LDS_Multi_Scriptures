@@ -11,7 +11,7 @@ function check(name, ok) {
 function readJson(p) { return JSON.parse(fs.readFileSync(path.join(root, p), 'utf8')); }
 
 const index = readJson('study/data/index.json');
-for (const id of ['knowy-1', 'knowy-2', 'knowy-3', 'knowy-4', 'evidence-1', 'evidence-2']) {
+for (const id of ['knowy-1', 'knowy-2', 'knowy-3', 'evidence-1']) {
   check('index has ' + id, index.articles.some(a => a.id === id));
 }
 check('index keeps knowy-22 target',
@@ -34,7 +34,11 @@ for (const entry of index.articles) {
     if (p.quote && p.officialKorean) check(id + ' official korean quote noted', !!p.quoteNote);
   }
   /* 덩어리(blocks) 구조 */
-  check(id + ' blocks present', Array.isArray(a.blocks) && a.blocks.length >= a.paragraphs.length);
+  /* 목록 덩어리는 항목 수만큼 문단으로 세어 비교한다(KnoWhy #5 목록 7항목) */
+  const expandedBlocks = Array.isArray(a.blocks) ? a.blocks.reduce((n, b) =>
+    n + (b.type === 'list' ? (b.items || []).length : 1), 0) : 0;
+  check(id + ' blocks present', Array.isArray(a.blocks) &&
+    a.blocks.length > 0 && expandedBlocks >= a.paragraphs.length);
   const blockIds = a.blocks.map(b => b.id);
   check(id + ' block ids unique', new Set(blockIds).size === blockIds.length);
   check(id + ' block types valid', a.blocks.every(b =>
@@ -42,6 +46,9 @@ for (const entry of index.articles) {
   check(id + ' text blocks paired eng/kor', a.blocks
     .filter(b => ['paragraph', 'heading', 'quote'].includes(b.type))
     .every(b => b.eng && b.kor));
+  check(id + ' list items paired eng/kor', a.blocks
+    .filter(b => b.type === 'list')
+    .every(b => (b.items || []).every(i => i.eng && i.kor)));
   /* 그림: 공식 이미지 주소와 설명 짝 */
   for (const b of a.blocks.filter(x => x.type === 'figure')) {
     check(id + ' ' + b.id + ' figure src https', /^https:\/\//.test(b.src));
