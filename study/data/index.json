@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다. 최종본 앱 화면에는 아직 넣지 않습니다.",
   "articles": [
     {
@@ -30,6 +30,22 @@
       ],
       "status": "draft",
       "file": "evidence-2.json"
+    },
+    {
+      "id": "evidence-3",
+      "kind": "evidence",
+      "number": 3,
+      "sourceUrl": "https://scripturecentral.org/evidence/book-of-mormon-evidence-doubled-sealed-and-witnessed-documents",
+      "sourceTitle": "Book of Mormon Evidence: Doubled, Sealed, and Witnessed Documents",
+      "titleKo": "(몰몬경 증거: 이중·봉인·증인 문서)",
+      "refs": [
+        "2-ne.27.6",
+        "ether.3.21",
+        "ether.4.1",
+        "ether.5.1"
+      ],
+      "status": "draft",
+      "file": "evidence-3.json"
     },
     {
       "id": "knowy-1",
@@ -111,6 +127,62 @@
       ],
       "status": "draft",
       "file": "knowy-6.json"
+    },
+    {
+      "id": "knowy-7",
+      "kind": "knowy",
+      "number": 7,
+      "sourceUrl": "https://scripturecentral.org/knowhy/did-jerusalem-have-walls-around-it",
+      "sourceTitle": "Did Jerusalem Have Walls Around It?",
+      "titleKo": "(예루살렘 주위에는 성벽이 있었는가?)",
+      "refs": [
+        "1-ne.4.4"
+      ],
+      "status": "draft",
+      "file": "knowy-7.json"
+    },
+    {
+      "id": "knowy-8",
+      "kind": "knowy",
+      "number": 8,
+      "sourceUrl": "https://scripturecentral.org/knowhy/were-any-ancient-israelite-women-named-sariah",
+      "sourceTitle": "Were Any Ancient Israelite Women Named Sariah?",
+      "titleKo": "(고대 이스라엘 여성 중 사레이아라는 이름이 있었는가?)",
+      "refs": [
+        "1-ne.2.5",
+        "1-ne.5.1",
+        "1-ne.8.14"
+      ],
+      "status": "draft",
+      "file": "knowy-8.json"
+    },
+    {
+      "id": "knowy-9",
+      "kind": "knowy",
+      "number": 9,
+      "sourceUrl": "https://scripturecentral.org/knowhy/how-could-lehi-offer-sacrifices-outside-of-jerusalem",
+      "sourceTitle": "How Could Lehi Offer Sacrifices Outside of Jerusalem?",
+      "titleKo": "(리하이는 어떻게 예루살렘 밖에서 희생을 드릴 수 있었는가?)",
+      "refs": [
+        "1-ne.7.22",
+        "1-ne.2.6",
+        "1-ne.2.7"
+      ],
+      "status": "draft",
+      "file": "knowy-9.json"
+    },
+    {
+      "id": "knowy-10",
+      "kind": "knowy",
+      "number": 10,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-fruit-is-white",
+      "sourceTitle": "What Fruit is White?",
+      "titleKo": "(어떤 열매가 흰가?)",
+      "refs": [
+        "1-ne.8.11"
+      ],
+      "status": "draft",
+      "file": "knowy-10.json"
     }
   ],
   "targets": [

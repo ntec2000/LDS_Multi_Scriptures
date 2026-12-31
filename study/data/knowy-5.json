@@ -17,7 +17,7 @@
     "reviewedAt": null,
     "reviewer": null,
     "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
-    "note": "번역 초안입니다. 니파이전서 2장 9절에서 10절 인용과 이사야 48장 18절 인용 부분은 교회 공식 한국어 경전 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
   },
   "paragraphs": [
     {
@@ -30,13 +30,13 @@
     {
       "id": "p2",
       "eng": "After serving in World War II, Hugh Nibley began his remarkable career as a professor of ancient languages and scripture at Brigham Young University. As an intelligence officer in the U.S. Army, he had become fascinated with cultures of all kinds, including Arabic and other Middle Eastern societies.",
-      "kor": "제2차 세계대전에서 복무한 뒤, 휴 니블리(Hugh Nibley)는 브리검 영 대학교(Brigham Young University)의 고대 언어와 경전 교수로서 뛰어난 경력을 시작했다. 미 육군 정보장교로 복무하면서 그는 아랍 사회와 그 밖의 중동 사회를 비롯한 온갖 문화에 매료되었다.",
+      "kor": "제2차 세계 대전에 참전한 뒤, 휴 니블리(Hugh Nibley)는 브리검 영 대학교에서 고대 언어와 경전 교수로서 뛰어난 경력을 시작했다. 미 육군 정보 장교로 복무하면서 그는 아랍 사회를 비롯한 중동 사회 등 온갖 문화에 매료되었다.",
       "blockId": "b2"
     },
     {
       "id": "p3",
       "eng": "In 1950, Nibley published a series of articles in the main LDS Church magazine, The Improvement Era. In this series, Hugh compared many points of culture, social customs, and language found in the first forty pages of the Book of Mormon with practices found among the Bedouin tribes of the Middle East.1 Lehi and his family, like the Bedouins, were in the desert. It takes a lot to survive in the Arabian deserts, as Nibley and American military leaders had experienced in their campaigns especially in Egypt and the rest of North Africa.",
-      "kor": "1950년에 니블리는 예수 그리스도 후기 성도 교회의 주요 잡지인 『임프루브먼트 이라(The Improvement Era)』에 일련의 기사를 발표했다. 이 연재에서 휴는 몰몬경 처음 마흔 페이지에서 볼 수 있는 문화와 사회 관습, 언어의 많은 점을 중동 베두인 부족들 사이에서 행해지는 관습과 비교했다.1 리하이와 그의 가족은 베두인들처럼 사막에 있었다. 아라비아 사막에서 살아남으려면 많은 것이 필요했는데, 이는 니블리와 미국 군사 지도자들이 특히 애굽과 북아프리카 나머지 지역에서 벌인 작전에서 경험한 바였다.",
+      "kor": "1950년 니블리는 후기 성도 교회의 주요 잡지인 『임프루브먼트 에라(The Improvement Era)』에 일련의 기사를 발표했다. 이 연재에서 휴는 몰몬경 첫 40쪽에 나오는 문화·사회 관습·언어의 많은 점을 중동 베두인 부족들 사이에서 볼 수 있는 관습과 비교했다.1 리하이와 그의 가족은 베두인처럼 사막에 있었다. 아라비아 사막에서 살아남으려면 많은 것이 필요하며, 이는 니블리와 미군 지휘관들이 특히 애굽과 북아프리카 나머지 지역에서 벌인 작전에서 경험한 바였다.",
       "footnoteRefs": [
         "1"
       ],
@@ -45,13 +45,13 @@
     {
       "id": "p4",
       "eng": "As part of his “Lehi in the Desert” series, Nibley suggested many compelling comparisons between Lehi and the Arabs. He found Lehi’s words and dream images to be at home with the traits and characteristics of the model sheikh of the desert. The importance of dwelling in tents, and the rigors of travel, the problems with baggage and food, avoiding strangers, family dynamics, naming places, and especially the joy at the sight of water were all part of the fabric of the experience of these desert travelers.",
-      "kor": "“사막의 리하이(Lehi in the Desert)” 연재의 일부로, 니블리는 리하이와 아랍인들 사이에 많은 설득력 있는 비교를 제시했다. 그는 리하이의 말과 꿈의 이미지가 사막의 모범적인 셰이크(sheikh)의 특성과 성격에 잘 어울린다는 것을 발견했다. 장막에 거하는 것의 중요성, 여행의 고됨, 짐과 음식 문제, 낯선 사람을 피하는 것, 가족 관계, 장소에 이름 붙이기, 그리고 특히 물을 보았을 때의 기쁨은 모두 이 사막 여행자들의 경험의 일부였다.",
+      "kor": "“사막의 리하이(Lehi in the Desert)” 연재의 일부로, 니블리는 리하이와 아랍인들을 비교하는 설득력 있는 대조를 많이 제시했다. 그는 리하이의 말과 꿈의 이미지가 사막의 모범적인 족장(셰이크)의 특성과 성격에 잘 어울린다고 보았다. 장막에 거하는 것의 중요성, 여행의 고됨, 짐과 음식 문제, 낯선 사람을 피하는 것, 가족 역학, 장소에 이름 붙이기, 그리고 특히 물을 보았을 때의 기쁨은 모두 이 사막 여행자들의 경험의 일부였다.",
       "blockId": "b5"
     },
     {
       "id": "p5",
       "eng": "In a culminating comparison, Nibley the linguist was at his best when he detected and explored distinctive features of early Arabic poetry as practiced by the Bedouin of the Arabian Desert.2 His study identified and described six, later split into seven, commonly occurring components of desert poetry, which were “demanded of the true and authentic poet of the earliest period.”3 These components are described as follows:",
-      "kor": "절정에 이르는 비교에서 언어학자 니블리는 아라비아 사막의 베두인들이 행하던 초기 아랍 시의 독특한 특징을 발견하고 탐구할 때 가장 빛났다.2 그의 연구는 사막 시에 흔히 나타나는 여섯 가지, 나중에 일곱 가지로 나뉜 구성 요소를 확인하고 설명했다. 그것은 “가장 이른 시기의 참되고 진정한 시인에게 요구되는” 것이었다.3 그 구성 요소는 다음과 같이 설명된다.",
+      "kor": "그 절정을 이루는 비교에서 언어학자 니블리는 아라비아 사막의 베두인이 실천하던 초기 아랍 시의 독특한 특징을 발견하고 탐구할 때 가장 빛났다.2 그의 연구는 사막 시에 흔히 나타나는 여섯 가지, 나중에 일곱 가지로 나뉜 구성 요소를 확인하고 기술했는데, 이는 “가장 이른 시기의 참되고 진정한 시인에게 요구되는” 것이었다.3 그 구성 요소는 다음과 같이 기술된다.",
       "footnoteRefs": [
         "2",
         "3"
@@ -61,49 +61,49 @@
     {
       "id": "p6",
       "eng": "They are Brunnen[lieder] or Quellenlieder, as the Germans call them, meaning songs inspired by the sight of water gushing from a spring or running down a valley.",
-      "kor": "그것은 독일인들이 부르는 브루넨[리더](Brunnen[lieder]) 또는 크벨렌리더(Quellenlieder), 곧 샘에서 솟아오르거나 골짜기를 따라 흐르는 물을 보고 영감을 받아 부르는 노래이다.",
+      "kor": "그것들은 독일인들이 부르는 브루넨[리더](Brunnen[lieder]) 또는 크벨렌리더(Quellenlieder), 곧 샘에서 솟아나거나 골짜기를 흘러내리는 물을 보는 데서 영감을 받은 노래이다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p7",
       "eng": "They are addressed to one or (usually) two traveling companions.",
-      "kor": "그것은 한 명 또는 (보통) 두 명의 여행 동반자에게 건네는 말이다.",
+      "kor": "그것들은 한 명 또는 (보통) 두 명의 여행 동반자에게 말을 건넨다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p8",
       "eng": "They praise the beauty and excellence of the scene, calling it to the attention of the hearer as an object lesson.",
-      "kor": "그것은 풍경의 아름다움과 뛰어남을 찬양하며, 실물 교훈으로 듣는 사람의 주의를 그 풍경으로 이끈다.",
+      "kor": "그것들은 장면의 아름다움과 뛰어남을 찬양하며, 실물 교훈으로 듣는 이의 주의를 그 장면으로 이끈다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p9",
       "eng": "The hearer is urged to be like the thing he beholds.",
-      "kor": "듣는 사람은 자기가 보는 것과 같이 되도록 권유받는다.",
+      "kor": "듣는 이는 자기가 보는 것과 같이 되도록 권유받는다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p10",
       "eng": "The poems are recited extempore or on the spot and with great feeling.",
-      "kor": "그 시는 즉석에서, 또는 그 자리에서 큰 감정을 담아 읊어진다.",
+      "kor": "시는 즉흥적으로, 곧 그 자리에서 큰 감정을 담아 낭송된다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p11",
       "eng": "They are very short, each couplet being a complete poem in itself.",
-      "kor": "그것은 매우 짧으며, 각 대구(對句)가 그 자체로 완전한 시이다.",
+      "kor": "그것들은 매우 짧으며, 각 대구(對句)가 그 자체로 완전한 시이다.",
       "listItem": true,
       "blockId": "b7"
     },
     {
       "id": "p12",
       "eng": "One verse must be followed by its “brother,” making a perfectly matched pair.4",
-      "kor": "한 절 뒤에는 그 “형제”가 따라야 하며, 완벽하게 짝을 이룬다.4",
+      "kor": "한 절 뒤에는 그 “형제”가 따라와 완벽하게 짝을 이룬 한 쌍을 만든다.4",
       "listItem": true,
       "blockId": "b7",
       "footnoteRefs": [
@@ -113,7 +113,7 @@
     {
       "id": "p13",
       "eng": "All of these seven components are beautifully and exquisitely met by Lehi’s poetic exhortations to his two oldest sons, Laman and Lemuel in 1 Nephi 2:9–10, which reads:",
-      "kor": "이 일곱 가지 구성 요소는 모두 니파이전서 2장 9절에서 10절에 나오는, 리하이가 두 큰아들 레이맨과 레뮤엘에게 한 시적인 권고에서 아름답고 절묘하게 충족된다. 그 내용은 이러하다.",
+      "kor": "이 일곱 가지 구성 요소는 니파이일서 2장 9절에서 10절에서 리하이가 두 큰아들 레이맨과 레뮤엘에게 한 시적인 권고에서 아름답고 절묘하게 충족되는데, 그 내용은 이러하다.",
       "links": [
         {
           "text": "1 Nephi 2:9–10",
@@ -126,33 +126,32 @@
     {
       "id": "p14",
       "eng": "And when my father saw that the waters of the river emptied into the fountain of the Red Sea, he spake unto Laman, saying, “O that thou mightest be like unto this river, continually running into the fountain of all righteousness!” And he also spake unto Lemuel, “O that thou mightest be like unto this valley, firm and steadfast and immovable in keeping the commandments of the Lord!”5",
-      "kor": "또 나의 부친은 강물이 홍해의 근원으로 흘러 들어감을 보시고는 레이맨에게 말씀하여 이르시기를, 오 네가 이 강을 닮아서 끊임없이 모든 의의 근원으로 흘러들기를 바라노라 하셨느니라. 또 그는 레뮤엘에게도 말씀하시기를, 오 네가 이 골짜기를 닮아서 굳건하고 변하지 않으며, 흔들림 없이 주의 계명을 지키기를 바라노라 하셨느니라.5",
+      "kor": "내 부친께서 강물이 홍해의 샘으로 흘러드는 것을 보시고 레이맨에게 말씀하여 이르시기를, “오 네가 이 강과 같이 되어, 끊임없이 모든 의의 샘으로 흘러들기를 바라노라” 하셨고, 또 레뮤엘에게 말씀하여 이르시기를, “오 네가 이 골짜기와 같이 되어, 주의 계명을 지키는 데 굳건하고 확고하며 움직이지 않기를 바라노라” 하셨느니라.5",
       "quote": true,
       "footnoteRefs": [
         "5"
       ],
       "blockId": "b9",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이전서 2장 9절에서 10절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
-      "quoteRef": "1-ne.2.9-10"
+      "quoteNote": "경전 인용은 교회 공식 한국어 본문(니파이일서 2장 9절에서 10절, 이사야 48장 18절) 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "id": "p15",
       "eng": "Here, Lehi: (1) sees that the river running through the valley empties into the sea, (2) addresses two of his sons traveling with him, (3) makes the majesty of the scene an object lesson for them, (4) urges them to be like the river and valley, (5) appears to give the poetic advice on the spot, (6) each verse is concise and can stand as complete on its own, and (7) pairs together two perfectly balanced couplets, directed at brothers, no less. Thus, Lehi’s poetry shares all seven features with Arabic poetry noted by Nibley.",
-      "kor": "여기서 리하이는 (1) 골짜기를 흐르는 강이 바다로 흘러 들어감을 보고, (2) 자기와 함께 여행하는 두 아들에게 말하며, (3) 그 풍경의 장엄함을 그들을 위한 실물 교훈으로 삼고, (4) 그 강과 골짜기처럼 되라고 권하며, (5) 그 자리에서 시적인 조언을 하는 것으로 보이고, (6) 각 절은 간결하여 그 자체로 완전할 수 있으며, (7) 형제들을 향한, 그야말로 완벽하게 균형 잡힌 두 대구를 짝짓는다. 이처럼 리하이의 시는 니블리가 지적한 아랍 시의 일곱 가지 특징을 모두 공유한다.",
+      "kor": "여기서 리하이는 (1) 골짜기를 흐르는 강이 바다로 흘러드는 것을 보고, (2) 함께 여행하는 두 아들에게 말을 건네며, (3) 장면의 장엄함을 그들을 위한 실물 교훈으로 삼고, (4) 그들이 강과 골짜기같이 되도록 권유하며, (5) 그 자리에서 시적인 조언을 하는 것으로 보이고, (6) 각 절이 간결하여 그 자체로 완전하게 설 수 있으며, (7) 완벽하게 균형 잡힌 두 대구를 짝짓는데, 그것도 형제들을 향한 것이다. 이처럼 리하이의 시는 니블리가 주목한 아랍 시의 일곱 가지 특징을 모두 공유한다.",
       "blockId": "b10"
     },
     {
       "id": "p16",
       "eng": "The Why",
-      "kor": "✅이유 (Why)",
+      "kor": "✅그 이유 (Why)",
       "heading": true,
       "blockId": "b11"
     },
     {
       "id": "p17",
       "eng": "When he first published his study in 1950, Nibley marveled, “There is no more surprising or impressive evidence for the genuineness of the Book of Mormon than the eloquent little verses … which Lehi on one occasion addressed to his wayward sons.”6",
-      "kor": "1950년에 처음 자기 연구를 발표했을 때 니블리는 이렇게 감탄했다. “리하이가 어느 날 자기 방황하는 아들들에게 건넨 그 웅변적인 작은 절들보다 몰몬경의 진정성에 대한 더 놀랍고 인상적인 증거는 없다.”6",
+      "kor": "1950년 처음 연구를 발표했을 때 니블리는 경탄했다. “몰몬경의 진정성에 대해, 리하이가 어느 기회에 그의 길 잃은 아들들에게 건넨 우아한 작은 절들만큼 놀랍거나 인상적인 증거는 없다.”6",
       "footnoteRefs": [
         "6"
       ],
@@ -161,7 +160,7 @@
     {
       "id": "p18",
       "eng": "While this initial enthusiastic response was modestly tempered somewhat in later editions,7 Nibley nonetheless remained rightly impressed: “Here we have beyond any doubt all the elements of a situation of which no westerner in 1830 had the remotest conception. Lehi stands before us as something of a poet, as well as a great prophet and leader, and that is as it should be.”8",
-      "kor": "이 처음의 열정적인 반응은 후대 판본에서 다소 누그러졌지만,7 니블리는 여전히 당연히 깊은 인상을 받았다. “여기에는 1830년의 어떤 서양인도 전혀 상상하지 못했던 상황의 모든 요소가 의심의 여지 없이 있다. 리하이는 우리 앞에 시인인 동시에 위대한 선지자이자 지도자로 서 있으며, 마땅히 그래야 한다.”8",
+      "kor": "이 처음의 열정적인 반응은 후기 판본에서 다소 누그러졌으나,7 니블리는 여전히 정당하게 감명받은 상태로 남아 있었다. “여기에는 의심할 여지 없이, 1830년의 어떤 서양인도 조금도 상상하지 못했던 상황의 모든 요소가 있다. 리하이는 우리 앞에 일종의 시인인 동시에 위대한 선지자요 지도자로 서 있으며, 마땅히 그래야 한다.”8",
       "footnoteRefs": [
         "7",
         "8"
@@ -171,7 +170,7 @@
     {
       "id": "p19",
       "eng": "Nibley concluded: “It would have been quite as impossible for the most learned man alive in 1830 to have written the book as it was for Joseph Smith.”9",
-      "kor": "니블리는 이렇게 결론지었다. “1830년에 살아 있던 가장 학식 있는 사람에게도 그 책을 쓰는 것은 조셉 스미스에게 그랬던 것과 마찬가지로 전혀 불가능했을 것이다.”9",
+      "kor": "니블리는 결론지었다. “1830년에 살아 있던 가장 학식 있는 사람이 그 책을 쓰는 것은 조셉 스미스가 쓰는 것만큼이나 불가능했을 것이다.”9",
       "footnoteRefs": [
         "9"
       ],
@@ -180,22 +179,21 @@
     {
       "id": "p20",
       "eng": "While the available Arabic poetry studied by Nibley comes from a later time period and has several other features not found in the Book of Mormon, the shared attributes between Lehi's words and the prevailing practices among the Bedouins may point to a common geographic background, if not to a connected literary origin.",
-      "kor": "니블리가 연구한, 이용할 수 있는 아랍 시는 더 늦은 시기의 것이고 몰몬경에는 없는 다른 특징도 여럿 있지만, 리하이의 말과 베두인들 사이에 널리 퍼진 관습이 공유하는 속성은 연결된 문학적 기원은 아니더라도 공통의 지리적 배경을 가리킬 수 있다.",
+      "kor": "니블리가 연구한, 이용할 수 있는 아랍 시는 더 늦은 시기의 것이며 몰몬경에서 볼 수 없는 다른 특징도 여럿 지니고 있지만, 리하이의 말과 베두인들 사이에 널리 퍼진 관습이 공유하는 속성은, 연결된 문학적 기원은 아닐지라도 공통의 지리적 배경을 가리킬 수 있다.",
       "blockId": "b16"
     },
     {
       "id": "p21",
       "eng": "Moreover, it should not go unnoticed here that Lehi may have also been drawing upon his knowledge, as a prophet, of the words of Isaiah. In Isaiah 48:18, the Redeemer of Israel cries out: “O that thou hadst hearkened to my commandments—then had thy peace been as a river, and thy righteousness as the waves of the sea.” Lehi, seeing the valley with its safe walls and small river running into the Red Sea, where he and his family had taken shelter, prophetically and poetically pleaded with his eldest sons that they might keep the commandments, firmly and continually.",
-      "kor": "더욱이 여기서 간과해서는 안 될 것은, 리하이가 선지자로서 이사야의 말씀에 대한 자기 지식을 활용했을 수도 있다는 점이다. 이사야 48장 18절에서 이스라엘의 구속주는 이렇게 외친다. “네가 나의 명령에 주의하였더라면 네 평강이 강과 같았겠고 네 공의가 바다 물결 같았을 것이며.” 리하이는 안전한 벽과 홍해로 흘러 들어가는 작은 강이 있는 골짜기, 곧 자기와 가족이 피신한 곳을 보면서, 큰아들들에게 계명을 굳건하고 끊임없이 지키라고 예언자답고 시적으로 간청했다.",
+      "kor": "게다가 여기서 간과해서는 안 될 것은, 리하이가 선지자로서 이사야의 말씀에 대한 자신의 지식도 활용했을 수 있다는 점이다. 이사야 48장 18절에서 이스라엘의 구속주는 외친다. “슬프다 네가 나의 명령을 듣지 아니하였도다 만일 들었더면 네 평강이 강과 같았겠고 네 의가 바다 물결 같았을 것이며.” 안전한 벽과 홍해로 흘러드는 작은 강이 있는 골짜기, 곧 그와 그의 가족이 피신했던 곳을 보면서, 리하이는 선지자답고 시적으로 그의 큰아들들에게 계명을 굳건하고 끊임없이 지키기를 간청했다.",
       "blockId": "b17",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 이사야 48장 18절의 교회 공식 한국어 본문을 그대로 가져왔습니다.",
-      "quoteRef": "isa.48.18"
+      "quoteNote": "경전 인용은 교회 공식 한국어 본문(니파이일서 2장 9절에서 10절, 이사야 48장 18절) 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "id": "p22",
       "eng": "The fact that Lehi inverts Isaiah’s order of commandments//righteousness to righteousness//commandments might indicate that Lehi was consciously alluding to this passage in Isaiah.10 This suggestion may be supported by the fact that this passage from Isaiah is quoted by Nephi toward the end of 1 Nephi, in 1 Nephi 20:18.",
-      "kor": "리하이가 이사야의 계명//공의 순서를 공의//계명으로 뒤집은 사실은 리하이가 이사야의 이 구절을 의식적으로 암시하고 있었음을 나타낼 수 있다.10 이 제안은 이사야의 이 구절이 니파이전서 끝부분인 니파이전서 20장 18절에서 니파이에 의해 인용된다는 사실로 뒷받침될 수 있다.",
+      "kor": "리하이가 이사야의 계명//의 순서를 의//계명으로 뒤집었다는 사실은 리하이가 의식적으로 이사야의 이 구절을 암시하고 있었음을 나타낼 수 있다.10 이 제안은 이사야의 이 구절이 니파이일서 끝부분인 니파이일서 20장 18절에서 니파이에 의해 인용된다는 사실로 뒷받침될 수 있다.",
       "links": [
         {
           "text": "1 Nephi 20:18",
@@ -211,7 +209,7 @@
     {
       "id": "p23",
       "eng": "Nibley’s reading of Lehi’s poetry, together with an appreciation of Lehi’s Israelite and parental sensitivities, offers several reasons to see the text in 1 Nephi 2:9–10 as beautifully and evocatively crafted, perfectly suitable to the personal situation of Lehi and his family, yielding a marvelously inspiring scripture.",
-      "kor": "리하이의 시에 대한 니블리의 해석은 리하이의 이스라엘인으로서의 감수성과 부모로서의 감수성에 대한 이해와 함께, 니파이전서 2장 9절에서 10절의 본문을 아름답고 감동적으로 만들어졌으며 리하이와 그 가족의 개인적 상황에 완벽하게 맞고, 놀라울 만큼 영감을 주는 경전이 되게 하는 것으로 볼 여러 이유를 제공한다.",
+      "kor": "니블리가 리하이의 시를 읽은 방식은, 리하이의 이스라엘인다운 감수성과 부모로서의 감수성에 대한 이해와 함께, 니파이일서 2장 9절에서 10절의 본문을 아름답고 감동적으로 빚어진 것으로, 리하이와 그의 가족의 개인적 상황에 완벽하게 어울리며, 놀랍도록 영감을 주는 경전이 되는 것으로 볼 여러 이유를 제공한다.",
       "links": [
         {
           "text": "1 Nephi 2:9–10",
@@ -239,7 +237,7 @@
     {
       "type": "paragraph",
       "eng": "After serving in World War II, Hugh Nibley began his remarkable career as a professor of ancient languages and scripture at Brigham Young University. As an intelligence officer in the U.S. Army, he had become fascinated with cultures of all kinds, including Arabic and other Middle Eastern societies.",
-      "kor": "제2차 세계대전에서 복무한 뒤, 휴 니블리(Hugh Nibley)는 브리검 영 대학교(Brigham Young University)의 고대 언어와 경전 교수로서 뛰어난 경력을 시작했다. 미 육군 정보장교로 복무하면서 그는 아랍 사회와 그 밖의 중동 사회를 비롯한 온갖 문화에 매료되었다.",
+      "kor": "제2차 세계 대전에 참전한 뒤, 휴 니블리(Hugh Nibley)는 브리검 영 대학교에서 고대 언어와 경전 교수로서 뛰어난 경력을 시작했다. 미 육군 정보 장교로 복무하면서 그는 아랍 사회를 비롯한 중동 사회 등 온갖 문화에 매료되었다.",
       "hash": "2605ba5119858891",
       "segments": [
         {
@@ -252,7 +250,7 @@
     {
       "type": "paragraph",
       "eng": "In 1950, Nibley published a series of articles in the main LDS Church magazine, The Improvement Era. In this series, Hugh compared many points of culture, social customs, and language found in the first forty pages of the Book of Mormon with practices found among the Bedouin tribes of the Middle East.1 Lehi and his family, like the Bedouins, were in the desert. It takes a lot to survive in the Arabian deserts, as Nibley and American military leaders had experienced in their campaigns especially in Egypt and the rest of North Africa.",
-      "kor": "1950년에 니블리는 예수 그리스도 후기 성도 교회의 주요 잡지인 『임프루브먼트 이라(The Improvement Era)』에 일련의 기사를 발표했다. 이 연재에서 휴는 몰몬경 처음 마흔 페이지에서 볼 수 있는 문화와 사회 관습, 언어의 많은 점을 중동 베두인 부족들 사이에서 행해지는 관습과 비교했다.1 리하이와 그의 가족은 베두인들처럼 사막에 있었다. 아라비아 사막에서 살아남으려면 많은 것이 필요했는데, 이는 니블리와 미국 군사 지도자들이 특히 애굽과 북아프리카 나머지 지역에서 벌인 작전에서 경험한 바였다.",
+      "kor": "1950년 니블리는 후기 성도 교회의 주요 잡지인 『임프루브먼트 에라(The Improvement Era)』에 일련의 기사를 발표했다. 이 연재에서 휴는 몰몬경 첫 40쪽에 나오는 문화·사회 관습·언어의 많은 점을 중동 베두인 부족들 사이에서 볼 수 있는 관습과 비교했다.1 리하이와 그의 가족은 베두인처럼 사막에 있었다. 아라비아 사막에서 살아남으려면 많은 것이 필요하며, 이는 니블리와 미군 지휘관들이 특히 애굽과 북아프리카 나머지 지역에서 벌인 작전에서 경험한 바였다.",
       "hash": "9ed94e21ff4c1277",
       "segments": [
         {
@@ -287,7 +285,7 @@
       "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_5_did_lehi_know_poetry_arabian_nibley_78326127db/kw_5_did_lehi_know_poetry_arabian_nibley_78326127db.jpg",
       "alt": {
         "eng": "Hugh Nibley",
-        "kor": "휴 니블리(Hugh Nibley)"
+        "kor": "휴 니블리"
       },
       "caption": {
         "eng": "",
@@ -302,7 +300,7 @@
     {
       "type": "paragraph",
       "eng": "As part of his “Lehi in the Desert” series, Nibley suggested many compelling comparisons between Lehi and the Arabs. He found Lehi’s words and dream images to be at home with the traits and characteristics of the model sheikh of the desert. The importance of dwelling in tents, and the rigors of travel, the problems with baggage and food, avoiding strangers, family dynamics, naming places, and especially the joy at the sight of water were all part of the fabric of the experience of these desert travelers.",
-      "kor": "“사막의 리하이(Lehi in the Desert)” 연재의 일부로, 니블리는 리하이와 아랍인들 사이에 많은 설득력 있는 비교를 제시했다. 그는 리하이의 말과 꿈의 이미지가 사막의 모범적인 셰이크(sheikh)의 특성과 성격에 잘 어울린다는 것을 발견했다. 장막에 거하는 것의 중요성, 여행의 고됨, 짐과 음식 문제, 낯선 사람을 피하는 것, 가족 관계, 장소에 이름 붙이기, 그리고 특히 물을 보았을 때의 기쁨은 모두 이 사막 여행자들의 경험의 일부였다.",
+      "kor": "“사막의 리하이(Lehi in the Desert)” 연재의 일부로, 니블리는 리하이와 아랍인들을 비교하는 설득력 있는 대조를 많이 제시했다. 그는 리하이의 말과 꿈의 이미지가 사막의 모범적인 족장(셰이크)의 특성과 성격에 잘 어울린다고 보았다. 장막에 거하는 것의 중요성, 여행의 고됨, 짐과 음식 문제, 낯선 사람을 피하는 것, 가족 역학, 장소에 이름 붙이기, 그리고 특히 물을 보았을 때의 기쁨은 모두 이 사막 여행자들의 경험의 일부였다.",
       "hash": "312b6a5df16c98aa",
       "segments": [
         {
@@ -323,7 +321,7 @@
     {
       "type": "paragraph",
       "eng": "In a culminating comparison, Nibley the linguist was at his best when he detected and explored distinctive features of early Arabic poetry as practiced by the Bedouin of the Arabian Desert.2 His study identified and described six, later split into seven, commonly occurring components of desert poetry, which were “demanded of the true and authentic poet of the earliest period.”3 These components are described as follows:",
-      "kor": "절정에 이르는 비교에서 언어학자 니블리는 아라비아 사막의 베두인들이 행하던 초기 아랍 시의 독특한 특징을 발견하고 탐구할 때 가장 빛났다.2 그의 연구는 사막 시에 흔히 나타나는 여섯 가지, 나중에 일곱 가지로 나뉜 구성 요소를 확인하고 설명했다. 그것은 “가장 이른 시기의 참되고 진정한 시인에게 요구되는” 것이었다.3 그 구성 요소는 다음과 같이 설명된다.",
+      "kor": "그 절정을 이루는 비교에서 언어학자 니블리는 아라비아 사막의 베두인이 실천하던 초기 아랍 시의 독특한 특징을 발견하고 탐구할 때 가장 빛났다.2 그의 연구는 사막 시에 흔히 나타나는 여섯 가지, 나중에 일곱 가지로 나뉜 구성 요소를 확인하고 기술했는데, 이는 “가장 이른 시기의 참되고 진정한 시인에게 요구되는” 것이었다.3 그 구성 요소는 다음과 같이 기술된다.",
       "hash": "5f4b78bb8548d5c1",
       "segments": [
         {
@@ -361,37 +359,37 @@
       "items": [
         {
           "eng": "They are Brunnen[lieder] or Quellenlieder, as the Germans call them, meaning songs inspired by the sight of water gushing from a spring or running down a valley.",
-          "kor": "그것은 독일인들이 부르는 브루넨[리더](Brunnen[lieder]) 또는 크벨렌리더(Quellenlieder), 곧 샘에서 솟아오르거나 골짜기를 따라 흐르는 물을 보고 영감을 받아 부르는 노래이다.",
+          "kor": "그것들은 독일인들이 부르는 브루넨[리더](Brunnen[lieder]) 또는 크벨렌리더(Quellenlieder), 곧 샘에서 솟아나거나 골짜기를 흘러내리는 물을 보는 데서 영감을 받은 노래이다.",
           "hash": "fcadc271e010246e"
         },
         {
           "eng": "They are addressed to one or (usually) two traveling companions.",
-          "kor": "그것은 한 명 또는 (보통) 두 명의 여행 동반자에게 건네는 말이다.",
+          "kor": "그것들은 한 명 또는 (보통) 두 명의 여행 동반자에게 말을 건넨다.",
           "hash": "c7e338339b34d468"
         },
         {
           "eng": "They praise the beauty and excellence of the scene, calling it to the attention of the hearer as an object lesson.",
-          "kor": "그것은 풍경의 아름다움과 뛰어남을 찬양하며, 실물 교훈으로 듣는 사람의 주의를 그 풍경으로 이끈다.",
+          "kor": "그것들은 장면의 아름다움과 뛰어남을 찬양하며, 실물 교훈으로 듣는 이의 주의를 그 장면으로 이끈다.",
           "hash": "cde9e98279dae874"
         },
         {
           "eng": "The hearer is urged to be like the thing he beholds.",
-          "kor": "듣는 사람은 자기가 보는 것과 같이 되도록 권유받는다.",
+          "kor": "듣는 이는 자기가 보는 것과 같이 되도록 권유받는다.",
           "hash": "41c6413879cc6d62"
         },
         {
           "eng": "The poems are recited extempore or on the spot and with great feeling.",
-          "kor": "그 시는 즉석에서, 또는 그 자리에서 큰 감정을 담아 읊어진다.",
+          "kor": "시는 즉흥적으로, 곧 그 자리에서 큰 감정을 담아 낭송된다.",
           "hash": "5bea4f43a31fa2f3"
         },
         {
           "eng": "They are very short, each couplet being a complete poem in itself.",
-          "kor": "그것은 매우 짧으며, 각 대구(對句)가 그 자체로 완전한 시이다.",
+          "kor": "그것들은 매우 짧으며, 각 대구(對句)가 그 자체로 완전한 시이다.",
           "hash": "5c88ecf75e5b4bbc"
         },
         {
           "eng": "One verse must be followed by its “brother,” making a perfectly matched pair.4",
-          "kor": "한 절 뒤에는 그 “형제”가 따라야 하며, 완벽하게 짝을 이룬다.4",
+          "kor": "한 절 뒤에는 그 “형제”가 따라와 완벽하게 짝을 이룬 한 쌍을 만든다.4",
           "hash": "8b7daa0c224dc4bb",
           "footnoteRefs": [
             "4"
@@ -403,7 +401,7 @@
     {
       "type": "paragraph",
       "eng": "All of these seven components are beautifully and exquisitely met by Lehi’s poetic exhortations to his two oldest sons, Laman and Lemuel in 1 Nephi 2:9–10, which reads:",
-      "kor": "이 일곱 가지 구성 요소는 모두 니파이전서 2장 9절에서 10절에 나오는, 리하이가 두 큰아들 레이맨과 레뮤엘에게 한 시적인 권고에서 아름답고 절묘하게 충족된다. 그 내용은 이러하다.",
+      "kor": "이 일곱 가지 구성 요소는 니파이일서 2장 9절에서 10절에서 리하이가 두 큰아들 레이맨과 레뮤엘에게 한 시적인 권고에서 아름답고 절묘하게 충족되는데, 그 내용은 이러하다.",
       "hash": "e6f310e8cb5d93da",
       "segments": [
         {
@@ -433,7 +431,7 @@
     {
       "type": "quote",
       "eng": "And when my father saw that the waters of the river emptied into the fountain of the Red Sea, he spake unto Laman, saying, “O that thou mightest be like unto this river, continually running into the fountain of all righteousness!” And he also spake unto Lemuel, “O that thou mightest be like unto this valley, firm and steadfast and immovable in keeping the commandments of the Lord!”5",
-      "kor": "또 나의 부친은 강물이 홍해의 근원으로 흘러 들어감을 보시고는 레이맨에게 말씀하여 이르시기를, 오 네가 이 강을 닮아서 끊임없이 모든 의의 근원으로 흘러들기를 바라노라 하셨느니라. 또 그는 레뮤엘에게도 말씀하시기를, 오 네가 이 골짜기를 닮아서 굳건하고 변하지 않으며, 흔들림 없이 주의 계명을 지키기를 바라노라 하셨느니라.5",
+      "kor": "내 부친께서 강물이 홍해의 샘으로 흘러드는 것을 보시고 레이맨에게 말씀하여 이르시기를, “오 네가 이 강과 같이 되어, 끊임없이 모든 의의 샘으로 흘러들기를 바라노라” 하셨고, 또 레뮤엘에게 말씀하여 이르시기를, “오 네가 이 골짜기와 같이 되어, 주의 계명을 지키는 데 굳건하고 확고하며 움직이지 않기를 바라노라” 하셨느니라.5",
       "hash": "34076cec0f49219b",
       "segments": [
         {
@@ -451,12 +449,12 @@
       ],
       "id": "b9",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이전서 2장 9절에서 10절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+      "quoteNote": "경전 인용은 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",
       "eng": "Here, Lehi: (1) sees that the river running through the valley empties into the sea, (2) addresses two of his sons traveling with him, (3) makes the majesty of the scene an object lesson for them, (4) urges them to be like the river and valley, (5) appears to give the poetic advice on the spot, (6) each verse is concise and can stand as complete on its own, and (7) pairs together two perfectly balanced couplets, directed at brothers, no less. Thus, Lehi’s poetry shares all seven features with Arabic poetry noted by Nibley.",
-      "kor": "여기서 리하이는 (1) 골짜기를 흐르는 강이 바다로 흘러 들어감을 보고, (2) 자기와 함께 여행하는 두 아들에게 말하며, (3) 그 풍경의 장엄함을 그들을 위한 실물 교훈으로 삼고, (4) 그 강과 골짜기처럼 되라고 권하며, (5) 그 자리에서 시적인 조언을 하는 것으로 보이고, (6) 각 절은 간결하여 그 자체로 완전할 수 있으며, (7) 형제들을 향한, 그야말로 완벽하게 균형 잡힌 두 대구를 짝짓는다. 이처럼 리하이의 시는 니블리가 지적한 아랍 시의 일곱 가지 특징을 모두 공유한다.",
+      "kor": "여기서 리하이는 (1) 골짜기를 흐르는 강이 바다로 흘러드는 것을 보고, (2) 함께 여행하는 두 아들에게 말을 건네며, (3) 장면의 장엄함을 그들을 위한 실물 교훈으로 삼고, (4) 그들이 강과 골짜기같이 되도록 권유하며, (5) 그 자리에서 시적인 조언을 하는 것으로 보이고, (6) 각 절이 간결하여 그 자체로 완전하게 설 수 있으며, (7) 완벽하게 균형 잡힌 두 대구를 짝짓는데, 그것도 형제들을 향한 것이다. 이처럼 리하이의 시는 니블리가 주목한 아랍 시의 일곱 가지 특징을 모두 공유한다.",
       "hash": "e9b415db991763b0",
       "segments": [
         {
@@ -469,7 +467,7 @@
     {
       "type": "heading",
       "eng": "The Why",
-      "kor": "✅이유 (Why)",
+      "kor": "✅그 이유 (Why)",
       "hash": "1478ddc1f68e1826",
       "segments": [
         {
@@ -499,7 +497,7 @@
     {
       "type": "paragraph",
       "eng": "When he first published his study in 1950, Nibley marveled, “There is no more surprising or impressive evidence for the genuineness of the Book of Mormon than the eloquent little verses … which Lehi on one occasion addressed to his wayward sons.”6",
-      "kor": "1950년에 처음 자기 연구를 발표했을 때 니블리는 이렇게 감탄했다. “리하이가 어느 날 자기 방황하는 아들들에게 건넨 그 웅변적인 작은 절들보다 몰몬경의 진정성에 대한 더 놀랍고 인상적인 증거는 없다.”6",
+      "kor": "1950년 처음 연구를 발표했을 때 니블리는 경탄했다. “몰몬경의 진정성에 대해, 리하이가 어느 기회에 그의 길 잃은 아들들에게 건넨 우아한 작은 절들만큼 놀랍거나 인상적인 증거는 없다.”6",
       "hash": "8ce592fffb0f1fbb",
       "segments": [
         {
@@ -520,7 +518,7 @@
     {
       "type": "paragraph",
       "eng": "While this initial enthusiastic response was modestly tempered somewhat in later editions,7 Nibley nonetheless remained rightly impressed: “Here we have beyond any doubt all the elements of a situation of which no westerner in 1830 had the remotest conception. Lehi stands before us as something of a poet, as well as a great prophet and leader, and that is as it should be.”8",
-      "kor": "이 처음의 열정적인 반응은 후대 판본에서 다소 누그러졌지만,7 니블리는 여전히 당연히 깊은 인상을 받았다. “여기에는 1830년의 어떤 서양인도 전혀 상상하지 못했던 상황의 모든 요소가 의심의 여지 없이 있다. 리하이는 우리 앞에 시인인 동시에 위대한 선지자이자 지도자로 서 있으며, 마땅히 그래야 한다.”8",
+      "kor": "이 처음의 열정적인 반응은 후기 판본에서 다소 누그러졌으나,7 니블리는 여전히 정당하게 감명받은 상태로 남아 있었다. “여기에는 의심할 여지 없이, 1830년의 어떤 서양인도 조금도 상상하지 못했던 상황의 모든 요소가 있다. 리하이는 우리 앞에 일종의 시인인 동시에 위대한 선지자요 지도자로 서 있으며, 마땅히 그래야 한다.”8",
       "hash": "f00f2d08ebf3dca7",
       "segments": [
         {
@@ -551,7 +549,7 @@
     {
       "type": "paragraph",
       "eng": "Nibley concluded: “It would have been quite as impossible for the most learned man alive in 1830 to have written the book as it was for Joseph Smith.”9",
-      "kor": "니블리는 이렇게 결론지었다. “1830년에 살아 있던 가장 학식 있는 사람에게도 그 책을 쓰는 것은 조셉 스미스에게 그랬던 것과 마찬가지로 전혀 불가능했을 것이다.”9",
+      "kor": "니블리는 결론지었다. “1830년에 살아 있던 가장 학식 있는 사람이 그 책을 쓰는 것은 조셉 스미스가 쓰는 것만큼이나 불가능했을 것이다.”9",
       "hash": "43a9bf9c00995509",
       "segments": [
         {
@@ -572,7 +570,7 @@
     {
       "type": "paragraph",
       "eng": "While the available Arabic poetry studied by Nibley comes from a later time period and has several other features not found in the Book of Mormon, the shared attributes between Lehi's words and the prevailing practices among the Bedouins may point to a common geographic background, if not to a connected literary origin.",
-      "kor": "니블리가 연구한, 이용할 수 있는 아랍 시는 더 늦은 시기의 것이고 몰몬경에는 없는 다른 특징도 여럿 있지만, 리하이의 말과 베두인들 사이에 널리 퍼진 관습이 공유하는 속성은 연결된 문학적 기원은 아니더라도 공통의 지리적 배경을 가리킬 수 있다.",
+      "kor": "니블리가 연구한, 이용할 수 있는 아랍 시는 더 늦은 시기의 것이며 몰몬경에서 볼 수 없는 다른 특징도 여럿 지니고 있지만, 리하이의 말과 베두인들 사이에 널리 퍼진 관습이 공유하는 속성은, 연결된 문학적 기원은 아닐지라도 공통의 지리적 배경을 가리킬 수 있다.",
       "hash": "81a9c9dae54f8987",
       "segments": [
         {
@@ -585,7 +583,7 @@
     {
       "type": "paragraph",
       "eng": "Moreover, it should not go unnoticed here that Lehi may have also been drawing upon his knowledge, as a prophet, of the words of Isaiah. In Isaiah 48:18, the Redeemer of Israel cries out: “O that thou hadst hearkened to my commandments—then had thy peace been as a river, and thy righteousness as the waves of the sea.” Lehi, seeing the valley with its safe walls and small river running into the Red Sea, where he and his family had taken shelter, prophetically and poetically pleaded with his eldest sons that they might keep the commandments, firmly and continually.",
-      "kor": "더욱이 여기서 간과해서는 안 될 것은, 리하이가 선지자로서 이사야의 말씀에 대한 자기 지식을 활용했을 수도 있다는 점이다. 이사야 48장 18절에서 이스라엘의 구속주는 이렇게 외친다. “네가 나의 명령에 주의하였더라면 네 평강이 강과 같았겠고 네 공의가 바다 물결 같았을 것이며.” 리하이는 안전한 벽과 홍해로 흘러 들어가는 작은 강이 있는 골짜기, 곧 자기와 가족이 피신한 곳을 보면서, 큰아들들에게 계명을 굳건하고 끊임없이 지키라고 예언자답고 시적으로 간청했다.",
+      "kor": "게다가 여기서 간과해서는 안 될 것은, 리하이가 선지자로서 이사야의 말씀에 대한 자신의 지식도 활용했을 수 있다는 점이다. 이사야 48장 18절에서 이스라엘의 구속주는 외친다. “슬프다 네가 나의 명령을 듣지 아니하였도다 만일 들었더면 네 평강이 강과 같았겠고 네 의가 바다 물결 같았을 것이며.” 안전한 벽과 홍해로 흘러드는 작은 강이 있는 골짜기, 곧 그와 그의 가족이 피신했던 곳을 보면서, 리하이는 선지자답고 시적으로 그의 큰아들들에게 계명을 굳건하고 끊임없이 지키기를 간청했다.",
       "hash": "ee0da531a491303b",
       "segments": [
         {
@@ -595,12 +593,12 @@
       ],
       "id": "b17",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 이사야 48장 18절의 교회 공식 한국어 본문을 그대로 가져왔습니다."
+      "quoteNote": "경전 인용은 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",
       "eng": "The fact that Lehi inverts Isaiah’s order of commandments//righteousness to righteousness//commandments might indicate that Lehi was consciously alluding to this passage in Isaiah.10 This suggestion may be supported by the fact that this passage from Isaiah is quoted by Nephi toward the end of 1 Nephi, in 1 Nephi 20:18.",
-      "kor": "리하이가 이사야의 계명//공의 순서를 공의//계명으로 뒤집은 사실은 리하이가 이사야의 이 구절을 의식적으로 암시하고 있었음을 나타낼 수 있다.10 이 제안은 이사야의 이 구절이 니파이전서 끝부분인 니파이전서 20장 18절에서 니파이에 의해 인용된다는 사실로 뒷받침될 수 있다.",
+      "kor": "리하이가 이사야의 계명//의 순서를 의//계명으로 뒤집었다는 사실은 리하이가 의식적으로 이사야의 이 구절을 암시하고 있었음을 나타낼 수 있다.10 이 제안은 이사야의 이 구절이 니파이일서 끝부분인 니파이일서 20장 18절에서 니파이에 의해 인용된다는 사실로 뒷받침될 수 있다.",
       "hash": "e0b4687adf0ffcc2",
       "segments": [
         {
@@ -642,7 +640,7 @@
     {
       "type": "paragraph",
       "eng": "Nibley’s reading of Lehi’s poetry, together with an appreciation of Lehi’s Israelite and parental sensitivities, offers several reasons to see the text in 1 Nephi 2:9–10 as beautifully and evocatively crafted, perfectly suitable to the personal situation of Lehi and his family, yielding a marvelously inspiring scripture.",
-      "kor": "리하이의 시에 대한 니블리의 해석은 리하이의 이스라엘인으로서의 감수성과 부모로서의 감수성에 대한 이해와 함께, 니파이전서 2장 9절에서 10절의 본문을 아름답고 감동적으로 만들어졌으며 리하이와 그 가족의 개인적 상황에 완벽하게 맞고, 놀라울 만큼 영감을 주는 경전이 되게 하는 것으로 볼 여러 이유를 제공한다.",
+      "kor": "니블리가 리하이의 시를 읽은 방식은, 리하이의 이스라엘인다운 감수성과 부모로서의 감수성에 대한 이해와 함께, 니파이일서 2장 9절에서 10절의 본문을 아름답고 감동적으로 빚어진 것으로, 리하이와 그의 가족의 개인적 상황에 완벽하게 어울리며, 놀랍도록 영감을 주는 경전이 되는 것으로 볼 여러 이유를 제공한다.",
       "hash": "f3f2f3c409bcbe6d",
       "segments": [
         {
@@ -774,7 +772,7 @@
     {
       "type": "paragraph",
       "eng": "Hugh Nibley, Lehi in the Desert/The World of the Jaredites/There Were Jaredites, The Collected Works of Hugh Nibley: Volume 5 (Salt Lake City/Provo, UT: Deseret Book and FARMS, 1988), 84–92.",
-      "kor": "휴 니블리(Hugh Nibley), 『사막의 리하이/야렛인의 세계/야렛인이 있었나니(Lehi in the Desert/The World of the Jaredites/There Were Jaredites)』, 『휴 니블리 전집: 제5권(The Collected Works of Hugh Nibley: Volume 5)』 (솔트레이크시티/프로보, 유타: 데저렛 북 및 FARMS, 1988), 84–92.",
+      "kor": "",
       "hash": "c6f119008395ad02",
       "segments": [
         {
@@ -794,7 +792,7 @@
     {
       "type": "paragraph",
       "eng": "Hugh Nibley, An Approach to the Book of Mormon, The Collected Works of Hugh Nibley: Volume 6 (Salt Lake City/Provo, UT: Deseret Book and FARMS, 1988), 265–277.",
-      "kor": "휴 니블리(Hugh Nibley), 『몰몬경에 대한 접근(An Approach to the Book of Mormon)』, 『휴 니블리 전집: 제6권(The Collected Works of Hugh Nibley: Volume 6)』 (솔트레이크시티/프로보, 유타: 데저렛 북 및 FARMS, 1988), 265–277.",
+      "kor": "",
       "hash": "d9926124ce9626a9",
       "segments": [
         {

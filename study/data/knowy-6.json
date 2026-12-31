@@ -16,7 +16,7 @@
     "reviewedAt": null,
     "reviewer": null,
     "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
-    "note": "번역 초안입니다. 옴나이서 1장 27절 인용 부분은 교회 공식 한국어 경전 본문 표기를 바탕으로 옮겼습니다. 원문의 ālâ 표기 깨짐(āl&acirc;)은 ālâ로 바로잡아 옮겼고 검수 때 확정합니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
+    "note": "번역 초안입니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다."
   },
   "paragraphs": [
     {
@@ -29,13 +29,13 @@
     {
       "id": "p2",
       "eng": "As Nephi describes movements back and forth between Jerusalem and the wilderness, he consistently describes going up while moving toward Jerusalem, and going down while moving away from Jerusalem.",
-      "kor": "니파이는 예루살렘과 광야 사이를 오가는 움직임을 설명하면서, 예루살렘 쪽으로 이동할 때는 일관되게 올라간다고 하고 예루살렘에서 멀어질 때는 내려간다고 설명한다.",
+      "kor": "니파이는 예루살렘과 광야 사이를 오가는 이동을 묘사하면서, 예루살렘 쪽으로 이동할 때는 일관되게 올라간다고 하고 예루살렘에서 멀어질 때는 내려간다고 한다.",
       "blockId": "b2"
     },
     {
       "id": "p3",
       "eng": "Hugh Nibley was among the first to notice this subtle detail. “The Book of Mormon employs the expressions ‘to go down’ and ‘to go up’ exactly as the Hebrews and Egyptians did with reference to the location of Jerusalem.”1",
-      "kor": "휴 니블리(Hugh Nibley)는 이 미묘한 세부 사항을 처음 알아챈 사람들 중 하나였다. “몰몬경은 예루살렘의 위치와 관련하여 히브리인들과 애굽인들이 그랬던 것과 똑같이 ‘내려가다’와 ‘올라가다’라는 표현을 사용한다.”1",
+      "kor": "휴 니블리(Hugh Nibley)는 이 미묘한 세부 사항을 처음 주목한 사람들 가운데 하나였다. “몰몬경은 예루살렘의 위치와 관련하여 히브리인들과 애굽인들이 사용하던 방식 그대로 ‘내려가다’와 ‘올라가다’는 표현을 사용한다.”1",
       "footnoteRefs": [
         "1"
       ],
@@ -44,13 +44,13 @@
     {
       "id": "p4",
       "eng": "Archeologist Jeffrey R. Chadwick elaborated on this point:",
-      "kor": "고고학자 제프리 알 채드윅(Jeffrey R. Chadwick)은 이 점을 더 자세히 설명했다.",
+      "kor": "고고학자 제프리 R. 채드윅(Jeffrey R. Chadwick)은 이 점을 자세히 설명했다.",
       "blockId": "b4"
     },
     {
       "id": "p5",
       "eng": "It is important to remember that in the idiom of Nephi one always went up to come to the Jerusalem region, and one always went down when exiting the Jerusalem region. This is also the Hebrew idiom employed in the Bible, where persons in both the Old and New Testaments typically are said to go down to leave Jerusalem (see, for example, 2 Samuel 5:17; Luke 10:30; and Acts 8:15) and go up to come to Jerusalem (see, for example, 2 Chronicles 2:16 and Matthew 20:18).2",
-      "kor": "니파이의 관용 표현에서는 예루살렘 지역으로 올 때는 언제나 올라갔고, 예루살렘 지역을 나갈 때는 언제나 내려갔다는 것을 기억하는 것이 중요하다. 이는 성경에서 사용된 히브리어 관용 표현이기도 하며, 구약과 신약 모두에서 사람들은 보통 예루살렘을 떠나는 것을 내려간다고 하고(예: 사무엘하 5장 17절, 누가복음 10장 30절, 사도행전 8장 15절 참조), 예루살렘으로 오는 것을 올라간다고 한다(예: 역대하 2장 16절과 마태복음 20장 18절 참조).2",
+      "kor": "니파이의 관용 표현에서는 예루살렘 지역으로 오려면 항상 올라갔고, 예루살렘 지역을 나갈 때는 항상 내려갔다는 점을 기억하는 것이 중요하다. 이는 성경에서 사용된 히브리 관용 표현이기도 하며, 구약과 신약 모두에서 사람들은 보통 예루살렘을 떠날 때 내려간다고 하고(예컨대 사무엘하 5장 17절, 누가복음 10장 30절, 사도행전 8장 15절 참조), 예루살렘으로 올 때 올라간다고 한다(예컨대 역대하 2장 16절과 마태복음 20장 18절 참조).2",
       "quote": true,
       "links": [
         {
@@ -92,13 +92,13 @@
     {
       "id": "p6",
       "eng": "This idiom is the product of the physical surroundings in the region of Jerusalem.",
-      "kor": "이 관용 표현은 예루살렘 지역의 물리적 환경의 산물이다.",
+      "kor": "이 관용 표현은 예루살렘 지역 주변의 물리적 환경의 산물이다.",
       "blockId": "b6"
     },
     {
       "id": "p7",
       "eng": "D. Kelly Ogden, who studied the historical geography of the Bible, explains, “Approaching Jerusalem from any wilderness requires an increase in elevation. All the locative adverbs in the next pages of scripture accurately depict the topography of Judah and the deserts to the south.”3",
-      "kor": "성경의 역사 지리를 연구한 디 켈리 오그든(D. Kelly Ogden)은 이렇게 설명한다. “어느 광야에서든 예루살렘에 접근하려면 고도가 높아져야 한다. 다음 페이지들에 나오는 경전의 모든 위치 부사는 유다와 그 남쪽 사막의 지형을 정확하게 묘사한다.”3",
+      "kor": "성경의 역사 지리를 연구한 D. 켈리 오그던(D. Kelly Ogden)은 이렇게 설명한다. “어느 광야에서든 예루살렘에 접근하려면 고도가 높아져야 한다. 다음 쪽들에 나오는 모든 위치 부사는 유다와 그 남쪽 사막의 지형을 정확하게 묘사한다.”3",
       "footnoteRefs": [
         "3"
       ],
@@ -107,13 +107,13 @@
     {
       "id": "p8",
       "eng": "This reality is made dramatically evident in the contrast in elevation at Jerusalem, which is at approximately 2,500 ft. (754 m.) above sea level, and the Dead Sea, approximately 1,400 ft.( 429 m.) below sea level, which is nearly a 4,000 ft. (1,200 m.) decline in elevation.",
-      "kor": "이 현실은 해수면 위 약 2,500피트(754미터)에 있는 예루살렘의 고도와 해수면 아래 약 1,400피트(429미터)에 있는 사해의 대조에서 극적으로 분명해지며, 이는 거의 4,000피트(1,200미터)의 고도 하락이다.",
+      "kor": "이 현실은 해발 약 2,500피트(754미터)에 있는 예루살렘과 해수면 아래 약 1,400피트(429미터)에 있는 사해의 고도 대비에서 극적으로 드러나는데, 이는 거의 4,000피트(1,200미터)의 고도 하강이다.",
       "blockId": "b9"
     },
     {
       "id": "p9",
       "eng": "The elevation at the tip of the Gulf of Aqaba, the branch of the Red Sea Lehi likely encamped near (see 1 Nephi 2:5–6) is a mere 20 ft. (6 m.) above sea level. As Lehi’s sons traveled back and forth between their camp and Jerusalem, they were literally trekking up to Jerusalem and then back down into the wilderness.",
-      "kor": "리하이가 그 근처에 진을 쳤을 가능성이 큰 홍해의 지류인 아카바만 끝의 고도는 해수면 위 겨우 20피트(6미터)이다(니파이전서 2장 5절에서 6절 참조). 리하이의 아들들이 진영과 예루살렘 사이를 오갈 때, 그들은 말 그대로 예루살렘으로 올라갔다가 광야로 다시 내려왔다.",
+      "kor": "리하이가 그 근처에 진을 쳤을 가능성이 있는 홍해의 지류인 아카바 만 끝의 고도는 해발 불과 20피트(6미터)이다. 리하이의 아들들이 진영과 예루살렘 사이를 오갈 때, 그들은 문자 그대로 예루살렘으로 올라갔다가 다시 광야로 내려온 것이다.",
       "links": [
         {
           "text": "1 Nephi 2:5–6",
@@ -127,38 +127,38 @@
     {
       "id": "p10",
       "eng": "The Why",
-      "kor": "✅이유 (Why)",
+      "kor": "✅그 이유 (Why)",
       "heading": true,
       "blockId": "b11"
     },
     {
       "id": "p11",
       "eng": "In the big picture, this is a minor detail, which is subtle and easy to miss. It is also one that would have been easy to get wrong. It is just the kind of detail that often betrays even the best of forgeries.",
-      "kor": "큰 그림에서 이것은 미묘하고 놓치기 쉬운 작은 세부 사항이다. 그것은 또한 잘못하기 쉬웠을 것이다. 그것은 가장 뛰어난 위조조차 종종 드러내는 바로 그런 종류의 세부 사항이다.",
+      "kor": "큰 그림으로 보면 이는 미묘하고 놓치기 쉬운 작은 세부 사항이다. 또한 틀리기 쉬웠을 세부 사항이기도 하다. 이는 종종 가장 훌륭한 위조품조차 드러나게 하는 바로 그런 종류의 세부 사항이다.",
       "blockId": "b13"
     },
     {
       "id": "p12",
       "eng": "The consistency in how up and down are used in the Book of Mormon tells us that the usage was natural to the author (Nephi) and gently hints that he was personally familiar with the topography of Jerusalem and the surrounding region.",
-      "kor": "몰몬경에서 올라감과 내려감이 사용되는 일관성은 그 용법이 저자(니파이)에게 자연스러웠음을 알려 주며, 그가 예루살렘과 그 주변 지역의 지형에 개인적으로 익숙했음을 은근히 암시한다.",
+      "kor": "몰몬경에서 위와 아래가 사용되는 일관성은 그 용법이 저자(니파이)에게 자연스러웠음을 알려 주며, 그가 예루살렘과 그 주변 지역의 지형에 개인적으로 익숙했음을 은근히 암시한다.",
       "blockId": "b14"
     },
     {
       "id": "p13",
       "eng": "There is also a great deal of meaning in this subtle detail. For ancient Israelites, the elevation of Jerusalem was symbolic of ascending toward heaven. As such, it represented holiness, and was analogous to Mount Sinai, where Moses ascended to meet the Lord.",
-      "kor": "이 미묘한 세부 사항에는 또한 큰 의미가 있다. 고대 이스라엘인들에게 예루살렘의 고도는 하늘을 향해 오르는 것을 상징했다. 그런 점에서 그것은 거룩함을 나타냈고, 모세가 주님을 만나기 위해 올라간 시내 산과 비슷했다.",
+      "kor": "이 미묘한 세부 사항에는 큰 의미도 있다. 고대 이스라엘인들에게 예루살렘의 고도는 하늘을 향해 오르는 것을 상징했다. 그런 점에서 그것은 거룩함을 나타냈으며, 모세가 주를 만나기 위해 올라간 시내 산과 유사했다.",
       "blockId": "b15"
     },
     {
       "id": "p14",
       "eng": "LDS biblical scholar David J. Larsen explains, “The directive for the thrice-yearly pilgrimage commanded the Israelites to ‘go up’ (āl&acirc;)” to Jerusalem. As Larsen explains,",
-      "kor": "후기 성도 성경 학자 데이비드 제이 라슨(David J. Larsen)은 이렇게 설명한다. “연례 세 차례 순례 명령은 이스라엘인들에게 예루살렘으로 ‘올라가라(ālâ)’고 지시했다.” 라슨이 설명하듯이,",
+      "kor": "후기 성도 성경 학자 데이비드 J. 라슨(David J. Larsen)은 이렇게 설명한다. “연중 세 차례의 순례를 명하는 지시는 이스라엘인들에게 예루살렘으로 ‘올라가라(ālâ)’고 했다.” 라슨의 설명에 따르면,",
       "blockId": "b16"
     },
     {
       "id": "p15",
       "eng": "The Hebrew word āl&acirc; appears to be used often as a … term in the Hebrew Bible [the Old Testament] for ascending in procession to sacred places, including going up to the promised land of Israel (i.e., from out of Egypt, e.g., Exodus 3:8, 17) and ascending the holy mountain [Sinai] (e.g., Exodus 19:20).4",
-      "kor": "히브리어 단어 ālâ는 히브리어 성경[구약]에서 거룩한 장소를 향해 행렬로 오르는 것을 나타내는 데 자주 사용되는 것으로 보이며, 약속의 땅으로 올라가는 것(즉 애굽에서 나오는 것, 예: 출애굽기 3장 8절, 17절)과 거룩한 산에 오르는 것(예: 출애굽기 19장 20절)을 포함한다.4",
+      "kor": "히브리어 ālâ는 히브리 성경[구약]에서 거룩한 장소로 행렬을 지어 오르는 것을 나타내는 용어로 자주 사용되는 것으로 보이며, 여기에는 이스라엘의 약속의 땅으로 올라가는 것(즉 애굽에서 나오는 것, 예컨대 출애굽기 3장 8절, 17절)과 거룩한 산[시내]에 오르는 것(예컨대 출애굽기 19장 20절)이 포함된다.4",
       "quote": true,
       "links": [
         {
@@ -182,13 +182,13 @@
     {
       "id": "p16",
       "eng": "With this perspective, Nephi’s repeated journeys up to Jerusalem and then back down into the wilderness take on new meaning. Each ascent back to Jerusalem must have served as a somber reminder that the city they now fled had once been a holy city.",
-      "kor": "이런 관점에서, 예루살렘으로 거듭 올라갔다가 광야로 다시 내려오는 니파이의 여정은 새로운 의미를 갖는다. 예루살렘으로의 각 오름은 그들이 이제 피하고 있는 그 도시가 한때 거룩한 도시였음을 엄숙하게 일깨워 주었음에 틀림없다.",
+      "kor": "이런 관점에서 보면, 니파이가 반복해서 예루살렘으로 올라갔다가 다시 광야로 내려온 여정은 새로운 의미를 지닌다. 예루살렘으로 다시 오르는 매번의 오름은 그들이 이제 도망친 도시가 한때 거룩한 도시였음을 엄숙하게 상기시켜 주었을 것이다.",
       "blockId": "b18"
     },
     {
       "id": "p17",
       "eng": "The use of “up” and “down” in relation to real world elevation has implications for Book of Mormon geography in the New World. For instance, we can know that the land of Zarahemla was at a lower elevation than the land of Nephi (see Omni 1:13, 27–28; Words of Mormon 1:13; Mosiah 7:1, 4, 13). It may also be important for understanding the story of the Zeniff colony.",
-      "kor": "실제 고도와 관련하여 “올라감”과 “내려감”을 사용하는 것은 신세계의 몰몬경 지리에도 함의가 있다. 예를 들어, 제이라헤믈라 땅이 니파이 땅보다 고도가 낮았음을 알 수 있다(옴나이서 1장 13절, 27절에서 28절, 몰몬의 말씀 1장 13절, 모사이야서 7장 1절, 4절, 13절 참조). 그것은 지니프 식민지의 이야기를 이해하는 데에도 중요할 수 있다.",
+      "kor": "실제 고도와 관련하여 “위”와 “아래”를 사용하는 것은 신세계의 몰몬경 지리에도 함의가 있다. 예컨대 우리는 제이라헤믈라 땅이 니파이 땅보다 낮은 고도에 있었음을 알 수 있다(옴나이서 1장 13절, 27절에서 28절, 몰몬의 말씀 1장 13절, 모사이야서 7장 1절, 4절, 13절 참조). 이는 제니프 식민지의 이야기를 이해하는 데도 중요할 수 있다.",
       "links": [
         {
           "text": "Omni 1:13, 27–28",
@@ -214,7 +214,7 @@
     {
       "id": "p18",
       "eng": "After the first Mosiah led the people down to the land of Zarahemla (Omni 1:13), a group returned up to the land of Nephi, because they “were desirous to possess the land of their inheritance” (Omni 1:27). For the Nephites, the land of Nephi, being on higher ground, seemed to be the new holy land, and Zeniff’s people wanted to reclaim it.",
-      "kor": "첫 번째 모사이야가 백성을 제이라헤믈라 땅으로 이끌고 내려간 뒤(옴나이서 1장 13절), 한 무리가 니파이 땅으로 돌아 올라갔는데, 이는 그들이 “그들의 기업의 땅을 소유하기 원하는” 사람이 많았기 때문이다(옴나이서 1장 27절). 니파이인들에게 더 높은 지대에 있는 니파이 땅은 새로운 거룩한 땅처럼 보였고, 지니프의 백성은 그것을 되찾기를 원했다.",
+      "kor": "첫째 모사이야가 백성들을 제이라헤믈라 땅으로 이끌고 내려간 뒤(옴나이서 1장 13절), 한 무리가 니파이 땅으로 다시 올라갔는데, 이는 그들이 “그들의 기업인 땅을 소유하기를 원하였”기 때문이다(옴나이서 1장 27절). 니파이인들에게 더 높은 지대에 있는 니파이 땅은 새로운 거룩한 땅처럼 보였고, 제니프의 백성은 그것을 되찾기를 원했다.",
       "links": [
         {
           "text": "Omni 1:13",
@@ -229,15 +229,12 @@
           "ref": "omni.1.27"
         }
       ],
-      "blockId": "b21",
-      "officialKorean": true,
-      "quoteNote": "인용 부분은 옴나이서 1장 27절의 교회 공식 한국어 본문 표기(“그들의 기업의 땅을 소유하기 원하는”)를 바탕으로 옮겼습니다.",
-      "quoteRef": "omni.1.27"
+      "blockId": "b21"
     },
     {
       "id": "p19",
       "eng": "This may be reflected in the attitude of King Noah’s priests, who quoted Isaiah 52:7–10 (Mosiah 12:21–24), which praises the feet of those “upon the mountains” who “publisheth peace.” They may have seen themselves as fulfilling this prophecy and establishing Zion in the mountains.",
-      "kor": "이는 노아 왕의 제사장들의 태도에 반영되었을 수 있는데, 그들은 이사야 52장 7절에서 10절(모사이야서 12장 21절에서 24절)을 인용했다. 그 구절은 “산을 넘는” 자들의 발이 평화를 공포한다고 칭송한다. 그들은 자기들이 이 예언을 성취하고 산에 시온을 세우고 있다고 여겼을 수 있다.",
+      "kor": "이는 이사야 52장 7절에서 10절(모사이야서 12장 21절에서 24절)을 인용한 노아 왕의 제사들의 태도에 반영되어 있을 수 있는데, 그 구절은 “산들 위에”서 “평화를 공포하는” 자들의 발을 찬양한다. 그들은 자신들이 이 예언을 성취하고 산들 가운데 시온을 세우고 있다고 보았을 수 있다.",
       "links": [
         {
           "text": "Isaiah 52:7–10",
@@ -257,7 +254,7 @@
     {
       "id": "p20",
       "eng": "Details matter, even the seemingly small and insignificant details. These features reinforce that the Book of Mormon is what Joseph claimed it to be, an ancient text originally situated in Jerusalem.",
-      "kor": "세부 사항은 중요하며, 겉보기에 작고 사소한 세부 사항도 마찬가지이다. 이런 특징들은 몰몬경이 조셉이 주장한 대로, 원래 예루살렘에 자리 잡은 고대 본문임을 뒷받침한다.",
+      "kor": "세부 사항은 중요하다. 겉보기에 작고 하찮은 세부 사항조차 그렇다. 이러한 특징들은 몰몬경이 조셉이 주장한 그대로, 원래 예루살렘에 자리 잡은 고대 문헌임을 뒷받침한다.",
       "blockId": "b23"
     }
   ],
@@ -278,7 +275,7 @@
     {
       "type": "paragraph",
       "eng": "As Nephi describes movements back and forth between Jerusalem and the wilderness, he consistently describes going up while moving toward Jerusalem, and going down while moving away from Jerusalem.",
-      "kor": "니파이는 예루살렘과 광야 사이를 오가는 움직임을 설명하면서, 예루살렘 쪽으로 이동할 때는 일관되게 올라간다고 하고 예루살렘에서 멀어질 때는 내려간다고 설명한다.",
+      "kor": "니파이는 예루살렘과 광야 사이를 오가는 이동을 묘사하면서, 예루살렘 쪽으로 이동할 때는 일관되게 올라간다고 하고 예루살렘에서 멀어질 때는 내려간다고 한다.",
       "hash": "995196dc1b8dc84a",
       "segments": [
         {
@@ -307,7 +304,7 @@
     {
       "type": "paragraph",
       "eng": "Hugh Nibley was among the first to notice this subtle detail. “The Book of Mormon employs the expressions ‘to go down’ and ‘to go up’ exactly as the Hebrews and Egyptians did with reference to the location of Jerusalem.”1",
-      "kor": "휴 니블리(Hugh Nibley)는 이 미묘한 세부 사항을 처음 알아챈 사람들 중 하나였다. “몰몬경은 예루살렘의 위치와 관련하여 히브리인들과 애굽인들이 그랬던 것과 똑같이 ‘내려가다’와 ‘올라가다’라는 표현을 사용한다.”1",
+      "kor": "휴 니블리(Hugh Nibley)는 이 미묘한 세부 사항을 처음 주목한 사람들 가운데 하나였다. “몰몬경은 예루살렘의 위치와 관련하여 히브리인들과 애굽인들이 사용하던 방식 그대로 ‘내려가다’와 ‘올라가다’는 표현을 사용한다.”1",
       "hash": "96186a8f18a19cfd",
       "segments": [
         {
@@ -344,7 +341,7 @@
     {
       "type": "paragraph",
       "eng": "Archeologist Jeffrey R. Chadwick elaborated on this point:",
-      "kor": "고고학자 제프리 알 채드윅(Jeffrey R. Chadwick)은 이 점을 더 자세히 설명했다.",
+      "kor": "고고학자 제프리 R. 채드윅(Jeffrey R. Chadwick)은 이 점을 자세히 설명했다.",
       "hash": "99582de33aace2c4",
       "segments": [
         {
@@ -357,7 +354,7 @@
     {
       "type": "quote",
       "eng": "It is important to remember that in the idiom of Nephi one always went up to come to the Jerusalem region, and one always went down when exiting the Jerusalem region. This is also the Hebrew idiom employed in the Bible, where persons in both the Old and New Testaments typically are said to go down to leave Jerusalem (see, for example, 2 Samuel 5:17; Luke 10:30; and Acts 8:15) and go up to come to Jerusalem (see, for example, 2 Chronicles 2:16 and Matthew 20:18).2",
-      "kor": "니파이의 관용 표현에서는 예루살렘 지역으로 올 때는 언제나 올라갔고, 예루살렘 지역을 나갈 때는 언제나 내려갔다는 것을 기억하는 것이 중요하다. 이는 성경에서 사용된 히브리어 관용 표현이기도 하며, 구약과 신약 모두에서 사람들은 보통 예루살렘을 떠나는 것을 내려간다고 하고(예: 사무엘하 5장 17절, 누가복음 10장 30절, 사도행전 8장 15절 참조), 예루살렘으로 오는 것을 올라간다고 한다(예: 역대하 2장 16절과 마태복음 20장 18절 참조).2",
+      "kor": "니파이의 관용 표현에서는 예루살렘 지역으로 오려면 항상 올라갔고, 예루살렘 지역을 나갈 때는 항상 내려갔다는 점을 기억하는 것이 중요하다. 이는 성경에서 사용된 히브리 관용 표현이기도 하며, 구약과 신약 모두에서 사람들은 보통 예루살렘을 떠날 때 내려간다고 하고(예컨대 사무엘하 5장 17절, 누가복음 10장 30절, 사도행전 8장 15절 참조), 예루살렘으로 올 때 올라간다고 한다(예컨대 역대하 2장 16절과 마태복음 20장 18절 참조).2",
       "hash": "ab5f81144fb36aaf",
       "segments": [
         {
@@ -465,7 +462,7 @@
     {
       "type": "paragraph",
       "eng": "This idiom is the product of the physical surroundings in the region of Jerusalem.",
-      "kor": "이 관용 표현은 예루살렘 지역의 물리적 환경의 산물이다.",
+      "kor": "이 관용 표현은 예루살렘 지역 주변의 물리적 환경의 산물이다.",
       "hash": "6f0f145bb856aac4",
       "segments": [
         {
@@ -495,7 +492,7 @@
     {
       "type": "paragraph",
       "eng": "D. Kelly Ogden, who studied the historical geography of the Bible, explains, “Approaching Jerusalem from any wilderness requires an increase in elevation. All the locative adverbs in the next pages of scripture accurately depict the topography of Judah and the deserts to the south.”3",
-      "kor": "성경의 역사 지리를 연구한 디 켈리 오그든(D. Kelly Ogden)은 이렇게 설명한다. “어느 광야에서든 예루살렘에 접근하려면 고도가 높아져야 한다. 다음 페이지들에 나오는 경전의 모든 위치 부사는 유다와 그 남쪽 사막의 지형을 정확하게 묘사한다.”3",
+      "kor": "성경의 역사 지리를 연구한 D. 켈리 오그던(D. Kelly Ogden)은 이렇게 설명한다. “어느 광야에서든 예루살렘에 접근하려면 고도가 높아져야 한다. 다음 쪽들에 나오는 모든 위치 부사는 유다와 그 남쪽 사막의 지형을 정확하게 묘사한다.”3",
       "hash": "933501bf5ef6f95e",
       "segments": [
         {
@@ -516,7 +513,7 @@
     {
       "type": "paragraph",
       "eng": "This reality is made dramatically evident in the contrast in elevation at Jerusalem, which is at approximately 2,500 ft. (754 m.) above sea level, and the Dead Sea, approximately 1,400 ft.( 429 m.) below sea level, which is nearly a 4,000 ft. (1,200 m.) decline in elevation.",
-      "kor": "이 현실은 해수면 위 약 2,500피트(754미터)에 있는 예루살렘의 고도와 해수면 아래 약 1,400피트(429미터)에 있는 사해의 대조에서 극적으로 분명해지며, 이는 거의 4,000피트(1,200미터)의 고도 하락이다.",
+      "kor": "이 현실은 해발 약 2,500피트(754미터)에 있는 예루살렘과 해수면 아래 약 1,400피트(429미터)에 있는 사해의 고도 대비에서 극적으로 드러나는데, 이는 거의 4,000피트(1,200미터)의 고도 하강이다.",
       "hash": "729f89fa746ca5df",
       "segments": [
         {
@@ -529,7 +526,7 @@
     {
       "type": "paragraph",
       "eng": "The elevation at the tip of the Gulf of Aqaba, the branch of the Red Sea Lehi likely encamped near (see 1 Nephi 2:5–6) is a mere 20 ft. (6 m.) above sea level. As Lehi’s sons traveled back and forth between their camp and Jerusalem, they were literally trekking up to Jerusalem and then back down into the wilderness.",
-      "kor": "리하이가 그 근처에 진을 쳤을 가능성이 큰 홍해의 지류인 아카바만 끝의 고도는 해수면 위 겨우 20피트(6미터)이다(니파이전서 2장 5절에서 6절 참조). 리하이의 아들들이 진영과 예루살렘 사이를 오갈 때, 그들은 말 그대로 예루살렘으로 올라갔다가 광야로 다시 내려왔다.",
+      "kor": "리하이가 그 근처에 진을 쳤을 가능성이 있는 홍해의 지류인 아카바 만 끝의 고도는 해발 불과 20피트(6미터)이다. 리하이의 아들들이 진영과 예루살렘 사이를 오갈 때, 그들은 문자 그대로 예루살렘으로 올라갔다가 다시 광야로 내려온 것이다.",
       "hash": "df5f020d6dc7adf4",
       "segments": [
         {
@@ -561,7 +558,7 @@
     {
       "type": "heading",
       "eng": "The Why",
-      "kor": "✅이유 (Why)",
+      "kor": "✅그 이유 (Why)",
       "hash": "1478ddc1f68e1826",
       "segments": [
         {
@@ -591,7 +588,7 @@
     {
       "type": "paragraph",
       "eng": "In the big picture, this is a minor detail, which is subtle and easy to miss. It is also one that would have been easy to get wrong. It is just the kind of detail that often betrays even the best of forgeries.",
-      "kor": "큰 그림에서 이것은 미묘하고 놓치기 쉬운 작은 세부 사항이다. 그것은 또한 잘못하기 쉬웠을 것이다. 그것은 가장 뛰어난 위조조차 종종 드러내는 바로 그런 종류의 세부 사항이다.",
+      "kor": "큰 그림으로 보면 이는 미묘하고 놓치기 쉬운 작은 세부 사항이다. 또한 틀리기 쉬웠을 세부 사항이기도 하다. 이는 종종 가장 훌륭한 위조품조차 드러나게 하는 바로 그런 종류의 세부 사항이다.",
       "hash": "09f0316c9eca058b",
       "segments": [
         {
@@ -604,7 +601,7 @@
     {
       "type": "paragraph",
       "eng": "The consistency in how up and down are used in the Book of Mormon tells us that the usage was natural to the author (Nephi) and gently hints that he was personally familiar with the topography of Jerusalem and the surrounding region.",
-      "kor": "몰몬경에서 올라감과 내려감이 사용되는 일관성은 그 용법이 저자(니파이)에게 자연스러웠음을 알려 주며, 그가 예루살렘과 그 주변 지역의 지형에 개인적으로 익숙했음을 은근히 암시한다.",
+      "kor": "몰몬경에서 위와 아래가 사용되는 일관성은 그 용법이 저자(니파이)에게 자연스러웠음을 알려 주며, 그가 예루살렘과 그 주변 지역의 지형에 개인적으로 익숙했음을 은근히 암시한다.",
       "hash": "df202e497eb1bbd3",
       "segments": [
         {
@@ -633,7 +630,7 @@
     {
       "type": "paragraph",
       "eng": "There is also a great deal of meaning in this subtle detail. For ancient Israelites, the elevation of Jerusalem was symbolic of ascending toward heaven. As such, it represented holiness, and was analogous to Mount Sinai, where Moses ascended to meet the Lord.",
-      "kor": "이 미묘한 세부 사항에는 또한 큰 의미가 있다. 고대 이스라엘인들에게 예루살렘의 고도는 하늘을 향해 오르는 것을 상징했다. 그런 점에서 그것은 거룩함을 나타냈고, 모세가 주님을 만나기 위해 올라간 시내 산과 비슷했다.",
+      "kor": "이 미묘한 세부 사항에는 큰 의미도 있다. 고대 이스라엘인들에게 예루살렘의 고도는 하늘을 향해 오르는 것을 상징했다. 그런 점에서 그것은 거룩함을 나타냈으며, 모세가 주를 만나기 위해 올라간 시내 산과 유사했다.",
       "hash": "2f9f5430e01ad920",
       "segments": [
         {
@@ -646,7 +643,7 @@
     {
       "type": "paragraph",
       "eng": "LDS biblical scholar David J. Larsen explains, “The directive for the thrice-yearly pilgrimage commanded the Israelites to ‘go up’ (āl&acirc;)” to Jerusalem. As Larsen explains,",
-      "kor": "후기 성도 성경 학자 데이비드 제이 라슨(David J. Larsen)은 이렇게 설명한다. “연례 세 차례 순례 명령은 이스라엘인들에게 예루살렘으로 ‘올라가라(ālâ)’고 지시했다.” 라슨이 설명하듯이,",
+      "kor": "후기 성도 성경 학자 데이비드 J. 라슨(David J. Larsen)은 이렇게 설명한다. “연중 세 차례의 순례를 명하는 지시는 이스라엘인들에게 예루살렘으로 ‘올라가라(ālâ)’고 했다.” 라슨의 설명에 따르면,",
       "hash": "4f893249f3a4b1f9",
       "segments": [
         {
@@ -667,7 +664,7 @@
     {
       "type": "quote",
       "eng": "The Hebrew word āl&acirc; appears to be used often as a … term in the Hebrew Bible [the Old Testament] for ascending in procession to sacred places, including going up to the promised land of Israel (i.e., from out of Egypt, e.g., Exodus 3:8, 17) and ascending the holy mountain [Sinai] (e.g., Exodus 19:20).4",
-      "kor": "히브리어 단어 ālâ는 히브리어 성경[구약]에서 거룩한 장소를 향해 행렬로 오르는 것을 나타내는 데 자주 사용되는 것으로 보이며, 약속의 땅으로 올라가는 것(즉 애굽에서 나오는 것, 예: 출애굽기 3장 8절, 17절)과 거룩한 산에 오르는 것(예: 출애굽기 19장 20절)을 포함한다.4",
+      "kor": "히브리어 ālâ는 히브리 성경[구약]에서 거룩한 장소로 행렬을 지어 오르는 것을 나타내는 용어로 자주 사용되는 것으로 보이며, 여기에는 이스라엘의 약속의 땅으로 올라가는 것(즉 애굽에서 나오는 것, 예컨대 출애굽기 3장 8절, 17절)과 거룩한 산[시내]에 오르는 것(예컨대 출애굽기 19장 20절)이 포함된다.4",
       "hash": "dc8585b0aaf1e9c8",
       "segments": [
         {
@@ -732,7 +729,7 @@
     {
       "type": "paragraph",
       "eng": "With this perspective, Nephi’s repeated journeys up to Jerusalem and then back down into the wilderness take on new meaning. Each ascent back to Jerusalem must have served as a somber reminder that the city they now fled had once been a holy city.",
-      "kor": "이런 관점에서, 예루살렘으로 거듭 올라갔다가 광야로 다시 내려오는 니파이의 여정은 새로운 의미를 갖는다. 예루살렘으로의 각 오름은 그들이 이제 피하고 있는 그 도시가 한때 거룩한 도시였음을 엄숙하게 일깨워 주었음에 틀림없다.",
+      "kor": "이런 관점에서 보면, 니파이가 반복해서 예루살렘으로 올라갔다가 다시 광야로 내려온 여정은 새로운 의미를 지닌다. 예루살렘으로 다시 오르는 매번의 오름은 그들이 이제 도망친 도시가 한때 거룩한 도시였음을 엄숙하게 상기시켜 주었을 것이다.",
       "hash": "9215e0c9630678aa",
       "segments": [
         {
@@ -762,7 +759,7 @@
     {
       "type": "paragraph",
       "eng": "The use of “up” and “down” in relation to real world elevation has implications for Book of Mormon geography in the New World. For instance, we can know that the land of Zarahemla was at a lower elevation than the land of Nephi (see Omni 1:13, 27–28; Words of Mormon 1:13; Mosiah 7:1, 4, 13). It may also be important for understanding the story of the Zeniff colony.",
-      "kor": "실제 고도와 관련하여 “올라감”과 “내려감”을 사용하는 것은 신세계의 몰몬경 지리에도 함의가 있다. 예를 들어, 제이라헤믈라 땅이 니파이 땅보다 고도가 낮았음을 알 수 있다(옴나이서 1장 13절, 27절에서 28절, 몰몬의 말씀 1장 13절, 모사이야서 7장 1절, 4절, 13절 참조). 그것은 지니프 식민지의 이야기를 이해하는 데에도 중요할 수 있다.",
+      "kor": "실제 고도와 관련하여 “위”와 “아래”를 사용하는 것은 신세계의 몰몬경 지리에도 함의가 있다. 예컨대 우리는 제이라헤믈라 땅이 니파이 땅보다 낮은 고도에 있었음을 알 수 있다(옴나이서 1장 13절, 27절에서 28절, 몰몬의 말씀 1장 13절, 모사이야서 7장 1절, 4절, 13절 참조). 이는 제니프 식민지의 이야기를 이해하는 데도 중요할 수 있다.",
       "hash": "91993c7eb0645663",
       "segments": [
         {
@@ -828,7 +825,7 @@
     {
       "type": "paragraph",
       "eng": "After the first Mosiah led the people down to the land of Zarahemla (Omni 1:13), a group returned up to the land of Nephi, because they “were desirous to possess the land of their inheritance” (Omni 1:27). For the Nephites, the land of Nephi, being on higher ground, seemed to be the new holy land, and Zeniff’s people wanted to reclaim it.",
-      "kor": "첫 번째 모사이야가 백성을 제이라헤믈라 땅으로 이끌고 내려간 뒤(옴나이서 1장 13절), 한 무리가 니파이 땅으로 돌아 올라갔는데, 이는 그들이 “그들의 기업의 땅을 소유하기 원하는” 사람이 많았기 때문이다(옴나이서 1장 27절). 니파이인들에게 더 높은 지대에 있는 니파이 땅은 새로운 거룩한 땅처럼 보였고, 지니프의 백성은 그것을 되찾기를 원했다.",
+      "kor": "첫째 모사이야가 백성들을 제이라헤믈라 땅으로 이끌고 내려간 뒤(옴나이서 1장 13절), 한 무리가 니파이 땅으로 다시 올라갔는데, 이는 그들이 “그들의 기업인 땅을 소유하기를 원하였”기 때문이다(옴나이서 1장 27절). 니파이인들에게 더 높은 지대에 있는 니파이 땅은 새로운 거룩한 땅처럼 보였고, 제니프의 백성은 그것을 되찾기를 원했다.",
       "hash": "1f0b0b3f2f9025e5",
       "segments": [
         {
@@ -888,14 +885,12 @@
           "ref": "omni.1.27"
         }
       ],
-      "id": "b21",
-      "officialKorean": true,
-      "quoteNote": "인용 부분은 옴나이서 1장 27절의 교회 공식 한국어 본문 표기(“그들의 기업의 땅을 소유하기 원하는”)를 바탕으로 옮겼습니다."
+      "id": "b21"
     },
     {
       "type": "paragraph",
       "eng": "This may be reflected in the attitude of King Noah’s priests, who quoted Isaiah 52:7–10 (Mosiah 12:21–24), which praises the feet of those “upon the mountains” who “publisheth peace.” They may have seen themselves as fulfilling this prophecy and establishing Zion in the mountains.",
-      "kor": "이는 노아 왕의 제사장들의 태도에 반영되었을 수 있는데, 그들은 이사야 52장 7절에서 10절(모사이야서 12장 21절에서 24절)을 인용했다. 그 구절은 “산을 넘는” 자들의 발이 평화를 공포한다고 칭송한다. 그들은 자기들이 이 예언을 성취하고 산에 시온을 세우고 있다고 여겼을 수 있다.",
+      "kor": "이는 이사야 52장 7절에서 10절(모사이야서 12장 21절에서 24절)을 인용한 노아 왕의 제사들의 태도에 반영되어 있을 수 있는데, 그 구절은 “산들 위에”서 “평화를 공포하는” 자들의 발을 찬양한다. 그들은 자신들이 이 예언을 성취하고 산들 가운데 시온을 세우고 있다고 보았을 수 있다.",
       "hash": "b02baa25daeedc11",
       "segments": [
         {
@@ -944,7 +939,7 @@
     {
       "type": "paragraph",
       "eng": "Details matter, even the seemingly small and insignificant details. These features reinforce that the Book of Mormon is what Joseph claimed it to be, an ancient text originally situated in Jerusalem.",
-      "kor": "세부 사항은 중요하며, 겉보기에 작고 사소한 세부 사항도 마찬가지이다. 이런 특징들은 몰몬경이 조셉이 주장한 대로, 원래 예루살렘에 자리 잡은 고대 본문임을 뒷받침한다.",
+      "kor": "세부 사항은 중요하다. 겉보기에 작고 하찮은 세부 사항조차 그렇다. 이러한 특징들은 몰몬경이 조셉이 주장한 그대로, 원래 예루살렘에 자리 잡은 고대 문헌임을 뒷받침한다.",
       "hash": "b8e4ac3c00862c10",
       "segments": [
         {
@@ -999,7 +994,7 @@
     {
       "type": "paragraph",
       "eng": "David J. Larsen, “Ascending into the Hill of the Lord: What the Psalms Can Tell Us About the Rituals of the First Temple,” in Ancient Temple Worship: Proceedings of the Expound Symposium 14 May 2011, ed. Matthew B. Brown, Jeffrey M. Bradshaw, Stephen D. Ricks, and John S. Thompson (Orem, UT and Salt Lake City, UT: Interpreter Foundation and Eborn Books, 2014), 171–188.",
-      "kor": "데이비드 제이 라슨(David J. Larsen), “주의 산에 오르기: 시편이 제1성전 의식에 대해 말해 줄 수 있는 것(Ascending into the Hill of the Lord: What the Psalms Can Tell Us About the Rituals of the First Temple)”, 『고대 성전 예배: 2011년 5월 14일 엑스파운드 심포지엄 논문집(Ancient Temple Worship: Proceedings of the Expound Symposium 14 May 2011)』, 편집 매튜 비 브라운(Matthew B. Brown), 제프리 엠 브래드쇼(Jeffrey M. Bradshaw), 스티븐 디 릭스(Stephen D. Ricks), 존 에스 톰슨(John S. Thompson) (오렘, 유타 및 솔트레이크시티, 유타: 인터프리터 재단 및 에본 북스, 2014), 171–188.",
+      "kor": "",
       "hash": "6a914271aef321f5",
       "segments": [
         {
@@ -1028,7 +1023,7 @@
     {
       "type": "paragraph",
       "eng": "Jeffrey R. Chadwick, “Lehi’s House at Jerusalem and the Land of His Inheritance,” in Glimpses of Lehi’s Jerusalem, ed. John W. Welch, David Rolph Seely, and Jo Ann H. Seely (Provo, UT: FARMS, 2004), 81–130.",
-      "kor": "제프리 알 채드윅(Jeffrey R. Chadwick), “예루살렘에 있는 리하이의 집과 그의 기업의 땅(Lehi’s House at Jerusalem and the Land of His Inheritance)”, 『리하이의 예루살렘 엿보기(Glimpses of Lehi’s Jerusalem)』, 편집 존 더블유 웰치(John W. Welch), 데이비드 롤프 실리(David Rolph Seely), 조 앤 에이치 실리(Jo Ann H. Seely) (프로보, 유타: FARMS, 2004), 81–130.",
+      "kor": "",
       "hash": "9b36336c19e88c90",
       "segments": [
         {

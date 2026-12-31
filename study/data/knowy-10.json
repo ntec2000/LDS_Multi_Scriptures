@@ -1,0 +1,865 @@
+{
+  "id": "knowy-10",
+  "kind": "knowy",
+  "number": 10,
+  "sourceUrl": "https://scripturecentral.org/knowhy/what-fruit-is-white",
+  "sourceTitle": "What Fruit is White?",
+  "titleKo": "(어떤 열매가 흰가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.8.11"
+  ],
+  "collectedAt": "2026-12-30",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2026-12-30",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이이전서 8장 11절 인용은 교회 공식 한국어 경전 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 바커·그릭스 등 고유명사 표기는 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "Lehi’s famous vision of the tree of life includes this memorable feature: “And it came to pass that I did go forth and partake of the fruit [of the tree]; and I beheld that it was most sweet, above all that I ever before tasted. Yea, and I beheld that the fruit thereof was white, to exceed all the whiteness that I had ever seen” (1 Nephi 8:11, italics added).",
+      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “이에 이렇게 되었나니 내가 나아가 그 열매를 따먹었으며, 그것이 지극히 달아 내가 전에 맛본 모든 것보다 더함을 보았느니라. 참으로 나는 그 열매가 희어 내가 전에 본 모든 흰 것보다 더 흰 것을 보았느니라”(니파이이전서 8장 11절, 기울임 추가).",
+      "links": [
+        {
+          "text": "1 Nephi 8:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.11"
+        }
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteRef": "1-ne.8.11"
+    },
+    {
+      "id": "p3",
+      "eng": "This detail about the fruit of the Tree of Life, that it was “white, to exceed all the whiteness” finds an interesting parallel in ancient Judeo-Christian belief. In a 2005 presentation, Margaret Barker, a non-Mormon biblical scholar, asked the question, “Do the revelations to Joseph Smith fit in that context, the reign of King Zedekiah . . . [who] was installed as king in Jerusalem in 597 [BC]?”1 She then offered a number of examples that, in her mind, affirm “the revelation of history [in the Book of Mormon] to Joseph Smith is not out of character” with the world of the ancient Near East.2",
+      "kor": "생명나무 열매가 “희어 모든 흰 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 몰몬교도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 기원전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "One example offered by Barker is the depiction of the white fruit in Lehi’s vision, which finds parallels in ancient Jewish and Christian beliefs. The early Christian (Gnostic) treatise titled On the Origin of the World includes a description of paradise (the Garden of Eden) and the Tree of Life.",
+      "kor": "바커가 제시한 한 사례는 리하이 시현의 흰 열매 묘사로, 이는 고대 유대 및 기독교 신앙에서 평행을 이룬다. 초기 기독교(영지주의) 논문 『세상의 기원에 관하여(On the Origin of the World)』에는 낙원(에덴동산)과 생명나무에 대한 묘사가 들어 있다.",
+      "links": [
+        {
+          "text": "On the Origin of the World",
+          "url": "http://gnosis.org/naghamm/origin.html",
+          "kind": "external"
+        }
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "“The tree of life looks like the sun, and its branches are lovely,” the text reads. “Its leaves are like the leaves of cypress, its fruit is like a cluster of white grapes, and its height reaches the sky.”3 This finds a parallel in the non-canonical Jewish text 1 Enoch, which describes the fragrant “tree of wisdom” as containing clusters of grapes (1 Enoch 32:4–6).",
+      "kor": "“생명나무는 태양처럼 보이고 그 가지는 사랑스럽다”고 그 본문은 말한다. “그 잎은 측백나무 잎 같고, 그 열매는 흰 포도 송이 같으며, 그 높이는 하늘에 닿는다.”3 이는 정경이 아닌 유대 본문 에녹 1서와 평행을 이루는데, 그 책은 향기로운 “지혜의 나무”에 포도 송이가 달려 있다고 묘사한다(에녹 1서 32장 4절에서 6절).",
+      "links": [
+        {
+          "text": "1 Enoch 32:4–6",
+          "url": "http://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+          "kind": "external"
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "Along similar lines, C. Wilfred Griggs has drawn attention to the tree of paradise being a white (or possibly shining) cypress tree in ancient Greek religion.4",
+      "kor": "비슷한 맥락에서 시 윌프레드 그릭스(C. Wilfred Griggs)는 낙원의 나무가 고대 그리스 종교에서 흰(또는 빛나는) 측백나무였다는 점에 주의를 환기했다.4",
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "Barker mentions that she was unaware of other ancient sources describing the fruit as being white until she encountered the Book of Mormon. “Imagine my surprise,” Barker exclaimed, “when I read the account of Lehi’s vision of the tree whose white fruit made one happy (1 Nephi 11:4–23).” Barker concluded, “This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”5",
+      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 기원전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
+      "links": [
+        {
+          "text": "1 Nephi 11:4–23",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.4-23?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.4"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Scholars in and outside of the Mormon faith are starting to recognize the fact that the Book of Mormon contains many teachings and symbols in harmony with early Judeo-Christian and other ancient Mediterranean beliefs. These teachings can be found embedded in the text’s narrative and theology.6 One such religious idea linked the color white to holiness and sacredness.",
+      "kor": "몰몬 신앙 안팎의 학자들은 몰몬경에 초기 유대-기독교 및 기타 고대 지중해 신앙과 조화를 이루는 가르침과 상징이 많이 들어 있음을 인식하기 시작하고 있다. 이러한 가르침은 본문의 이야기와 신학 속에 녹아 있는 것을 볼 수 있다.6 그런 종교적 관념 중 하나는 흰색을 거룩함과 신성함과 연결했다.",
+      "footnoteRefs": [
+        "6"
+      ],
+      "blockId": "b11"
+    },
+    {
+      "id": "p10",
+      "eng": "The Israelite High Priest, for instance, was clothed in white linen as a sign of his holy calling (Leviticus 16:4, 32), and white linen was worn by heavenly beings (angels and the redeemed saints) in John’s revelation (Revelation 3:5, 18; 4:4; 6:11; 7:9, 13; 15:6; 19:8). The Book of Mormon’s description of white fruit adorning the Tree of Life may therefore be seen as a symbol of something holy and sacred that should be freely picked and gladly eaten by all people who seek righteousness and eternal life.",
+      "kor": "예를 들어 이스라엘 대제사장은 거룩한 부름의 표시로 흰 세마포 옷을 입었고(레위기 16장 4절, 32절), 흰 세마포는 요한의 계시에서 하늘 존재들(천사들과 구속받은 성도들)이 입었다(요한계시록 3장 5절, 18절, 4장 4절, 6장 11절, 7장 9절, 13절, 15장 6절, 19장 8절). 따라서 생명나무를 장식하는 흰 열매에 대한 몰몬경의 묘사는, 의로움과 영생을 구하는 모든 사람이 자유롭게 따서 기쁘게 먹어야 할 거룩하고 신성한 어떤 것의 상징으로 볼 수 있다.",
+      "links": [
+        {
+          "text": "Leviticus 16:4, 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/lev/16.4,32?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "lev.16.4"
+        },
+        {
+          "text": "Revelation 3:5, 18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3.5,18?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "rev.3.5"
+        },
+        {
+          "text": "4:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/4.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "rev.4.4"
+        },
+        {
+          "text": "6:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/6.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "rev.6.11"
+        },
+        {
+          "text": "7:9, 13",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/7.9,13?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "rev.7.9"
+        },
+        {
+          "text": "15:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "rev.15.6"
+        },
+        {
+          "text": "19:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/19.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "rev.19.8"
+        }
+      ],
+      "blockId": "b12"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Lehi’s famous vision of the tree of life includes this memorable feature: “And it came to pass that I did go forth and partake of the fruit [of the tree]; and I beheld that it was most sweet, above all that I ever before tasted. Yea, and I beheld that the fruit thereof was white, to exceed all the whiteness that I had ever seen” (1 Nephi 8:11, italics added).",
+      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “이에 이렇게 되었나니 내가 나아가 그 열매를 따먹었으며, 그것이 지극히 달아 내가 전에 맛본 모든 것보다 더함을 보았느니라. 참으로 나는 그 열매가 희어 내가 전에 본 모든 흰 것보다 더 흰 것을 보았느니라”(니파이이전서 8장 11절, 기울임 추가).",
+      "hash": "db827d0da3759491",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lehi’s famous vision of the tree of life includes this memorable feature: “And it came to pass that I did go forth and partake of the fruit [of the tree]; and I beheld that it was most sweet, above all that I ever before tasted. Yea, and I beheld that the fruit thereof was "
+        },
+        {
+          "type": "emphasis",
+          "text": "white"
+        },
+        {
+          "type": "text",
+          "text": ", to exceed all the whiteness that I had ever seen” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 8:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.11"
+        },
+        {
+          "type": "text",
+          "text": ", italics added)."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 8:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.11"
+        }
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "This detail about the fruit of the Tree of Life, that it was “white, to exceed all the whiteness” finds an interesting parallel in ancient Judeo-Christian belief. In a 2005 presentation, Margaret Barker, a non-Mormon biblical scholar, asked the question, “Do the revelations to Joseph Smith fit in that context, the reign of King Zedekiah . . . [who] was installed as king in Jerusalem in 597 [BC]?”1 She then offered a number of examples that, in her mind, affirm “the revelation of history [in the Book of Mormon] to Joseph Smith is not out of character” with the world of the ancient Near East.2",
+      "kor": "생명나무 열매가 “희어 모든 흰 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 몰몬교도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 기원전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
+      "hash": "880f6c179e4c1f40",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This detail about the fruit of the Tree of Life, that it was “"
+        },
+        {
+          "type": "emphasis",
+          "text": "white"
+        },
+        {
+          "type": "text",
+          "text": ", to exceed all the whiteness” finds an interesting parallel in ancient Judeo-Christian belief. In a 2005 presentation, Margaret Barker, a non-Mormon biblical scholar, asked the question, “Do the revelations to Joseph Smith fit in that context, the reign of King Zedekiah . . . [who] was installed as king in Jerusalem in 597 [BC]?”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " She then offered a number of examples that, in her mind, affirm “the revelation of history [in the Book of Mormon] to Joseph Smith is not out of character” with the world of the ancient Near East."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "footnoteRefs": [
+        "1",
+        "2"
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One example offered by Barker is the depiction of the white fruit in Lehi’s vision, which finds parallels in ancient Jewish and Christian beliefs. The early Christian (Gnostic) treatise titled On the Origin of the World includes a description of paradise (the Garden of Eden) and the Tree of Life.",
+      "kor": "바커가 제시한 한 사례는 리하이 시현의 흰 열매 묘사로, 이는 고대 유대 및 기독교 신앙에서 평행을 이룬다. 초기 기독교(영지주의) 논문 『세상의 기원에 관하여(On the Origin of the World)』에는 낙원(에덴동산)과 생명나무에 대한 묘사가 들어 있다.",
+      "hash": "328b4efe03431fe7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One example offered by Barker is the depiction of the white fruit in Lehi’s vision, which finds parallels in ancient Jewish and Christian beliefs. The early Christian (Gnostic) treatise titled "
+        },
+        {
+          "type": "link",
+          "text": "On the Origin of the World",
+          "url": "http://gnosis.org/naghamm/origin.html",
+          "kind": "external"
+        },
+        {
+          "type": "text",
+          "text": " includes a description of paradise (the Garden of Eden) and the Tree of Life."
+        }
+      ],
+      "links": [
+        {
+          "text": "On the Origin of the World",
+          "url": "http://gnosis.org/naghamm/origin.html",
+          "kind": "external"
+        }
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_10_what_fruit_is_white_lehi_vision_c83fd6d929/kw_10_what_fruit_is_white_lehi_vision_c83fd6d929.jpg",
+      "alt": {
+        "eng": "Lehi Vision Art",
+        "kor": "리하이의 시현 그림"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "“The tree of life looks like the sun, and its branches are lovely,” the text reads. “Its leaves are like the leaves of cypress, its fruit is like a cluster of white grapes, and its height reaches the sky.”3 This finds a parallel in the non-canonical Jewish text 1 Enoch, which describes the fragrant “tree of wisdom” as containing clusters of grapes (1 Enoch 32:4–6).",
+      "kor": "“생명나무는 태양처럼 보이고 그 가지는 사랑스럽다”고 그 본문은 말한다. “그 잎은 측백나무 잎 같고, 그 열매는 흰 포도 송이 같으며, 그 높이는 하늘에 닿는다.”3 이는 정경이 아닌 유대 본문 에녹 1서와 평행을 이루는데, 그 책은 향기로운 “지혜의 나무”에 포도 송이가 달려 있다고 묘사한다(에녹 1서 32장 4절에서 6절).",
+      "hash": "14cda46ff64a068e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "“The tree of life looks like the sun, and its branches are lovely,” the text reads. “Its leaves are like the leaves of cypress, its fruit is like a cluster of white grapes, and its height reaches the sky.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " This finds a parallel in the non-canonical Jewish text 1 Enoch, which describes the fragrant “tree of wisdom” as containing clusters of grapes ("
+        },
+        {
+          "type": "link",
+          "text": "1 Enoch 32:4–6",
+          "url": "http://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+          "kind": "external"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Enoch 32:4–6",
+          "url": "http://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM",
+          "kind": "external"
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Along similar lines, C. Wilfred Griggs has drawn attention to the tree of paradise being a white (or possibly shining) cypress tree in ancient Greek religion.4",
+      "kor": "비슷한 맥락에서 시 윌프레드 그릭스(C. Wilfred Griggs)는 낙원의 나무가 고대 그리스 종교에서 흰(또는 빛나는) 측백나무였다는 점에 주의를 환기했다.4",
+      "hash": "d0c3415793cbd629",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Along similar lines, C. Wilfred Griggs has drawn attention to the tree of paradise being a white (or possibly shining) cypress tree in ancient Greek religion."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Barker mentions that she was unaware of other ancient sources describing the fruit as being white until she encountered the Book of Mormon. “Imagine my surprise,” Barker exclaimed, “when I read the account of Lehi’s vision of the tree whose white fruit made one happy (1 Nephi 11:4–23).” Barker concluded, “This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”5",
+      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 기원전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
+      "hash": "833fd6317a9c2e67",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Barker mentions that she was unaware of other ancient sources describing the fruit as being white until she encountered the Book of Mormon. “Imagine my surprise,” Barker exclaimed, “when I read the account of Lehi’s vision of the tree whose "
+        },
+        {
+          "type": "emphasis",
+          "text": "white fruit"
+        },
+        {
+          "type": "text",
+          "text": " made one happy ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:4–23",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.4-23?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.4"
+        },
+        {
+          "type": "text",
+          "text": ").” Barker concluded, “This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 11:4–23",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.4-23?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.4"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_10_what_fruit_is_white_tree_of_life_85e504c5d6/kw_10_what_fruit_is_white_tree_of_life_85e504c5d6.jpg",
+      "alt": {
+        "eng": "The Tree of Life",
+        "kor": "생명나무"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Scholars in and outside of the Mormon faith are starting to recognize the fact that the Book of Mormon contains many teachings and symbols in harmony with early Judeo-Christian and other ancient Mediterranean beliefs. These teachings can be found embedded in the text’s narrative and theology.6 One such religious idea linked the color white to holiness and sacredness.",
+      "kor": "몰몬 신앙 안팎의 학자들은 몰몬경에 초기 유대-기독교 및 기타 고대 지중해 신앙과 조화를 이루는 가르침과 상징이 많이 들어 있음을 인식하기 시작하고 있다. 이러한 가르침은 본문의 이야기와 신학 속에 녹아 있는 것을 볼 수 있다.6 그런 종교적 관념 중 하나는 흰색을 거룩함과 신성함과 연결했다.",
+      "hash": "4afa46eda8e01384",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Scholars in and outside of the Mormon faith are starting to recognize the fact that the Book of Mormon contains many teachings and symbols in harmony with early Judeo-Christian and other ancient Mediterranean beliefs. These teachings can be found embedded in the text’s narrative and theology."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        },
+        {
+          "type": "text",
+          "text": " One such religious idea linked the color white to holiness and sacredness."
+        }
+      ],
+      "footnoteRefs": [
+        "6"
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The Israelite High Priest, for instance, was clothed in white linen as a sign of his holy calling (Leviticus 16:4, 32), and white linen was worn by heavenly beings (angels and the redeemed saints) in John’s revelation (Revelation 3:5, 18; 4:4; 6:11; 7:9, 13; 15:6; 19:8). The Book of Mormon’s description of white fruit adorning the Tree of Life may therefore be seen as a symbol of something holy and sacred that should be freely picked and gladly eaten by all people who seek righteousness and eternal life.",
+      "kor": "예를 들어 이스라엘 대제사장은 거룩한 부름의 표시로 흰 세마포 옷을 입었고(레위기 16장 4절, 32절), 흰 세마포는 요한의 계시에서 하늘 존재들(천사들과 구속받은 성도들)이 입었다(요한계시록 3장 5절, 18절, 4장 4절, 6장 11절, 7장 9절, 13절, 15장 6절, 19장 8절). 따라서 생명나무를 장식하는 흰 열매에 대한 몰몬경의 묘사는, 의로움과 영생을 구하는 모든 사람이 자유롭게 따서 기쁘게 먹어야 할 거룩하고 신성한 어떤 것의 상징으로 볼 수 있다.",
+      "hash": "e8c999cd12d59053",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Israelite High Priest, for instance, was clothed in white linen as a sign of his holy calling ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Leviticus 16:4, 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/lev/16.4,32?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "lev.16.4"
+        },
+        {
+          "type": "text",
+          "text": "), and white linen was worn by heavenly beings (angels and the redeemed saints) in John’s revelation ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Revelation 3:5, 18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3.5,18?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "rev.3.5"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "4:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/4.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "rev.4.4"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "6:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/6.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "rev.6.11"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "7:9, 13",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/7.9,13?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "rev.7.9"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "15:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "rev.15.6"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "19:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/19.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "rev.19.8"
+        },
+        {
+          "type": "text",
+          "text": "). The Book of Mormon’s description of "
+        },
+        {
+          "type": "emphasis",
+          "text": "white fruit"
+        },
+        {
+          "type": "text",
+          "text": " adorning the Tree of Life may therefore be seen as a symbol of something holy and sacred that should be freely picked and gladly eaten by all people who seek righteousness and eternal life."
+        }
+      ],
+      "links": [
+        {
+          "text": "Leviticus 16:4, 32",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/lev/16.4,32?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "lev.16.4"
+        },
+        {
+          "text": "Revelation 3:5, 18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3.5,18?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "rev.3.5"
+        },
+        {
+          "text": "4:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/4.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "rev.4.4"
+        },
+        {
+          "text": "6:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/6.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "rev.6.11"
+        },
+        {
+          "text": "7:9, 13",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/7.9,13?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "rev.7.9"
+        },
+        {
+          "text": "15:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/15.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "rev.15.6"
+        },
+        {
+          "text": "19:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/19.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "rev.19.8"
+        }
+      ],
+      "id": "b12"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Margaret Barker, “Joseph Smith and Preexilic Israelite Religion,” in The Worlds of Joseph Smith, ed. John W. Welch (Provo, UT: Brigham Young University Press, 2005), 69.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Barker, “Joseph Smith and Preexilic Israelite Religion,” 72.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "Marvin Meyer, trans., “On the Origin of the World,” in The Nag Hammadi Scriptures, ed. Marvin Meyer (New York: HarperOne, 2007), 210.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "On the Origin of the World",
+          "url": "http://gnosis.org/naghamm/origin.html",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "C. Wilfred Griggs, “The Book of Mormon as an Ancient Book,” in Book of Mormon Authorship: New Light on Ancient Origins, ed. Noel B. Reynolds (Provo, UT: Religious Studies Center, Brigham Young University, 1982), 86.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Book of Mormon as an Ancient Book",
+          "url": "http://www.archive.bookofmormoncentral.org/content/book-mormon-ancient-book",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Barker, “Joseph Smith and Preexilic Israelite Religion,” 76, emphasis in original. Compare Barker’s comments here with Griggs, “The Book of Mormon as an Ancient Book,” 75–102; Brant A. Gardner, Second Witness: Analytical and Contextual Commentary on the Book of Mormon (Salt Lake City: Greg Kofford Books, 2007), 1:214–22; Gerald E. Smith, Schooling the Prophet: How the Book of Mormon Influenced Joseph Smith and the Early Restoration (Provo, UT: Neal A. Maxwell Institute for Religious Scholarship, 2015), 71–85.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "external"
+        },
+        {
+          "text": "The Book of Mormon as an Ancient Book",
+          "url": "http://www.archive.bookofmormoncentral.org/content/book-mormon-ancient-book",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "1 Nephi is not the only text in the Book of Mormon to exhibit the doctrinal symbolism of the tree of life and its white fruit. Lehi’s vision is explored throughout the Book of Mormon in a number of rich and significant ways. See Daniel L. Belnap, Gaye Strathearn, and Stanley A. Johnson, ed., The Things Which My Father Saw: Approaches to Lehi’s Dream and Nephi’s Vision (Provo, UT: Religious Studies Center, Brigham Young University, 2011).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Things Which My Father Saw: Approaches to Lehi’s Dream and Nephi’s Vision",
+          "url": "https://rsc.byu.edu/recent/things-which-my-father-saw-approaches-lehis-dream-and-nephis-vision",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Margaret Barker, “Joseph Smith and Preexilic Israelite Religion,” in The Worlds of Joseph Smith, ed. John W. Welch (Provo, UT: Brigham Young University Press, 2005), 69–82.",
+      "kor": "마거릿 바커(Margaret Barker), “조셉 스미스와 포로기 이전 이스라엘 종교(Joseph Smith and Preexilic Israelite Religion)”, 『조셉 스미스의 세계들(The Worlds of Joseph Smith)』, 존 더블유 웰치 편집 (프로보, 유타: 브리검 영 대학교 출판부, 2005), 69–82.",
+      "hash": "503ac53480b01c0f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Margaret Barker, “"
+        },
+        {
+          "type": "link",
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in"
+        },
+        {
+          "type": "emphasis",
+          "text": " The Worlds of Joseph Smith, ed. John W. Welch"
+        },
+        {
+          "type": "text",
+          "text": " (Provo, UT: Brigham Young University Press, 2005), 69–82."
+        }
+      ],
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson, ed. Davis Bitton (Provo, UT: FARMS, 1998), 191–244.",
+      "kor": "대니얼 시 피터슨(Daniel C. Peterson), “니파이와 그의 아세라: 니파이이전서 11장 8절에서 23절에 대한 주석(Nephi and His Asherah: A Note on 1 Nephi 11:8–23)”, 『몰몬, 경전, 고대 세계: 존 엘 소렌슨 기념 연구(Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson)』, 데이비스 비튼 편집 (프로보, 유타: FARMS, 1998), 191–244.",
+      "hash": "95c460f4134692c6",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in "
+        },
+        {
+          "type": "link",
+          "text": "Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson",
+          "url": "https://scholarsarchive.byu.edu/mi/55/",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ", ed. Davis Bitton (Provo, UT: FARMS, 1998), 191–244."
+        }
+      ],
+      "links": [
+        {
+          "text": "Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson",
+          "url": "https://scholarsarchive.byu.edu/mi/55/",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Gerald E. Smith, Schooling the Prophet: How the Book of Mormon Influenced Joseph Smith and the Early Restoration (Provo, UT: Neal A. Maxwell Institute for Religious Scholarship, 2015).",
+      "kor": "제럴드 이 스미스(Gerald E. Smith), 『선지자를 교육하기: 몰몬경이 조셉 스미스와 초기 회복에 미친 영향(Schooling the Prophet: How the Book of Mormon Influenced Joseph Smith and the Early Restoration)』 (프로보, 유타: 닐 에이 맥스웰 연구소, 2015).",
+      "hash": "4a9f3cebe6939415",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Gerald E. Smith, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Schooling the Prophet: How the Book of Mormon Influenced Joseph Smith and the Early Restoration"
+        },
+        {
+          "type": "text",
+          "text": " (Provo, UT: Neal A. Maxwell Institute for Religious Scholarship, 2015)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Brant A. Gardner, Second Witness: Analytical and Contextual Commentary on the Book of Mormon (Salt Lake City: Greg Kofford Books, 2007), 1:214–22.",
+      "kor": "브랜트 에이 가드너(Brant A. Gardner), 『두 번째 증인: 몰몬경 분석·맥락 주석(Second Witness: Analytical and Contextual Commentary on the Book of Mormon)』 (솔트레이크시티: 그레그 코포드 북스, 2007), 1:214–22.",
+      "hash": "3d3aada5c3943c60",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brant A. Gardner, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Second Witness: Analytical and Contextual Commentary on the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": " (Salt Lake City: Greg Kofford Books, 2007), 1:214–22."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "C. Wilfred Griggs, “The Book of Mormon as an Ancient Book,” in Book of Mormon Authorship: New Light on Ancient Origins, ed. Noel B. Reynolds (Provo, UT: Religious Studies Center, Brigham Young University, 1982), 75–102.",
+      "kor": "시 윌프레드 그릭스(C. Wilfred Griggs), “고대 책으로서의 몰몬경(The Book of Mormon as an Ancient Book)”, 『몰몬경의 저자 문제(Book of Mormon Authorship: New Light on Ancient Origins)』, 노엘 비 레이놀즈 편집 (프로보, 유타: 종교연구센터, 브리검 영 대학교, 1982), 75–102.",
+      "hash": "de259a6361094ecc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "C. Wilfred Griggs, “"
+        },
+        {
+          "type": "link",
+          "text": "The Book of Mormon as an Ancient Book",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-ancient-book",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Book of Mormon Authorship: New Light on Ancient Origins"
+        },
+        {
+          "type": "text",
+          "text": ", ed. Noel B. Reynolds (Provo, UT: Religious Studies Center, Brigham Young University, 1982), 75–102."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Book of Mormon as an Ancient Book",
+          "url": "https://archive.bookofmormoncentral.org/content/book-mormon-ancient-book",
+          "kind": "furtherReading"
+        }
+      ]
+    }
+  ]
+}
