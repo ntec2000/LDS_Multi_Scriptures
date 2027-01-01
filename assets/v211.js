@@ -5,10 +5,13 @@
 
 // ── i18n: new keys ──
 Object.assign(UI_STRINGS.kor,{
+  go_verse:'절 바로 이동',note_write:'노트 작성',note_ph:'노트를 입력하세요',note_saved:'노트 저장됨',note_removed:'노트 삭제됨',
+  reload:'다시 불러오기',erase:'지우기',clear_all:'전체 지우기',hl_clear:'형광 지우기',sel_copy:'복사',
+  word_hl_title:'단어 형광',word_hl_help:'색을 고른 뒤 단어를 누르세요.',
   copied:'복사됨',bm_added:'북마크 추가됨',bm_removed:'북마크 제거됨',
   share_copied:'공유 텍스트 복사됨',share_unsupported:'공유가 지원되지 않습니다',
   phl_removed:'부분 형광 제거됨',phl_saved:'부분 형광 저장됨',
-  lang_applied:'✓ 언어 설정이 적용되었습니다',
+  lang_applied:'언어 설정이 적용되었습니다',
   front_matter:'머리글',intro_word:'소개',dc_sections:'각 편 · 공식 선언',
   books_word:'각 서',ch_unit:'장',
   ui_lang_desc:'앱 메뉴·버튼에 표시되는 언어입니다 (경전 언어는 언어 설정 메뉴에서)',
@@ -22,10 +25,13 @@ Object.assign(UI_STRINGS.kor,{
   ver_label:'버전'
 });
 Object.assign(UI_STRINGS.eng,{
+  go_verse:'Go to verse',note_write:'Note',note_ph:'Write a note',note_saved:'Note saved',note_removed:'Note deleted',
+  reload:'Reload',erase:'Erase',clear_all:'Clear all',hl_clear:'Remove highlight',sel_copy:'Copy',
+  word_hl_title:'Highlight words',word_hl_help:'Choose a color, then tap words.',
   copied:'Copied',bm_added:'Bookmark added',bm_removed:'Bookmark removed',
   share_copied:'Copied for sharing',share_unsupported:'Sharing not supported',
   phl_removed:'Highlight removed',phl_saved:'Highlight saved',
-  lang_applied:'✓ Language settings applied',
+  lang_applied:'Language settings applied',
   front_matter:'Front Matter',intro_word:'Introduction',dc_sections:'Sections · Official Declarations',
   books_word:'Books',ch_unit:' ch',
   ui_lang_desc:'The language used for app menus and buttons (scripture language is set in the Language menu)',
@@ -39,10 +45,13 @@ Object.assign(UI_STRINGS.eng,{
   ver_label:'Version'
 });
 Object.assign(UI_STRINGS.jpn,{
+  go_verse:'節へ移動',note_write:'メモ',note_ph:'メモを入力',note_saved:'メモを保存しました',note_removed:'メモを削除しました',
+  reload:'再読み込み',erase:'消去',clear_all:'すべて消去',hl_clear:'マーカーを消す',sel_copy:'コピー',
+  word_hl_title:'単語マーカー',word_hl_help:'色を選んで単語をタップしてください。',
   copied:'コピーしました',bm_added:'ブックマークを追加',bm_removed:'ブックマークを削除',
   share_copied:'共有テキストをコピー',share_unsupported:'共有はサポートされていません',
   phl_removed:'部分マーカーを削除',phl_saved:'部分マーカーを保存',
-  lang_applied:'✓ 言語設定を適用しました',
+  lang_applied:'言語設定を適用しました',
   front_matter:'前付け',intro_word:'紹介',dc_sections:'各章 · 公式の宣言',
   books_word:'各書',ch_unit:'章',
   ui_lang_desc:'アプリのメニュー・ボタンの表示言語です（経典の言語は言語設定で）',
@@ -138,7 +147,7 @@ function ensureAudioEl(){
     var a=document.createElement('audio');a.preload='none';
     a.addEventListener('timeupdate',audUpd);
     a.addEventListener('loadedmetadata',audUpd);
-    a.addEventListener('ended',function(){var b=document.getElementById('aud-btn');if(b)b.textContent='▶';});
+    a.addEventListener('ended',function(){var b=document.getElementById('aud-btn');if(b)b.innerHTML=uiIcon('play');});
     window._audEl=a;document.body.appendChild(a);
   }
   return window._audEl;
@@ -150,23 +159,23 @@ function audUpd(){
   if(sk&&a.duration)sk.value=(a.currentTime/a.duration)*100;
   if(tm)tm.textContent=fmtTime(a.currentTime)+(a.duration?' / '+fmtTime(a.duration):'');
 }
-window.stopAudio=function(){var a=window._audEl;if(a)a.pause();var b=document.getElementById('aud-btn');if(b)b.textContent='▶';};
+window.stopAudio=function(){var a=window._audEl;if(a)a.pause();var b=document.getElementById('aud-btn');if(b)b.innerHTML=uiIcon('play');};
 window.toggleAudio=function(){
   var a=ensureAudioEl(),btn=document.getElementById('aud-btn'),lbl=document.getElementById('aud-lbl');
   if(!S._audUrl)return;
   if(a.getAttribute('data-src')!==S._audUrl){a.src=S._audUrl;a.setAttribute('data-src',S._audUrl);}
   if(a.paused){
     if(lbl)lbl.textContent=t('audio_loading');
-    a.play().then(function(){if(btn)btn.textContent='⏸';if(lbl)lbl.textContent=t('listen');})
+    a.play().then(function(){if(btn)btn.innerHTML=uiIcon('pause');if(lbl)lbl.textContent=t('listen');})
       .catch(function(){if(lbl)lbl.textContent=t('audio_unavailable');});
-  }else{a.pause();if(btn)btn.textContent='▶';}
+  }else{a.pause();if(btn)btn.innerHTML=uiIcon('play');}
 };
 window.seekAudio=function(v){var a=window._audEl;if(!a||!a.duration)return;a.currentTime=(v/100)*a.duration;};
 window.setAudioVariant=function(v){
   S.st.av=v;savST();
   (S._audVariants||[]).forEach(function(x){if(x.variant===v)S._audUrl=x.url;});
   var a=window._audEl;
-  if(a){a.pause();a.removeAttribute('data-src');var btn=document.getElementById('aud-btn');if(btn)btn.textContent='▶';var lbl=document.getElementById('aud-lbl');if(lbl)lbl.textContent=t('listen');}
+  if(a){a.pause();a.removeAttribute('data-src');var btn=document.getElementById('aud-btn');if(btn)btn.innerHTML=uiIcon('play');var lbl=document.getElementById('aud-lbl');if(lbl)lbl.textContent=t('listen');}
 };
 function setupAudio(m1){
   var bar=document.getElementById('audio-box');if(!bar)return;
@@ -177,17 +186,12 @@ function setupAudio(m1){
   S._audUrl=m1.audio[vi].url;
   var vsel='';
   if(m1.audio.length>1){
-    vsel='<select onchange="setAudioVariant(this.value)" style="background:var(--bg);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:12px;padding:4px 6px">'+
+    vsel='<select class="field" aria-label="'+t('listen')+'" onchange="setAudioVariant(this.value)">'+
       m1.audio.map(function(a){return'<option value="'+a.variant+'"'+(a.variant===m1.audio[vi].variant?' selected':'')+'>'+audioVarLabel(a.variant)+'</option>';}).join('')+'</select>';
   }
-  bar.innerHTML='<div style="display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;margin-bottom:14px">'+
-    '<button id="aud-btn" onclick="toggleAudio()" style="width:38px;height:38px;border-radius:50%;background:var(--primary);color:#fff;border:none;font-size:16px;cursor:pointer;flex-shrink:0">▶</button>'+
-    '<div style="display:flex;flex-direction:column;flex:1;gap:3px;min-width:0">'+
-    '<span id="aud-lbl" style="font-size:12px;color:var(--fg)">🔊 '+t('listen')+'</span>'+
-    '<input type="range" id="aud-seek" value="0" min="0" max="100" step="0.1" oninput="seekAudio(this.value)" style="width:100%">'+
-    '</div>'+
-    '<span id="aud-time" style="font-size:11px;color:var(--fg3);flex-shrink:0;min-width:34px;text-align:right">0:00</span>'+
-    vsel+'</div>';
+  bar.innerHTML='<div id="aud-card"><button id="aud-btn" onclick="toggleAudio()" aria-label="'+t('listen')+'">'+uiIcon('play')+'</button>'+
+    '<div><div class="aud-info"><span id="aud-lbl">'+t('listen')+'</span><span id="aud-time">0:00</span></div>'+
+    '<input type="range" id="aud-seek" aria-label="'+t('listen')+'" value="0" min="0" max="100" step="0.1" oninput="seekAudio(this.value)"></div>'+vsel+'</div>';
 }
 
 // ── orchestrator: load meta for current chapter (online) ──
@@ -206,47 +210,36 @@ function loadChapterMeta(){
 
 // ── Font selector: two columns ──
 function buildFontRows(){
-  return'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:4px 0">'+
-    FONTS.map(function(f){
-      return'<button class="font-btn'+(S.st.ff===f.id?' on':'')+'" onclick="setFF(\''+f.id+'\',this)" '+
-        'style="font-family:'+f.css+';padding:11px 10px;border-radius:9px;width:100%;'+
-        'display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left">'+
-        '<span style="font-size:15px">'+f.sample+'</span>'+
-        '<span style="font-size:11px;color:var(--fg3)">'+f.n+'</span></button>';
-    }).join('')+'</div>';
+  return'<div class="font-list">'+FONTS.map(function(f){
+    var on=S.st.ff===f.id;
+    return'<button type="button" class="font-btn'+(on?' on':'')+'" aria-pressed="'+on+'" onclick="setFF(\''+f.id+'\',this)" style="font-family:'+eh(f.css)+'">'+
+      '<span>'+f.sample+'</span><span>'+f.n+'</span></button>';
+  }).join('')+'</div>';
 }
 
 // ── Appearance page: localized ──
 function buildAppearance(){
-  return'<div class="s-head"><span class="s-head-title">🔤 '+t('text_settings')+'</span></div>'+
-    '<div class="cfg-grp">'+
-    '<div class="cfg-sec-ttl">'+t('font_select')+'</div>'+buildFontRows()+
-    '<div class="cfg-sec-ttl">'+t('font_size_lbl')+'</div>'+
-    '<div style="padding:12px 0;display:flex;align-items:center;gap:10px">'+
-    '<button onclick="adjFs(-1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A-</button>'+
-    '<input type="range" min="12" max="50" value="'+S.st.fs+'" oninput="liveFs(this.value)" onchange="savFs(this.value)" style="flex:1">'+
-    '<button onclick="adjFs(1)" style="padding:8px 14px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;color:var(--fg);font-size:15px;cursor:pointer">A+</button>'+
-    '<span style="width:32px;text-align:right;font-size:14px;color:var(--fg)" id="fs-val">'+S.st.fs+'</span></div>'+
-    '<div class="cfg-sec-ttl">'+t('theme_bg')+'</div><div class="theme-row">'+
-    '<button class="thm-btn'+(S.st.theme==='light'?' on':'')+'" onclick="setThm(\'light\',this)">☀️ '+t('light')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='dark'?' on':'')+'" onclick="setThm(\'dark\',this)">🌙 '+t('dark')+'</button>'+
-    '<button class="thm-btn'+(S.st.theme==='sepia'?' on':'')+'" onclick="setThm(\'sepia\',this)">📜 '+t('sepia')+'</button>'+
-    '</div><div class="cfg-sec-ttl">'+t('brightness')+'</div><div style="padding:10px 0;display:flex;align-items:center;gap:10px">'+
-    '<span>🌑</span><input type="range" min="0.3" max="1.0" step="0.05" value="'+S.st.br+'" oninput="liveBr(this.value)" onchange="savBr(this.value)" style="flex:1"><span>☀️</span>'+
-    '</div></div>';
+  function group(title,body){return'<section class="group"><h2 class="group-title">'+title+'</h2>'+body+'</section>';}
+  return'<div class="s-head"><h1 class="s-head-title">'+t('text_settings')+'</h1></div><div class="page">'+
+    group(t('theme_bg'),themePick())+group(t('brightness'),brSlider())+
+    group(t('font_size_lbl')+'<span id="fs-val">'+S.st.fs+'</span>',fsSlider())+group(t('font_select'),buildFontRows())+'</div>';
 }
 
 // ── About page: version history (bilingual) ──
 var VHIST=[
-  {v:'v3.2.8',d:'2026.12',g:'v3.1',eng:['Restored earlier study features: continue reading and today passage cards, study records with tags/notebooks and JSON import/export, memorize passages with review schedule, improved search with scope and history, keyboard shortcuts'],kor:['이전 공부 기능 복원: 이어 읽기·오늘의 말씀 카드, 태그·공책 공부 기록과 JSON 가져오기·내보내기, 복습 일정이 있는 성구 익히기, 범위·기록이 있는 검색 개선, 단축키']},
-  {v:'v3.2.7',d:'2026.12',g:'v3.1',eng:['Library contents open as tappable lists so each lesson text opens in the first/second languages; duplicate Library cover cards removed','Left menu redesigned with grouped sections and clear icons'],kor:['자료실 교재 차례를 눌러 들어가는 목록으로 열어 각 공과 본문이 제1 언어 위·제2 언어 아래로 열림, 중복 표지 카드 제거','왼쪽 메뉴를 구역별로 나누고 아이콘을 분명하게 다시 디자인']},
-  {v:'v3.2.6',d:'2026.12',g:'v3.1',eng:['Library sub-items under each category are now pre-stored in the app, so their text opens inside the app in the first/second languages even when the Church site cannot be reached'],kor:['자료실 분류 아래 하위 항목까지 앱에 미리 저장해, 교회 사이트에 접속이 안 돼도 본문이 앱 안에서 제1 언어 위·제2 언어 아래로 열림']},
-  {v:'v3.2.5',d:'2026.12',g:'v3.1',eng:['Library books, conference sessions and Guide topics open inside the app paragraph by paragraph in both languages (contents and entries were being removed while reading the page)','Guide to the Scriptures list pairs the right Korean and English topics, and each topic can be opened','Pretendard is the built-in default font; the font you pick applies to the whole app','Bottom bar sits on the bottom edge with the 3.1.5 height'],kor:['자료실의 책·대회·안내서 항목이 앱 안에서 두 언어로 문단별 표시됨(페이지를 읽을 때 차례와 본문을 지우던 오류 수정)','경전 안내서 목록의 한국어·영어 짝을 바로잡고 주제를 눌러 열 수 있게 함','기본 글꼴 프리텐다드 내장, 설정에서 고른 글꼴은 앱 전체에 적용','하단 바를 화면 맨 아래에 붙이고 3.1.5 높이로 복원']},
-  {v:'v3.2.4',d:'2026.12',g:'v3.1',eng:['Fixed the app being treated as web when the shell has no bridge, which added safe-area space under the bottom bar icons','In the app the Library never shows a CORS/link-only screen; items outside the stored range open the stored section list','About screen shows the installed version large'],kor:['셸에 다리가 없을 때 앱이 웹으로 판정돼 하단 바 아이콘 아래 안전 영역 여백이 벌어지던 문제 수정','앱 안 자료실에서는 CORS·링크만 있는 화면이 나오지 않고, 저장 범위 밖 자료는 저장된 상위 목록이 열림','정보 화면에 설치 버전을 크게 표시']},
-  {v:'v3.2.3',d:'2026.12',g:'v3.1',eng:['Guide and Library stored data is now built into the app as a script, so it opens without file fetching; the service worker no longer runs inside the app','Bottom bar made as slim as 3.1.5 with icons centered'],kor:['경전 안내서·자료실 저장 자료를 앱에 스크립트로 내장해 파일 불러오기 없이 바로 열림, 앱 안에서는 서비스 워커를 쓰지 않음','하단 바를 3.1.5처럼 얇게 하고 아이콘을 가운데로 맞춤']},
-  {v:'v3.2.2',d:'2026.12',g:'v3.1',eng:['Guide and Library follow the first and second language settings; if a set language cannot be loaded, stored Korean/English material takes its place in the same order'],kor:['경전 안내서·자료실이 제1 언어 위·제2 언어 아래 설정을 따름, 설정 언어를 불러오지 못하면 그 자리에 한국어·영어 저장 자료를 같은 순서로 표시']},
-  {v:'v3.2.1',d:'2026.12',g:'v3.1',eng:['Guide and Library read the pre-stored official data first, so the text opens inside the app in Korean above English; official links only when nothing is stored','Slimmer bottom bar: safe-area space capped so no empty gap sits under the icons'],kor:['경전 안내서·자료실이 저장 자료를 먼저 읽어 앱 안에서 한국어 위·영어 아래로 바로 열림, 공식 링크는 저장 자료가 없을 때만 보조','하단 바를 얇게 하고 안전 영역 여백을 제한해 아이콘 아래 빈 공간 제거']},
-  {v:'v3.2.0',d:'2026.12',g:'v3.1',eng:['Current-feature test and final version; further upgrades planned','Web Library and Guide now read official pages pre-stored on GitHub, so they open in two languages on the web too','App and desktop keep reading the official site directly, with stored data as fallback'],kor:['현재 기능 기준 테스트·최종 버전, 이후 업그레이드 예정','웹 자료실·경전 안내서가 GitHub에 미리 저장한 공식 자료를 읽어 웹에서도 두 언어로 열림','앱·데스크탑은 공식 사이트 직접 읽기를 먼저 쓰고 저장 자료는 보조로 사용']},
+  {v:'v3.2.12',d:'2026.12',g:'v3.2',eng:['Redesigned search, lists, reader controls and settings with one consistent set of buttons and icons.'],kor:['검색, 기록 목록, 본문 도구, 설정 화면의 버튼과 아이콘을 하나의 기준으로 다시 디자인했습니다.']},
+  {v:'v3.2.11',d:'2026.12',g:'v3.2',rel:'v3.2.11-test.1',eng:['Updated reading controls and language settings. Verse actions and highlight colors open at the bottom.'],kor:['본문 도구와 언어 설정을 다듬었습니다. 구절을 누르면 화면 아래에서 형광펜, 노트, 북마크와 공유를 선택할 수 있습니다.']},
+  {v:'v3.2.10',d:'2026.12',g:'v3.2',rel:'v3.2.10-test.1',eng:['New book icon. Redesigned search, settings and navigation. Backup and restore are in Settings.'],kor:['새 경전 아이콘 적용. 검색, 설정, 메뉴 디자인 개선. 백업과 복원을 설정으로 이동했습니다.']},
+  {v:'v3.2.9',d:'2026.12',g:'v3.2',rel:'v3.2.9-test.1',eng:['Added reading positions and library contents.'],kor:['마지막 읽은 장·절 표시와 자료실 목차를 추가했습니다.']},
+  {v:'v3.2.8',d:'2026.12',g:'v3.2',eng:['Restored earlier study features: continue reading and today passage cards, study records with tags/notebooks and JSON import/export, memorize passages with review schedule, improved search with scope and history, keyboard shortcuts'],kor:['이전 공부 기능 복원: 이어 읽기·오늘의 말씀 카드, 태그·공책 공부 기록과 JSON 가져오기·내보내기, 복습 일정이 있는 성구 익히기, 범위·기록이 있는 검색 개선, 단축키']},
+  {v:'v3.2.7',d:'2026.12',g:'v3.2',eng:['Library contents open as tappable lists so each lesson text opens in the first/second languages; duplicate Library cover cards removed','Left menu redesigned with grouped sections and clear icons'],kor:['자료실 교재 차례를 눌러 들어가는 목록으로 열어 각 공과 본문이 제1 언어 위·제2 언어 아래로 열림, 중복 표지 카드 제거','왼쪽 메뉴를 구역별로 나누고 아이콘을 분명하게 다시 디자인']},
+  {v:'v3.2.6',d:'2026.12',g:'v3.2',eng:['Library sub-items under each category are now pre-stored in the app, so their text opens inside the app in the first/second languages even when the Church site cannot be reached'],kor:['자료실 분류 아래 하위 항목까지 앱에 미리 저장해, 교회 사이트에 접속이 안 돼도 본문이 앱 안에서 제1 언어 위·제2 언어 아래로 열림']},
+  {v:'v3.2.5',d:'2026.12',g:'v3.2',eng:['Library books, conference sessions and Guide topics open inside the app paragraph by paragraph in both languages (contents and entries were being removed while reading the page)','Guide to the Scriptures list pairs the right Korean and English topics, and each topic can be opened','Pretendard is the built-in default font; the font you pick applies to the whole app','Bottom bar sits on the bottom edge with the 3.1.5 height'],kor:['자료실의 책·대회·안내서 항목이 앱 안에서 두 언어로 문단별 표시됨(페이지를 읽을 때 차례와 본문을 지우던 오류 수정)','경전 안내서 목록의 한국어·영어 짝을 바로잡고 주제를 눌러 열 수 있게 함','기본 글꼴 프리텐다드 내장, 설정에서 고른 글꼴은 앱 전체에 적용','하단 바를 화면 맨 아래에 붙이고 3.1.5 높이로 복원']},
+  {v:'v3.2.4',d:'2026.12',g:'v3.2',eng:['Fixed the app being treated as web when the shell has no bridge, which added safe-area space under the bottom bar icons','In the app the Library never shows a CORS/link-only screen; items outside the stored range open the stored section list','About screen shows the installed version large'],kor:['셸에 다리가 없을 때 앱이 웹으로 판정돼 하단 바 아이콘 아래 안전 영역 여백이 벌어지던 문제 수정','앱 안 자료실에서는 CORS·링크만 있는 화면이 나오지 않고, 저장 범위 밖 자료는 저장된 상위 목록이 열림','정보 화면에 설치 버전을 크게 표시']},
+  {v:'v3.2.3',d:'2026.12',g:'v3.2',eng:['Guide and Library stored data is now built into the app as a script, so it opens without file fetching; the service worker no longer runs inside the app','Bottom bar made as slim as 3.1.5 with icons centered'],kor:['경전 안내서·자료실 저장 자료를 앱에 스크립트로 내장해 파일 불러오기 없이 바로 열림, 앱 안에서는 서비스 워커를 쓰지 않음','하단 바를 3.1.5처럼 얇게 하고 아이콘을 가운데로 맞춤']},
+  {v:'v3.2.2',d:'2026.12',g:'v3.2',eng:['Guide and Library follow the first and second language settings; if a set language cannot be loaded, stored Korean/English material takes its place in the same order'],kor:['경전 안내서·자료실이 제1 언어 위·제2 언어 아래 설정을 따름, 설정 언어를 불러오지 못하면 그 자리에 한국어·영어 저장 자료를 같은 순서로 표시']},
+  {v:'v3.2.1',d:'2026.12',g:'v3.2',eng:['Guide and Library read the pre-stored official data first, so the text opens inside the app in Korean above English; official links only when nothing is stored','Slimmer bottom bar: safe-area space capped so no empty gap sits under the icons'],kor:['경전 안내서·자료실이 저장 자료를 먼저 읽어 앱 안에서 한국어 위·영어 아래로 바로 열림, 공식 링크는 저장 자료가 없을 때만 보조','하단 바를 얇게 하고 안전 영역 여백을 제한해 아이콘 아래 빈 공간 제거']},
+  {v:'v3.2.0',d:'2026.12',g:'v3.2',eng:['Current-feature test and final version; further upgrades planned','Web Library and Guide now read official pages pre-stored on GitHub, so they open in two languages on the web too','App and desktop keep reading the official site directly, with stored data as fallback'],kor:['현재 기능 기준 테스트·최종 버전, 이후 업그레이드 예정','웹 자료실·경전 안내서가 GitHub에 미리 저장한 공식 자료를 읽어 웹에서도 두 언어로 열림','앱·데스크탑은 공식 사이트 직접 읽기를 먼저 쓰고 저장 자료는 보조로 사용']},
   {v:'v3.1.9',d:'2026.12',g:'v3.1',eng:['Pinch zoom now works on every screen with one app-wide handler','Library covers use the official Church Library images by link; titles shown once','Guide and Library open inside the app in two languages; official links only as a fallback','Slimmer bottom bar with icons lowered'],kor:['핀치 줌을 앱 전체 하나로 모든 화면에 적용','자료실 표지는 교회 공식 라이브러리 이미지를 링크로 사용, 제목은 한 번만 표시','경전 안내서와 자료실이 앱 안에서 두 언어로 바로 열림, 공식 링크는 실패 때만 보조','하단 바를 얇게 하고 아이콘을 아래로 내림']},
   {v:'v3.1.8',d:'2026.12',g:'v3.1',eng:['Professional design polish: navy and gold palette, refined bars and bottom icons, larger readable spacing; scripture covers unchanged','Code cleanup and final checks before release'],kor:['전문적인 디자인 다듬기: 남색·금색 색상, 상단·하단 바와 하단 아이콘 세련화, 읽기 쉬운 여백; 경전 표지는 그대로 유지','출시 전 코드 정리와 최종 점검']},
   {v:'v3.1.7',d:'2026.12',g:'v3.1',eng:['Fixed Library pages in the Android app so they open inside the app paragraph by paragraph in the first/second languages','Guide to the Scriptures no longer shows an empty error screen; it opens the official page directly'],kor:['안드로이드 앱에서 자료실이 앱 안에서 제1·제2 언어 문단별로 열리도록 수정','경전 안내서의 빈 오류 화면을 없애고 공식 페이지를 직접 열도록 수정']},
@@ -325,66 +318,49 @@ var VHIST=[
 function buildAbout(){
   var ui=(S.st&&S.st.ui)||'kor';
   var L=function(o){return ui==='kor'?o.kor:o.eng;}; // jpn falls back to eng
-  var title=ui==='eng'?'ℹ️ About':ui==='jpn'?'ℹ️ 情報':'ℹ️ 정보';
-  var vh_title=ui==='eng'?'📋 Version History':ui==='jpn'?'📋 バージョン履歴':'📋 버전 이력';
+  var title=ui==='eng'?'About':ui==='jpn'?'情報':'정보';
+  var vh_title=ui==='eng'?'Version History':ui==='jpn'?'バージョン履歴':'버전 이력';
   var dev_label=ui==='eng'?'Developer':ui==='jpn'?'開発者':'개발자';
   var contact_label=ui==='eng'?'Contact':ui==='jpn'?'連絡先':'문의';
-  var bg_title=ui==='eng'?'📖 Background':ui==='jpn'?'📖 開発背景':'📖 개발 배경';
+  var bg_title=ui==='eng'?'Background':ui==='jpn'?'開発背景':'개발 배경';
   var bg_text=ui==='eng'
     ?'The official app of The Church of Jesus Christ of Latter-day Saints displays scriptures in a single language. This app was created for those who wish to read scriptures side by side in two languages. All content uses only official Church translations; no unofficial translations are included.'
     :ui==='jpn'
     ?'末日聖徒イエス・キリスト教会の公式アプリは一言語のみ表示されます。このアプリは二言語で並べて経典を読みたい方々のために作られました。すべての内容は教会の公式翻訳のみを使用しています。'
     :'예수 그리스도 후기 성도 교회의 공식 앱은 단일 언어만 표시됩니다. 이 앱은 두 가지 언어로 경전을 나란히 읽고자 하는 분들을 위해 제작되었습니다. 모든 내용은 교회 공식 번역본만을 사용하며, 임의 번역은 일절 포함하지 않습니다.';
-  var sc_title=ui==='eng'?'📚 Scriptures Included':ui==='jpn'?'📚 収録経典':'📚 수록 경전';
-  var feat_title=ui==='eng'?'✏️ Key Features':ui==='jpn'?'✏️ 主な機能':'✏️ 주요 기능';
+  var sc_title=ui==='eng'?'Scriptures Included':ui==='jpn'?'収録経典':'수록 경전';
+  var feat_title=ui==='eng'?'Key Features':ui==='jpn'?'主な機能':'주요 기능';
   var sc_body=ui==='eng'
     ?'• Old Testament (39) · New Testament (27)<br>• Book of Mormon (15 + title page, intro, witnesses)<br>• Doctrine & Covenants (138 + Official Declarations 1·2 + intro)<br>• Pearl of Great Price (5 + intro)'
     :ui==='jpn'
     ?'• 旧約聖書 (39) · 新約聖書 (27)<br>• モルモン書 (15 + 表題・紹介・証言)<br>• 教義と聖約 (138 + 公式の宣言1·2 + 紹介)<br>• 高価な真珠 (5 + 紹介)'
     :'• 구약전서 (39권) · 신약전서 (27권)<br>• 몰몬경 (15권 + 표제지·소개·증언)<br>• 교리와 성약 (138편 + 공식선언 1·2 + 소개)<br>• 값진 진주 (5권 + 소개)';
   var feat_body=ui==='eng'
-    ?'• Dual-language display · paragraph interleaving<br>• Word-level partial highlighting<br>• Bookmarks · notes · highlights · history<br>• Full search · official audio playback<br>• 9 fonts · size 12–50px · pinch zoom<br>• App language: Korean / English / Japanese'
+    ?'• Dual-language display · paragraph interleaving<br>• Word-level partial highlighting<br>• Bookmarks · notes · highlights · history<br>• Full search · official audio playback<br>• Font selection · size 12–50px · pinch zoom<br>• App language: Korean / English / Japanese'
     :ui==='jpn'
-    ?'• 二言語同時表示 · 段落インターリーブ<br>• 単語単位の部分マーカー<br>• ブックマーク · メモ · マーカー · 履歴<br>• 全文検索 · 公式音声再生<br>• フォント9種 · 12–50px · ピンチズーム<br>• 表示言語: 韓国語 / 英語 / 日本語'
-    :'• 두 언어 동시 표시 · 단락 인터리빙<br>• 단어 선택 부분 형광<br>• 북마크 · 노트 · 형광 · 기록<br>• 전체 검색 · 공식 음성 재생<br>• 폰트 9종 · 12–50px · 핀치 줌<br>• 표시 언어: 한국어 / 영어 / 일본어';
+    ?'• 二言語同時表示 · 段落インターリーブ<br>• 単語単位の部分マーカー<br>• ブックマーク · メモ · マーカー · 履歴<br>• 全文検索 · 公式音声再生<br>• フォント選択 · 12–50px · ピンチズーム<br>• 表示言語: 韓国語 / 英語 / 日本語'
+    :'• 문단마다 주 언어 아래에 보조 언어 표시<br>• 선택한 단어에 색상 표시<br>• 북마크 · 노트 · 형광 · 기록<br>• 전체 검색 · 공식 음성 재생<br>• 글꼴 선택 · 12–50px · 핀치 줌<br>• 표시 언어: 한국어 / 영어 / 일본어';
   var src_label=ui==='eng'?'Scripture source: churchofjesuschrist.org (official Church site)':ui==='jpn'?'経典出典: churchofjesuschrist.org（教会公式サイト）':'경전 자료 출처: churchofjesuschrist.org (교회 공식 사이트)';
   var devName=ui==='eng'?'Seoul South Stake, Gangnam 2nd Ward':ui==='jpn'?'ソウル南ステーク 江南第2ワード':'서울 남스테이크 강남2 와드';
-  var tech_title=ui==='eng'?'🛠️ Technology Stack':ui==='jpn'?'🛠️ 技術スタック':'🛠️ 기술 스택';
+  var tech_title=ui==='eng'?'Technology Stack':ui==='jpn'?'技術スタック':'기술 스택';
   var tech_body=ui==='eng'
-    ?'• HTML5 · CSS3 · Vanilla JavaScript (no framework)<br>• Single-page app (SPA) · client-side rendering<br>• Android WebView wrapper (native APK)<br>• Offline-bundled scripture data (preloaded)<br>• churchofjesuschrist.org content API (online supplement)<br>• localStorage — settings · bookmarks · notes · highlights · history'
+    ?'• HTML5, CSS and JavaScript in Android WebView (Java)<br>• Bundled Korean and English scriptures with local search<br>• Online library and media from churchofjesuschrist.org<br>• Device storage (localStorage) and JSON record backup<br>• SVG artwork rendered to PNG for Android and the web'
     :ui==='jpn'
-    ?'• HTML5 · CSS3 · Vanilla JavaScript（フレームワーク不使用）<br>• シングルページアプリ (SPA) · クライアントサイドレンダリング<br>• Android WebView ラッパー（ネイティブ APK）<br>• オフライン同梱の経典データ（事前読み込み）<br>• churchofjesuschrist.org コンテンツ API（オンライン補完）<br>• localStorage — 設定 · ブックマーク · メモ · マーカー · 履歴'
-    :'• HTML5 · CSS3 · 바닐라 JavaScript (프레임워크 미사용)<br>• 단일 페이지 앱 (SPA) · 클라이언트 사이드 렌더링<br>• 안드로이드 WebView 래퍼 (네이티브 APK)<br>• 오프라인 내장 경전 데이터 (사전 로드)<br>• churchofjesuschrist.org 콘텐츠 API (온라인 보완)<br>• localStorage — 설정 · 북마크 · 노트 · 형광 · 기록';
+    ?'• HTML5、CSS、JavaScript、Android WebView（Java）<br>• 韓国語と英語の経典を内蔵、端末内検索<br>• 教会公式サイトの資料とメディアをオンラインで表示<br>• 端末内保存（localStorage）と記録のJSONバックアップ<br>• SVGからAndroidとウェブ用のPNGを生成'
+    :'• HTML5, CSS, JavaScript와 안드로이드 WebView(Java)<br>• 한국어·영어 경전 내장 및 기기 내 검색<br>• 교회 공식 사이트의 자료와 미디어 온라인 연결<br>• 기기 내 저장소(localStorage)와 기록 백업 파일(JSON)<br>• 벡터 원본(SVG)에서 안드로이드·웹용 아이콘(PNG) 생성';
 
   var vh=(window.renderVHist?window.renderVHist(L):'');
 
-  return'<div class="s-head"><span class="s-head-title">'+title+'</span></div>'+
-    '<div class="about-wrap">'+
-    '<div style="width:80px;height:80px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--primary);display:flex;align-items:center;justify-content:center;box-shadow:0 3px 12px rgba(0,0,0,.25)">'+
-    '<img src="assets/img/logo.png" style="width:72px;height:72px;object-fit:contain" onerror="this.outerHTML=\'<span style=&quot;font-size:40px&quot;>✦</span>\'"></div>'+
-    '<div class="about-name">'+t('app_title')+'</div>'+
-    '<div style="font-size:13px;color:var(--fg3);margin-bottom:4px">LDS Scriptures — Multilingual Edition</div>'+
-    '<div class="about-ver">'+t('ver_label')+' 3.2.8 (3.1.5 기준 최종본)</div>'+
-    '<div style="margin:0 0 20px;text-align:left;background:var(--bg2);border-radius:10px;padding:12px 14px">'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:4px">'+vh_title+'</p>'+vh+'</div>'+
-    '<div class="about-desc" style="text-align:left">'+
-    '<p style="font-weight:700;font-size:15px;margin-bottom:8px;color:var(--fg)">'+bg_title+'</p>'+
-    '<p style="margin-bottom:14px">'+bg_text+'</p>'+
-    '<p style="font-weight:700;font-size:14px;margin-bottom:6px;color:var(--fg)">'+sc_title+'</p>'+
-    '<p style="margin-bottom:14px">'+sc_body+'</p>'+
-    '<p style="font-weight:700;font-size:14px;margin-bottom:6px;color:var(--fg)">'+feat_title+'</p>'+
-    '<p style="margin-bottom:14px">'+feat_body+'</p>'+
-    '</div>'+
-    '<div style="background:var(--bg2);border-radius:10px;padding:12px 14px;margin-bottom:16px;text-align:left">'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">👤 '+dev_label+'</p>'+
-    '<p style="font-size:13px;color:var(--fg);line-height:1.8">'+devName+'<br><b>Peter S. Choi</b></p>'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin:10px 0 6px">📧 '+contact_label+'</p>'+
-    '<p style="font-size:13px;color:var(--fg)"><a href="mailto:ntec21c@gmail.com" style="color:var(--primary2)">ntec21c@gmail.com</a></p>'+
-    '</div>'+
-    '<div style="background:var(--bg2);border-radius:10px;padding:12px 14px;margin-bottom:16px;text-align:left">'+
-    '<p style="font-size:12px;font-weight:700;color:var(--primary2);margin-bottom:8px">'+tech_title+'</p>'+
-    '<p style="font-size:12px;color:var(--fg);line-height:1.9">'+tech_body+'</p>'+
-    '</div>'+
-    '<div class="about-credit">'+src_label+'</div>'+
-    '</div>';
+  function block(h,body){return'<section class="about-block"><h2>'+h+'</h2><p>'+body+'</p></section>';}
+  function card(h,body){return'<section class="about-block"><div class="card"><h2>'+h+'</h2>'+body+'</div></section>';}
+  return'<div class="s-head"><h1 class="s-head-title">'+title+'</h1></div><div class="page">'+
+    '<div class="brand"><img src="assets/img/logo.png" alt="" onerror="this.style.display=\'none\'"><b>'+t('app_title')+'</b>'+
+    '<div class="about-ver">'+t('ver_label')+' 3.2.12</div></div>'+
+    card(vh_title,'<p>'+L(VHIST[0])[0]+'</p><details><summary>'+(ui==='kor'?'전체 버전 이력':ui==='jpn'?'すべての履歴':'All versions')+'</summary>'+vh+'</details>')+
+    block(bg_title,bg_text)+
+    block((ui==='kor'?'개발 과정':ui==='jpn'?'開発の流れ':'Development'),(ui==='kor'?'한국어와 영어 경전을 기기에 담는 기능에서 시작해 문단별 대조와 개인 기록을 추가했습니다. 3.2.9에서는 책별 읽기 위치와 자료실 탐색을 개선했고, 3.2.10에서는 검색과 설정을 정리했습니다.':ui==='jpn'?'韓国語と英語の経典に段落ごとの対訳と記録機能を追加し、3.2.9で読書位置と資料の閲覧、3.2.10で検索と設定を改善しました。':'The offline Korean and English reader gained parallel paragraphs and personal notes. Version 3.2.9 improved reading positions and library navigation. Version 3.2.10 simplifies search and settings.'))+
+    block(sc_title,sc_body)+block(feat_title,feat_body)+
+    card(dev_label,'<p>'+devName+'<br><b>Peter S. Choi</b></p><h2 style="margin-top:16px">'+contact_label+'</h2><p><a href="mailto:ntec21c@gmail.com">ntec21c@gmail.com</a></p>')+
+    card(tech_title,'<p>'+tech_body+'</p>')+
+    '<div class="about-credit">'+src_label+'</div></div>';
 }

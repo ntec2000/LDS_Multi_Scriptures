@@ -331,29 +331,27 @@
   function render() {
     var sc = document.getElementById('screen'); if (!sc) return;
     var all = entries(), progress = loadProgress(), sum = summary(all, progress);
-    var btn = 'padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg2);color:var(--fg);font-size:15px;cursor:pointer';
-    var html = '<div class="s-head"><span class="s-head-title">🧠 ' + L('성구 익히기', 'Memorize passages') + '</span></div>' +
-      '<div style="padding:12px 16px;display:grid;gap:12px">' +
-      '<p style="margin:0;font-size:14px;line-height:1.6">' +
-      L('오늘 복습할 성구', 'Due today') + ' <b>' + sum.due + '</b> · ' +
-      L('시작함', 'Started') + ' ' + sum.started + '/' + sum.total + ' · ' +
-      L('외움', 'Memorized') + ' ' + sum.memorized + '<br>' +
-      '<span style="opacity:.75">' + L('소리 내어 읽고, 단어를 조금씩 가리며 외워 보세요. 진도는 이 기기에만 저장됩니다.',
-        'Read aloud and hide words step by step. Progress stays on this device.') + '</span></p>' +
-      '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
-      [['due', L('오늘 복습', 'Due today')], ['all', L('전체', 'All')]].concat(
-        COURSES.map(function (c) { return [c, courseName(c)]; })).map(function (f) {
-          return '<button style="' + btn + (filter === f[0] ? ';font-weight:700;outline:2px solid var(--accent)' : '') +
-            '" onclick="memFilter(\'' + f[0] + '\')">' + esc(f[1]) + '</button>';
-        }).join('') + '</div>' +
-      '<div style="display:flex;gap:8px;flex-wrap:wrap" role="group" aria-label="' + L('연습 방식', 'Practice mode') + '">' +
-      [['card', L('플래시 카드', 'Flash card')], ['cloze', L('빈칸 채우기', 'Fill in blanks')],
-       ['quiz', L('출처 맞히기', 'Guess the reference')], ['match', L('짝 맞추기', 'Matching')]].map(function (m) {
-          return '<button style="' + btn + (mode === m[0] ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
-            '" aria-pressed="' + (mode === m[0]) + '" onclick="memMode(\'' + m[0] + '\')">' + esc(m[1]) + '</button>';
-        }).join('') +
-      '<button style="' + btn + (bigText ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
-      '" aria-pressed="' + bigText + '" onclick="memBig()">' + L('큰 글씨', 'Large text') + '</button></div>';
+    function pick(list, on, fn) {
+      return list.map(function (x) {
+        return '<button type="button" class="' + (on === x[0] ? 'on' : '') + '" aria-pressed="' + (on === x[0]) +
+          '" onclick="' + fn + '(\'' + x[0] + '\')">' + esc(x[1]) + '</button>';
+      }).join('');
+    }
+    var html = '<div class="s-head"><h1 class="s-head-title">' + L('성구 익히기', 'Memorize passages') + '</h1></div><div class="page mem-page">' +
+      '<section class="group"><div class="card stats">' +
+      '<div><b>' + sum.due + '</b><span>' + L('오늘 복습할 성구', 'Due today') + '</span></div>' +
+      '<div><b>' + sum.started + '/' + sum.total + '</b><span>' + L('시작함', 'Started') + '</span></div>' +
+      '<div><b>' + sum.memorized + '</b><span>' + L('외움', 'Memorized') + '</span></div></div>' +
+      '<p class="group-note">' + L('소리 내어 읽고, 단어를 조금씩 가리며 외워 보세요. 진도는 이 기기에만 저장됩니다.',
+        'Read aloud and hide words step by step. Progress stays on this device.') + '</p></section>' +
+      '<section class="group"><h2 class="group-title">' + L('연습 방식', 'Practice mode') + '</h2><div class="pick two">' +
+      pick([['card', L('플래시 카드', 'Flash card')], ['cloze', L('빈칸 채우기', 'Fill in blanks')],
+        ['quiz', L('출처 맞히기', 'Guess the reference')], ['match', L('짝 맞추기', 'Matching')]], mode, 'memMode') + '</div>' +
+      '<div class="line" style="margin-top:8px"><span class="grow" id="mem-big">' + L('큰 글씨', 'Large text') + '</span>' +
+      '<button type="button" class="tgl' + (bigText ? ' on' : '') + '" role="switch" aria-checked="' + bigText + '" aria-labelledby="mem-big" onclick="memBig()"></button></div></section>' +
+      '<section class="group"><h2 class="group-title">' + L('성구 범위', 'Passages') + '</h2><div class="pick">' +
+      pick([['due', L('오늘 복습', 'Due today')], ['all', L('전체', 'All')]].concat(
+        COURSES.map(function (c) { return [c, courseName(c)]; })), filter, 'memFilter') + '</div></section>';
     var fs1 = bigText ? 26 : 19, fs2 = bigText ? 21 : 16;
     function passageHtml(l1, l2) {
       var h = '';
@@ -363,18 +361,18 @@
     }
     if (mode === 'match' && match) {
       var doneCount = Object.keys(match.done).length;
-      html += '<div style="border:2px solid var(--border);border-radius:14px;padding:16px;display:grid;gap:12px">' +
+      html += '<div class="card mem-card">' +
         '<b style="font-size:' + fs2 + 'px">' + L('출처와 말씀을 짝 맞춰 보세요', 'Match each reference with its passage') +
         ' (' + doneCount + '/' + match.pairIds.length + ')</b>';
       if (match.loading) html += '<p>' + L('본문을 불러오는 중입니다…', 'Loading passages…') + '</p>';
       else if (doneCount === match.pairIds.length)
         html += '<p style="font-size:' + fs1 + 'px;font-weight:700">✓ ' + L('모두 맞혔어요!', 'All matched!') + '</p>' +
-          '<button style="' + btn + ';font-weight:700" onclick="memMode(\'match\')">' + L('새 짝 맞추기', 'New matching round') + '</button>';
+          '<button class="btn btn-main" onclick="memMode(\'match\')">' + L('새 짝 맞추기', 'New matching round') + '</button>';
       else {
         html += '<div style="display:grid;grid-template-columns:1fr 1.4fr;gap:10px;align-items:start"><div style="display:grid;gap:8px">' +
           match.pairIds.map(function (id) {
             var e = entryById(id);
-            return '<button style="' + btn + ';font-size:' + fs2 + 'px;text-align:left' +
+            return '<button class="btn" style="font-size:' + fs2 + 'px;text-align:left' +
               (match.done[id] ? ';opacity:.55' : '') + (match.sel === id ? ';font-weight:700;outline:3px solid var(--accent)' : '') +
               '" ' + (match.done[id] ? 'disabled' : '') + ' onclick="memMatchLeft(\'' + esc(id) + '\')">' +
               (match.done[id] ? '✓ ' : '') + esc(e ? refLabel(e) : id) + '</button>';
@@ -383,11 +381,11 @@
             var t = match.texts[id] || {};
             var snippet = (t.l1 || '').slice(0, 90) + ((t.l1 || '').length > 90 ? '…' : '');
             var snippet2 = (t.l2 || '').slice(0, 90) + ((t.l2 || '').length > 90 ? '…' : '');
-            return '<button style="' + btn + ';text-align:left;line-height:1.6' +
+            return '<button class="btn stack left" style="line-height:1.6' +
               (match.done[id] ? ';opacity:.55' : '') + (match.wrong === id ? ';outline:3px solid #c0392b' : '') +
               '" ' + (match.done[id] ? 'disabled' : '') + ' onclick="memMatchRight(\'' + esc(id) + '\')">' +
               '<span style="font-size:' + fs2 + 'px">' + esc(snippet || L('본문을 불러오지 못했습니다', 'Passage unavailable')) + '</span>' +
-              (snippet2 ? '<br><span style="opacity:.8">' + esc(snippet2) + '</span>' : '') + '</button>';
+              (snippet2 ? '<span class="mem-l2">' + esc(snippet2) + '</span>' : '') + '</button>';
           }).join('') + '</div></div>' +
           '<p style="margin:0;font-size:14px;opacity:.8">' +
           (match.sel ? L('이제 오른쪽에서 맞는 말씀을 고르세요.', 'Now choose the matching passage on the right.')
@@ -398,11 +396,11 @@
     if (current && mode !== 'match') {
       var r = progress[entryId(current)];
       var hideRef = mode === 'quiz' && !quizPicked;
-      html += '<div style="border:2px solid var(--border);border-radius:14px;padding:16px;display:grid;gap:12px">' +
+      html += '<div class="card mem-card">' +
         '<div style="font-size:13px;opacity:.75">' + esc(courseName(current.course)) + ' · ' + esc(statusLabel(r)) + '</div>' +
-        '<button style="' + btn + ';font-size:' + (bigText ? 26 : 20) + 'px;font-weight:700;padding:18px" onclick="memFlip()">' +
+        '<button class="btn stack" style="font-size:' + (bigText ? 26 : 20) + 'px;font-weight:700;padding:18px" onclick="memFlip()">' +
         esc(hideRef ? L('이 말씀의 출처는 어디일까요?', 'Where is this passage from?') : refLabel(current)) +
-        '<br><span style="font-size:13px;font-weight:400;opacity:.75">' +
+        '<span class="mem-hint">' +
         (mode === 'card'
           ? (flipped ? L('눌러서 출처만 보기', 'Tap to hide the text') : L('출처를 보고 말씀을 말해 본 뒤 눌러 확인하세요', 'Say the passage, then tap to check'))
           : L('제1 언어가 위에, 제2 언어가 아래에 나옵니다', 'First language on top, second language below')) +
@@ -423,7 +421,7 @@
           if (clozeResult) html += '<p style="margin:0;font-size:' + fs2 + 'px;font-weight:700">' +
             (clozeResult.all ? '✓ ' + L('모두 맞혔어요!', 'All correct!')
               : clozeResult.correct + '/' + clozeResult.total + ' ' + L('맞혔어요. 내일 다시 복습해요.', 'correct. Review again tomorrow.')) + '</p>';
-          else html += '<button style="' + btn + ';font-weight:700;font-size:' + fs2 + 'px" onclick="memClozeCheck()">' +
+          else html += '<button class="btn btn-main" style="font-size:' + fs2 + 'px" onclick="memClozeCheck()">' +
             L('확인하기', 'Check answers') + '</button>';
         } else if (mode === 'quiz') {
           if (!quiz) quiz = sourceQuiz(all, current, entryId(current) + ':' + (r && r.count || 0));
@@ -432,7 +430,7 @@
             var e = entryById(id), mark = '';
             if (quizPicked && id === quiz.answerId) mark = ';font-weight:700;outline:3px solid #1e8449';
             else if (quizPicked === id) mark = ';outline:3px solid #c0392b';
-            return '<button style="' + btn + ';font-size:' + fs2 + 'px;text-align:left' + mark + '" ' +
+            return '<button class="btn" style="font-size:' + fs2 + 'px;text-align:left' + mark + '" ' +
               (quizPicked ? 'disabled' : '') + ' onclick="memQuizPick(\'' + esc(id) + '\')">' +
               esc(e ? refLabel(e) : id) + '</button>';
           }).join('') + '</div>';
@@ -446,28 +444,22 @@
             [L('전체 보기', 'Full text'), L('절반 가리기', 'Hide half'), L('첫 글자만', 'First letters'), L('모두 가리기', 'Hide all')][level] +
             '<input type="range" min="0" max="3" step="1" value="' + level + '" onchange="memLevel(this.value)" aria-label="' + L('가리기 단계', 'Hide words') + '"></label>';
         }
-        html += '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+        html += '<div class="btn-row">' +
           (mode === 'card'
-            ? '<button style="' + btn + '" onclick="memMark(false)">↺ ' + L('다시 보기 (내일 복습)', 'Again (review tomorrow)') + '</button>' +
-              '<button style="' + btn + ';font-weight:700" onclick="memMark(true)">✓ ' + L('외웠어요', 'I know it') + '</button>'
+            ? '<button class="btn" onclick="memMark(false)">' + L('다시 보기 (내일 복습)', 'Again (review tomorrow)') + '</button>' +
+              '<button class="btn btn-main" onclick="memMark(true)">' + L('외웠어요', 'I know it') + '</button>'
             : '') +
-          '<button style="' + btn + '" onclick="memRead()">' + L('본문에서 읽기', 'Read in context') + '</button></div>';
+          '<button class="btn" onclick="memRead()">' + L('본문에서 읽기', 'Read in context') + '</button></div>';
       }
       html += '</div>';
     }
     var list = visibleEntries();
     if (!list.length) html += '<div class="empty"><div class="empty-txt">' + L('표시할 성구가 없습니다.', 'No passages to show.') + '</div></div>';
-    list.forEach(function (e) {
-      var r = progress[entryId(e)];
-      html += '<button class="q-item" style="text-align:left" onclick="memPick(\'' + esc(entryId(e)) + '\')">' +
-        '<div class="qi-txt"><div class="qi-title">' + esc(refLabel(e)) + '</div>' +
-        '<div class="qi-sub">' + esc(courseName(e.course)) + ' · ' + esc(statusLabel(r)) + '</div></div></button>';
-    });
-    html += '<p style="font-size:12px;opacity:.7;margin:0">' +
-      L('교리 익히기 성구 출처 목록을 사용합니다. 핵심 문구는 넣지 않았으며, 본문은 앱에 있는 공식 언어 본문 그대로입니다. 공식 목록(100개)과의 대조 절차는 docs/doctrinal-mastery-reconciliation.md에 있으며, 핵심 문구 사용 범위는 확인이 남아 있습니다.',
-        'Uses the doctrinal mastery reference list. Key phrases are not included; the text is the bundled official-language text. See docs/doctrinal-mastery-reconciliation.md for the official-list check; key-phrase permission is still pending.') +
-      ' <a href="' + esc((root.DoctrinalMastery && root.DoctrinalMastery.source) || '') + '?lang=' + (kor() ? 'kor' : 'eng') +
-      '" target="_blank" rel="noopener noreferrer">' + L('공식 자료 열기 ↗', 'Open official material ↗') + '</a></p></div>';
+    html += '<div class="mem-list">' + list.map(function (e) {
+      return uiRow({ title: esc(refLabel(e)), sub: esc(courseName(e.course)) + ' · ' + esc(statusLabel(progress[entryId(e)])),
+        click: 'memPick(\'' + esc(entryId(e)) + '\')' });
+    }).join('') + '</div>';
+    html += '</div>';
     sc.innerHTML = html;
   }
   function sidebarItem() {
@@ -475,7 +467,7 @@
     if (!nav || document.getElementById('mem-sb')) return;
     var btn = document.createElement('button');
     btn.id = 'mem-sb'; btn.className = 'sb-item';
-    btn.innerHTML = '<span class="sb-icon">🧠</span><span>' + L('성구 익히기', 'Memorize') + '</span>';
+    btn.innerHTML = '<span class="sb-icon">' + uiIcon('book') + '</span><span>' + L('성구 익히기', 'Memorize') + '</span>';
     btn.onclick = root.memOpen;
     nav.appendChild(btn);
   }
@@ -494,7 +486,7 @@
     else host.insertAdjacentHTML('afterend', '<div style="margin:12px 16px"></div>'),
       host.nextSibling.appendChild(card);
   }
-  function refresh() { sidebarItem(); homeCard(); }
+  function refresh() { sidebarItem(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refresh);
   else refresh();
   if (root.MutationObserver) {

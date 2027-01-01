@@ -67,6 +67,9 @@
     var p = prefs(); if (!(name in p)) return false;
     p[name] = !!value; return writeJSON(PREF_KEY, p);
   }
+  function color(c) {
+    return typeof c === 'string' && /^(y|g|b|p|o|r|pu|cy|lm|sk)$/.test(c) ? c : '';
+  }
   // Collect every personal record against its paragraph ID.
   function collectRecords(state, meta) {
     state = state || {}; meta = meta || allMeta();
@@ -76,11 +79,21 @@
       if (!byKey[key]) byKey[key] = { key: key, paraId: keyToParaId(key), bookmark: false, highlight: '', note: '', tags: [], notebook: '' };
       return byKey[key];
     }
-    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = ((b.bname || b.bid || '') + ' ' + b.ch + ':' + b.vn).trim(); } });
+    function reference(record) {
+      var id = parseParaId(keyToParaId(record.k));
+      if (!id) return '';
+      var name = record.bname || record.bid || id.book;
+      if (String(name).includes('undefined')) name = id.book;
+      return name + ' ' + id.chapter + ':' + id.verse;
+    }
+    (state.bm || []).forEach(function (b) { var r = slot(b && b.k); if (r) { r.bookmark = true; r.ref = reference(b); } });
     Object.keys(state.hl || {}).forEach(function (k) { var r = slot(k); if (r) r.highlight = String(state.hl[k] || ''); });
+    Object.keys(state.phl || {}).forEach(function (k) {
+      var r = slot(k); if (r) r.partial = state.phl[k];
+    });
     Object.keys(state.nt || {}).forEach(function (k) {
       var r = slot(k), n = state.nt[k] || {};
-      if (r) { r.note = String(n.text || ''); if (!r.ref) r.ref = ((n.bname || n.bid || '') + ' ' + n.ch + ':' + n.vn).trim(); }
+      if (r) { r.noteColor = color(n.c); r.note = String(n.text || ''); if (!r.ref) r.ref = reference({ k: k, bname: n.bname, bid: n.bid }); }
     });
     Object.keys(meta || {}).forEach(function (k) {
       var r = slot(k); if (!r) return;
@@ -103,7 +116,7 @@
     return out.sort();
   }
   function exportJSON(state, meta) {
-    return JSON.stringify({ format: 'lds-multi-scriptures-study-records', version: 1, exportedAt: new Date().toISOString(), records: collectRecords(state, meta) }, null, 2);
+    return JSON.stringify({ format: 'lds-multi-scriptures-study-records', version: 1, exportedAt: new Date().toISOString(), reading: state.reading || {}, records: collectRecords(state, meta) }, null, 2);
   }
 
   // Import an exported JSON file by merging it into existing records.
@@ -121,7 +134,19 @@
     nextState.bm = Array.isArray(nextState.bm) ? nextState.bm : [];
     nextState.hl = nextState.hl && typeof nextState.hl === 'object' ? nextState.hl : {};
     nextState.nt = nextState.nt && typeof nextState.nt === 'object' ? nextState.nt : {};
+    nextState.phl = nextState.phl || {};
     var imported = 0, skipped = 0;
+    nextState.reading = nextState.reading || {};
+    Object.entries(data.reading || {}).slice(0,50000).forEach(function(entry) {
+      var k=entry[0], r=entry[1];
+      if(!r || !/^[a-z0-9/-]{1,48}$/.test(r.bid) || !/^[a-z0-9-]{1,24}$/.test(r.sid) ||
+        !Number.isSafeInteger(r.ts) || r.ts<=0 || r.ts>Date.now()+86400000 ||
+        !Number.isInteger(r.ch)||r.ch<1||r.ch>200||!Number.isInteger(r.vn)||r.vn<1||r.vn>300||
+        !/^\d{4}-\d\d-\d\d$/.test(k.split('|')[0]) || k!==k.split('|')[0]+'|'+r.sid+'|'+r.bid+'|'+r.ch)return;
+      if(!nextState.reading[k] || r.ts>nextState.reading[k].ts){
+        nextState.reading[k]={sid:r.sid,bid:r.bid,ch:r.ch,vn:r.vn,ts:r.ts};imported++;
+      }
+    });
     data.records.forEach(function (r) {
       if (!r || typeof r !== 'object') { skipped++; return; }
       var parsed = parseParaId(r.paraId || keyToParaId(r.key));
@@ -133,11 +158,25 @@
           bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() });
         changed = true;
       }
-      if (r.highlight && !nextState.hl[key]) {
+      if (color(r.highlight) && !nextState.hl[key]) {
         nextState.hl[key] = String(r.highlight).slice(0, 20); changed = true;
       }
+      if (r.partial && typeof r.partial === 'object') {
+        var partial = nextState.phl[key] || { l1: {}, l2: {} };
+        ['l1', 'l2'].forEach(function (side) {
+          var map = r.partial[side];
+          if (!map || typeof map !== 'object') return;
+          partial[side] = partial[side] || {};
+          Object.keys(map).forEach(function (idx) {
+            if (!/^\d{1,6}$/.test(idx) || !color(map[idx]) || partial[side][idx]) return;
+            partial[side][idx] = map[idx];
+            nextState.phl[key] = partial;
+            changed = true;
+          });
+        });
+      }
       if (r.note && !nextState.nt[key]) {
-        nextState.nt[key] = { text: String(r.note).slice(0, 10000), c: 'y', bid: parsed.book,
+        nextState.nt[key] = { text: String(r.note).slice(0, 10000), c: color(r.noteColor) || 'y', bid: parsed.book,
           ch: parsed.chapter, vn: parsed.verse,
           bname: String(r.ref || '').replace(/\s+\d+:\d+$/, '').slice(0, 80), ts: Date.now() };
         changed = true;
@@ -150,6 +189,29 @@
       if (changed) imported++; else skipped++;
     });
     return { state: nextState, meta: nextMeta, imported: imported, skipped: skipped };
+  }
+
+  function persistRecords(storage, state, result) {
+    var fields = ['bm', 'hl', 'nt', 'phl', 'reading'];
+    var undo = [];
+    try {
+      fields.map(function (k) { return ['lds_' + k, result.state[k]]; })
+        .concat([[META_KEY, result.meta]]).forEach(function (entry) {
+          var key = entry[0], previous = storage.getItem(key);
+          storage.setItem(key, JSON.stringify(entry[1]));
+          undo.push([key, previous]);
+        });
+    } catch (error) {
+      undo.reverse().forEach(function (entry) {
+        try {
+          if (entry[1] === null) storage.removeItem(entry[0]);
+          else storage.setItem(entry[0], entry[1]);
+        } catch (ignored) { /* Report failure to the reader below. */ }
+      });
+      return false;
+    }
+    fields.forEach(function (k) { state[k] = result.state[k]; });
+    return true;
   }
 
   function exportText(state, meta) {
@@ -178,7 +240,7 @@
     paraId: paraId, parseParaId: parseParaId, recordKey: recordKey, keyToParaId: keyToParaId,
     normalizeTags: normalizeTags, getMeta: getMeta, setMeta: setMeta, allMeta: allMeta,
     prefs: prefs, setPref: setPref, collectRecords: collectRecords, filterRecords: filterRecords,
-    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText, importJSON: importJSON,
+    notebooks: notebooks, exportJSON: exportJSON, exportText: exportText, importJSON: importJSON, persistRecords: persistRecords,
     dayIndex: dayIndex, todayEntry: todayEntry, META_KEY: META_KEY, PREF_KEY: PREF_KEY
   };
   if (typeof module === 'object' && module.exports) { module.exports = api; return; }
@@ -189,6 +251,10 @@
   function kor() { return !root.S || !S.st || S.st.ui !== 'eng'; }
   function L(k, e) { return kor() ? k : e; }
   function download(name, text, type) {
+    if (root.Android && root.location.protocol === 'file:') {
+      if (root.prompt(name, text) !== 'started') root.alert(L('저장 창을 열 수 없습니다.', 'Cannot open file picker.'));
+      return;
+    }
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([text], { type: type || 'text/plain;charset=utf-8' }));
     a.download = name; document.body.appendChild(a); a.click();
@@ -204,20 +270,17 @@
     if (!file) return;
     if (file.size > 5 * 1024 * 1024) { root.alert(L('파일이 너무 큽니다.', 'The file is too large.')); input.value = ''; return; }
     var reader = new FileReader();
+    reader.onerror = function () {
+      input.value = '';
+      root.alert(L('파일을 읽지 못했습니다.', 'Cannot read file.'));
+    };
     reader.onload = function () {
       var result = importJSON(root.S, allMeta(), String(reader.result || ''));
       input.value = '';
       if (!result) { root.alert(L('공부 기록 JSON 파일이 아닙니다.', 'This is not a study-records JSON file.')); return; }
       if (!root.confirm(L('기존 기록을 지우지 않고 가져온 기록을 합칠까요?', 'Merge the imported records without deleting existing records?'))) return;
-      var before = { bm: root.S.bm, hl: root.S.hl, nt: root.S.nt };
-      root.S.bm = result.state.bm; root.S.hl = result.state.hl; root.S.nt = result.state.nt;
-      var saved = true;
-      if (root.savBM && !root.savBM()) saved = false;
-      if (root.savHL && !root.savHL()) saved = false;
-      if (root.savNT && !root.savNT()) saved = false;
-      if (!writeJSON(META_KEY, result.meta)) saved = false;
-      if (!saved) { root.S.bm = before.bm; root.S.hl = before.hl; root.S.nt = before.nt; }
-      renderStudyScreen();
+      var saved = persistRecords(root.localStorage, root.S, result);
+      if(root.S.nav!=='settings') renderStudyScreen();
       root.alert(saved
         ? L('가져오기 완료: ', 'Import complete: ') + result.imported + L('개 합침, ', ' merged, ') + result.skipped + L('개 건너뜀', ' skipped')
         : L('저장에 실패했습니다. 기존 기록을 확인하세요.', 'Save failed. Check your existing records.'));
@@ -330,24 +393,24 @@
     sc.innerHTML = html;
     if (keepFocus) { var q = document.getElementById('p0-q'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); } }
   }
-  function sidebarItem() {
-    var nav = document.getElementById('sb-nav');
-    if (!nav || document.getElementById('p0-sb')) return;
-    var btn = document.createElement('button');
-    btn.id = 'p0-sb'; btn.className = 'sb-item';
-    btn.innerHTML = '<span class="sb-icon">🗂</span><span>' + L('공부 기록', 'Study records') + '</span>';
-    btn.onclick = root.p0OpenStudy;
-    nav.appendChild(btn);
-  }
   function style() {
     if (document.getElementById('p0-style')) return;
     var s = document.createElement('style'); s.id = 'p0-style';
     s.textContent = 'body.p0-bold #vc .vt1,body.p0-bold #vc .vt2{font-weight:700}body.p0-large #vc .vt1{font-size:22px!important}body.p0-large #vc .vt2{font-size:20px!important}';
     document.head.appendChild(s);
   }
-  function refresh() { style(); sidebarItem(); homeCards(); annotateVerses(); }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', refresh);
-  else refresh();
+  /* 읽기 도움(큰 글씨·굵게·문단 번호)을 끄던 화면이 메뉴에서 빠졌다. 켜 둔 채로 남아
+     글자 크기 설정을 막지 않게, 한 번만 큰 글씨를 일반 글자 크기로 옮기고 끈다. */
+  function retirePrefs() {
+    var done = PREF_KEY + '_retired', p = prefs();
+    if (!root.S || !S.st || readJSON(done, false) || !writeJSON(done, true)) return;
+    if (p.large) { S.st.fs = Math.max(S.st.fs || 16, 22); savST(); }
+    if (p.large || p.bold || p.showPara) writeJSON(PREF_KEY, {});
+  }
+  function refresh() { style(); annotateVerses(); }
+  function start() { retirePrefs(); refresh(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
   if (root.MutationObserver) {
     var timer = null;
     new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(refresh, 60); })

@@ -187,7 +187,98 @@ public class MainActivity extends Activity {
         return "'" + s.replace("\\", "\\\\").replace("'", "\\'").replace("\n", " ") + "'";
     }
 
+    private static final int SAVE_RECORDS = 411, OPEN_RECORDS = 412;
+    private byte[] pendingRecords;
+    private android.webkit.ValueCallback<Uri[]> pendingPicker;
+
+    private boolean localReader(String url) {
+        return url != null && "file:///android_asset/www/index.html".equals(
+                Uri.parse(url).buildUpon().fragment(null).clearQuery().build().toString());
+    }
+
+    private void recordNotice(boolean saved) {
+        boolean ko = java.util.Locale.getDefault().getLanguage().equals("ko");
+        String msg = saved ? (ko ? "기록을 저장했습니다." : "Records saved.")
+                : (ko ? "파일을 처리할 수 없습니다." : "Unable to process file.");
+        android.widget.Toast.makeText(this, msg, android.widget.Toast.LENGTH_LONG).show();
+    }
+
+    @Override protected void onActivityResult(int code, int result, Intent data) {
+        super.onActivityResult(code, result, data);
+        Uri uri = result == RESULT_OK && data != null ? data.getData() : null;
+        if (uri != null && !"content".equals(uri.getScheme())) uri = null;
+        if (code == OPEN_RECORDS && pendingPicker != null) {
+            android.webkit.ValueCallback<Uri[]> callback = pendingPicker;
+            pendingPicker = null;
+            callback.onReceiveValue(uri == null || !localReader(wv.getUrl()) ? null : new Uri[]{uri});
+        } else if (code == SAVE_RECORDS) {
+            byte[] bytes = pendingRecords;
+            pendingRecords = null;
+            if (result != RESULT_OK) return;
+            if (bytes == null || uri == null) { recordNotice(false); return; }
+            final Uri target = uri;
+            new Thread(() -> {
+                try (java.io.OutputStream out = getContentResolver().openOutputStream(target, "wt")) {
+                    if (out == null) throw new java.io.IOException();
+                    out.write(bytes);
+                } catch (Exception ex) {
+                    runOnUiThread(() -> recordNotice(false));
+                    return;
+                }
+                runOnUiThread(() -> recordNotice(true));
+            }).start();
+        }
+    }
+
+    @Override protected void onDestroy() {
+        if (pendingPicker != null) pendingPicker.onReceiveValue(null);
+        pendingPicker = null;
+        pendingRecords = null;
+        super.onDestroy();
+    }
+
     private class ShellChrome extends WebChromeClient {
+        @Override public boolean onJsPrompt(WebView view, String url, String message,
+                String value, android.webkit.JsPromptResult result) {
+            boolean json = "study-records.json".equals(message);
+            if (!json && !"study-records.txt".equals(message)) return false;
+            if (!localReader(url) || !localReader(view.getUrl()) || value == null ||
+                    pendingRecords != null || pendingPicker != null) {
+                result.cancel();
+                return true;
+            }
+            pendingRecords = value.getBytes(java.nio.charset.StandardCharsets.UTF_8);
+            Intent save = new Intent(Intent.ACTION_CREATE_DOCUMENT)
+                    .addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType(json ? "application/json" : "text/plain")
+                    .putExtra(Intent.EXTRA_TITLE, message);
+            try {
+                startActivityForResult(save, SAVE_RECORDS);
+                result.confirm("started");
+            } catch (RuntimeException e) {
+                pendingRecords = null;
+                result.cancel();
+            }
+            return true;
+        }
+
+        @Override public boolean onShowFileChooser(WebView view,
+                android.webkit.ValueCallback<Uri[]> callback, FileChooserParams params) {
+            if (!localReader(view.getUrl()) || pendingPicker != null || pendingRecords != null ||
+                    !java.util.Arrays.asList(params.getAcceptTypes()).contains("application/json"))
+                return false;
+            pendingPicker = callback;
+            try {
+                startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE).setType("application/json"), OPEN_RECORDS);
+            } catch (RuntimeException e) {
+                pendingPicker = null;
+                callback.onReceiveValue(null);
+                recordNotice(false);
+            }
+            return true;
+        }
+
         @Override
         public void onShowCustomView(View view, CustomViewCallback callback) {
             if (customView != null) { callback.onCustomViewHidden(); return; }
@@ -287,7 +378,8 @@ public class MainActivity extends Activity {
         if (customView != null) { exitFullscreenVideo(); return; }
         if (wv == null) { finish(); return; }
         wv.evaluateJavascript(
-            "(function(){try{if(window.libHandleBack&&window.libHandleBack())return 'h';"
+            "(function(){try{if(window.closeReaderOverlay&&window.closeReaderOverlay())return 'h';"
+            + "if(window.libHandleBack&&window.libHandleBack())return 'h';"
             + "if(window.S&&window.S.sbOpen){window.closeSidebar();return 'h';}"
             + "if(window.S&&window.S.nav&&window.S.nav!=='home'){window.goBack();return 'h';}}"
             + "catch(e){}return 'x';})()",

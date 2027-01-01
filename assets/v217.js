@@ -192,10 +192,10 @@
     if(S.sp) S.sp.title = t || S.sp.title;
     var e = document.getElementById('top-bar-title'); if(e) e.textContent = (S.sp && S.sp.title) || tt('lib');
   }
-  function loadingHtml(){ return '<div class="lib-msg">🌐<br>' + esc(tt('load')) + '</div>'; }
+  function loadingHtml(){ return '<div class="lib-msg">' + uiIcon('globe') + esc(tt('load')) + '</div>'; }
   function showMsg(key){
     var s = sc(); if(!s) return;
-    s.innerHTML = '<div class="lib-msg">' + (key === 'na' ? '📭' : '📶') + '<br>' + esc(tt(key)) +
+    s.innerHTML = '<div class="lib-msg">' + uiIcon(key === 'na' ? 'note' : 'globe') + esc(tt(key)) +
       (key === 'net' ? '<br><button class="lib-btn" onclick="renderScreen()">' + esc(tt('retry')) + '</button>' : '') + '</div>';
   }
   function current(tok){ return window.S && S.nav === 'lib' && S._libTok === tok; }
@@ -344,6 +344,17 @@
     });
   }
   function clean(box){
+    box.querySelectorAll('iframe').forEach(function(frame){
+      var src=frame.getAttribute('src')||'';
+      var m=src.match(/(?:youtube\.com\/(?:embed\/|watch\?v=)|youtu\.be\/)([A-Za-z0-9_-]{6,})/i);
+      if(!m) return;
+      var id=m[1], card=document.createElement('button');
+      card.type='button'; card.className='lib-video-card';
+      card.setAttribute('data-video-url','https://www.youtube.com/embed/'+id+'?autoplay=1');
+      card.innerHTML='<img loading="lazy" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt=""><span class="lib-video-play">▶</span>';
+      frame.parentNode.replaceChild(card,frame);
+      card.addEventListener('click',function(){ renderWeb(card.getAttribute('data-video-url')); });
+    });
     box.querySelectorAll('script,noscript,link,meta').forEach(function(e){ e.remove(); });
     box.querySelectorAll('img').forEach(function(im){ im.setAttribute('loading', 'lazy'); im.removeAttribute('width'); im.removeAttribute('height'); });
     box.querySelectorAll('video').forEach(function(v){ v.setAttribute('playsinline', ''); v.setAttribute('controls', 'controls'); v.setAttribute('preload', 'metadata'); });
@@ -469,18 +480,4 @@
   /* 뒤로가기: 주석 팝업 먼저 닫기 */
   window.libHandleBack = function(){ return closeFn(); };
 
-  /* 사이드 메뉴에 자료실 */
-  function addSidebar(){
-    if(document.getElementById('sb-lib')) return;
-    var nav = document.getElementById('sb-nav'); if(!nav) return;
-    var b = document.createElement('button');
-    b.className = 'sb-item'; b.id = 'sb-lib';
-    b.setAttribute('onclick', 'openLibrary()');
-    b.innerHTML = '<span class="sb-icon">📚</span><span data-ui="library">' + esc(tt('lib')) + '</span>';
-    var items = nav.querySelectorAll('.sb-item');
-    var ref = items.length > 1 ? items[1].nextSibling : null; // 홈·검색 다음
-    nav.insertBefore(b, ref);
-  }
-  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addSidebar); else addSidebar();
-  setTimeout(addSidebar, 600);
 })();
