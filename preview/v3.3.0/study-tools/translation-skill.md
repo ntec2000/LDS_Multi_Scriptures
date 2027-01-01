@@ -11,7 +11,7 @@ Before the translation, output a short `[규칙 적용 자체 검토 결과]` co
 
 Never freely translate scripture quotations. For the Bible, Book of Mormon, Doctrine and Covenants, Pearl of Great Price, and other scripture, look up and directly quote the official Korean text at https://www.churchofjesuschrist.org/study/scriptures?lang=kor. Preserve the official Korean spelling of every scripture book, person, place, and proper noun. Use `편` for Psalms and Doctrine and Covenants; use `장` and `절` for other books. Render ranges with `에서`, not a dash. Use official names such as 니파이전서, 니파이후서, 제3니파이, 제4니파이.
 
-Fixed terms: prophet=선지자; Sermon on the Mount=산상 수훈; John Gee=존 지; Relief Society General President=본부 상호부조회 회장; former=전 본부 상호부조회 회장; BCE=주전; the deep=깊음; still small voice=세미한 소리; sound of a trumpet=나팔 소리; Facsimile=사본; Figure=그림; Kolob=콜롭; celestial/terrestrial rooms=해의 방/달의 방; Holy of Holies=지성소; holy place=성소; endowment=엔다우먼트; shittim wood=조각목; staves=채; cherubims=그룹; mercy seat=속죄소; laver=물두멍; brass=놋; Bountiful=풍요. Sukkot is 숙곳 as a place and 초막절 as a feast.
+Fixed terms: prophet=선지자; Sermon on the Mount=산상수훈; John Gee=존 지; Relief Society General President=본부 상호부조회 회장; former=전 본부 상호부조회 회장; BCE=주전; the deep=깊음; still small voice=세미한 소리; sound of a trumpet=나팔 소리; Facsimile=사본; Figure=그림; Kolob=콜롭; celestial/terrestrial rooms=해의 방/달의 방; Holy of Holies=지성소; holy place=성소; endowment=엔다우먼트; shittim wood=조각목; staves=채; cherubims=그룹; mercy seat=속죄소; laver=물두멍; brass=놋; Bountiful=풍요. Sukkot is 숙곳 as a place and 초막절 as a feast.
 
 ## Format
 
