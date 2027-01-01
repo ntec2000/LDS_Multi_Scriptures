@@ -8,6 +8,7 @@ Scripture reader with official Church translations in two languages side by side
 | 📱 **아이폰·아이패드 / iPhone & iPad** | 웹 앱 Web app → **https://ntec2000.github.io/LDS_Multi_Scriptures/** (Safari → 공유 Share → 홈 화면에 추가 Add to Home Screen) |
 | 🤖 **안드로이드 / Android** | [최신 릴리스 Latest release (APK)](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest) |
 | 💻 **PC** | https://ntec2000.github.io/LDS_Multi_Scriptures/ (Chrome/Edge) |
+| 🖥️ **데스크탑 앱 / Desktop app** | 윈도우 Windows: [설치용 Installer](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/multiscriptures-desktop-setup.exe) · [설치 없이 실행 Portable](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/multiscriptures-desktop-portable.exe) · 맥(애플 칩) Mac (Apple silicon): [DMG](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/multiscriptures-desktop-mac-arm64.dmg) · 리눅스 Linux: [AppImage](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/multiscriptures-desktop-linux-x86_64.AppImage) |
 | 📖 **설치·사용 안내 / Guide** | [웹 안내서 Web guide](https://ntec2000.github.io/LDS_Multi_Scriptures/install.html) · PDF: [한국어](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/LDS_Scriptures_Guide_KO_v3.1.5.pdf) · [English](https://github.com/ntec2000/LDS_Multi_Scriptures/releases/latest/download/LDS_Scriptures_Guide_EN_v3.1.5.pdf) |
 
 > 앱스토어·플레이 스토어에는 등록되어 있지 않습니다. / Not listed on the App Store or Google Play.

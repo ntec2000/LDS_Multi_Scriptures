@@ -1,0 +1,107 @@
+name: 데스크탑 설치 파일을 릴리스에 올리기
+
+# 릴리스가 공개되면 그 태그의 코드로 윈도우·맥·리눅스 설치 파일을 만들어 같은 릴리스에 붙인다.
+# README와 install.html이 releases/latest/download/<고정 이름>으로 연결하므로 파일 이름을 바꾸지 않는다.
+# PR에서는 빌드와 실행 확인만 하고 릴리스에는 올리지 않는다.
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/desktop-release.yml']
+  pull_request:
+    paths: ['.github/workflows/desktop-release.yml']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: '릴리스 태그 (비우면 최신 릴리스)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: desktop-release-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  tag:
+    if: github.event_name != 'release' || !github.event.release.prerelease
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.pick.outputs.tag }}
+    steps:
+      - id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WANTED: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          set -e
+          TAG="$WANTED"
+          [ -n "$TAG" ] || TAG=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+          echo "릴리스: $TAG"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: tag
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, args: '--win' }
+          - { os: macos-latest, args: '--mac' }
+          - { os: ubuntu-latest, args: '--linux AppImage' }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ needs.tag.outputs.tag }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: node tools/build-web.cjs out/web
+      - name: 빌드
+        working-directory: desktop
+        shell: bash
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          set -e
+          npm install --no-audit --no-fund
+          npx electron-builder ${{ matrix.args }} --publish never
+          # 내려받기 주소가 버전마다 바뀌지 않도록 고정 이름을 쓴다
+          mkdir -p ../release
+          case "$RUNNER_OS" in
+            Windows)
+              cp dist/*-setup.exe ../release/multiscriptures-desktop-setup.exe
+              cp dist/*-portable.exe ../release/multiscriptures-desktop-portable.exe ;;
+            macOS) cp dist/*-arm64.dmg ../release/multiscriptures-desktop-mac-arm64.dmg ;;
+            Linux) cp dist/*.AppImage ../release/multiscriptures-desktop-linux-x86_64.AppImage ;;
+          esac
+          ls -la ../release
+      - name: 앱이 실제로 뜨는지 확인 (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem desktop/dist/win-unpacked/*.exe | Select-Object -First 1
+          $p = Start-Process $exe.FullName -ArgumentList '--remote-debugging-port=9333' -PassThru
+          $ok = $false
+          foreach ($i in 1..45) {
+            Start-Sleep 1
+            try { $ok = (Invoke-RestMethod http://127.0.0.1:9333/json).url -match 'index\.html' } catch {}
+            if ($ok) { break }
+          }
+          Stop-Process -Id $p.Id -Force
+          if (-not $ok) { throw '앱 화면이 열리지 않았습니다' }
+          '앱 화면이 열렸습니다'
+      # 맥 빌드 서버가 밀려도 다른 파일은 먼저 올라가도록 운영체제마다 따로 올린다
+      - name: 릴리스에 올리기
+        if: github.event_name != 'pull_request'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.tag.outputs.tag }}
+        run: gh release upload "$TAG" release/* --clobber --repo "$GITHUB_REPOSITORY"
