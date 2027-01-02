@@ -669,8 +669,8 @@
           '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button></div>';
         return;
       }
-      var fs = (S.st && S.st.fs) || 16;
-      var h = '<div id="lib-doc" style="font-size:' + fs + 'px">';
+      var fs = main.doc ? (S.st && S.st.fs) || 16 : 16;
+      var h = '<div id="lib-doc"' + (main.doc ? '' : ' data-list="1"') + ' style="font-size:' + fs + 'px">';
       if (notice) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(notice) + '</p>' +
         '<button class="lib-btn" onclick="renderScreen()">' + esc(tx('retry')) + '</button>';
       if (fellBack) h += '<p style="font-size:13px;color:var(--fg2)">' + esc(tx('fallbackLang')) + '</p>';
@@ -846,24 +846,62 @@
     });
   };
 
-  /* 앱 전체 핀치 줌 하나만: 모든 화면(본문·자료실·안내서·설치 안내·정보·홈 등)에서
-     두 손가락으로 글자 크기가 바뀐다. 화면별 옛 처리는 캡처 단계에서 막아 겹치지 않게 한다. */
+  /* 앱 전체 핀치 줌 하나만: 모든 화면에서 두 손가락으로 확대한다.
+     저장되는 글자 크기는 읽는 본문(경전 장·자료실 글·안내서 글·소개 글)에만 적용한다.
+     홈·책 목록·장 목록·자료실 목록 등의 확대는 그 화면에 있는 동안만 유지되고, 나갔다 오면 기본 크기로 돌아간다.
+     화면별 옛 처리는 캡처 단계에서 막아 겹치지 않게 한다. */
   (function pinchAll() {
     var d0 = 0, acc = 0;
     function dist(t) { var x = t[0].clientX - t[1].clientX, y = t[0].clientY - t[1].clientY; return Math.sqrt(x * x + y * y); }
+    /* 목록·메뉴 화면의 기본 크기: 글자 크기 기본값(16)일 때의 모양 */
+    var LIST_FS = 16;
+    var listFs = LIST_FS, listKey = '';
+    function screenKey() {
+      return [S.nav, S.sid, S.book && S.book.id, S.ch, S.sp && S.sp.uri].join('|');
+    }
+    function isReading() {
+      var doc = document.getElementById('lib-doc');
+      if (doc) return !doc.hasAttribute('data-list');
+      return !!document.querySelector('#screen #vc, #screen #sp-body, #screen #guide-topic-body');
+    }
+    /* 본문이면 저장되는 글자 크기를, 목록이면 이 화면에서만 쓰는 크기를 바꾼다 */
+    function stepFs(d) {
+      if (!isReading()) {
+        listFs = Math.max(12, Math.min(50, listFs + d));
+      } else {
+        var before = S.st.fs || LIST_FS;
+        S.st.fs = Math.max(12, Math.min(50, before + d));
+        if (window.savST) savST();
+        var area = document.getElementById('lib-doc') ? null : document.querySelector('#screen #sp-body, #screen #guide-topic-body');
+        if (area) {
+          /* 다시 그리면 손가락이 닿은 글이 사라져 핀치가 한 단계에서 끊긴다. 크기만 바꾼다. */
+          area.querySelectorAll('p[style*="font-size"]').forEach(function (el) {
+            /* 제2 언어 글은 renderStaticArea와 같이 2px 작게, 최소 12px */
+            var second = /--c-l2/.test(el.getAttribute('style'));
+            var base = function (fs) { return second ? Math.max(12, fs - 2) : fs; };
+            el.style.fontSize = (parseFloat(el.style.fontSize) - base(before) + base(S.st.fs)) + 'px';
+          });
+        } else if (window.applyFsDOM) applyFsDOM();
+      }
+      applyZoom();
+    }
     function applyZoom() {
       var scr = document.getElementById('screen');
       if (!scr || !window.S) return;
-      var fs = (S.st && S.st.fs) || 18;
+      var reading = isReading();
+      var fs = reading ? (S.st && S.st.fs) || LIST_FS : listFs;
       document.documentElement.style.setProperty('--lib-fs', fs + 'px');
       var doc = document.getElementById('lib-doc');
       if (doc) doc.style.fontSize = fs + 'px';
-      /* 본문(cv)과 자료실 본문(lib-doc)은 글자 크기를 직접 바꾸고(배율까지 걸면 두 번 커진다), 나머지 화면은 화면 전체 배율로 키운다 */
-      scr.style.zoom = (S.nav === 'cv' || doc || scr.querySelector('#install-guide')) ? '' : String(fs / 18);
+      /* 본문은 글자 크기를 직접 바꾸므로 배율을 걸지 않는다(걸면 두 번 커진다). 나머지 화면은 화면 전체 배율로 키운다 */
+      scr.style.zoom = (reading || doc || scr.querySelector('#install-guide')) ? '' : String(fs / 18);
     }
     window.ldsApplyScreenZoom = applyZoom;
     var prevRenderAll = window.renderScreen;
     window.renderScreen = function () {
+      /* 다른 화면으로 옮겨 가면 목록 확대를 푼다. 같은 화면을 다시 그릴 때는 유지한다. */
+      var k = window.S ? screenKey() : '';
+      if (k !== listKey) { listKey = k; listFs = LIST_FS; }
       var r = prevRenderAll.apply(this, arguments);
       applyZoom();
       return r;
@@ -871,8 +909,9 @@
     try { renderScreen = window.renderScreen; } catch (e) {}
     var prevAdjFs = window.adjFs;
     window.adjFs = function (d) {
-      if (prevAdjFs) prevAdjFs(d);
-      applyZoom();
+      /* 설정의 A-·A+는 본문 글자 크기를 바꾼다 */
+      if (!window.S || S.nav === 'settings' || S.nav === 'appearance') { if (prevAdjFs) prevAdjFs(d); return; }
+      stepFs(d);
     };
     try { adjFs = window.adjFs; } catch (e) {}
     document.addEventListener('touchstart', function (e) {
@@ -885,10 +924,7 @@
       var diff = dist(e.touches) - d0 - acc;
       if (Math.abs(diff) >= 30) {
         var step = diff > 0 ? 1 : -1; acc += step * 30;
-        S.st.fs = Math.max(12, Math.min(50, (S.st.fs || 18) + step));
-        if (window.savST) savST();
-        if (window.applyFsDOM) applyFsDOM();
-        applyZoom();
+        stepFs(step);
       }
     }, { passive: false, capture: true });
     document.addEventListener('touchend', function (e) { if (e.touches.length < 2) d0 = 0; }, { passive: true, capture: true });
@@ -896,10 +932,7 @@
     document.addEventListener('wheel', function (e) {
       if (!e.ctrlKey || !window.S) return;
       e.preventDefault();
-      S.st.fs = Math.max(12, Math.min(50, (S.st.fs || 18) + (e.deltaY < 0 ? 1 : -1)));
-      if (window.savST) savST();
-      if (window.applyFsDOM) applyFsDOM();
-      applyZoom();
+      stepFs(e.deltaY < 0 ? 1 : -1);
     }, { passive: false, capture: true });
     document.addEventListener('touchcancel', function () { d0 = 0; }, { passive: true, capture: true });
   })();
