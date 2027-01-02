@@ -876,7 +876,10 @@
         if (area) {
           /* 다시 그리면 손가락이 닿은 글이 사라져 핀치가 한 단계에서 끊긴다. 크기만 바꾼다. */
           area.querySelectorAll('p[style*="font-size"]').forEach(function (el) {
-            el.style.fontSize = (parseFloat(el.style.fontSize) + S.st.fs - before) + 'px';
+            /* 제2 언어 글은 renderStaticArea와 같이 2px 작게, 최소 12px */
+            var second = /--c-l2/.test(el.getAttribute('style'));
+            var base = function (fs) { return second ? Math.max(12, fs - 2) : fs; };
+            el.style.fontSize = (parseFloat(el.style.fontSize) - base(before) + base(S.st.fs)) + 'px';
           });
         } else if (window.applyFsDOM) applyFsDOM();
       }
