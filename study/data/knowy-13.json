@@ -1,0 +1,1016 @@
+{
+  "id": "knowy-13",
+  "kind": "knowy",
+  "number": 13,
+  "sourceUrl": "https://scripturecentral.org/knowhy/what-does-the-virgin-mary-have-to-do-with-the-tree-of-life",
+  "sourceTitle": "What Does the Virgin Mary Have to Do with the Tree of Life?",
+  "titleKo": "(동정녀 마리아는 생명나무와 어떤 관계가 있는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.11.18"
+  ],
+  "collectedAt": "2027-01-02",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2027-01-02",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이전서 11장, 몰몬경 표제지, 몰몬서 7장 9절 인용은 교회 공식 한국어 본문을 그대로 가져왔습니다. 11장 18절의 초기 영어 본문(“the mother of God”) 인용은 현행 공식 본문과 달라 자체 번역임을 문단에 적었습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역과 피터슨·톰슨·지너 표기는 검수 때 확정합니다. “여인 예루살렘(Lady Jerusalem)”, “여인 나사렛(Lady Nazareth)”은 공식 표기를 찾지 못해 Peter 확인이 필요합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "When Nephi asked the Spirit of Lord the meaning of the tree seen in his father’s dream (1 Nephi 11:11), the Spirit seemingly changed the subject, and called Nephi’s attention to “a virgin.” Nephi said that “she was exceedingly fair and white,” and “most beautiful and fair above all other virgins” (1 Nephi 11:13, 15).",
+      "kor": "니파이가 주의 영에게 아버지의 꿈에서 본 나무의 의미를 물었을 때(니파이전서 11장 11절), 영은 화제를 바꾸는 듯이 니파이의 주의를 “한 처녀”에게로 돌렸다. 니파이는 “그 처녀는 심히 곱고 희더라”고 했으며, “다른 모든 처녀들보다 뛰어나게 지극히 아름답고 고운” 처녀라고 말했다(니파이전서 11장 13절, 15절).",
+      "links": [
+        {
+          "text": "1 Nephi 11:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.11"
+        },
+        {
+          "text": "1 Nephi 11:13, 15",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.13,15?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.13"
+        }
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 11장 13절과 15절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.11.13"
+    },
+    {
+      "id": "p3",
+      "eng": "As this vision proceeds, Nephi sees this woman “bearing a child in her arms” (1 Nephi 11:20), and the angel escorting him told Nephi that she is “the mother of God, after the manner of the flesh,” as found in the original text.1 From this vision, Nephi somehow comes to understand the meaning of the tree of life (1 Nephi 11:21–22).",
+      "kor": "이 시현이 이어지면서 니파이는 이 여인이 “한 어린아이를 팔에 안고 있”는 것을 보며(니파이전서 11장 20절), 그를 안내하던 천사는 니파이에게 그녀가 “육의 방식에 의하면 하나님의 어머니”라고 말했는데, 이는 원래의 본문에 있는 표현이다.1 이 시현에서 니파이는 어떤 식으로든 생명나무의 의미를 이해하게 된다(니파이전서 11장 21절에서 22절).",
+      "links": [
+        {
+          "text": "1 Nephi 11:20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.20?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.20"
+        },
+        {
+          "text": "1 Nephi 11:21–22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.21-22?lang=eng#p20",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.21"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b3",
+      "officialKorean": true,
+      "quoteNote": "“한 어린아이를 팔에 안고 있더라”는 니파이전서 11장 20절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다. “하나님의 어머니”는 현행 본문과 다른 초기 영어 본문을 글이 인용한 것이라 공식 한국어 본문이 없습니다. “육의 방식에 의하면”만 11장 18절 공식 표현입니다.",
+      "quoteRef": "1-ne.11.20"
+    },
+    {
+      "id": "p4",
+      "eng": "In 1998, Daniel C. Peterson noted a fundamental connection between the tree and virgin. The adjectives describing the virgin (“most beautiful,” “exceedingly fair,” “white”) compared to those describing the tree (“exceeding all beauty,” and “exceed[ing] the whiteness of the driven snow”), are synonyms (1 Nephi 11:8).",
+      "kor": "1998년에 다니엘 시 피터슨(Daniel C. Peterson)은 나무와 처녀 사이의 근본적인 연관성에 주목했다. 처녀를 묘사하는 형용사들(“지극히 아름답고”, “심히 곱고”, “희더라”)은 나무를 묘사하는 형용사들(“모든 아름다움을 훨씬 능가하여”, “쌓인 눈의 희기보다 더 희더라”)과 비교할 때 동의어이다(니파이전서 11장 8절).",
+      "links": [
+        {
+          "text": "1 Nephi 11:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.8"
+        }
+      ],
+      "blockId": "b4",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 11장 8절, 13절, 15절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.11.8"
+    },
+    {
+      "id": "p5",
+      "eng": "Just as the tree bore fruit, the virgin bore a child (1 Nephi 11:7, 20). “Clearly,” Peterson noted, “the glimpse given to Nephi of the virgin mother with her child is the answer to his question about the meaning of the tree. Indeed, it is evident that, in some sense, the virgin is the tree.”2",
+      "kor": "나무가 열매를 맺었듯이 처녀는 아이를 낳았다(니파이전서 11장 7절, 20절). 피터슨은 이렇게 언급했다. “분명히, 니파이에게 잠시 보여 주신 아이와 함께 있는 처녀 어머니의 모습은 나무의 의미에 대한 그의 질문의 답이다. 참으로 어떤 의미에서는 그 처녀가 곧 그 나무임이 명백하다.”2",
+      "links": [
+        {
+          "text": "1 Nephi 11:7, 20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.7,20?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.7"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "blockId": "b5"
+    },
+    {
+      "id": "p6",
+      "eng": "As Peterson goes on to explain, scholars have recently come to accept that in ancient Israelite religion, there was a belief in a divine mother goddess named Asherah, who was represented by the tree of life. The symbolism is widespread throughout the ancient Near East, and can be seen in association with different goddesses by various cultures.",
+      "kor": "피터슨이 이어서 설명하듯이, 학자들은 고대 이스라엘 종교에 아세라(Asherah)라는 이름의 신성한 어머니 여신에 대한 믿음이 있었으며, 그 여신이 생명나무로 표현되었다는 것을 최근에 받아들이게 되었다. 이 상징은 고대 근동 전역에 널리 퍼져 있으며, 여러 문화에서 각기 다른 여신들과 연관되어 나타난다.",
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "In 2011, Egyptologist John S. Thompson went on to explore additional connections between different Egyptian goddesses and sacred trees. Thompson notes that while most ancient Near Eastern cultures sexualized the tree goddess, the Egyptians emphasized the motherly role, often depicting tree goddesses nursing a child.3 The Israelite Asherah was likewise more focused on the nursing mother and less sexualized—she was the “mother of the gods” and also regarded as the mother of the Davidic kings.4",
+      "kor": "2011년에 애굽학자 존 에스 톰슨(John S. Thompson)은 애굽의 여러 여신과 신성한 나무들 사이의 또 다른 연관성을 탐구했다. 톰슨은 대부분의 고대 근동 문화가 나무 여신을 성적인 모습으로 표현한 반면, 애굽인들은 어머니의 역할을 강조하여 나무 여신이 아이에게 젖을 먹이는 모습으로 자주 묘사했다고 언급한다.3 이스라엘의 아세라도 마찬가지로 젖을 먹이는 어머니에 더 초점이 맞추어져 있었고 성적인 면은 덜했다. 그녀는 “신들의 어머니”였으며, 또한 다윗 계통 왕들의 어머니로도 여겨졌다.4",
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Nothing is more important in Christian worship than to recognize Jesus Christ as the Son of God, born of a virgin, who became flesh as the express image of his Father (John 17:3; Hebrews 1:1–3). The Book of Mormon, as another witness and covenant of God, testifies “that Jesus is the Christ, the Eternal God” as he “manifest[s] himself unto all nations” (Book of Mormon Title Page). The ancient abridger Mormon testified that he had written this book “for the intent that ye may believe” the Bible, and so that modern people may know of the marvelous and miraculous works that have been brought to pass “by the power of God among them” (Mormon 7:9).",
+      "kor": "기독교 예배에서 예수 그리스도를 처녀에게서 나시고 육신이 되셔서 아버지의 본체의 형상이 되신 하나님의 아들로 인정하는 것보다 더 중요한 것은 없다(요한복음 17장 3절, 히브리서 1장 1절에서 3절). 하나님에 대한 또 하나의 증거이자 성약인 몰몬경은 “예수는 그리스도시요 영원하신 하나님으로, 모든 나라에 자기를 나타내신다는 것”을 증거한다(몰몬경 표제지). 고대의 요약자 몰몬은 이 책이 사람들로 하여금 성경을 “믿게 하려는 목적으로” 기록되었으며, 또한 현대인들이 “하나님의 권능으로 그들 가운데 역사된 기이한 일들”에 관하여 알게 하려는 것이라고 증거했다(몰몬서 7장 9절).",
+      "links": [
+        {
+          "text": "John 17:3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/17.3?lang=eng#p2",
+          "kind": "scriptureRef",
+          "ref": "john.17.3"
+        },
+        {
+          "text": "Hebrews 1:1–3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1.1-3?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "heb.1.1"
+        },
+        {
+          "text": "Book of Mormon Title Page",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/bofm-title?lang=eng",
+          "kind": "external"
+        },
+        {
+          "text": "Mormon 7:9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/7.9?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "morm.7.9"
+        }
+      ],
+      "blockId": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지와 몰몬서 7장 9절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "morm.7.9"
+    },
+    {
+      "id": "p10",
+      "eng": "The notion of a divine mother goddess strongly resonates with Latter-day Saint belief in a Heavenly Mother.5 While Mary is not to be identified as Heavenly Mother, the ancient Israelite and Egyptian cultural backgrounds shed light on Nephi’s vision and how he made sense of imagery.",
+      "kor": "신성한 어머니 여신이라는 개념은 하늘 어머니에 대한 후기 성도의 믿음과 강하게 공명한다.5 마리아를 하늘 어머니와 동일시해서는 안 되지만, 고대 이스라엘과 애굽의 문화적 배경은 니파이의 시현과 그가 그 형상을 어떻게 이해했는지를 밝혀 준다.",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b12"
+    },
+    {
+      "id": "p11",
+      "eng": "Just as Israelite and Egyptian religions associated a sacred tree with a mother of gods and kings, so Nephi’s guide tied the idea of the tree of life together with the “mother of God, after the manner of the flesh,” whose child was the Messiah, the true Davidic King.",
+      "kor": "이스라엘과 애굽의 종교가 신성한 나무를 신들과 왕들의 어머니와 연관시켰듯이, 니파이의 안내자도 생명나무라는 관념을 “육의 방식에 의하면 하나님의 어머니”와 하나로 묶었으며, 그 어머니의 아이는 참된 다윗 계통의 왕이신 메시야이셨다.",
+      "blockId": "b14"
+    },
+    {
+      "id": "p12",
+      "eng": "People everywhere can appreciate the beautiful force and effect of Nephi’s revelation. Samuel Zinner, a non-LDS scholar of Enoch studies, has remarked that the symbolism in Nephi’s vision, “implies a theological … continuity between the tree of life, Lady Jerusalem, Lady Nazareth, and the Virgin Mary. These are all ultimately specializations or refractions of Asherah.”6 Margaret Barker, another non-LDS Old Testament scholar, has marveled that Nephi’s vision “is the Heavenly Mother, represented by the tree of life, and then Mary and her Son on earth. This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”7",
+      "kor": "어디에 있는 사람이든 니파이가 받은 계시의 아름다운 힘과 영향을 음미할 수 있다. 후기 성도가 아닌 에녹 연구 학자 새뮤얼 지너(Samuel Zinner)는 니파이의 시현에 나오는 상징이 “생명나무, 여인 예루살렘(Lady Jerusalem), 여인 나사렛(Lady Nazareth), 동정녀 마리아 사이의 신학적 … 연속성을 암시한다. 이들은 모두 궁극적으로 아세라가 특수화되거나 굴절된 모습이다”라고 말했다.6 후기 성도가 아닌 또 다른 구약 학자 마거릿 바커(Margaret Barker)는 니파이의 시현이 “생명나무로 표현된 하늘 어머니이며, 그다음은 지상의 마리아와 그녀의 아들이다. 조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 주전 600년에 알려졌던 그대로임이 거의 확실하다”고 경탄했다.7",
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "blockId": "b15"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "When Nephi asked the Spirit of Lord the meaning of the tree seen in his father’s dream (1 Nephi 11:11), the Spirit seemingly changed the subject, and called Nephi’s attention to “a virgin.” Nephi said that “she was exceedingly fair and white,” and “most beautiful and fair above all other virgins” (1 Nephi 11:13, 15).",
+      "kor": "니파이가 주의 영에게 아버지의 꿈에서 본 나무의 의미를 물었을 때(니파이전서 11장 11절), 영은 화제를 바꾸는 듯이 니파이의 주의를 “한 처녀”에게로 돌렸다. 니파이는 “그 처녀는 심히 곱고 희더라”고 했으며, “다른 모든 처녀들보다 뛰어나게 지극히 아름답고 고운” 처녀라고 말했다(니파이전서 11장 13절, 15절).",
+      "hash": "a6eb05427a6c1452",
+      "segments": [
+        {
+          "type": "text",
+          "text": "When Nephi asked the Spirit of Lord the meaning of the tree seen in his father’s dream ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.11"
+        },
+        {
+          "type": "text",
+          "text": "), the Spirit seemingly changed the subject, and called Nephi’s attention to “a virgin.” Nephi said that “she was exceedingly fair and white,” and “most beautiful and fair above all other virgins” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:13, 15",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.13,15?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.13"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 11:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.11"
+        },
+        {
+          "text": "1 Nephi 11:13, 15",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.13,15?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.13"
+        }
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 11장 13절과 15절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "As this vision proceeds, Nephi sees this woman “bearing a child in her arms” (1 Nephi 11:20), and the angel escorting him told Nephi that she is “the mother of God, after the manner of the flesh,” as found in the original text.1 From this vision, Nephi somehow comes to understand the meaning of the tree of life (1 Nephi 11:21–22).",
+      "kor": "이 시현이 이어지면서 니파이는 이 여인이 “한 어린아이를 팔에 안고 있”는 것을 보며(니파이전서 11장 20절), 그를 안내하던 천사는 니파이에게 그녀가 “육의 방식에 의하면 하나님의 어머니”라고 말했는데, 이는 원래의 본문에 있는 표현이다.1 이 시현에서 니파이는 어떤 식으로든 생명나무의 의미를 이해하게 된다(니파이전서 11장 21절에서 22절).",
+      "hash": "cf620ff5326a704f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As this vision proceeds, Nephi sees this woman “bearing a child in her arms” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.20?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.20"
+        },
+        {
+          "type": "text",
+          "text": "), and the angel escorting him told Nephi that she is “the mother of God, after the manner of the flesh,” as found in the original text."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        },
+        {
+          "type": "text",
+          "text": " From this vision, Nephi somehow comes to understand the meaning of the tree of life ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:21–22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.21-22?lang=eng#p20",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.21"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 11:20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.20?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.20"
+        },
+        {
+          "text": "1 Nephi 11:21–22",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.21-22?lang=eng#p20",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.21"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b3",
+      "officialKorean": true,
+      "quoteNote": "“한 어린아이를 팔에 안고 있더라”는 니파이전서 11장 20절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다. “하나님의 어머니”는 현행 본문과 다른 초기 영어 본문을 글이 인용한 것이라 공식 한국어 본문이 없습니다. “육의 방식에 의하면”만 11장 18절 공식 표현입니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "In 1998, Daniel C. Peterson noted a fundamental connection between the tree and virgin. The adjectives describing the virgin (“most beautiful,” “exceedingly fair,” “white”) compared to those describing the tree (“exceeding all beauty,” and “exceed[ing] the whiteness of the driven snow”), are synonyms (1 Nephi 11:8).",
+      "kor": "1998년에 다니엘 시 피터슨(Daniel C. Peterson)은 나무와 처녀 사이의 근본적인 연관성에 주목했다. 처녀를 묘사하는 형용사들(“지극히 아름답고”, “심히 곱고”, “희더라”)은 나무를 묘사하는 형용사들(“모든 아름다움을 훨씬 능가하여”, “쌓인 눈의 희기보다 더 희더라”)과 비교할 때 동의어이다(니파이전서 11장 8절).",
+      "hash": "77ca30c6d88b5fa7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In 1998, Daniel C. Peterson noted a fundamental connection between the tree and virgin. The adjectives describing the virgin (“most beautiful,” “exceedingly fair,” “white”) compared to those describing the tree (“exceeding all beauty,” and “exceed[ing] the whiteness of the driven snow”), are synonyms ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.8"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 11:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.8"
+        }
+      ],
+      "id": "b4",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 11장 8절, 13절, 15절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Just as the tree bore fruit, the virgin bore a child (1 Nephi 11:7, 20). “Clearly,” Peterson noted, “the glimpse given to Nephi of the virgin mother with her child is the answer to his question about the meaning of the tree. Indeed, it is evident that, in some sense, the virgin is the tree.”2",
+      "kor": "나무가 열매를 맺었듯이 처녀는 아이를 낳았다(니파이전서 11장 7절, 20절). 피터슨은 이렇게 언급했다. “분명히, 니파이에게 잠시 보여 주신 아이와 함께 있는 처녀 어머니의 모습은 나무의 의미에 대한 그의 질문의 답이다. 참으로 어떤 의미에서는 그 처녀가 곧 그 나무임이 명백하다.”2",
+      "hash": "a3043ee30c4e02f5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Just as the tree bore fruit, the virgin bore a child ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 11:7, 20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.7,20?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.7"
+        },
+        {
+          "type": "text",
+          "text": "). “Clearly,” Peterson noted, “the glimpse given to Nephi of the virgin mother with her child is the answer to his question about the meaning of the tree. Indeed, it is evident that, in some sense, "
+        },
+        {
+          "type": "emphasis",
+          "text": "the virgin is the tree"
+        },
+        {
+          "type": "text",
+          "text": ".”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 11:7, 20",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11.7,20?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.11.7"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "id": "b5"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_13_what_does_the_virgin_mary_asherah_3e36349c1d/kw_13_what_does_the_virgin_mary_asherah_3e36349c1d.jpg",
+      "alt": {
+        "eng": "Mary Asherah",
+        "kor": "마리아와 아세라"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Peterson goes on to explain, scholars have recently come to accept that in ancient Israelite religion, there was a belief in a divine mother goddess named Asherah, who was represented by the tree of life. The symbolism is widespread throughout the ancient Near East, and can be seen in association with different goddesses by various cultures.",
+      "kor": "피터슨이 이어서 설명하듯이, 학자들은 고대 이스라엘 종교에 아세라(Asherah)라는 이름의 신성한 어머니 여신에 대한 믿음이 있었으며, 그 여신이 생명나무로 표현되었다는 것을 최근에 받아들이게 되었다. 이 상징은 고대 근동 전역에 널리 퍼져 있으며, 여러 문화에서 각기 다른 여신들과 연관되어 나타난다.",
+      "hash": "df09d1690f4a96aa",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Peterson goes on to explain, scholars have recently come to accept that in ancient Israelite religion, there was a belief in a divine mother goddess named Asherah, who was represented by the tree of life. The symbolism is widespread throughout the ancient Near East, and can be seen in association with different goddesses by various cultures."
+        }
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In 2011, Egyptologist John S. Thompson went on to explore additional connections between different Egyptian goddesses and sacred trees. Thompson notes that while most ancient Near Eastern cultures sexualized the tree goddess, the Egyptians emphasized the motherly role, often depicting tree goddesses nursing a child.3 The Israelite Asherah was likewise more focused on the nursing mother and less sexualized—she was the “mother of the gods” and also regarded as the mother of the Davidic kings.4",
+      "kor": "2011년에 애굽학자 존 에스 톰슨(John S. Thompson)은 애굽의 여러 여신과 신성한 나무들 사이의 또 다른 연관성을 탐구했다. 톰슨은 대부분의 고대 근동 문화가 나무 여신을 성적인 모습으로 표현한 반면, 애굽인들은 어머니의 역할을 강조하여 나무 여신이 아이에게 젖을 먹이는 모습으로 자주 묘사했다고 언급한다.3 이스라엘의 아세라도 마찬가지로 젖을 먹이는 어머니에 더 초점이 맞추어져 있었고 성적인 면은 덜했다. 그녀는 “신들의 어머니”였으며, 또한 다윗 계통 왕들의 어머니로도 여겨졌다.4",
+      "hash": "5561dda7ce2eacdf",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In 2011, Egyptologist John S. Thompson went on to explore additional connections between different Egyptian goddesses and sacred trees. Thompson notes that while most ancient Near Eastern cultures sexualized the tree goddess, the Egyptians emphasized the motherly role, often depicting tree goddesses nursing a child."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        },
+        {
+          "type": "text",
+          "text": " The Israelite Asherah was likewise more focused on the nursing mother and less sexualized—she was the “mother of the gods” and also regarded as the mother of the Davidic kings."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "3",
+        "4"
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_13_what_does_the_virgin_mary_nephi_vision_mehr_b83f727829/kw_13_what_does_the_virgin_mary_nephi_vision_mehr_b83f727829.jpg",
+      "alt": {
+        "eng": "Nephi's Vision of Mary",
+        "kor": "마리아에 대한 니파이의 시현"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Nothing is more important in Christian worship than to recognize Jesus Christ as the Son of God, born of a virgin, who became flesh as the express image of his Father (John 17:3; Hebrews 1:1–3). The Book of Mormon, as another witness and covenant of God, testifies “that Jesus is the Christ, the Eternal God” as he “manifest[s] himself unto all nations” (Book of Mormon Title Page). The ancient abridger Mormon testified that he had written this book “for the intent that ye may believe” the Bible, and so that modern people may know of the marvelous and miraculous works that have been brought to pass “by the power of God among them” (Mormon 7:9).",
+      "kor": "기독교 예배에서 예수 그리스도를 처녀에게서 나시고 육신이 되셔서 아버지의 본체의 형상이 되신 하나님의 아들로 인정하는 것보다 더 중요한 것은 없다(요한복음 17장 3절, 히브리서 1장 1절에서 3절). 하나님에 대한 또 하나의 증거이자 성약인 몰몬경은 “예수는 그리스도시요 영원하신 하나님으로, 모든 나라에 자기를 나타내신다는 것”을 증거한다(몰몬경 표제지). 고대의 요약자 몰몬은 이 책이 사람들로 하여금 성경을 “믿게 하려는 목적으로” 기록되었으며, 또한 현대인들이 “하나님의 권능으로 그들 가운데 역사된 기이한 일들”에 관하여 알게 하려는 것이라고 증거했다(몰몬서 7장 9절).",
+      "hash": "6e29bb9e61188833",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Nothing is more important in Christian worship than to recognize Jesus Christ as the Son of God, born of a virgin, who became flesh as the express image of his Father ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "John 17:3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/17.3?lang=eng#p2",
+          "kind": "scriptureRef",
+          "ref": "john.17.3"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Hebrews 1:1–3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1.1-3?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "heb.1.1"
+        },
+        {
+          "type": "text",
+          "text": "). The Book of Mormon, as another witness and covenant of God, testifies “that Jesus is the Christ, the Eternal God” as he “manifest[s] himself unto all nations” ("
+        },
+        {
+          "type": "link",
+          "text": "Book of Mormon Title Page",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/bofm-title?lang=eng",
+          "kind": "external"
+        },
+        {
+          "type": "text",
+          "text": "). The ancient abridger Mormon testified that he had written this book “for the intent that ye may believe” the Bible, and so that modern people may know of the marvelous and miraculous works that have been brought to pass “by the power of God among them” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Mormon 7:9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/7.9?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "morm.7.9"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "John 17:3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/17.3?lang=eng#p2",
+          "kind": "scriptureRef",
+          "ref": "john.17.3"
+        },
+        {
+          "text": "Hebrews 1:1–3",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/heb/1.1-3?lang=eng",
+          "kind": "scriptureRef",
+          "ref": "heb.1.1"
+        },
+        {
+          "text": "Book of Mormon Title Page",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/bofm-title?lang=eng",
+          "kind": "external"
+        },
+        {
+          "text": "Mormon 7:9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/7.9?lang=eng#p8",
+          "kind": "scriptureRef",
+          "ref": "morm.7.9"
+        }
+      ],
+      "id": "b11",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 몰몬경 표제지와 몰몬서 7장 9절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "The notion of a divine mother goddess strongly resonates with Latter-day Saint belief in a Heavenly Mother.5 While Mary is not to be identified as Heavenly Mother, the ancient Israelite and Egyptian cultural backgrounds shed light on Nephi’s vision and how he made sense of imagery.",
+      "kor": "신성한 어머니 여신이라는 개념은 하늘 어머니에 대한 후기 성도의 믿음과 강하게 공명한다.5 마리아를 하늘 어머니와 동일시해서는 안 되지만, 고대 이스라엘과 애굽의 문화적 배경은 니파이의 시현과 그가 그 형상을 어떻게 이해했는지를 밝혀 준다.",
+      "hash": "ab4f6331ae7c9cab",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The notion of a divine mother goddess strongly resonates with Latter-day Saint belief in a Heavenly Mother."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        },
+        {
+          "type": "text",
+          "text": " While Mary is not to be identified as Heavenly Mother, the ancient Israelite and Egyptian cultural backgrounds shed light on Nephi’s vision and how he made sense of imagery."
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_13_what_does_the_virgin_mary_nephi_vision_christensen_ff7262c6b0/kw_13_what_does_the_virgin_mary_nephi_vision_christensen_ff7262c6b0.jpg",
+      "alt": {
+        "eng": "Nephi's Vision Art",
+        "kor": "니파이의 시현 그림"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Just as Israelite and Egyptian religions associated a sacred tree with a mother of gods and kings, so Nephi’s guide tied the idea of the tree of life together with the “mother of God, after the manner of the flesh,” whose child was the Messiah, the true Davidic King.",
+      "kor": "이스라엘과 애굽의 종교가 신성한 나무를 신들과 왕들의 어머니와 연관시켰듯이, 니파이의 안내자도 생명나무라는 관념을 “육의 방식에 의하면 하나님의 어머니”와 하나로 묶었으며, 그 어머니의 아이는 참된 다윗 계통의 왕이신 메시야이셨다.",
+      "hash": "36d7c92b8803b9b2",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Just as Israelite and Egyptian religions associated a sacred tree with a mother of gods and kings, so Nephi’s guide tied the idea of the tree of life together with the “mother of God, after the manner of the flesh,” whose child was the Messiah, the true Davidic King."
+        }
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "People everywhere can appreciate the beautiful force and effect of Nephi’s revelation. Samuel Zinner, a non-LDS scholar of Enoch studies, has remarked that the symbolism in Nephi’s vision, “implies a theological … continuity between the tree of life, Lady Jerusalem, Lady Nazareth, and the Virgin Mary. These are all ultimately specializations or refractions of Asherah.”6 Margaret Barker, another non-LDS Old Testament scholar, has marveled that Nephi’s vision “is the Heavenly Mother, represented by the tree of life, and then Mary and her Son on earth. This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”7",
+      "kor": "어디에 있는 사람이든 니파이가 받은 계시의 아름다운 힘과 영향을 음미할 수 있다. 후기 성도가 아닌 에녹 연구 학자 새뮤얼 지너(Samuel Zinner)는 니파이의 시현에 나오는 상징이 “생명나무, 여인 예루살렘(Lady Jerusalem), 여인 나사렛(Lady Nazareth), 동정녀 마리아 사이의 신학적 … 연속성을 암시한다. 이들은 모두 궁극적으로 아세라가 특수화되거나 굴절된 모습이다”라고 말했다.6 후기 성도가 아닌 또 다른 구약 학자 마거릿 바커(Margaret Barker)는 니파이의 시현이 “생명나무로 표현된 하늘 어머니이며, 그다음은 지상의 마리아와 그녀의 아들이다. 조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 주전 600년에 알려졌던 그대로임이 거의 확실하다”고 경탄했다.7",
+      "hash": "35da773c1934bbac",
+      "segments": [
+        {
+          "type": "text",
+          "text": "People everywhere can appreciate the beautiful force and effect of Nephi’s revelation. Samuel Zinner, a non-LDS scholar of Enoch studies, has remarked that the symbolism in Nephi’s vision, “implies a theological … continuity between the tree of life, Lady Jerusalem, Lady Nazareth, and the Virgin Mary. These are all ultimately specializations or refractions of Asherah.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        },
+        {
+          "type": "text",
+          "text": " Margaret Barker, another non-LDS Old Testament scholar, has marveled that Nephi’s vision “is the Heavenly Mother, represented by the tree of life, and then Mary and her Son on earth. This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        }
+      ],
+      "footnoteRefs": [
+        "6",
+        "7"
+      ],
+      "id": "b15"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Royal Skousen, ed., The Book of Mormon: The Earliest Text (New Haven, CT: Yale University Press, 2009), 29.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Book of Mormon: The Earliest Text",
+          "url": "http://bookofmormoncentral.org/content/book-mormon-earliest-text",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in Mormons, Scripture, and the Ancient World, ed. Davis Bitton (Provo, UT: FARMS, 1998), 194.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "John S. Thompson, “The Lady at the Horizon: Egyptian Tree Goddess Iconography and Sacred Trees in Israelite Scripture and Temple Theology,” in Ancient Temple Worship: Proceedings of The Expound Symposium, 14 May 2011, ed. Matthew B. Brown, Jeffrey M. Bradshaw, Stephen D. Ricks, and John S. Thompson (Orem, Utah: Interpreter Foundation and Eborn Books, 2014), 225–226.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Peterson, “Nephi and His Asherah,” 196–198.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "See “Mother in Heaven,”, Gospel Topics.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Mother in Heaven",
+          "url": "https://www.churchofjesuschrist.org/topics/mother-in-heaven?lang=eng",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Samuel Zinner, “‘Zion’ and ‘Jerusalem’ as Lady Wisdom in Moses 7 and Nephi’s Tree of Life Vision,” Interpreter: A Journal of Mormon Scripture 12 (2014): 313.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "‘Zion’ and ‘Jerusalem’ as Lady Wisdom in Moses 7 and Nephi’s Tree of Life Vision",
+          "url": "https://archive.bookofmormoncentral.org/content/zion-and-jerusalem-lady-wisdom-moses-7-and-nephis-tree-life-vision",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Margaret Barker, “Joseph Smith and Preexilic Israelite Religion,” in The Worlds of Joseph Smith, ed. John W. Welch (Provo, UT: Brigham Young University Press, 2005), 76.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "\"Mother in Heaven,\" Gospel Topics.",
+      "kor": "",
+      "hash": "3911478203d8b228",
+      "segments": [
+        {
+          "type": "text",
+          "text": "\""
+        },
+        {
+          "type": "link",
+          "text": "Mother in Heaven",
+          "url": "https://www.churchofjesuschrist.org/topics/mother-in-heaven?lang=eng",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",\" Gospel Topics."
+        }
+      ],
+      "links": [
+        {
+          "text": "Mother in Heaven",
+          "url": "https://www.churchofjesuschrist.org/topics/mother-in-heaven?lang=eng",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "David L. Paulsen and Martin Pulido, “‘A Mother There’: A Survey of Historical Teachings about Mother in Heaven,” BYU Studies 50, no. 1 (2011): 70–97.",
+      "kor": "",
+      "hash": "033fe8f9fde9b6e1",
+      "segments": [
+        {
+          "type": "text",
+          "text": "David L. Paulsen and Martin Pulido, “"
+        },
+        {
+          "type": "link",
+          "text": "‘A Mother There’: A Survey of Historical Teachings about Mother in Heaven",
+          "url": "http://byustudies.byu.edu/content/mother-there-survey-historical-teachings-about-mother-heaven",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” BYU Studies 50, no. 1 (2011): 70–97."
+        }
+      ],
+      "links": [
+        {
+          "text": "‘A Mother There’: A Survey of Historical Teachings about Mother in Heaven",
+          "url": "http://byustudies.byu.edu/content/mother-there-survey-historical-teachings-about-mother-heaven",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Samuel Zinner, “‘Zion’ and ‘Jerusalem’ as Lady Wisdom in Moses 7 and Nephi’s Tree of Life Vision,” Interpreter: A Journal of Mormon Scripture 12 (2014): 281–323.",
+      "kor": "",
+      "hash": "74bfee5103146b8a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Samuel Zinner, “"
+        },
+        {
+          "type": "link",
+          "text": "‘Zion’ and ‘Jerusalem’ as Lady Wisdom in Moses 7 and Nephi’s Tree of Life Vision",
+          "url": "https://archive.bookofmormoncentral.org/content/zion-and-jerusalem-lady-wisdom-moses-7-and-nephis-tree-life-vision",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "Interpreter: A Journal of Mormon Scripture"
+        },
+        {
+          "type": "text",
+          "text": " 12 (2014): 281–323."
+        }
+      ],
+      "links": [
+        {
+          "text": "‘Zion’ and ‘Jerusalem’ as Lady Wisdom in Moses 7 and Nephi’s Tree of Life Vision",
+          "url": "https://archive.bookofmormoncentral.org/content/zion-and-jerusalem-lady-wisdom-moses-7-and-nephis-tree-life-vision",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John S. Thompson, “The Lady at the Horizon: Egyptian Tree Goddess Iconography and Sacred Trees in Israelite Scripture and Temple Theology,” in Ancient Temple Worship: Proceedings of The Expound Symposium, 14 May 2011, ed. Matthew B. Brown, Jeffrey M. Bradshaw, Stephen D. Ricks, and John S. Thompson (Orem, Utah: Interpreter Foundation and Eborn Books, 2014), 217–241.",
+      "kor": "",
+      "hash": "703983b94e85e161",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John S. Thompson, “The Lady at the Horizon: Egyptian Tree Goddess Iconography and Sacred Trees in Israelite Scripture and Temple Theology,” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Ancient Temple Worship: Proceedings of The Expound Symposium"
+        },
+        {
+          "type": "text",
+          "text": ", 14 May 2011, ed. Matthew B. Brown, Jeffrey M. Bradshaw, Stephen D. Ricks, and John S. Thompson (Orem, Utah: Interpreter Foundation and Eborn Books, 2014), 217–241."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, “A Divine Mother in the Book of Mormon?” in Mormonism and the Temple: Examining an Ancient Religious Tradition, ed. Gary N. Anderson (Logan, Utah: Academy for Temple Studies/USU Religious Studies, 2013), 109–124.",
+      "kor": "",
+      "hash": "f781ee46fe12501b",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, “"
+        },
+        {
+          "type": "link",
+          "text": "A Divine Mother in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/divine-mother-book-mormon",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": "?” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Mormonism and the Temple: Examining an Ancient Religious Tradition"
+        },
+        {
+          "type": "text",
+          "text": ", ed. Gary N. Anderson (Logan, Utah: Academy for Temple Studies/USU Religious Studies, 2013), 109–124."
+        }
+      ],
+      "links": [
+        {
+          "text": "A Divine Mother in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/divine-mother-book-mormon",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Margaret Barker, “The Fragrant Tree,” in The Tree of Life: From Eden to Eternity, ed. John W. Welch and Donald W. Parry (Salt Lake City, Utah: Deseret Book and Neal A. Maxwell Institute, 2011), 55–79.",
+      "kor": "",
+      "hash": "46c803e6584ba961",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Margaret Barker, “The Fragrant Tree,” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "The Tree of Life: From Eden to Eternity"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John W. Welch and Donald W. Parry (Salt Lake City, Utah: Deseret Book and Neal A. Maxwell Institute, 2011), 55–79."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Margaret Barker, “Joseph Smith and Preexilic Israelite Religion,” in The Worlds of Joseph Smith, ed. John W. Welch (Provo, UT: Brigham Young University Press, 2005), 69–82.",
+      "kor": "",
+      "hash": "503ac53480b01c0f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Margaret Barker, “"
+        },
+        {
+          "type": "link",
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "The Worlds of Joseph Smith"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John W. Welch (Provo, UT: Brigham Young University Press, 2005), 69–82."
+        }
+      ],
+      "links": [
+        {
+          "text": "Joseph Smith and Preexilic Israelite Religion",
+          "url": "https://archive.bookofmormoncentral.org/node/53",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, “Nephi and His Asherah,” Journal of Book of Mormon Studies 9/2 (2000): 16–25.",
+      "kor": "",
+      "hash": "c62504d465607877",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, “"
+        },
+        {
+          "type": "link",
+          "text": "Nephi and His Asherah",
+          "url": "https://archive.bookofmormoncentral.org/content/nephi-and-his-asherah",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",”"
+        },
+        {
+          "type": "emphasis",
+          "text": " Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 9/2 (2000): 16–25."
+        }
+      ],
+      "links": [
+        {
+          "text": "Nephi and His Asherah",
+          "url": "https://archive.bookofmormoncentral.org/content/nephi-and-his-asherah",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson (Provo, Utah: FARMS, 1998), 191–243.",
+      "kor": "",
+      "hash": "ac20b6e52fe2b778",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson"
+        },
+        {
+          "type": "text",
+          "text": " (Provo, Utah: FARMS, 1998), 191–243."
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2027-01-02",
   "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다. 최종본 앱 화면에는 아직 넣지 않습니다.",
   "articles": [
     {
@@ -94,9 +94,10 @@
       "number": 4,
       "sourceUrl": "https://scripturecentral.org/knowhy/did-ancient-israelites-write-in-egyptian",
       "sourceTitle": "Did Ancient Israelites Write in Egyptian?",
-      "titleKo": "(고대 이스라엘인들은 애굽어로 기록했는가?)",
+      "titleKo": "(고대 이스라엘인들은 애굽어로 글을 썼는가?)",
       "refs": [
-        "1-ne.1.2"
+        "1-ne.1.2",
+        "morm.9.32"
       ],
       "status": "draft",
       "file": "knowy-4.json"
@@ -183,6 +184,45 @@
       ],
       "status": "draft",
       "file": "knowy-10.json"
+    },
+    {
+      "id": "knowy-11",
+      "kind": "knowy",
+      "number": 11,
+      "sourceUrl": "https://scripturecentral.org/knowhy/why-did-nephi-write-his-small-plates",
+      "sourceTitle": "Why Did Nephi Write His Small Plates?",
+      "titleKo": "(니파이는 왜 작은 판을 기록했는가?)",
+      "refs": [
+        "1-ne.9.4"
+      ],
+      "status": "draft",
+      "file": "knowy-11.json"
+    },
+    {
+      "id": "knowy-12",
+      "kind": "knowy",
+      "number": 12,
+      "sourceUrl": "https://scripturecentral.org/knowhy/did-pre-christian-prophets-know-about-christ",
+      "sourceTitle": "Did Pre-Christian Prophets Know About Christ?",
+      "titleKo": "(그리스도 이전의 선지자들은 그리스도에 대해 알았는가?)",
+      "refs": [
+        "1-ne.10.17"
+      ],
+      "status": "draft",
+      "file": "knowy-12.json"
+    },
+    {
+      "id": "knowy-13",
+      "kind": "knowy",
+      "number": 13,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-does-the-virgin-mary-have-to-do-with-the-tree-of-life",
+      "sourceTitle": "What Does the Virgin Mary Have to Do with the Tree of Life?",
+      "titleKo": "(동정녀 마리아는 생명나무와 어떤 관계가 있는가?)",
+      "refs": [
+        "1-ne.11.18"
+      ],
+      "status": "draft",
+      "file": "knowy-13.json"
     }
   ],
   "targets": [
