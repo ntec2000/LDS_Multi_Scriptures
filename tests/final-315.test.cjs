@@ -74,7 +74,9 @@ check('library does not rely only on window.Android',
 check('guide override opens official page', finalJs.includes("window.loadGuide = function") &&
   finalJs.includes('/study/scriptures/gs'));
 check('install guide built in', finalJs.includes('installGuideHtml') && finalJs.includes('설치·사용 안내'));
-check('pinch zoom on all screens', finalJs.includes('pinchAll') && finalJs.includes('ldsApplyScreenZoom'));
+check('pinch zoom handler present', finalJs.includes('pinchAll') && finalJs.includes('ldsApplyScreenZoom'));
+check('list zoom is separate from saved text size and resets on leaving',
+  finalJs.includes('(S.st && S.st.fs) || LIST_FS : listFs') && finalJs.includes('if (k !== listKey) { listKey = k; listFs = LIST_FS; }'));
 check('static page old api replaced', finalJs.includes('window.loadStaticPage = function'));
 check('bottom bar has no exit X button', !index.includes('onclick="exitApp()"'));
 check('guide title korean', finalJs.includes("guide: '경전 안내서'"));
@@ -87,12 +89,12 @@ check('android reads church site directly',
   libraryPages.includes('https://www.churchofjesuschrist.org') && libraryPages.includes('/study'));
 
 /* 버전 표시 */
-check('about version 3.2.14 final', read('assets/v211.js').includes('3.2.14'));
-check('about screen shows version large', read('assets/app.js').includes('버전 3.2.14') &&
+check('about version 3.2.15 final', read('assets/v211.js').includes('3.2.15'));
+check('about screen shows version large', read('assets/app.js').includes('버전 3.2.15') &&
   index.includes('.about-ver{font-size:21px;font-weight:800'));
-check('android version 3.2.14/30214',
-  read('android/app/build.gradle').includes("'3.2.14'") &&
-  read('android/app/build.gradle').includes("'30214'"));
+check('android version 3.2.15/30215',
+  read('android/app/build.gradle').includes("'3.2.15'") &&
+  read('android/app/build.gradle').includes("'30215'"));
 check('sw caches bundled meta/audio',
   read('sw.js').includes('assets/chapter-meta.js') && read('sw.js').includes('assets/audio-index.js'));
 check('readme final note', read('README.md').includes('최종본 안내 (v3.2.8, 3.1.5 기준 재구성)'));
@@ -110,7 +112,7 @@ check('focus visible and reduced motion',
   index.includes('button:focus-visible') && index.includes('prefers-reduced-motion'));
 check('no duplicate hy-item border',
   !index.includes('border:none;border-bottom:1px solid var(--border);\n  width:100%'));
-check('sw version 3.2.14', read('sw.js').includes('lds-web-v3.2.14-final315'));
+check('sw version 3.2.15', read('sw.js').includes('lds-web-v3.2.15-final315'));
 
 /* v3.1.9 실기기 지적 수정 */
 check('pinch zoom one app-wide handler', finalJs.includes('앱 전체 핀치 줌 하나만') &&
