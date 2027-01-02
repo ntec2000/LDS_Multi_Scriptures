@@ -1,0 +1,795 @@
+{
+  "id": "knowy-14",
+  "kind": "knowy",
+  "number": 14,
+  "sourceUrl": "https://scripturecentral.org/knowhy/what-was-the-great-and-terrible-gulf-in-lehis-dream",
+  "sourceTitle": "What was the Great and Terrible Gulf in Lehi’s Dream?",
+  "titleKo": "(리하이의 꿈에 나오는 크고 두려운 심연은 무엇이었는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.12.18"
+  ],
+  "collectedAt": "2027-01-02",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2027-01-02",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이전서 8장, 12장, 15장 인용은 교회 공식 한국어 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역과 인명 표기는 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "Lehi’s dream is famous. Its imagery influenced almost all Book of Mormon writers, and it continues to teach people today many vivid lessons about the way of righteous living.",
+      "kor": "리하이의 꿈은 유명하다. 그 심상은 거의 모든 몰몬경 기록자에게 영향을 미쳤으며, 오늘날에도 의로운 생활 방식에 관한 생생한 교훈을 사람들에게 계속 많이 가르쳐 주고 있다.",
+      "blockId": "b2"
+    },
+    {
+      "id": "p3",
+      "eng": "In his vision, Lehi saw a river that separated the tree of life from a great and spacious building (1 Nephi 8:26). He also saw that many people “were drowned in the depths of the fountain” as they felt their way through the mists of darkness aiming to get into that “strange building” (1 Nephi 8:31–33).",
+      "kor": "리하이는 시현에서 생명나무와 크고 넓은 건물을 갈라놓는 강을 보았다(니파이전서 8장 26절). 그는 또한 많은 사람이 그 “이상한 건물”로 들어가려고 어둠의 안개 속을 더듬어 가다가 “깊은 물에 빠져 죽었”음을 보았다(니파이전서 8장 31절에서 33절).",
+      "links": [
+        {
+          "text": "1 Nephi 8:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.26"
+        },
+        {
+          "text": "1 Nephi 8:31–33",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.31-33?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.31"
+        }
+      ],
+      "blockId": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 8장 32절과 33절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.8.32"
+    },
+    {
+      "id": "p4",
+      "eng": "As his father’s dream was soon unfolded to Nephi, he also saw that fountain. Nephi said it was filled with “filthy water” and its depths “are the depths of hell” (1 Nephi 12:16). He called this “a great and a terrible gulf,” which he equated with “the word of justice of the Eternal God” that divides the righteous from the wicked (1 Nephi 12:18). As Nephi explained this to his brothers, the “awful gulf” was “a representation of that awful hell prepared for the wicked” (1 Nephi 15:26–29).",
+      "kor": "아버지의 꿈이 곧 니파이에게도 펼쳐졌을 때, 그도 그 물의 근원을 보았다. 니파이는 그것이 “더러운 물”로 가득했으며 “그 깊이는 지옥의 깊이”라고 말했다(니파이전서 12장 16절). 그는 이것을 “크고 두려운 심연”이라고 불렀고, 이를 의인과 악인을 나누는 “영원하신 하나님의 공의의 말씀”과 동일시했다(니파이전서 12장 18절). 니파이가 형들에게 이를 설명했듯이, 그 “가공할 심연”은 “악인을 위하여 예비 되어 있다고 천사가 나에게 말한 저 가공할 지옥을 나타내는 것”이었다(니파이전서 15장 26절에서 29절).",
+      "links": [
+        {
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "text": "1 Nephi 12:18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.18?lang=eng#p17",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.18"
+        },
+        {
+          "text": "1 Nephi 15:26–29",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-29?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        }
+      ],
+      "blockId": "b4",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 12장 16절과 18절, 15장 28절과 29절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.12.18"
+    },
+    {
+      "id": "p5",
+      "eng": "One way to approach Lehi’s dream is to see it as illuminating the \"two ways\" doctrine: the narrow way to the tree and the broad ways that lead to destruction. But what’s interesting is that Lehi’s dream gives us a depiction of the no-man’s land that lies between these two ways.",
+      "kor": "리하이의 꿈에 접근하는 한 가지 방법은 그것을 “두 길” 교리, 곧 나무로 가는 좁은 길과 멸망으로 이끄는 넓은 길들을 밝혀 주는 것으로 보는 것이다. 그러나 흥미로운 점은 리하이의 꿈이 이 두 길 사이에 놓인 무인 지대를 묘사해 준다는 것이다.",
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "To understand the force of this image, it is logical and compelling to compare the things seen in the dream with geographical realities found in Arabia, where Lehi and his family were traveling when he had his dream.",
+      "kor": "이 심상의 힘을 이해하려면, 꿈에서 본 것들을 리하이와 그의 가족이 꿈을 꾸었을 당시 여행하고 있던 아라비아의 지리적 현실과 비교해 보는 것이 논리적이고 설득력 있다.",
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "Hugh Nibley was among the first to make these comparisons in his groundbreaking 1950 Improvement Era series “Lehi in the Desert.” He compared the gulf of Lehi’s dream to the wadis—deep canyons and narrow valleys—found in the Arabian mountains:",
+      "kor": "휴 니블리(Hugh Nibley)는 1950년 『임프루브먼트 에라(Improvement Era)』에 실린 획기적인 연재물 “광야의 리하이(Lehi in the Desert)”에서 이러한 비교를 처음으로 시도한 사람들 중 하나였다. 그는 리하이의 꿈에 나오는 심연을 아라비아 산지에서 볼 수 있는 와디, 곧 깊은 협곡과 좁은 골짜기에 비교했다.",
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "All who have traveled in the desert know the feeling of utter helplessness and frustration at finding one’s way suddenly cut off by one of those appalling canyons with perpendicular sides—nothing could be more abrupt, more absolute, more baffling to one’s plans, and so will it be with the wicked in a day of reckoning.1",
+      "kor": "사막을 여행해 본 사람은 누구나 깎아지른 벽을 지닌 그 무시무시한 협곡 중 하나에 갑자기 길이 끊긴 것을 알게 될 때의 완전한 무력감과 좌절감을 안다. 그보다 더 갑작스럽고, 더 절대적이며, 사람의 계획을 더 당혹스럽게 하는 것은 없을 것이다. 심판의 날에 악인에게도 그러할 것이다.1",
+      "quote": true,
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b9"
+    },
+    {
+      "id": "p9",
+      "eng": "Professor S. Kent Brown, who had traveled extensively in this region, developed this connection further in 2002. As Brown points out, usually there is a river or streambed running through the wadi. “After rains, the seasonal streams in the wadis fill with mud and debris,” which readily relates to the “filthy water” in 1 Nephi 12:16 and the “filthiness” in 15:26–27.”2",
+      "kor": "이 지역을 널리 여행한 에스 켄트 브라운(S. Kent Brown) 교수는 2002년에 이 연관성을 더 발전시켰다. 브라운이 지적하듯이 와디에는 보통 강이나 물길이 지나간다. “비가 온 뒤에는 와디의 계절성 하천이 진흙과 잔해로 가득 차는데”, 이는 니파이전서 12장 16절의 “더러운 물”과 15장 26절에서 27절의 “더러움”과 쉽게 연결된다.2",
+      "links": [
+        {
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "text": "15:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "blockId": "b11",
+      "officialKorean": true,
+      "quoteNote": "“더러운 물”과 “더러움”은 니파이전서 12장 16절과 15장 27절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.12.16"
+    },
+    {
+      "id": "p10",
+      "eng": "Moreover, the Valley of Lemuel, where Lehi had his dream, was likely one of these wadis. Hiding there obviously had its advantages but also its risks.",
+      "kor": "더욱이 리하이가 꿈을 꾼 레뮤엘 골짜기도 이러한 와디 중 하나였을 가능성이 크다. 그곳에 숨는 것에는 분명히 이점이 있었지만 위험도 있었다.",
+      "blockId": "b12"
+    },
+    {
+      "id": "p11",
+      "eng": "Recently, it occurred to a pair of Latter-day Saint explorers, standing in one of those canyons, that its steep walls and canyon creek might have brought to life the symbolism found in Lehi’s vision: “The high vertical walls of the gulf would be a good type for the depths of hell, since there would be no way back up and anyone who fell from the walls of the canyon could not survive.”3",
+      "kor": "최근에 그러한 협곡 중 한 곳에 서 있던 두 후기 성도 탐험가는, 그 가파른 벽과 협곡의 시내가 리하이의 시현에 나오는 상징을 생생하게 살려 냈을 수 있다는 생각을 하게 되었다. “심연의 높은 수직 벽은 지옥의 깊이에 대한 좋은 상징이 될 것이다. 다시 올라갈 길이 없고 협곡의 벽에서 떨어진 사람은 누구도 살아남을 수 없을 것이기 때문이다.”3",
+      "footnoteRefs": [
+        "3"
+      ],
+      "blockId": "b13"
+    },
+    {
+      "id": "p12",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b14"
+    },
+    {
+      "id": "p13",
+      "eng": "These details tell us why Lehi’s dream was so powerful to him and to his posterity. Sudden desert storms, causing fatal flash floods, are feared by all wise travelers, such as Lehi. Staying out of harm’s way was of paramount importance.",
+      "kor": "이러한 세부 사항은 리하이의 꿈이 그와 그의 후손에게 왜 그토록 강력했는지를 말해 준다. 치명적인 돌발 홍수를 일으키는 갑작스러운 사막의 폭풍은 리하이와 같은 현명한 여행자라면 누구나 두려워하는 것이다. 위험을 피하는 것이 무엇보다 중요했다.",
+      "blockId": "b16"
+    },
+    {
+      "id": "p14",
+      "eng": "These images were not fictions, but reflected realities. As Hugh Nibley reasoned, “The substance of Lehi’s dreams is highly significant, since men’s dreams necessarily represent, even when inspired, the things they see by day, albeit in strange and wonderful combinations.”4 Lehi traveled in Arabia by day, and he dreamed in terms of those ominous exposures by night.",
+      "kor": "이러한 심상은 허구가 아니라 현실을 반영한 것이었다. 휴 니블리는 이렇게 추론했다. “리하이의 꿈의 내용은 매우 의미심장하다. 사람의 꿈은 영감을 받은 것일 때조차, 비록 기이하고 놀라운 조합으로 나타날지라도, 낮에 보는 것들을 반드시 나타내기 때문이다.”4 리하이는 낮에는 아라비아를 여행했고, 밤에는 그 불길한 경험들에서 나온 모습으로 꿈을 꾸었다.",
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b17"
+    },
+    {
+      "id": "p15",
+      "eng": "As Lehi’s dream reflects the realities of life in Arabia, it would seem Lehi knew Arabia intimately: “Lehi’s dream, perhaps more than any other segment of Nephi’s narrative, takes us into the ancient Near East,” Brown reasons, “for as soon as we focus on certain aspects of Lehi’s dream, we find ourselves staring into the ancient world of Arabia. Lehi’s dream is not at home in Joseph Smith’s world but is at home in a world preserved both by archaeological remains and in the customs and manners of Arabia’s inhabitants.”5",
+      "kor": "리하이의 꿈이 아라비아 생활의 현실을 반영하는 만큼, 리하이는 아라비아를 속속들이 알고 있었던 것으로 보인다. 브라운은 이렇게 추론한다. “아마도 니파이의 이야기 가운데 다른 어느 부분보다도 리하이의 꿈은 우리를 고대 근동으로 데려간다. 리하이의 꿈의 어떤 측면들에 초점을 맞추는 순간 우리는 고대 아라비아 세계를 들여다보고 있는 자신을 발견하기 때문이다. 리하이의 꿈은 조셉 스미스의 세계에는 어울리지 않지만, 고고학적 유적과 아라비아 주민들의 관습과 풍속에 보존된 세계에는 어울린다.”5",
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b18"
+    },
+    {
+      "id": "p16",
+      "eng": "In Arabia, deep chasms are filled with muddy water, separating travelers from their destination. This is the gulf of filthy water, the gulf of sin and unrighteousness, which separates the righteous from the wicked. This sweeping force struck Lehi and Nephi vividly as a powerful image of the natural justice of God, and these reasons help modern readers understand how and why the dream of Lehi has powerfully awakened, warned, and guided its numerous readers all around the world.",
+      "kor": "아라비아에서는 깊은 골이 흙탕물로 가득 차서 여행자를 목적지에서 갈라놓는다. 이것이 의인과 악인을 갈라놓는 더러운 물의 심연, 죄와 불의의 심연이다. 모든 것을 휩쓸어 가는 이 힘은 하나님의 자연스러운 공의에 대한 강력한 심상으로 리하이와 니파이에게 생생하게 와닿았다. 또한 이러한 이유들은 리하이의 꿈이 전 세계의 수많은 독자를 어떻게, 그리고 왜 강력하게 일깨우고 경고하고 인도해 왔는지를 현대의 독자들이 이해하도록 도와준다.",
+      "blockId": "b19"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Lehi’s dream is famous. Its imagery influenced almost all Book of Mormon writers, and it continues to teach people today many vivid lessons about the way of righteous living.",
+      "kor": "리하이의 꿈은 유명하다. 그 심상은 거의 모든 몰몬경 기록자에게 영향을 미쳤으며, 오늘날에도 의로운 생활 방식에 관한 생생한 교훈을 사람들에게 계속 많이 가르쳐 주고 있다.",
+      "hash": "8e9613632d618730",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Lehi’s dream is famous. Its imagery influenced almost all Book of Mormon writers, and it continues to teach people today many vivid lessons about the way of righteous living."
+        }
+      ],
+      "id": "b2"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In his vision, Lehi saw a river that separated the tree of life from a great and spacious building (1 Nephi 8:26). He also saw that many people “were drowned in the depths of the fountain” as they felt their way through the mists of darkness aiming to get into that “strange building” (1 Nephi 8:31–33).",
+      "kor": "리하이는 시현에서 생명나무와 크고 넓은 건물을 갈라놓는 강을 보았다(니파이전서 8장 26절). 그는 또한 많은 사람이 그 “이상한 건물”로 들어가려고 어둠의 안개 속을 더듬어 가다가 “깊은 물에 빠져 죽었”음을 보았다(니파이전서 8장 31절에서 33절).",
+      "hash": "819753af9700f431",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In his vision, Lehi saw a river that separated the tree of life from a great and spacious building ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 8:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.26"
+        },
+        {
+          "type": "text",
+          "text": "). He also saw that many people “were drowned in the depths of the fountain” as they felt their way through the mists of darkness aiming to get into that “strange building” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 8:31–33",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.31-33?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.31"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 8:26",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.26?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.26"
+        },
+        {
+          "text": "1 Nephi 8:31–33",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.31-33?lang=eng#p30",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.31"
+        }
+      ],
+      "id": "b3",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 8장 32절과 33절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "As his father’s dream was soon unfolded to Nephi, he also saw that fountain. Nephi said it was filled with “filthy water” and its depths “are the depths of hell” (1 Nephi 12:16). He called this “a great and a terrible gulf,” which he equated with “the word of justice of the Eternal God” that divides the righteous from the wicked (1 Nephi 12:18). As Nephi explained this to his brothers, the “awful gulf” was “a representation of that awful hell prepared for the wicked” (1 Nephi 15:26–29).",
+      "kor": "아버지의 꿈이 곧 니파이에게도 펼쳐졌을 때, 그도 그 물의 근원을 보았다. 니파이는 그것이 “더러운 물”로 가득했으며 “그 깊이는 지옥의 깊이”라고 말했다(니파이전서 12장 16절). 그는 이것을 “크고 두려운 심연”이라고 불렀고, 이를 의인과 악인을 나누는 “영원하신 하나님의 공의의 말씀”과 동일시했다(니파이전서 12장 18절). 니파이가 형들에게 이를 설명했듯이, 그 “가공할 심연”은 “악인을 위하여 예비 되어 있다고 천사가 나에게 말한 저 가공할 지옥을 나타내는 것”이었다(니파이전서 15장 26절에서 29절).",
+      "hash": "d5709279c731091e",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As his father’s dream was soon unfolded to Nephi, he also saw that fountain. Nephi said it was filled with “filthy water” and its depths “are the depths of hell” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "type": "text",
+          "text": "). He called this “a great and a terrible gulf,” which he equated with “the word of justice of the Eternal God” that divides the righteous from the wicked ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 12:18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.18?lang=eng#p17",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.18"
+        },
+        {
+          "type": "text",
+          "text": "). As Nephi explained this to his brothers, the “awful gulf” was “a representation of that awful hell prepared for the wicked” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 15:26–29",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-29?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "text": "1 Nephi 12:18",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.18?lang=eng#p17",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.18"
+        },
+        {
+          "text": "1 Nephi 15:26–29",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-29?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        }
+      ],
+      "id": "b4",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 12장 16절과 18절, 15장 28절과 29절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_14_what_was_the_great_and_terrible_lehi_vision_e1e9be7ffd/kw_14_what_was_the_great_and_terrible_lehi_vision_e1e9be7ffd.jpg",
+      "alt": {
+        "eng": "Lehi's Vision Gulf",
+        "kor": "리하이의 시현에 나오는 심연"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One way to approach Lehi’s dream is to see it as illuminating the \"two ways\" doctrine: the narrow way to the tree and the broad ways that lead to destruction. But what’s interesting is that Lehi’s dream gives us a depiction of the no-man’s land that lies between these two ways.",
+      "kor": "리하이의 꿈에 접근하는 한 가지 방법은 그것을 “두 길” 교리, 곧 나무로 가는 좁은 길과 멸망으로 이끄는 넓은 길들을 밝혀 주는 것으로 보는 것이다. 그러나 흥미로운 점은 리하이의 꿈이 이 두 길 사이에 놓인 무인 지대를 묘사해 준다는 것이다.",
+      "hash": "a0473fd4b2ea3856",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One way to approach Lehi’s dream is to see it as illuminating the \"two ways\" doctrine: the narrow way to the tree and the broad ways that lead to destruction. But what’s interesting is that Lehi’s dream gives us a depiction of the no-man’s land that lies between these two ways."
+        }
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "To understand the force of this image, it is logical and compelling to compare the things seen in the dream with geographical realities found in Arabia, where Lehi and his family were traveling when he had his dream.",
+      "kor": "이 심상의 힘을 이해하려면, 꿈에서 본 것들을 리하이와 그의 가족이 꿈을 꾸었을 당시 여행하고 있던 아라비아의 지리적 현실과 비교해 보는 것이 논리적이고 설득력 있다.",
+      "hash": "c602669b86393416",
+      "segments": [
+        {
+          "type": "text",
+          "text": "To understand the force of this image, it is logical and compelling to compare the things seen in the dream with geographical realities found in Arabia, where Lehi and his family were traveling when he had his dream."
+        }
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Hugh Nibley was among the first to make these comparisons in his groundbreaking 1950 Improvement Era series “Lehi in the Desert.” He compared the gulf of Lehi’s dream to the wadis—deep canyons and narrow valleys—found in the Arabian mountains:",
+      "kor": "휴 니블리(Hugh Nibley)는 1950년 『임프루브먼트 에라(Improvement Era)』에 실린 획기적인 연재물 “광야의 리하이(Lehi in the Desert)”에서 이러한 비교를 처음으로 시도한 사람들 중 하나였다. 그는 리하이의 꿈에 나오는 심연을 아라비아 산지에서 볼 수 있는 와디, 곧 깊은 협곡과 좁은 골짜기에 비교했다.",
+      "hash": "4100e2af83b9f4c5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hugh Nibley was among the first to make these comparisons in his groundbreaking 1950 "
+        },
+        {
+          "type": "emphasis",
+          "text": "Improvement Era"
+        },
+        {
+          "type": "text",
+          "text": " series “Lehi in the Desert.” He compared the gulf of Lehi’s dream to the "
+        },
+        {
+          "type": "emphasis",
+          "text": "wadis"
+        },
+        {
+          "type": "text",
+          "text": "—deep canyons and narrow valleys—found in the Arabian mountains:"
+        }
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "quote",
+      "eng": "All who have traveled in the desert know the feeling of utter helplessness and frustration at finding one’s way suddenly cut off by one of those appalling canyons with perpendicular sides—nothing could be more abrupt, more absolute, more baffling to one’s plans, and so will it be with the wicked in a day of reckoning.1",
+      "kor": "사막을 여행해 본 사람은 누구나 깎아지른 벽을 지닌 그 무시무시한 협곡 중 하나에 갑자기 길이 끊긴 것을 알게 될 때의 완전한 무력감과 좌절감을 안다. 그보다 더 갑작스럽고, 더 절대적이며, 사람의 계획을 더 당혹스럽게 하는 것은 없을 것이다. 심판의 날에 악인에게도 그러할 것이다.1",
+      "hash": "48713ed112da504f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "All who have traveled in the desert know the feeling of utter helplessness and frustration at finding one’s way suddenly cut off by one of those appalling canyons with perpendicular sides—nothing could be more abrupt, more absolute, more baffling to one’s plans, and so will it be with the wicked in a day of reckoning."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_14_what_was_the_great_and_terrible_wadi_wet_dry_23f5c97bf5/kw_14_what_was_the_great_and_terrible_wadi_wet_dry_23f5c97bf5.jpg",
+      "alt": {
+        "eng": "Wadi",
+        "kor": "와디"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Professor S. Kent Brown, who had traveled extensively in this region, developed this connection further in 2002. As Brown points out, usually there is a river or streambed running through the wadi. “After rains, the seasonal streams in the wadis fill with mud and debris,” which readily relates to the “filthy water” in 1 Nephi 12:16 and the “filthiness” in 15:26–27.”2",
+      "kor": "이 지역을 널리 여행한 에스 켄트 브라운(S. Kent Brown) 교수는 2002년에 이 연관성을 더 발전시켰다. 브라운이 지적하듯이 와디에는 보통 강이나 물길이 지나간다. “비가 온 뒤에는 와디의 계절성 하천이 진흙과 잔해로 가득 차는데”, 이는 니파이전서 12장 16절의 “더러운 물”과 15장 26절에서 27절의 “더러움”과 쉽게 연결된다.2",
+      "hash": "71201fb584bda6cb",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Professor S. Kent Brown, who had traveled extensively in this region, developed this connection further in 2002. As Brown points out, usually there is a river or streambed running through the "
+        },
+        {
+          "type": "emphasis",
+          "text": "wadi"
+        },
+        {
+          "type": "text",
+          "text": ". “After rains, the seasonal streams in the "
+        },
+        {
+          "type": "emphasis",
+          "text": "wadis"
+        },
+        {
+          "type": "text",
+          "text": " fill with mud and debris,” which readily relates to the “filthy water” in "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "type": "text",
+          "text": " and the “filthiness” in "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "15:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        },
+        {
+          "type": "text",
+          "text": ".”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 12:16",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/12.16?lang=eng#p15",
+          "kind": "scriptureRef",
+          "ref": "1-ne.12.16"
+        },
+        {
+          "text": "15:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/15.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "1-ne.15.26"
+        }
+      ],
+      "footnoteRefs": [
+        "2"
+      ],
+      "id": "b11",
+      "officialKorean": true,
+      "quoteNote": "“더러운 물”과 “더러움”은 니파이전서 12장 16절과 15장 27절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "Moreover, the Valley of Lemuel, where Lehi had his dream, was likely one of these wadis. Hiding there obviously had its advantages but also its risks.",
+      "kor": "더욱이 리하이가 꿈을 꾼 레뮤엘 골짜기도 이러한 와디 중 하나였을 가능성이 크다. 그곳에 숨는 것에는 분명히 이점이 있었지만 위험도 있었다.",
+      "hash": "f2eca0b8d799b69d",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Moreover, the Valley of Lemuel, where Lehi had his dream, was likely one of these "
+        },
+        {
+          "type": "emphasis",
+          "text": "wadis"
+        },
+        {
+          "type": "text",
+          "text": ". Hiding there obviously had its advantages but also its risks."
+        }
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Recently, it occurred to a pair of Latter-day Saint explorers, standing in one of those canyons, that its steep walls and canyon creek might have brought to life the symbolism found in Lehi’s vision: “The high vertical walls of the gulf would be a good type for the depths of hell, since there would be no way back up and anyone who fell from the walls of the canyon could not survive.”3",
+      "kor": "최근에 그러한 협곡 중 한 곳에 서 있던 두 후기 성도 탐험가는, 그 가파른 벽과 협곡의 시내가 리하이의 시현에 나오는 상징을 생생하게 살려 냈을 수 있다는 생각을 하게 되었다. “심연의 높은 수직 벽은 지옥의 깊이에 대한 좋은 상징이 될 것이다. 다시 올라갈 길이 없고 협곡의 벽에서 떨어진 사람은 누구도 살아남을 수 없을 것이기 때문이다.”3",
+      "hash": "59389fda8fe35ab7",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Recently, it occurred to a pair of Latter-day Saint explorers, standing in one of those canyons, that its steep walls and canyon creek might have brought to life the symbolism found in Lehi’s vision: “The high vertical walls of the gulf would be a good type for the depths of hell, since there would be no way back up and anyone who fell from the walls of the canyon could not survive.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        }
+      ],
+      "footnoteRefs": [
+        "3"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_14_what_was_the_great_and_terrible_wadi_qelt_7b2ad809e7/kw_14_what_was_the_great_and_terrible_wadi_qelt_7b2ad809e7.jpg",
+      "alt": {
+        "eng": "Wadi Qelt",
+        "kor": "와디 켈트"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b15"
+    },
+    {
+      "type": "paragraph",
+      "eng": "These details tell us why Lehi’s dream was so powerful to him and to his posterity. Sudden desert storms, causing fatal flash floods, are feared by all wise travelers, such as Lehi. Staying out of harm’s way was of paramount importance.",
+      "kor": "이러한 세부 사항은 리하이의 꿈이 그와 그의 후손에게 왜 그토록 강력했는지를 말해 준다. 치명적인 돌발 홍수를 일으키는 갑작스러운 사막의 폭풍은 리하이와 같은 현명한 여행자라면 누구나 두려워하는 것이다. 위험을 피하는 것이 무엇보다 중요했다.",
+      "hash": "56ebf1e1738a320c",
+      "segments": [
+        {
+          "type": "text",
+          "text": "These details tell us why Lehi’s dream was so powerful to him and to his posterity. Sudden desert storms, causing fatal flash floods, are feared by all wise travelers, such as Lehi. Staying out of harm’s way was of paramount importance."
+        }
+      ],
+      "id": "b16"
+    },
+    {
+      "type": "paragraph",
+      "eng": "These images were not fictions, but reflected realities. As Hugh Nibley reasoned, “The substance of Lehi’s dreams is highly significant, since men’s dreams necessarily represent, even when inspired, the things they see by day, albeit in strange and wonderful combinations.”4 Lehi traveled in Arabia by day, and he dreamed in terms of those ominous exposures by night.",
+      "kor": "이러한 심상은 허구가 아니라 현실을 반영한 것이었다. 휴 니블리는 이렇게 추론했다. “리하이의 꿈의 내용은 매우 의미심장하다. 사람의 꿈은 영감을 받은 것일 때조차, 비록 기이하고 놀라운 조합으로 나타날지라도, 낮에 보는 것들을 반드시 나타내기 때문이다.”4 리하이는 낮에는 아라비아를 여행했고, 밤에는 그 불길한 경험들에서 나온 모습으로 꿈을 꾸었다.",
+      "hash": "cb4568e2dd4b7c74",
+      "segments": [
+        {
+          "type": "text",
+          "text": "These images were not fictions, but reflected realities. As Hugh Nibley reasoned, “The substance of Lehi’s dreams is highly significant, since men’s dreams necessarily represent, even when inspired, the things they see by day, albeit in strange and wonderful combinations.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        },
+        {
+          "type": "text",
+          "text": " Lehi traveled in Arabia by day, and he dreamed in terms of those ominous exposures by night."
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Lehi’s dream reflects the realities of life in Arabia, it would seem Lehi knew Arabia intimately: “Lehi’s dream, perhaps more than any other segment of Nephi’s narrative, takes us into the ancient Near East,” Brown reasons, “for as soon as we focus on certain aspects of Lehi’s dream, we find ourselves staring into the ancient world of Arabia. Lehi’s dream is not at home in Joseph Smith’s world but is at home in a world preserved both by archaeological remains and in the customs and manners of Arabia’s inhabitants.”5",
+      "kor": "리하이의 꿈이 아라비아 생활의 현실을 반영하는 만큼, 리하이는 아라비아를 속속들이 알고 있었던 것으로 보인다. 브라운은 이렇게 추론한다. “아마도 니파이의 이야기 가운데 다른 어느 부분보다도 리하이의 꿈은 우리를 고대 근동으로 데려간다. 리하이의 꿈의 어떤 측면들에 초점을 맞추는 순간 우리는 고대 아라비아 세계를 들여다보고 있는 자신을 발견하기 때문이다. 리하이의 꿈은 조셉 스미스의 세계에는 어울리지 않지만, 고고학적 유적과 아라비아 주민들의 관습과 풍속에 보존된 세계에는 어울린다.”5",
+      "hash": "4088474454ead2bd",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Lehi’s dream reflects the realities of life in Arabia, it would seem Lehi knew Arabia intimately: “Lehi’s dream, perhaps more than any other segment of Nephi’s narrative, takes us into the ancient Near East,” Brown reasons, “for as soon as we focus on certain aspects of Lehi’s dream, we find ourselves staring into the ancient world of Arabia. Lehi’s dream is not at home in Joseph Smith’s world but is at home in a world preserved both by archaeological remains and in the customs and manners of Arabia’s inhabitants.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "paragraph",
+      "eng": "In Arabia, deep chasms are filled with muddy water, separating travelers from their destination. This is the gulf of filthy water, the gulf of sin and unrighteousness, which separates the righteous from the wicked. This sweeping force struck Lehi and Nephi vividly as a powerful image of the natural justice of God, and these reasons help modern readers understand how and why the dream of Lehi has powerfully awakened, warned, and guided its numerous readers all around the world.",
+      "kor": "아라비아에서는 깊은 골이 흙탕물로 가득 차서 여행자를 목적지에서 갈라놓는다. 이것이 의인과 악인을 갈라놓는 더러운 물의 심연, 죄와 불의의 심연이다. 모든 것을 휩쓸어 가는 이 힘은 하나님의 자연스러운 공의에 대한 강력한 심상으로 리하이와 니파이에게 생생하게 와닿았다. 또한 이러한 이유들은 리하이의 꿈이 전 세계의 수많은 독자를 어떻게, 그리고 왜 강력하게 일깨우고 경고하고 인도해 왔는지를 현대의 독자들이 이해하도록 도와준다.",
+      "hash": "16ae1ad52a31eb97",
+      "segments": [
+        {
+          "type": "text",
+          "text": "In Arabia, deep chasms are filled with muddy water, separating travelers from their destination. This is the gulf of filthy water, the gulf of sin and unrighteousness, which separates the righteous from the wicked. This sweeping force struck Lehi and Nephi vividly as a powerful image of the natural justice of God, and these reasons help modern readers understand how and why the dream of Lehi has powerfully awakened, warned, and guided its numerous readers all around the world."
+        }
+      ],
+      "id": "b19"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "Hugh Nibley, Lehi in the Desert/The World of the Jaredites/There Were Jaredites, The Collected Works of Hugh Nibley: Volume 5 (Salt Lake City and Provo, Utah: Deseret Book and FARMS, 1988), 46.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "S. Kent Brown, “New Light From Arabia on Lehi’s Trail,” in Echoes and Evidences of the Book of Mormon, ed. Donald W. Parry, Daniel C. Peterson, and John W. Welch (Provo, Utah: FARMS, 2002), 65 (Italics added).",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Echoes and Evidences of the Book of Mormon",
+          "url": "https://scholarsarchive.byu.edu/mi/27/",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "George Potter and Richard Wellington, Lehi in the Wilderness: 81 New, Documented Evidences that the Book of Mormon is a True History (Springville, Utah: Cedar Fort Publishing, 2003), 49.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Nibley, Lehi in the Desert, 43.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Brown, “New Light From Arabia,” 64.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "New Light From Arabia",
+          "url": "https://scholarsarchive.byu.edu/mi/27/",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "George Potter and Richard Wellington, Lehi in the Wilderness: 81 New, Documented Evidences that the Book of Mormon is a True History (Springville, Utah: Cedar Fort Publishing, 2003), 41–49.",
+      "kor": "",
+      "hash": "232155fc82c87369",
+      "segments": [
+        {
+          "type": "text",
+          "text": "George Potter and Richard Wellington, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Lehi in the Wilderness: 81 New, Documented Evidences that the Book of Mormon is a True History"
+        },
+        {
+          "type": "text",
+          "text": " (Springville, Utah: Cedar Fort Publishing, 2003), 41–49."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "S. Kent Brown, “New Light From Arabia on Lehi’s Trail,” in Echoes and Evidences of the Book of Mormon, ed. Donald W. Parry, Daniel C. Peterson, and John W. Welch (Provo, Utah: FARMS, 2002), 64–69.",
+      "kor": "",
+      "hash": "0f46175e4dd2f8ce",
+      "segments": [
+        {
+          "type": "text",
+          "text": "S. Kent Brown, “New Light From Arabia on Lehi’s Trail,” in "
+        },
+        {
+          "type": "link",
+          "text": "Echoes and Evidences of the Book of Mormon",
+          "url": "https://scholarsarchive.byu.edu/mi/27/",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ", ed. Donald W. Parry, Daniel C. Peterson, and John W. Welch (Provo, Utah: FARMS, 2002), 64–69."
+        }
+      ],
+      "links": [
+        {
+          "text": "Echoes and Evidences of the Book of Mormon",
+          "url": "https://scholarsarchive.byu.edu/mi/27/",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Hugh Nibley, Lehi in the Desert/The World of the Jaredites/There Were Jaredites, The Collected Works of Hugh Nibley: Volume 5 (Salt Lake City, Utah: Deseret Book and FARMS, 1988), 43–46.",
+      "kor": "",
+      "hash": "477696c433773351",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hugh Nibley, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Lehi in the Desert/The World of the Jaredites/There Were Jaredites"
+        },
+        {
+          "type": "text",
+          "text": ", The Collected Works of Hugh Nibley: Volume 5 (Salt Lake City, Utah: Deseret Book and FARMS, 1988), 43–46."
+        }
+      ]
+    }
+  ]
+}

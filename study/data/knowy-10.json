@@ -16,7 +16,7 @@
     "reviewedAt": null,
     "reviewer": null,
     "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
-    "note": "번역 초안입니다. 니파이이전서 8장 11절 인용은 교회 공식 한국어 경전 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 바커·그릭스 등 고유명사 표기는 검수 때 확정합니다."
+    "note": "번역 초안입니다. 니파이전서 8장 11절 인용은 교회 공식 한국어 경전 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 바커·그릭스 등 고유명사 표기는 검수 때 확정합니다."
   },
   "paragraphs": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "p2",
       "eng": "Lehi’s famous vision of the tree of life includes this memorable feature: “And it came to pass that I did go forth and partake of the fruit [of the tree]; and I beheld that it was most sweet, above all that I ever before tasted. Yea, and I beheld that the fruit thereof was white, to exceed all the whiteness that I had ever seen” (1 Nephi 8:11, italics added).",
-      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “이에 이렇게 되었나니 내가 나아가 그 열매를 따먹었으며, 그것이 지극히 달아 내가 전에 맛본 모든 것보다 더함을 보았느니라. 참으로 나는 그 열매가 희어 내가 전에 본 모든 흰 것보다 더 흰 것을 보았느니라”(니파이이전서 8장 11절, 기울임 추가).",
+      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “그리고 이렇게 되었나니 내가 나아가서 그 나무의 열매를 먹어 보고는, 그 열매가 지극히 감미로워 내가 이전에 맛본 그 어느 것보다도 더 감미로움을 알았느니라. 또한 나는 그 열매가 희되, 내가 이제까지 본 흰 것 가운데 그 어느 것보다 더 희다는 것을 알았느니라”(니파이전서 8장 11절, 기울임 추가).",
       "links": [
         {
           "text": "1 Nephi 8:11",
@@ -40,13 +40,13 @@
       ],
       "blockId": "b2",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteNote": "인용 부분은 니파이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
       "quoteRef": "1-ne.8.11"
     },
     {
       "id": "p3",
       "eng": "This detail about the fruit of the Tree of Life, that it was “white, to exceed all the whiteness” finds an interesting parallel in ancient Judeo-Christian belief. In a 2005 presentation, Margaret Barker, a non-Mormon biblical scholar, asked the question, “Do the revelations to Joseph Smith fit in that context, the reign of King Zedekiah . . . [who] was installed as king in Jerusalem in 597 [BC]?”1 She then offered a number of examples that, in her mind, affirm “the revelation of history [in the Book of Mormon] to Joseph Smith is not out of character” with the world of the ancient Near East.2",
-      "kor": "생명나무 열매가 “희어 모든 흰 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 몰몬교도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 기원전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
+      "kor": "생명나무 열매가 “희되, 내가 이제까지 본 흰 것 가운데 그 어느 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 후기 성도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 주전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
       "footnoteRefs": [
         "1",
         "2"
@@ -94,7 +94,7 @@
     {
       "id": "p7",
       "eng": "Barker mentions that she was unaware of other ancient sources describing the fruit as being white until she encountered the Book of Mormon. “Imagine my surprise,” Barker exclaimed, “when I read the account of Lehi’s vision of the tree whose white fruit made one happy (1 Nephi 11:4–23).” Barker concluded, “This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”5",
-      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 기원전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
+      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 주전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
       "links": [
         {
           "text": "1 Nephi 11:4–23",
@@ -192,7 +192,7 @@
     {
       "type": "paragraph",
       "eng": "Lehi’s famous vision of the tree of life includes this memorable feature: “And it came to pass that I did go forth and partake of the fruit [of the tree]; and I beheld that it was most sweet, above all that I ever before tasted. Yea, and I beheld that the fruit thereof was white, to exceed all the whiteness that I had ever seen” (1 Nephi 8:11, italics added).",
-      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “이에 이렇게 되었나니 내가 나아가 그 열매를 따먹었으며, 그것이 지극히 달아 내가 전에 맛본 모든 것보다 더함을 보았느니라. 참으로 나는 그 열매가 희어 내가 전에 본 모든 흰 것보다 더 흰 것을 보았느니라”(니파이이전서 8장 11절, 기울임 추가).",
+      "kor": "리하이의 유명한 생명나무 시현에는 이 기억에 남는 특징이 있다. “그리고 이렇게 되었나니 내가 나아가서 그 나무의 열매를 먹어 보고는, 그 열매가 지극히 감미로워 내가 이전에 맛본 그 어느 것보다도 더 감미로움을 알았느니라. 또한 나는 그 열매가 희되, 내가 이제까지 본 흰 것 가운데 그 어느 것보다 더 희다는 것을 알았느니라”(니파이전서 8장 11절, 기울임 추가).",
       "hash": "db827d0da3759491",
       "segments": [
         {
@@ -229,12 +229,12 @@
       ],
       "id": "b2",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+      "quoteNote": "인용 부분은 니파이전서 8장 11절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",
       "eng": "This detail about the fruit of the Tree of Life, that it was “white, to exceed all the whiteness” finds an interesting parallel in ancient Judeo-Christian belief. In a 2005 presentation, Margaret Barker, a non-Mormon biblical scholar, asked the question, “Do the revelations to Joseph Smith fit in that context, the reign of King Zedekiah . . . [who] was installed as king in Jerusalem in 597 [BC]?”1 She then offered a number of examples that, in her mind, affirm “the revelation of history [in the Book of Mormon] to Joseph Smith is not out of character” with the world of the ancient Near East.2",
-      "kor": "생명나무 열매가 “희어 모든 흰 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 몰몬교도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 기원전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
+      "kor": "생명나무 열매가 “희되, 내가 이제까지 본 흰 것 가운데 그 어느 것보다 더 희다”는 이 세부 사항은 고대 유대-기독교 신앙에서 흥미로운 평행을 이룬다. 2005년 발표에서 후기 성도가 아닌 성경 학자 마거릿 바커(Margaret Barker)는 “조셉 스미스에게 주어진 계시가 그 맥락, 곧 시드기야 왕의 치세……[그는] 주전 597년에 예루살렘의 왕으로 세워졌다, 에 들어맞는가?”라는 질문을 던졌다.1 그런 다음 그녀는 자기 생각에 “[몰몬경에 있는] 역사에 대한 계시가 조셉 스미스에게 주어진 것이 고대 근동 세계와 어긋나지 않음”을 확증하는 여러 사례를 제시했다.2",
       "hash": "880f6c179e4c1f40",
       "segments": [
         {
@@ -383,7 +383,7 @@
     {
       "type": "paragraph",
       "eng": "Barker mentions that she was unaware of other ancient sources describing the fruit as being white until she encountered the Book of Mormon. “Imagine my surprise,” Barker exclaimed, “when I read the account of Lehi’s vision of the tree whose white fruit made one happy (1 Nephi 11:4–23).” Barker concluded, “This revelation to Joseph Smith was the ancient Wisdom symbolism, intact, and almost certainly as it was known in 600 BCE.”5",
-      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 기원전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
+      "kor": "바커는 몰몬경을 접하기 전에는 열매가 희다고 묘사한 다른 고대 자료를 알지 못했다고 언급한다. “내가 리하이의 시현 기록을 읽었을 때 얼마나 놀랐는지 상상해 보라. 그 시현에서는 흰 열매가 사람을 행복하게 했다(니파이전서 11장 4절에서 23절)”고 바커는 외쳤다. 바커는 “조셉 스미스에게 주어진 이 계시는 고대 지혜 상징이 온전히 보존된 것이며, 주전 600년에 알려졌던 그대로임이 거의 확실하다”고 결론지었다.5",
       "hash": "833fd6317a9c2e67",
       "segments": [
         {
@@ -758,7 +758,7 @@
     {
       "type": "paragraph",
       "eng": "Daniel C. Peterson, “Nephi and His Asherah: A Note on 1 Nephi 11:8–23,” in Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson, ed. Davis Bitton (Provo, UT: FARMS, 1998), 191–244.",
-      "kor": "대니얼 시 피터슨(Daniel C. Peterson), “니파이와 그의 아세라: 니파이이전서 11장 8절에서 23절에 대한 주석(Nephi and His Asherah: A Note on 1 Nephi 11:8–23)”, 『몰몬, 경전, 고대 세계: 존 엘 소렌슨 기념 연구(Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson)』, 데이비스 비튼 편집 (프로보, 유타: FARMS, 1998), 191–244.",
+      "kor": "대니얼 시 피터슨(Daniel C. Peterson), “니파이와 그의 아세라: 니파이전서 11장 8절에서 23절에 대한 주석(Nephi and His Asherah: A Note on 1 Nephi 11:8–23)”, 『몰몬, 경전, 고대 세계: 존 엘 소렌슨 기념 연구(Mormons, Scripture, and the Ancient World: Studies in Honor of John L. Sorenson)』, 데이비스 비튼 편집 (프로보, 유타: FARMS, 1998), 191–244.",
       "hash": "95c460f4134692c6",
       "segments": [
         {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2027-01-02",
   "note": "KnoWhy·Evidence 수집 목록. articles는 본문이 저장된 글, targets는 수집 대기 글입니다. 번역 상태는 각 글 파일이 기준이며, 검수 전 번역을 검수 완료처럼 표시하지 않습니다. 최종본 앱 화면에는 아직 넣지 않습니다.",
   "articles": [
     {
@@ -94,9 +94,10 @@
       "number": 4,
       "sourceUrl": "https://scripturecentral.org/knowhy/did-ancient-israelites-write-in-egyptian",
       "sourceTitle": "Did Ancient Israelites Write in Egyptian?",
-      "titleKo": "(고대 이스라엘인들은 애굽어로 기록했는가?)",
+      "titleKo": "(고대 이스라엘인들은 애굽어로 글을 썼는가?)",
       "refs": [
-        "1-ne.1.2"
+        "1-ne.1.2",
+        "morm.9.32"
       ],
       "status": "draft",
       "file": "knowy-4.json"
@@ -147,7 +148,7 @@
       "number": 8,
       "sourceUrl": "https://scripturecentral.org/knowhy/were-any-ancient-israelite-women-named-sariah",
       "sourceTitle": "Were Any Ancient Israelite Women Named Sariah?",
-      "titleKo": "(고대 이스라엘 여성 중 사레이아라는 이름이 있었는가?)",
+      "titleKo": "(고대 이스라엘 여성 중 새라이아라는 이름이 있었는가?)",
       "refs": [
         "1-ne.2.5",
         "1-ne.5.1",
@@ -183,6 +184,84 @@
       ],
       "status": "draft",
       "file": "knowy-10.json"
+    },
+    {
+      "id": "knowy-11",
+      "kind": "knowy",
+      "number": 11,
+      "sourceUrl": "https://scripturecentral.org/knowhy/why-did-nephi-write-his-small-plates",
+      "sourceTitle": "Why Did Nephi Write His Small Plates?",
+      "titleKo": "(니파이는 왜 작은 판을 기록했는가?)",
+      "refs": [
+        "1-ne.9.4"
+      ],
+      "status": "draft",
+      "file": "knowy-11.json"
+    },
+    {
+      "id": "knowy-12",
+      "kind": "knowy",
+      "number": 12,
+      "sourceUrl": "https://scripturecentral.org/knowhy/did-pre-christian-prophets-know-about-christ",
+      "sourceTitle": "Did Pre-Christian Prophets Know About Christ?",
+      "titleKo": "(그리스도 이전의 선지자들은 그리스도에 대해 알았는가?)",
+      "refs": [
+        "1-ne.10.17"
+      ],
+      "status": "draft",
+      "file": "knowy-12.json"
+    },
+    {
+      "id": "knowy-13",
+      "kind": "knowy",
+      "number": 13,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-does-the-virgin-mary-have-to-do-with-the-tree-of-life",
+      "sourceTitle": "What Does the Virgin Mary Have to Do with the Tree of Life?",
+      "titleKo": "(동정녀 마리아는 생명나무와 어떤 관계가 있는가?)",
+      "refs": [
+        "1-ne.11.18"
+      ],
+      "status": "draft",
+      "file": "knowy-13.json"
+    },
+    {
+      "id": "knowy-14",
+      "kind": "knowy",
+      "number": 14,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-was-the-great-and-terrible-gulf-in-lehis-dream",
+      "sourceTitle": "What was the Great and Terrible Gulf in Lehi’s Dream?",
+      "titleKo": "(리하이의 꿈에 나오는 크고 두려운 심연은 무엇이었는가?)",
+      "refs": [
+        "1-ne.12.18"
+      ],
+      "status": "draft",
+      "file": "knowy-14.json"
+    },
+    {
+      "id": "knowy-15",
+      "kind": "knowy",
+      "number": 15,
+      "sourceUrl": "https://scripturecentral.org/knowhy/were-plain-and-precious-doctrines-lost",
+      "sourceTitle": "Were Plain and Precious Doctrines Lost?",
+      "titleKo": "(명백하고 귀한 교리들이 상실되었는가?)",
+      "refs": [
+        "1-ne.13.26"
+      ],
+      "status": "draft",
+      "file": "knowy-15.json"
+    },
+    {
+      "id": "knowy-16",
+      "kind": "knowy",
+      "number": 16,
+      "sourceUrl": "https://scripturecentral.org/knowhy/are-there-really-only-two-churches",
+      "sourceTitle": "Are There Really Only Two Churches?",
+      "titleKo": "(정말로 두 개의 교회만 있는가?)",
+      "refs": [
+        "1-ne.14.10"
+      ],
+      "status": "draft",
+      "file": "knowy-16.json"
     }
   ],
   "targets": [

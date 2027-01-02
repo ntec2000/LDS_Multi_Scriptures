@@ -1,0 +1,1140 @@
+{
+  "id": "knowy-12",
+  "kind": "knowy",
+  "number": 12,
+  "sourceUrl": "https://scripturecentral.org/knowhy/did-pre-christian-prophets-know-about-christ",
+  "sourceTitle": "Did Pre-Christian Prophets Know About Christ?",
+  "titleKo": "(그리스도 이전의 선지자들은 그리스도에 대해 알았는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.10.17"
+  ],
+  "collectedAt": "2027-01-02",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2027-01-02",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이전서 10장 4절, 5절, 17절 인용은 교회 공식 한국어 본문을 그대로 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역과 가드너·크리스텐슨·보야린 표기는 검수 때 확정합니다. “신들의 회의(divine council)”, “엘 엘리온(El Elyon)”은 공식 한국어 표기를 찾지 못해 Peter 확인이 필요합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "The Book of Mormon represents Nephi and other pre-Christian prophets as having a foreknowledge of Jesus Christ as the atoning Son of God and the Messiah. Nephi prophesied, “Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world” (1 Nephi 10:4). This Messiah, Nephi said, would be the “Redeemer of the world” (1 Nephi 10:5) and “the Son of God” (1 Nephi 10:17).",
+      "kor": "몰몬경은 니파이를 비롯한 그리스도 이전의 선지자들이 예수 그리스도가 속죄하시는 하나님의 아들이시며 메시야이심을 미리 알고 있었던 것으로 묘사한다. 니파이는 “참으로 나의 부친이 예루살렘을 떠나신 때로부터 육백 년에, 주 하나님께서 유대인들 가운데 한 선지자를 일으키시리라 하셨으니, 곧 메시야 즉 달리 말하자면 세상의 구주시라”고 예언했다(니파이전서 10장 4절). 니파이는 이 메시야가 “세상의 구속주”(니파이전서 10장 5절)이시며 “하나님의 아들”(니파이전서 10장 17절)이시라고 말했다.",
+      "links": [
+        {
+          "text": "1 Nephi 10:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.4"
+        },
+        {
+          "text": "1 Nephi 10:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.5"
+        },
+        {
+          "text": "1 Nephi 10:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.17"
+        }
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 10장 4절, 5절, 17절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.10.4"
+    },
+    {
+      "id": "p3",
+      "eng": "The strong expectations in the Book of Mormon for a coming messiah, including the testimony that Jesus Christ is the Messiah, has raised questions about whether it was plausible for ancient Israelites to have believed such. For many, it seems implausible that the peoples in the Book of Mormon could have known so much about Jesus before his birth.",
+      "kor": "예수 그리스도가 메시야이시라는 간증을 포함하여, 장차 오실 메시야에 대한 몰몬경의 강한 기대는 고대 이스라엘인들이 그러한 것을 믿었다는 것이 과연 타당한가 하는 의문을 불러일으켰다. 많은 사람에게는 몰몬경의 백성들이 예수께서 태어나시기 전에 그분에 대해 그토록 많이 알 수 있었다는 것이 타당해 보이지 않는다.",
+      "blockId": "b3"
+    },
+    {
+      "id": "p4",
+      "eng": "It is surprising even to hear this question come from faithful Christians, as the New Testament affirms that prophets before Jesus foresaw his life and death (Luke 24:13–35; Acts 2:25; 3:24; 8:26–39).1",
+      "kor": "이 질문을 충실한 그리스도인들에게서 듣는다는 것은 놀랍기까지 하다. 신약전서가 예수 이전의 선지자들이 그분의 삶과 죽음을 미리 보았다고 확언하기 때문이다(누가복음 24장 13절에서 35절, 사도행전 2장 25절, 3장 24절, 8장 26절에서 39절).1",
+      "links": [
+        {
+          "text": "Luke 24:13–35",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24.13-35?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "luke.24.13"
+        },
+        {
+          "text": "Acts 2:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "acts.2.25"
+        },
+        {
+          "text": "3:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/3.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "acts.3.24"
+        },
+        {
+          "text": "8:26–39",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8.26-39?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "acts.8.26"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b4"
+    },
+    {
+      "id": "p5",
+      "eng": "Drawing on the work of Margaret Barker, and other non-LDS biblical scholars,2 author Brant Gardner and other scholars have approached this issue by arguing that the Book of Mormon’s depiction of God and his Son is consistent with ancient Israelite religion. Gardner explained that ancient Israelite religion included the understanding of a father or head deity (called El or El Elyon [God Most High]) and his various sons (including Yahweh or Jehovah) who formed a divine council.3",
+      "kor": "저술가 브랜트 가드너(Brant Gardner)와 다른 학자들은 마거릿 바커(Margaret Barker)와 그 밖에 후기 성도가 아닌 성경 학자들의 연구를 바탕으로,2 하나님과 그분의 아들에 대한 몰몬경의 묘사가 고대 이스라엘 종교와 일치한다고 주장함으로써 이 문제에 접근해 왔다. 가드너는 고대 이스라엘 종교에 아버지 곧 으뜸 되는 신(엘(El) 또는 엘 엘리온(El Elyon) [지극히 높으신 하나님]이라 불림)과, 신들의 회의(divine council)를 이룬 그의 여러 아들(야훼(Yahweh) 곧 여호와를 포함함)에 대한 이해가 들어 있었다고 설명했다.3",
+      "footnoteRefs": [
+        "2",
+        "3"
+      ],
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "Yahweh was the “preeminent God of Israel” and understood to be Israel’s Redeemer (cf. Psalms 19:14; Isaiah 47:4; 48:17; 54:5; Jeremiah 50:34). “These ideas,” Gardner argued, “provide the conceptual background that allows us to understand the references to God, the Son, and the Father in the Book of Mormon.”",
+      "kor": "여호와는 “이스라엘의 으뜸가는 하나님”이셨으며 이스라엘의 구속주로 이해되었다(시편 19편 14절, 이사야 47장 4절, 48장 17절, 54장 5절, 예레미야 50장 34절 참조). 가드너는 “이러한 관념들은 몰몬경에서 하나님, 아들, 아버지를 언급하는 것을 우리가 이해할 수 있게 해 주는 개념적 배경을 제공한다”고 주장했다.",
+      "links": [
+        {
+          "text": "Psalms 19:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "ps.19.14"
+        },
+        {
+          "text": "Isaiah 47:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/47.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "isa.47.4"
+        },
+        {
+          "text": "48:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/48.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "isa.48.17"
+        },
+        {
+          "text": "54:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "isa.54.5"
+        },
+        {
+          "text": "Jeremiah 50:34",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/50.34?lang=eng#p33",
+          "kind": "scriptureRef",
+          "ref": "jer.50.34"
+        }
+      ],
+      "blockId": "b7"
+    },
+    {
+      "id": "p7",
+      "eng": "Furthermore, “Because the understanding of El as Father and Yahweh as son was still part of Hebrew thought when the Book of Mormon began, this particular description of the Father and the Son” is most likely the theology of the Book of Mormon.4",
+      "kor": "나아가 “몰몬경이 시작될 때 엘을 아버지로, 여호와를 아들로 보는 이해가 여전히 히브리 사상의 일부였기 때문에, 아버지와 아들에 대한 이 특정한 묘사”가 몰몬경의 신학일 가능성이 가장 크다.4",
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b8"
+    },
+    {
+      "id": "p8",
+      "eng": "As Gardner went on to explain, the Book of Mormon depicts Yahweh (the pre-incarnate Jesus Christ [e.g. 1 Nephi 19:7–9]) as the Messiah, which Barker argued was the earliest Christian messianic understanding; an understanding that reached back into and restored an important aspect of ancient Israelite religion.5",
+      "kor": "가드너가 이어서 설명했듯이, 몰몬경은 여호와(육신을 입으시기 전의 예수 그리스도[예컨대 니파이전서 19장 7절에서 9절])를 메시야로 묘사한다. 바커는 이것이 가장 초기의 기독교 메시야 이해였으며, 고대 이스라엘 종교의 중요한 한 측면으로 거슬러 올라가 그것을 회복한 이해였다고 주장했다.5",
+      "links": [
+        {
+          "text": "1 Nephi 19:7–9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.7-9?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.7"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "blockId": "b10"
+    },
+    {
+      "id": "p9",
+      "eng": "Kevin Christensen helpfully explained, “Of particular interest to Latter-day Saint studies is Barker’s assertion that the traditions that do account for the appropriate [Christian] messianic expectations go back to the First Temple in preexilic Israel. This roots the Book of Mormon in the key time and place.”6",
+      "kor": "케빈 크리스텐슨(Kevin Christensen)은 다음과 같이 유익하게 설명했다. “후기 성도 연구에서 특히 관심을 끄는 것은, 그에 맞는 [기독교] 메시야 기대를 설명해 주는 전통들이 유배 이전 이스라엘의 제1성전으로 거슬러 올라간다는 바커의 주장이다. 이는 몰몬경을 핵심적인 시기와 장소에 뿌리내리게 한다.”6",
+      "footnoteRefs": [
+        "6"
+      ],
+      "blockId": "b11"
+    },
+    {
+      "id": "p10",
+      "eng": "According to Daniel Boyarin, a leading scholar of Judaism, the New Testament’s teachings about the Messiah predate the advent of Jesus, and are rooted in the most ancient form of Israelite religion.7 Boyarin argued, “The Messiah-Christ existed as a Jewish idea long before the baby Jesus was born. . . . The idea of a second God as viceroy to God the Father is one of the oldest theological ideas in Israel.”8",
+      "kor": "유대교의 선도적 학자인 다니엘 보야린(Daniel Boyarin)에 따르면, 메시야에 관한 신약전서의 가르침은 예수의 오심보다 앞서며 가장 오래된 형태의 이스라엘 종교에 뿌리를 두고 있다.7 보야린은 이렇게 주장했다. “메시야-그리스도는 아기 예수가 태어나기 오래전부터 유대인의 관념으로 존재했다. … 하나님 아버지의 대리 통치자인 둘째 하나님이라는 관념은 이스라엘에서 가장 오래된 신학적 관념 중 하나이다.”8",
+      "footnoteRefs": [
+        "7",
+        "8"
+      ],
+      "blockId": "b13"
+    },
+    {
+      "id": "p11",
+      "eng": "The second God was more than merely a viceroy, however. He is the Redeemer. “The second-God Redeemer figure thus comes, in my view, out of the earlier history of Israel’s religion.”9 These notions are, according to Boyarin, “among the earliest ideas about God in the religion of the Israelites.”10",
+      "kor": "그러나 둘째 하나님은 단순한 대리 통치자 이상이었다. 그분은 구속주이시다. “따라서 둘째 하나님이신 구속주의 모습은, 내가 보기에, 이스라엘 종교의 더 이른 역사에서 나온 것이다.”9 보야린에 따르면 이러한 개념들은 “이스라엘인의 종교에서 하나님에 관한 가장 초기의 관념들에 속한다.”10",
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "blockId": "b14"
+    },
+    {
+      "id": "p12",
+      "eng": "To conclude his analysis, Boyarin reasoned that “in the very moments that we take to be most characteristically Christian as opposed to Jewish,” we find some of the earliest conceptions of Israelite religion. These include:",
+      "kor": "보야린은 자신의 분석을 마무리하면서, “우리가 유대교적인 것과 대비하여 가장 기독교 특유의 것이라고 여기는 바로 그 순간들에서” 이스라엘 종교의 가장 초기 개념들 중 일부를 발견한다고 추론했다. 여기에는 다음이 포함된다.",
+      "blockId": "b15"
+    },
+    {
+      "id": "p13",
+      "eng": "[First], the notion of a dual godhead with a Father and a Son, [second] the notion of a Redeemer, who himself, will be both God and man, and [third] the notion that this Redeemer would suffer and die as part of the salvific process. At least some of these ideas, the Father/Son godhead and the suffering savior, for instance, have deep roots in the Hebrew Bible as well and may be among some of the most ancient ideas about God and the world the Israelites held.11",
+      "kor": "[첫째], 아버지와 아들이 있는 이중 신회라는 개념, [둘째] 스스로 하나님이자 사람이 되실 구속주라는 개념, 그리고 [셋째] 이 구속주가 구원 과정의 일부로서 고난을 받고 죽으리라는 개념이다. 이러한 관념 중 적어도 일부, 예컨대 아버지/아들 신회와 고난받는 구원자는 히브리어 성경에도 깊은 뿌리를 두고 있으며, 이스라엘인들이 하나님과 세상에 대해 지녔던 가장 오래된 관념에 속할 수 있다.11",
+      "quote": true,
+      "footnoteRefs": [
+        "11"
+      ],
+      "blockId": "b16"
+    },
+    {
+      "id": "p14",
+      "eng": "These are, notably, the very ideas portrayed in the Book of Mormon.",
+      "kor": "주목할 만하게도 이것들은 바로 몰몬경에 묘사된 관념들이다.",
+      "blockId": "b17"
+    },
+    {
+      "id": "p15",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b18"
+    },
+    {
+      "id": "p16",
+      "eng": "Some authors have questioned the feasibility of ancient Israelites having an understanding of “the son of God” as being Israel’s Messiah. These authors contend that this teaching is anachronistic or out of its time for pre-Christian Israelites, and is either the result of Joseph Smith’s own prophetic “expansion” on the Book of Mormon or an outright anachronism that dates the text to the 19th century.12",
+      "kor": "일부 저자들은 고대 이스라엘인들이 “하나님의 아들”을 이스라엘의 메시야로 이해했다는 것이 가능한 일인지 의문을 제기해 왔다. 이 저자들은 이 가르침이 그리스도 이전의 이스라엘인들에게는 시대착오적이거나 시대에 맞지 않으며, 조셉 스미스 자신이 선지자로서 몰몬경을 “확장”한 결과이거나 본문의 연대를 19세기로 보게 하는 명백한 시대착오라고 주장한다.12",
+      "footnoteRefs": [
+        "12"
+      ],
+      "blockId": "b20"
+    },
+    {
+      "id": "p17",
+      "eng": "However, the work of Gardner and Christensen (drawing, in turn, from Margaret Barker and others) has now plausibly situated the Nephite understanding of God and the Messiah within an ancient Israelite tradition.",
+      "kor": "그러나 (다시 마거릿 바커와 다른 이들의 연구에 의지한) 가드너와 크리스텐슨의 연구는 이제 하나님과 메시야에 대한 니파이인의 이해를 고대 이스라엘 전통 안에 타당하게 자리매김했다.",
+      "blockId": "b21"
+    },
+    {
+      "id": "p18",
+      "eng": "Of course, that Nephi and other prophets were granted visions of future events (such as the ministry of Jesus Christ) is something that cannot be directly confirmed or denied solely on historical grounds. If one holds naturalistic assumptions that deny the possibility of God granting revelations of future events to prophets, then no amount of historical argumentation is likely to be persuasive.",
+      "kor": "물론 니파이와 다른 선지자들이 (예수 그리스도의 성역과 같은) 미래 사건에 대한 시현을 받았다는 것은 역사적 근거만으로 직접 확증하거나 부정할 수 있는 일이 아니다. 하나님께서 선지자들에게 미래 사건에 대한 계시를 주실 가능성을 부정하는 자연주의적 전제를 지닌 사람이라면, 역사적 논증을 아무리 많이 내놓아도 설득되지 않을 것이다.",
+      "blockId": "b22"
+    },
+    {
+      "id": "p19",
+      "eng": "That being said, this recent scholarship demonstrates that the Book of Mormon’s depiction of God and his Son as Messiah (who is also a god or godlike figure) finds a much more plausible home in ancient Israel than heretofore supposed. “On exactly those points on which [critics] assert that [the Book of Mormon] is irreconcilable with the Old Testament,” Christensen concludes, “Barker finds shifts in Israelite thought during the exile and beyond. At every point, the original picture corresponds to what we have in the Book of Mormon.”13",
+      "kor": "그렇지만 이 최근의 학문적 연구는 하나님과 메시야이신 그분의 아들(그 역시 하나님이거나 하나님과 같은 존재이심)에 대한 몰몬경의 묘사가 지금까지 생각되던 것보다 훨씬 더 타당하게 고대 이스라엘에 들어맞는다는 것을 보여 준다. 크리스텐슨은 이렇게 결론짓는다. “[비평가들이] [몰몬경이] 구약전서와 양립할 수 없다고 주장하는 바로 그 점들에서, 바커는 유배 기간과 그 이후에 이스라엘 사상에 변화가 있었음을 발견한다. 모든 점에서 본래의 모습은 우리가 몰몬경에서 보는 것과 일치한다.”13",
+      "footnoteRefs": [
+        "13"
+      ],
+      "blockId": "b23"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The Book of Mormon represents Nephi and other pre-Christian prophets as having a foreknowledge of Jesus Christ as the atoning Son of God and the Messiah. Nephi prophesied, “Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world” (1 Nephi 10:4). This Messiah, Nephi said, would be the “Redeemer of the world” (1 Nephi 10:5) and “the Son of God” (1 Nephi 10:17).",
+      "kor": "몰몬경은 니파이를 비롯한 그리스도 이전의 선지자들이 예수 그리스도가 속죄하시는 하나님의 아들이시며 메시야이심을 미리 알고 있었던 것으로 묘사한다. 니파이는 “참으로 나의 부친이 예루살렘을 떠나신 때로부터 육백 년에, 주 하나님께서 유대인들 가운데 한 선지자를 일으키시리라 하셨으니, 곧 메시야 즉 달리 말하자면 세상의 구주시라”고 예언했다(니파이전서 10장 4절). 니파이는 이 메시야가 “세상의 구속주”(니파이전서 10장 5절)이시며 “하나님의 아들”(니파이전서 10장 17절)이시라고 말했다.",
+      "hash": "6942be71b07ba4fc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Book of Mormon represents Nephi and other pre-Christian prophets as having a foreknowledge of Jesus Christ as the atoning Son of God and the Messiah. Nephi prophesied, “Yea, even six hundred years from the time that my father left Jerusalem, a prophet would the Lord God raise up among the Jews—even a Messiah, or, in other words, a Savior of the world” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 10:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.4"
+        },
+        {
+          "type": "text",
+          "text": "). This Messiah, Nephi said, would be the “Redeemer of the world” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 10:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.5"
+        },
+        {
+          "type": "text",
+          "text": ") and “the Son of God” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 10:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.17"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 10:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.4"
+        },
+        {
+          "text": "1 Nephi 10:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.5"
+        },
+        {
+          "text": "1 Nephi 10:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "1-ne.10.17"
+        }
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 10장 4절, 5절, 17절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "The strong expectations in the Book of Mormon for a coming messiah, including the testimony that Jesus Christ is the Messiah, has raised questions about whether it was plausible for ancient Israelites to have believed such. For many, it seems implausible that the peoples in the Book of Mormon could have known so much about Jesus before his birth.",
+      "kor": "예수 그리스도가 메시야이시라는 간증을 포함하여, 장차 오실 메시야에 대한 몰몬경의 강한 기대는 고대 이스라엘인들이 그러한 것을 믿었다는 것이 과연 타당한가 하는 의문을 불러일으켰다. 많은 사람에게는 몰몬경의 백성들이 예수께서 태어나시기 전에 그분에 대해 그토록 많이 알 수 있었다는 것이 타당해 보이지 않는다.",
+      "hash": "427620bd87fe1342",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The strong expectations in the Book of Mormon for a coming messiah, including the testimony that Jesus Christ is the Messiah, has raised questions about whether it was plausible for ancient Israelites to have believed such. For many, it seems implausible that the peoples in the Book of Mormon could have known so much about Jesus before his birth."
+        }
+      ],
+      "id": "b3"
+    },
+    {
+      "type": "paragraph",
+      "eng": "It is surprising even to hear this question come from faithful Christians, as the New Testament affirms that prophets before Jesus foresaw his life and death (Luke 24:13–35; Acts 2:25; 3:24; 8:26–39).1",
+      "kor": "이 질문을 충실한 그리스도인들에게서 듣는다는 것은 놀랍기까지 하다. 신약전서가 예수 이전의 선지자들이 그분의 삶과 죽음을 미리 보았다고 확언하기 때문이다(누가복음 24장 13절에서 35절, 사도행전 2장 25절, 3장 24절, 8장 26절에서 39절).1",
+      "hash": "c68a408a55b6b621",
+      "segments": [
+        {
+          "type": "text",
+          "text": "It is surprising even to hear this question come from faithful Christians, as the New Testament affirms that prophets before Jesus foresaw his life and death ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Luke 24:13–35",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24.13-35?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "luke.24.13"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Acts 2:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "acts.2.25"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "3:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/3.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "acts.3.24"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "8:26–39",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8.26-39?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "acts.8.26"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Luke 24:13–35",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24.13-35?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "luke.24.13"
+        },
+        {
+          "text": "Acts 2:25",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2.25?lang=eng#p24",
+          "kind": "scriptureRef",
+          "ref": "acts.2.25"
+        },
+        {
+          "text": "3:24",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/3.24?lang=eng#p23",
+          "kind": "scriptureRef",
+          "ref": "acts.3.24"
+        },
+        {
+          "text": "8:26–39",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8.26-39?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "acts.8.26"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_12_did_pre_christian_prophets_el_and_yhwh_f9180b0099/kw_12_did_pre_christian_prophets_el_and_yhwh_f9180b0099.jpg",
+      "alt": {
+        "eng": "El and YHWH",
+        "kor": "엘과 여호와(YHWH)"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b5"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Drawing on the work of Margaret Barker, and other non-LDS biblical scholars,2 author Brant Gardner and other scholars have approached this issue by arguing that the Book of Mormon’s depiction of God and his Son is consistent with ancient Israelite religion. Gardner explained that ancient Israelite religion included the understanding of a father or head deity (called El or El Elyon [God Most High]) and his various sons (including Yahweh or Jehovah) who formed a divine council.3",
+      "kor": "저술가 브랜트 가드너(Brant Gardner)와 다른 학자들은 마거릿 바커(Margaret Barker)와 그 밖에 후기 성도가 아닌 성경 학자들의 연구를 바탕으로,2 하나님과 그분의 아들에 대한 몰몬경의 묘사가 고대 이스라엘 종교와 일치한다고 주장함으로써 이 문제에 접근해 왔다. 가드너는 고대 이스라엘 종교에 아버지 곧 으뜸 되는 신(엘(El) 또는 엘 엘리온(El Elyon) [지극히 높으신 하나님]이라 불림)과, 신들의 회의(divine council)를 이룬 그의 여러 아들(야훼(Yahweh) 곧 여호와를 포함함)에 대한 이해가 들어 있었다고 설명했다.3",
+      "hash": "c838738fa040f360",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Drawing on the work of Margaret Barker, and other non-LDS biblical scholars,"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        },
+        {
+          "type": "text",
+          "text": " author Brant Gardner and other scholars have approached this issue by arguing that the Book of Mormon’s depiction of God and his Son is consistent with ancient Israelite religion. Gardner explained that ancient Israelite religion included the understanding of a father or head deity (called El or El Elyon [God Most High]) and his various sons (including Yahweh or Jehovah) who formed a divine council."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        }
+      ],
+      "footnoteRefs": [
+        "2",
+        "3"
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Yahweh was the “preeminent God of Israel” and understood to be Israel’s Redeemer (cf. Psalms 19:14; Isaiah 47:4; 48:17; 54:5; Jeremiah 50:34). “These ideas,” Gardner argued, “provide the conceptual background that allows us to understand the references to God, the Son, and the Father in the Book of Mormon.”",
+      "kor": "여호와는 “이스라엘의 으뜸가는 하나님”이셨으며 이스라엘의 구속주로 이해되었다(시편 19편 14절, 이사야 47장 4절, 48장 17절, 54장 5절, 예레미야 50장 34절 참조). 가드너는 “이러한 관념들은 몰몬경에서 하나님, 아들, 아버지를 언급하는 것을 우리가 이해할 수 있게 해 주는 개념적 배경을 제공한다”고 주장했다.",
+      "hash": "6b9574c8ad79635a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Yahweh was the “preeminent God of Israel” and understood to be Israel’s Redeemer (cf. "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Psalms 19:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "ps.19.14"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Isaiah 47:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/47.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "isa.47.4"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "48:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/48.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "isa.48.17"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "54:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "isa.54.5"
+        },
+        {
+          "type": "text",
+          "text": "; "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Jeremiah 50:34",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/50.34?lang=eng#p33",
+          "kind": "scriptureRef",
+          "ref": "jer.50.34"
+        },
+        {
+          "type": "text",
+          "text": "). “These ideas,” Gardner argued, “provide the conceptual background that allows us to understand the references to God, the Son, and the Father in the Book of Mormon.”"
+        }
+      ],
+      "links": [
+        {
+          "text": "Psalms 19:14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/19.14?lang=eng#p13",
+          "kind": "scriptureRef",
+          "ref": "ps.19.14"
+        },
+        {
+          "text": "Isaiah 47:4",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/47.4?lang=eng#p3",
+          "kind": "scriptureRef",
+          "ref": "isa.47.4"
+        },
+        {
+          "text": "48:17",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/48.17?lang=eng#p16",
+          "kind": "scriptureRef",
+          "ref": "isa.48.17"
+        },
+        {
+          "text": "54:5",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/54.5?lang=eng#p4",
+          "kind": "scriptureRef",
+          "ref": "isa.54.5"
+        },
+        {
+          "text": "Jeremiah 50:34",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/50.34?lang=eng#p33",
+          "kind": "scriptureRef",
+          "ref": "jer.50.34"
+        }
+      ],
+      "id": "b7"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Furthermore, “Because the understanding of El as Father and Yahweh as son was still part of Hebrew thought when the Book of Mormon began, this particular description of the Father and the Son” is most likely the theology of the Book of Mormon.4",
+      "kor": "나아가 “몰몬경이 시작될 때 엘을 아버지로, 여호와를 아들로 보는 이해가 여전히 히브리 사상의 일부였기 때문에, 아버지와 아들에 대한 이 특정한 묘사”가 몰몬경의 신학일 가능성이 가장 크다.4",
+      "hash": "9f71aa31f9e1e377",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Furthermore, “Because the understanding of El as Father and Yahweh as son was still part of Hebrew thought when the Book of Mormon began, this particular description of the Father and the Son” is most likely the theology of the Book of Mormon."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b8"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_12_did_pre_christian_prophets_el_yhwh_tan_9a87afd23c/kw_12_did_pre_christian_prophets_el_yhwh_tan_9a87afd23c.jpg",
+      "alt": {
+        "eng": "kw-12-did-pre-christian-prophets-el-yhwh-tan.jpg",
+        "kor": "kw-12-did-pre-christian-prophets-el-yhwh-tan.jpg (원본 그림 파일 이름)"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Gardner went on to explain, the Book of Mormon depicts Yahweh (the pre-incarnate Jesus Christ [e.g. 1 Nephi 19:7–9]) as the Messiah, which Barker argued was the earliest Christian messianic understanding; an understanding that reached back into and restored an important aspect of ancient Israelite religion.5",
+      "kor": "가드너가 이어서 설명했듯이, 몰몬경은 여호와(육신을 입으시기 전의 예수 그리스도[예컨대 니파이전서 19장 7절에서 9절])를 메시야로 묘사한다. 바커는 이것이 가장 초기의 기독교 메시야 이해였으며, 고대 이스라엘 종교의 중요한 한 측면으로 거슬러 올라가 그것을 회복한 이해였다고 주장했다.5",
+      "hash": "1d749f5938510fbc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Gardner went on to explain, the Book of Mormon depicts Yahweh (the pre-incarnate Jesus Christ [e.g. "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 19:7–9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.7-9?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.7"
+        },
+        {
+          "type": "text",
+          "text": "]) as the Messiah, which Barker argued was the earliest Christian messianic understanding; an understanding that reached back into and restored an important aspect of ancient Israelite religion."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 19:7–9",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/19.7-9?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.19.7"
+        }
+      ],
+      "footnoteRefs": [
+        "5"
+      ],
+      "id": "b10"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Kevin Christensen helpfully explained, “Of particular interest to Latter-day Saint studies is Barker’s assertion that the traditions that do account for the appropriate [Christian] messianic expectations go back to the First Temple in preexilic Israel. This roots the Book of Mormon in the key time and place.”6",
+      "kor": "케빈 크리스텐슨(Kevin Christensen)은 다음과 같이 유익하게 설명했다. “후기 성도 연구에서 특히 관심을 끄는 것은, 그에 맞는 [기독교] 메시야 기대를 설명해 주는 전통들이 유배 이전 이스라엘의 제1성전으로 거슬러 올라간다는 바커의 주장이다. 이는 몰몬경을 핵심적인 시기와 장소에 뿌리내리게 한다.”6",
+      "hash": "0cc12e5b02321a1a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Kevin Christensen helpfully explained, “Of particular interest to Latter-day Saint studies is Barker’s assertion that the traditions that do account for the appropriate [Christian] messianic expectations go back to the First Temple in preexilic Israel. This roots the Book of Mormon in the key time and place.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        }
+      ],
+      "footnoteRefs": [
+        "6"
+      ],
+      "id": "b11"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_12_did_pre_christian_prophets_father_son_a18d9c7bff/kw_12_did_pre_christian_prophets_father_son_a18d9c7bff.jpg",
+      "alt": {
+        "eng": "The Father and The Son",
+        "kor": "아버지와 아들"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "According to Daniel Boyarin, a leading scholar of Judaism, the New Testament’s teachings about the Messiah predate the advent of Jesus, and are rooted in the most ancient form of Israelite religion.7 Boyarin argued, “The Messiah-Christ existed as a Jewish idea long before the baby Jesus was born. . . . The idea of a second God as viceroy to God the Father is one of the oldest theological ideas in Israel.”8",
+      "kor": "유대교의 선도적 학자인 다니엘 보야린(Daniel Boyarin)에 따르면, 메시야에 관한 신약전서의 가르침은 예수의 오심보다 앞서며 가장 오래된 형태의 이스라엘 종교에 뿌리를 두고 있다.7 보야린은 이렇게 주장했다. “메시야-그리스도는 아기 예수가 태어나기 오래전부터 유대인의 관념으로 존재했다. … 하나님 아버지의 대리 통치자인 둘째 하나님이라는 관념은 이스라엘에서 가장 오래된 신학적 관념 중 하나이다.”8",
+      "hash": "18dcd7203c78e68f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "According to Daniel Boyarin, a leading scholar of Judaism, the New Testament’s teachings about the Messiah predate the advent of Jesus, and are rooted in the most ancient form of Israelite religion."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        },
+        {
+          "type": "text",
+          "text": " Boyarin argued, “The Messiah-Christ existed as a Jewish idea long before the baby Jesus was born. . . . The idea of a second God as viceroy to God the Father is one of the oldest theological ideas in Israel.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        }
+      ],
+      "footnoteRefs": [
+        "7",
+        "8"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The second God was more than merely a viceroy, however. He is the Redeemer. “The second-God Redeemer figure thus comes, in my view, out of the earlier history of Israel’s religion.”9 These notions are, according to Boyarin, “among the earliest ideas about God in the religion of the Israelites.”10",
+      "kor": "그러나 둘째 하나님은 단순한 대리 통치자 이상이었다. 그분은 구속주이시다. “따라서 둘째 하나님이신 구속주의 모습은, 내가 보기에, 이스라엘 종교의 더 이른 역사에서 나온 것이다.”9 보야린에 따르면 이러한 개념들은 “이스라엘인의 종교에서 하나님에 관한 가장 초기의 관념들에 속한다.”10",
+      "hash": "db5f2ebf3c9fd08f",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The second God was more than merely a viceroy, however. He is the Redeemer. “The second-God Redeemer figure thus comes, in my view, out of the earlier history of Israel’s religion.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        },
+        {
+          "type": "text",
+          "text": " These notions are, according to Boyarin, “among the earliest ideas about God in the religion of the Israelites.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "10",
+          "footnoteId": "fn10"
+        }
+      ],
+      "footnoteRefs": [
+        "9",
+        "10"
+      ],
+      "id": "b14"
+    },
+    {
+      "type": "paragraph",
+      "eng": "To conclude his analysis, Boyarin reasoned that “in the very moments that we take to be most characteristically Christian as opposed to Jewish,” we find some of the earliest conceptions of Israelite religion. These include:",
+      "kor": "보야린은 자신의 분석을 마무리하면서, “우리가 유대교적인 것과 대비하여 가장 기독교 특유의 것이라고 여기는 바로 그 순간들에서” 이스라엘 종교의 가장 초기 개념들 중 일부를 발견한다고 추론했다. 여기에는 다음이 포함된다.",
+      "hash": "f601dbe7eff664a5",
+      "segments": [
+        {
+          "type": "text",
+          "text": "To conclude his analysis, Boyarin reasoned that “in the very moments that we take to be most characteristically Christian as opposed to Jewish,” we find some of the earliest conceptions of Israelite religion. These include:"
+        }
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "quote",
+      "eng": "[First], the notion of a dual godhead with a Father and a Son, [second] the notion of a Redeemer, who himself, will be both God and man, and [third] the notion that this Redeemer would suffer and die as part of the salvific process. At least some of these ideas, the Father/Son godhead and the suffering savior, for instance, have deep roots in the Hebrew Bible as well and may be among some of the most ancient ideas about God and the world the Israelites held.11",
+      "kor": "[첫째], 아버지와 아들이 있는 이중 신회라는 개념, [둘째] 스스로 하나님이자 사람이 되실 구속주라는 개념, 그리고 [셋째] 이 구속주가 구원 과정의 일부로서 고난을 받고 죽으리라는 개념이다. 이러한 관념 중 적어도 일부, 예컨대 아버지/아들 신회와 고난받는 구원자는 히브리어 성경에도 깊은 뿌리를 두고 있으며, 이스라엘인들이 하나님과 세상에 대해 지녔던 가장 오래된 관념에 속할 수 있다.11",
+      "hash": "bcae17c2df1fa6af",
+      "segments": [
+        {
+          "type": "text",
+          "text": "[First], the notion of a dual godhead with a Father and a Son, [second] the notion of a Redeemer, who himself, will be both God and man, and [third] the notion that this Redeemer would suffer and die as part of the salvific process. At least some of these ideas, the Father/Son godhead and the suffering savior, for instance, have deep roots in the Hebrew Bible as well and may be among some of the most ancient ideas about God and the world the Israelites held."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "11",
+          "footnoteId": "fn11"
+        }
+      ],
+      "footnoteRefs": [
+        "11"
+      ],
+      "id": "b16"
+    },
+    {
+      "type": "paragraph",
+      "eng": "These are, notably, the very ideas portrayed in the Book of Mormon.",
+      "kor": "주목할 만하게도 이것들은 바로 몰몬경에 묘사된 관념들이다.",
+      "hash": "982de98e5a1c1d73",
+      "segments": [
+        {
+          "type": "text",
+          "text": "These are, notably, the very ideas portrayed in the Book of Mormon."
+        }
+      ],
+      "id": "b17"
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_12_did_pre_christian_prophets_el_yhwh_gold_04753dcdf0/kw_12_did_pre_christian_prophets_el_yhwh_gold_04753dcdf0.jpg",
+      "alt": {
+        "eng": "Gold Iconography",
+        "kor": "금으로 된 도상"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b19"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Some authors have questioned the feasibility of ancient Israelites having an understanding of “the son of God” as being Israel’s Messiah. These authors contend that this teaching is anachronistic or out of its time for pre-Christian Israelites, and is either the result of Joseph Smith’s own prophetic “expansion” on the Book of Mormon or an outright anachronism that dates the text to the 19th century.12",
+      "kor": "일부 저자들은 고대 이스라엘인들이 “하나님의 아들”을 이스라엘의 메시야로 이해했다는 것이 가능한 일인지 의문을 제기해 왔다. 이 저자들은 이 가르침이 그리스도 이전의 이스라엘인들에게는 시대착오적이거나 시대에 맞지 않으며, 조셉 스미스 자신이 선지자로서 몰몬경을 “확장”한 결과이거나 본문의 연대를 19세기로 보게 하는 명백한 시대착오라고 주장한다.12",
+      "hash": "6f0c692e95a75dbb",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Some authors have questioned the feasibility of ancient Israelites having an understanding of “the son of God” as being Israel’s Messiah. These authors contend that this teaching is anachronistic or out of its time for pre-Christian Israelites, and is either the result of Joseph Smith’s own prophetic “expansion” on the Book of Mormon or an outright anachronism that dates the text to the 19th century."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "12",
+          "footnoteId": "fn12"
+        }
+      ],
+      "footnoteRefs": [
+        "12"
+      ],
+      "id": "b20"
+    },
+    {
+      "type": "paragraph",
+      "eng": "However, the work of Gardner and Christensen (drawing, in turn, from Margaret Barker and others) has now plausibly situated the Nephite understanding of God and the Messiah within an ancient Israelite tradition.",
+      "kor": "그러나 (다시 마거릿 바커와 다른 이들의 연구에 의지한) 가드너와 크리스텐슨의 연구는 이제 하나님과 메시야에 대한 니파이인의 이해를 고대 이스라엘 전통 안에 타당하게 자리매김했다.",
+      "hash": "1412ae0791722bc0",
+      "segments": [
+        {
+          "type": "text",
+          "text": "However, the work of Gardner and Christensen (drawing, in turn, from Margaret Barker and others) has now plausibly situated the Nephite understanding of God and the Messiah within an ancient Israelite tradition."
+        }
+      ],
+      "id": "b21"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Of course, that Nephi and other prophets were granted visions of future events (such as the ministry of Jesus Christ) is something that cannot be directly confirmed or denied solely on historical grounds. If one holds naturalistic assumptions that deny the possibility of God granting revelations of future events to prophets, then no amount of historical argumentation is likely to be persuasive.",
+      "kor": "물론 니파이와 다른 선지자들이 (예수 그리스도의 성역과 같은) 미래 사건에 대한 시현을 받았다는 것은 역사적 근거만으로 직접 확증하거나 부정할 수 있는 일이 아니다. 하나님께서 선지자들에게 미래 사건에 대한 계시를 주실 가능성을 부정하는 자연주의적 전제를 지닌 사람이라면, 역사적 논증을 아무리 많이 내놓아도 설득되지 않을 것이다.",
+      "hash": "9a8aafee34a5b7cc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Of course, that Nephi and other prophets were granted visions of future events (such as the ministry of Jesus Christ) is something that cannot be directly confirmed or denied solely on historical grounds. If one holds naturalistic assumptions that deny the possibility of God granting revelations of future events to prophets, then no amount of historical argumentation is likely to be persuasive."
+        }
+      ],
+      "id": "b22"
+    },
+    {
+      "type": "paragraph",
+      "eng": "That being said, this recent scholarship demonstrates that the Book of Mormon’s depiction of God and his Son as Messiah (who is also a god or godlike figure) finds a much more plausible home in ancient Israel than heretofore supposed. “On exactly those points on which [critics] assert that [the Book of Mormon] is irreconcilable with the Old Testament,” Christensen concludes, “Barker finds shifts in Israelite thought during the exile and beyond. At every point, the original picture corresponds to what we have in the Book of Mormon.”13",
+      "kor": "그렇지만 이 최근의 학문적 연구는 하나님과 메시야이신 그분의 아들(그 역시 하나님이거나 하나님과 같은 존재이심)에 대한 몰몬경의 묘사가 지금까지 생각되던 것보다 훨씬 더 타당하게 고대 이스라엘에 들어맞는다는 것을 보여 준다. 크리스텐슨은 이렇게 결론짓는다. “[비평가들이] [몰몬경이] 구약전서와 양립할 수 없다고 주장하는 바로 그 점들에서, 바커는 유배 기간과 그 이후에 이스라엘 사상에 변화가 있었음을 발견한다. 모든 점에서 본래의 모습은 우리가 몰몬경에서 보는 것과 일치한다.”13",
+      "hash": "70af0b60a95ea066",
+      "segments": [
+        {
+          "type": "text",
+          "text": "That being said, this recent scholarship demonstrates that the Book of Mormon’s depiction of God and his Son as Messiah (who is also a god or godlike figure) finds a much more plausible home in ancient Israel than heretofore supposed. “On exactly those points on which [critics] assert that [the Book of Mormon] is irreconcilable with the Old Testament,” Christensen concludes, “Barker finds shifts in Israelite thought during the exile and beyond. At every point, the original picture corresponds to what we have in the Book of Mormon.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "13",
+          "footnoteId": "fn13"
+        }
+      ],
+      "footnoteRefs": [
+        "13"
+      ],
+      "id": "b23"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "See also the discussion of Psalm 22 in Shon Hopkin, “The Psalm 22:16 Controversy: New Evidence from the Dead Sea Scrolls,” BYU Studies 44, no. 3 (2005): 161–172.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Psalm 22:16 Controversy: New Evidence from the Dead Sea Scrolls",
+          "url": "http://byustudies.byu.edu/content/psalm-2216-controversy-new-evidence-dead-sea-scrolls",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Margaret Barker, The Great Angel: A Study of Israel’s Second God (Louisville, Kentucky: Westminster John Knox Press, 1992); Temple Theology: An Introduction (London: Society for Promoting Christian Knowledge, 2005). See also Mark S. Smith, The Origins of Biblical Monotheism: Israel’s Polytheistic Background and the Ugaritic Texts (New York, N. Y.: Oxford University Press, 2001).",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "On this, see Stephen O. Smoot, “The Divine Council in the Hebrew Bible and the Book of Mormon,” Studia Antiqua: A Student Journal for the Study of the Ancient World 12, no. 2 (Fall 2013): 1–18.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Divine Council in the Hebrew Bible and the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/divine-council-hebrew-bible-and-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "Brant Gardner, “Excursus: The Nephite Understanding of God,” in Second Witness: Analytical and Contextual Commentary on the Book of Mormon, six volumes (Salt Lake City, UT: Greg Kofford Books, 2007), 1:215.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "Gardner, “Excursus,” 217; Barker, The Great Angel, 190–212.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "Kevin Christensen, “The Deuteronomist De-Christianizing of the Old Testament,” FARMS Review 16/2 (2004): 80.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Deuteronomist De-Christianizing of the Old Testament",
+          "url": "https://www.archive.bookofmormoncentral.org/content/deuteronomist-de-christianizing-old-testament",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Daniel Boyarin, The Jewish Gospels: The Story of the Jewish Christ (New York, N. Y.: The New Press, 2012), 53–56, 72–73.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "Boyarin, The Jewish Gospels, 44.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "Boyarin, The Jewish Gospels, 46.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn10",
+      "label": "10",
+      "eng": "Boyarin, The Jewish Gospels, 44–45.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn11",
+      "label": "11",
+      "eng": "Boyarin, The Jewish Gospels, 158.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn12",
+      "label": "12",
+      "eng": "See generally James H. Charlesworth, “Messianism in the Pseudepigrapha and the Book of Mormon,” in Reflections on Mormonism: Judaeo-Christian Parallels, ed. Truman G. Madsen (Provo, UT: Religious Studies Center, Brigham Young University, 1978), 99–137; Blake Ostler, “The Book of Mormon as a Modern Expansion of an Ancient Source,” Dialogue: A Journal of Mormon Thought 20, no. 1 (Spring 1987): 66–123, esp. 83; Melodie Moench Charles, “Book of Mormon Christology,” in New Approaches to the Book of Mormon: Explorations in Critical Methodology, ed. Brent Lee Metcalfe (Salt Lake City, UT: Signature Books, 1993), 81–114.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Messianism in the Pseudepigrapha and the Book of Mormon",
+          "url": "https://rsc.byu.edu/archived/reflections-mormonism-judaeo-christian-parallels/7-messianism-pseudepigrapha-and-book",
+          "kind": "external"
+        },
+        {
+          "text": "The Book of Mormon as a Modern Expansion of an Ancient Source",
+          "url": "https://www.dialoguejournal.com/wp-content/uploads/sbi/articles/Dialogue_V20N01_68.pdf",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn13",
+      "label": "13",
+      "eng": "Christensen, “The Deuteronomist De-Christianizing of the Old Testament,” 89.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Deuteronomist De-Christianizing of the Old Testament",
+          "url": "https://www.archive.bookofmormoncentral.org/content/deuteronomist-de-christianizing-old-testament",
+          "kind": "internal"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Brant Gardner, “Excursus: The Nephite Understanding of God,” in Second Witness: Analytical and Contextual Commentary on the Book of Mormon, six volumes (Salt Lake City, UT: Greg Kofford Books, 2007), 1:214–222.",
+      "kor": "",
+      "hash": "c223d24e307a72df",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brant Gardner, “Excursus: The Nephite Understanding of God,” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Second Witness: Analytical and Contextual Commentary on the Book of Mormon,"
+        },
+        {
+          "type": "text",
+          "text": " six volumes (Salt Lake City, UT: Greg Kofford Books, 2007), 1:214–222."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Kevin Christensen, “The Deuteronomist De-Christianizing of the Old Testament,” FARMS Review 16/2 (2004): 59–90.",
+      "kor": "",
+      "hash": "33fe4e47e06d78c2",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Kevin Christensen, “"
+        },
+        {
+          "type": "link",
+          "text": "The Deuteronomist De-Christianizing of the Old Testament",
+          "url": "https://www.archive.bookofmormoncentral.org/content/deuteronomist-de-christianizing-old-testament",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” "
+        },
+        {
+          "type": "emphasis",
+          "text": "FARMS Review "
+        },
+        {
+          "type": "text",
+          "text": "16/2 (2004): 59–90."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Deuteronomist De-Christianizing of the Old Testament",
+          "url": "https://www.archive.bookofmormoncentral.org/content/deuteronomist-de-christianizing-old-testament",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Kevin Christensen, “The Messiah in Barker’s Work and Mormon Scripture,” in Paradigms Regained, FARMS Occasional Papers 2 (2001), 51–76.",
+      "kor": "",
+      "hash": "b074c5415bf49a9a",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Kevin Christensen, “The Messiah in Barker’s Work and Mormon Scripture,” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Paradigms Regained, FARMS Occasional Papers"
+        },
+        {
+          "type": "text",
+          "text": " 2 (2001), 51–76."
+        }
+      ]
+    }
+  ]
+}

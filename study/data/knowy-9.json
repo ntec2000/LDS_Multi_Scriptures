@@ -18,7 +18,7 @@
     "reviewedAt": null,
     "reviewer": null,
     "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
-    "note": "번역 초안입니다. 니파이이전서 2장 6절에서 7절, 7장 22절, 5장 7절 인용 부분은 교회 공식 한국어 경전 본문 표현을 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 실리·브라운 등 고유명사 표기는 검수 때 확정합니다."
+    "note": "번역 초안입니다. 니파이전서 2장 6절에서 7절, 7장 22절, 5장 7절 인용 부분은 교회 공식 한국어 경전 본문 표현을 가져왔습니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역은 검수 때 확정합니다. 실리·브라운 등 고유명사 표기는 검수 때 확정합니다."
   },
   "paragraphs": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "p2",
       "eng": "When Lehi and his family fled Jerusalem they “traveled three days in the wilderness” before Lehi “pitched his tent in a valley by the side of a river of water.” Thereupon Lehi “built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God” (1 Nephi 2:6–7; cf. Exodus 20:25).1",
-      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행”한 뒤 리하이가 “물이 있는 강가의 한 골짜기에 그의 장막을 쳤”다. 그러고 나서 리하이는 “돌로 제단을 쌓고 주께 헌물을 드리며, 주 우리 하나님께 감사를 드렸”다(니파이이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
+      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행하고 나서”, 리하이가 “물이 흐르는 강 옆에 있는 한 골짜기에 장막을 쳤느니라.” 그러고 나서 리하이는 “돌 제단을 쌓고 주께 제물을 드리며, 주 우리 하나님께 감사를 드렸느니라”(니파이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
       "links": [
         {
           "text": "1 Nephi 2:6–7",
@@ -51,13 +51,13 @@
       ],
       "blockId": "b2",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteNote": "인용 부분은 니파이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
       "quoteRef": "1-ne.2.6-7"
     },
     {
       "id": "p3",
       "eng": "Some time later, after Nephi and his brothers had returned from retrieving the brass plates from Laban, Lehi and his family gave \"thanks unto the Lord their God; and they did offer sacrifice and burnt offerings unto him” for their safe return (1 Nephi 7:22).",
-      "kor": "얼마 뒤, 니파이와 그의 형들이 레이밴에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸고, 그에게 희생과 번제를 드렸”다(니파이이전서 7장 22절).",
+      "kor": "얼마 뒤, 니파이와 그의 형들이 라반에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸으며, 또 그에게 희생과 번제를 드렸느니라”(니파이전서 7장 22절).",
       "links": [
         {
           "text": "1 Nephi 7:22",
@@ -68,7 +68,7 @@
       ],
       "blockId": "b3",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteNote": "인용 부분은 니파이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
       "quoteRef": "1-ne.7.22"
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "p7",
       "eng": "Second, “Melchizedek Priesthood holders were not bound by the centralization of worship as prescribed by Deuteronomy 12,” which would make sense in the case of Lehi, a non-Levite (1 Nephi 5:14). “The fact that the patriarchs of old, officiating with Melchizedek Priesthood authority, built altars and offered sacrifice in various locations,” argued Seely, “suggest that the centralized worship prescribed in Deuteronomy was either misunderstood or was part of the lower law—a temporary law—that was fulfilled with the atonement of Jesus Christ.”4",
-      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
+      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
       "links": [
         {
           "text": "1 Nephi 5:14",
@@ -142,7 +142,7 @@
     {
       "id": "p10",
       "eng": "Latter-day Saint scholar S. Kent Brown has also explored the nature of Lehi’s sacrifices and concluded that Lehi offered both “peace offerings” for the family’s safety and “burnt offerings” for the family’s sins. Concerning the “peace offering,” Brown explained that “in all of its forms this offering was an occasion for rejoicing, a happy state that Nephi highlights for us when recounting the mood of Lehi’s sacrifice after the sons returned with the brass plates: ‘Their joy was full’\" (1 Nephi 5:7).",
-      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨이 충만하였더라’는 말에서 드러난다”고 설명했다(니파이이전서 5장 7절).",
+      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨은 충만하였으며’라는 말에서 드러난다”고 설명했다(니파이전서 5장 7절).",
       "links": [
         {
           "text": "1 Nephi 5:7",
@@ -153,7 +153,7 @@
       ],
       "blockId": "b11",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
+      "quoteNote": "인용 부분은 니파이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다.",
       "quoteRef": "1-ne.5.7"
     },
     {
@@ -256,7 +256,7 @@
     {
       "type": "paragraph",
       "eng": "When Lehi and his family fled Jerusalem they “traveled three days in the wilderness” before Lehi “pitched his tent in a valley by the side of a river of water.” Thereupon Lehi “built an altar of stones, and made an offering unto the Lord, and gave thanks unto the Lord our God” (1 Nephi 2:6–7; cf. Exodus 20:25).1",
-      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행”한 뒤 리하이가 “물이 있는 강가의 한 골짜기에 그의 장막을 쳤”다. 그러고 나서 리하이는 “돌로 제단을 쌓고 주께 헌물을 드리며, 주 우리 하나님께 감사를 드렸”다(니파이이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
+      "kor": "리하이와 그의 가족이 예루살렘을 떠나 도망했을 때 그들은 “광야에서 사흘을 여행하고 나서”, 리하이가 “물이 흐르는 강 옆에 있는 한 골짜기에 장막을 쳤느니라.” 그러고 나서 리하이는 “돌 제단을 쌓고 주께 제물을 드리며, 주 우리 하나님께 감사를 드렸느니라”(니파이전서 2장 6절에서 7절, 출애굽기 20장 25절 참조).1",
       "hash": "bcc8b209bbdd1f21",
       "segments": [
         {
@@ -310,12 +310,12 @@
       ],
       "id": "b2",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+      "quoteNote": "인용 부분은 니파이전서 2장 6절에서 7절의 교회 공식 한국어 본문을 그대로 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",
       "eng": "Some time later, after Nephi and his brothers had returned from retrieving the brass plates from Laban, Lehi and his family gave \"thanks unto the Lord their God; and they did offer sacrifice and burnt offerings unto him” for their safe return (1 Nephi 7:22).",
-      "kor": "얼마 뒤, 니파이와 그의 형들이 레이밴에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸고, 그에게 희생과 번제를 드렸”다(니파이이전서 7장 22절).",
+      "kor": "얼마 뒤, 니파이와 그의 형들이 라반에게서 놋쇠판을 가져온 뒤, 리하이와 그의 가족은 무사히 돌아온 것에 대해 “주 그들의 하나님께 감사를 드렸으며, 또 그에게 희생과 번제를 드렸느니라”(니파이전서 7장 22절).",
       "hash": "edfe303c63fd4db7",
       "segments": [
         {
@@ -344,7 +344,7 @@
       ],
       "id": "b3",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+      "quoteNote": "인용 부분은 니파이전서 7장 22절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",
@@ -423,7 +423,7 @@
     {
       "type": "paragraph",
       "eng": "Second, “Melchizedek Priesthood holders were not bound by the centralization of worship as prescribed by Deuteronomy 12,” which would make sense in the case of Lehi, a non-Levite (1 Nephi 5:14). “The fact that the patriarchs of old, officiating with Melchizedek Priesthood authority, built altars and offered sacrifice in various locations,” argued Seely, “suggest that the centralized worship prescribed in Deuteronomy was either misunderstood or was part of the lower law—a temporary law—that was fulfilled with the atonement of Jesus Christ.”4",
-      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
+      "kor": "둘째, “멜기세덱 신권 소유자들은 신명기 12장이 규정한 예배 중앙화에 구속되지 않았”는데, 이는 레위인이 아닌 리하이의 경우에 부합한다(니파이전서 5장 14절). 실리는 “옛 족장들이 멜기세덱 신권 권세로 의식을 집행하면서 여러 곳에 제단을 쌓고 희생을 드렸다는 사실은, 신명기에 규정된 중앙화된 예배가 오해되었거나, 아니면 예수 그리스도의 속죄로 성취된 낮은 율법, 곧 일시적인 율법의 일부였음을 시사한다”고 주장했다.4",
       "hash": "c7736b634f6ed3b1",
       "segments": [
         {
@@ -532,7 +532,7 @@
     {
       "type": "paragraph",
       "eng": "Latter-day Saint scholar S. Kent Brown has also explored the nature of Lehi’s sacrifices and concluded that Lehi offered both “peace offerings” for the family’s safety and “burnt offerings” for the family’s sins. Concerning the “peace offering,” Brown explained that “in all of its forms this offering was an occasion for rejoicing, a happy state that Nephi highlights for us when recounting the mood of Lehi’s sacrifice after the sons returned with the brass plates: ‘Their joy was full’\" (1 Nephi 5:7).",
-      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨이 충만하였더라’는 말에서 드러난다”고 설명했다(니파이이전서 5장 7절).",
+      "kor": "후기 성도 학자 에스 켄트 브라운(S. Kent Brown)도 리하이의 희생의 성격을 탐구하여, 리하이가 가족의 안전을 위한 “화목제”와 가족의 죄를 위한 “번제”를 모두 드렸다고 결론지었다. “화목제”에 관해 브라운은 “그 모든 형태에서 이 제물은 기뻐하는 자리였으며, 이는 아들들이 놋쇠판을 가지고 돌아온 뒤 리하이의 희생 분위기를 전할 때 니파이가 우리에게 강조하는 행복한 상태, 곧 ‘그들의 기쁨은 충만하였으며’라는 말에서 드러난다”고 설명했다(니파이전서 5장 7절).",
       "hash": "4964bd3f2edb07dc",
       "segments": [
         {
@@ -561,7 +561,7 @@
       ],
       "id": "b11",
       "officialKorean": true,
-      "quoteNote": "인용 부분은 니파이이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
+      "quoteNote": "인용 부분은 니파이전서 5장 7절의 교회 공식 한국어 본문 표현을 가져왔습니다. 검수 때 공식 사이트 본문과 대조합니다."
     },
     {
       "type": "paragraph",

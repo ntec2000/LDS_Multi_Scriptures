@@ -1,6 +1,6 @@
 # KnoWhy·Evidence 축적 진행 현황
 
-- 갱신일: 2026-12-30
+- 갱신일: 2027-01-02
 - 전체 범위: KnoWhy #1~#878, Evidence #1~#566 (확인일 기준, 빠진 번호 가능)
 - 저장 위치: `study/data/` (글마다 JSON 한 파일, 목록은 `index.json`)
 - 최종본 앱 화면에는 아직 넣지 않는다. 업그레이드 때 연결한다.
@@ -17,7 +17,7 @@
 
 | 구분 | 전체(최대) | 수집됨 | 번역 초안 | 검수 완료 |
 | --- | --- | --- | --- | --- |
-| KnoWhy | 878 | 10 | 10 | 0 |
+| KnoWhy | 878 | 16 | 16 | 0 |
 | Evidence | 566 | 3 | 3 | 0 |
 
 ## 완료한 묶음
@@ -147,7 +147,7 @@
     경전 본문을 그대로 넣었다(`officialKorean: true`).
   - 상태: 번역 초안(draft), 사람 검수 필요.
 - KnoWhy #8 "Were Any Ancient Israelite Women Named Sariah?"
-  (고대 이스라엘 여성 중 사레이아라는 이름이 있었는가?)
+  (고대 이스라엘 여성 중 새라이아라는 이름이 있었는가?)
   - 파일: `study/data/knowy-8.json`, 문단 10개, 그림 3개, 각주 6개,
     연결 구절 니파이전서 2장 5절·5장 1절·8장 14절
   - 상태: 번역 초안(draft), 사람 검수 필요.
@@ -183,13 +183,72 @@
 - `node tests/knowy-evidence-data.test.cjs`와
   `node tests/final-315.test.cjs`를 실행해 모두 통과했다(로컬 저장소 복사본).
 
+### 검수 수정 (2026-12-31) KnoWhy #1~#10 경전 인용·용어 대조
+
+- 대조 기준: 앱에 저장된 한국어 경전 본문(`assets/data.js`)과 경전 안내서
+  용어 목록. 2027-01-02에 고친 구절을 교회 공식 사이트와 다시 대조했고
+  모두 같았다.
+- 공식 본문이라고 표시했지만 본문과 달랐던 인용을 바로잡았다.
+  - #5 니파이전서 2장 9절·10절, #6 옴나이서 1장 27절,
+    #9 니파이전서 2장 6절·7절, 7장 22절, 5장 7절, #10 니파이전서 8장 11절
+- 표기 수정: 사레이아 → 새라이아, 레이밴 → 라반, 제니프 → 지니프,
+  니파이일서·니파이이전서 → 니파이전서, 기원전 → 주전(KnoWhy만).
+- #5 이사야 48장 18절은 다른 성경 번역본이 들어 있어 교회 공식 사이트의
+  본문으로 바꿨다. 상태는 모두 draft 그대로다.
+
+### 7묶음 (2027-01-02) KnoWhy #11·#12·#13
+
+- 글 번호는 세 페이지의 contentData.number로 확인했다.
+- KnoWhy #11 "Why Did Nephi Write His Small Plates?"
+  (니파이는 왜 작은 판을 기록했는가?)
+  - 파일: `study/data/knowy-11.json`, 문단 14개, 그림 2개, 각주 5개,
+    연결 구절 니파이전서 9장 4절
+- KnoWhy #12 "Did Pre-Christian Prophets Know About Christ?"
+  (그리스도 이전의 선지자들은 그리스도에 대해 알았는가?)
+  - 파일: `study/data/knowy-12.json`, 문단 19개, 그림 4개, 각주 13개,
+    연결 구절 니파이전서 10장 17절
+- KnoWhy #13 "What Does the Virgin Mary Have to Do with the Tree of Life?"
+  (동정녀 마리아는 생명나무와 어떤 관계가 있는가?)
+  - 파일: `study/data/knowy-13.json`, 문단 12개, 그림 3개, 각주 7개,
+    연결 구절 니파이전서 11장 18절
+  - 11장 18절의 초기 영어 본문 “mother of God” 인용은 현행 공식 본문과
+    달라 공식 한국어가 없다. 자체 번역이며 문단에 그렇게 적었다.
+- 세 편 모두 표는 없다. 경전 인용은 교회 공식 사이트 본문을 그대로 넣었다.
+  상태는 번역 초안(draft), 사람 검수 필요.
+- 각주와 추가 자료(Further Reading)의 한국어는 비워 두었다.
+- 확인이 필요한 용어: 신들의 회의(divine council), 엘 엘리온(El Elyon),
+  큰 판·작은 판(large/small plates), 여인 예루살렘(Lady Jerusalem),
+  여인 나사렛(Lady Nazareth), 인명 표기.
+- 환경 메모: 수집 도구의 Node fetch가 프록시를 쓰지 않는 환경에서는
+  curl로 받은 파일을 `--html`로 넣으면 된다. 도구가 목록을 다시 만들면서
+  evidence-2의 제목·구절을 글 파일 값으로 바꾸므로 원래 값으로 되돌렸다.
+
+### 8묶음 (2027-01-02) KnoWhy #14·#15·#16
+
+- KnoWhy #14 "What was the Great and Terrible Gulf in Lehi’s Dream?"
+  (리하이의 꿈에 나오는 크고 두려운 심연은 무엇이었는가?)
+  - 파일: `study/data/knowy-14.json`, 문단 16개, 그림 3개, 각주 5개,
+    연결 구절 니파이전서 12장 18절
+- KnoWhy #15 "Were Plain and Precious Doctrines Lost?"
+  (명백하고 귀한 교리들이 상실되었는가?)
+  - 파일: `study/data/knowy-15.json`, 문단 21개(목록 3항목 포함), 그림 2개,
+    각주 8개, 연결 구절 니파이전서 13장 26절
+- KnoWhy #16 "Are There Really Only Two Churches?"
+  (정말로 두 개의 교회만 있는가?)
+  - 파일: `study/data/knowy-16.json`, 문단 17개, 그림 3개, 각주 9개,
+    연결 구절 니파이전서 14장 10절
+- 세 편 모두 표는 없다. 몰몬경과 성경 인용은 교회 공식 사이트의 한국어
+  본문을 그대로 넣었다. 상태는 번역 초안(draft), 사람 검수 필요.
+- 확인이 필요한 용어: 사해 사본(Dead Sea Scrolls), 공동체 규율
+  (Community Rule), 인명 표기.
+
 ## 수집 대기
 
 - KnoWhy #22 (제목 초벌 번역만 저장, 순서가 오면 수집)
 
 ## 다음 묶음 순서
 
-1. KnoWhy #11 + Evidence #4 (특정 후 수집, 그다음 Evidence #5)
+1. KnoWhy #17 + Evidence #4 (특정 후 수집, 그다음 Evidence #5)
 2. 이후 번호 순서대로. 없는 번호는 "없음"으로 적고 건너뛴다.
 3. 새 글이 나오면 전체 범위를 갱신한다.
 
