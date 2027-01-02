@@ -1,0 +1,1052 @@
+{
+  "id": "knowy-16",
+  "kind": "knowy",
+  "number": 16,
+  "sourceUrl": "https://scripturecentral.org/knowhy/are-there-really-only-two-churches",
+  "sourceTitle": "Are There Really Only Two Churches?",
+  "titleKo": "(정말로 두 개의 교회만 있는가?)",
+  "titleKoStatus": "draft",
+  "refs": [
+    "1-ne.14.10"
+  ],
+  "collectedAt": "2027-01-02",
+  "translation": {
+    "status": "draft",
+    "translatedAt": "2027-01-02",
+    "reviewedAt": null,
+    "reviewer": null,
+    "guideline": "https://claude.ai/artifact/NBXgLGjyFP5vatjJ1ZzHVG#e9124b33-0f52",
+    "note": "번역 초안입니다. 니파이전서, 니파이후서, 예레미야, 시편, 신명기, 마태복음 인용은 교회 공식 사이트의 한국어 본문을 그대로 가져왔습니다. 사해 사본, 공동체 규율(Community Rule)은 경전 안내서 용어 목록에 없어 검수가 필요합니다. 사람 검수 전에는 검수 완료로 표시하지 않습니다. 각주 한국어 번역과 인명 표기는 검수 때 확정합니다."
+  },
+  "paragraphs": [
+    {
+      "id": "p1",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "heading": true,
+      "blockId": "b1"
+    },
+    {
+      "id": "p2",
+      "eng": "Toward the end of Nephi’s sweeping vision, his angelic guide informs him, “there are save two churches only.” These are “the church of the Lamb of God” and “the church of the devil.” Nephi is told that all people are a part of one or the other, “wherefore, whoso belongeth not to the church of the Lamb of God belongeth to that great church, which is the mother of abominations” (1 Nephi 14:10). In addition to Nephi’s two churches, this concept finds itself expressed in Lehi’s sermon on the opposition of all things (see 2 Nephi 2:11, 26–27), and several other places in the Book of Mormon.1",
+      "kor": "니파이의 광대한 시현이 끝나 갈 무렵, 그를 안내하던 천사는 “단지 두 개의 교회가 있을 따름이니”라고 알려 준다. 이는 “하나님의 어린 양의 교회”와 “악마의 교회”이다. 니파이는 모든 사람이 둘 중 하나에 속한다는 말을 듣는다. “그런즉 하나님의 어린 양의 교회에 속하지 아니하는 자는 가증한 것들의 어미인 저 큰 교회에 속한 것이니”(니파이전서 14장 10절). 이 개념은 니파이의 두 교회 외에도 모든 것에 반대되는 것이 있다는 리하이의 설교(니파이후서 2장 11절, 26절에서 27절 참조)와 몰몬경의 다른 여러 곳에 표현되어 있다.1",
+      "links": [
+        {
+          "text": "1 Nephi 14:10).",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        },
+        {
+          "text": "2 Nephi 2:11, 26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11,26-27?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "blockId": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 14장 10절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.14.10"
+    },
+    {
+      "id": "p3",
+      "eng": "Today, just as in Joseph Smith’s time, there are many different churches and religions. People often sense an overwhelming array of choices, not only in religion, but in every facet of life. In ancient Judeo-Christian thought, however, there were only “two ways,” of which Nephi’s two churches are a typological representation.",
+      "kor": "조셉 스미스 시대와 마찬가지로 오늘날에도 서로 다른 교회와 종교가 많이 있다. 사람들은 종교뿐만 아니라 삶의 모든 면에서 압도될 만큼 많은 선택지를 느끼곤 한다. 그러나 고대 유대-기독교 사상에는 오직 “두 길”만 있었으며, 니파이의 두 교회는 그것을 예표적으로 나타낸 것이다.",
+      "blockId": "b4"
+    },
+    {
+      "id": "p4",
+      "eng": "“By this reasoning,” writes Hugh Nibley, “there are never more than ‘save two churches only’ in the world, and indeed Nephi’s much-commented remark to that effect (1 Nephi 14:10) reads more like a statement of general principle than the denunciation of one particular church among many.”2 Book of Mormon scholar Brant A. Gardner also explains, “The ‘Two Ways’ are the Way of Life and the Way of Death. There is no in-between third way. One chooses either life or death.”3",
+      "kor": "휴 니블리(Hugh Nibley)는 이렇게 쓴다. “이러한 논리에 따르면 세상에는 언제나 ‘단지 두 개의 교회가 있을 따름’이며, 참으로 그 점에 관해 많이 논평된 니파이의 말(니파이전서 14장 10절)은 여럿 가운데 특정한 한 교회를 비난하는 말이라기보다 일반 원리를 진술한 말처럼 읽힌다.”2 몰몬경 학자 브랜트 에이 가드너(Brant A. Gardner)도 이렇게 설명한다. “‘두 길’은 생명의 길과 사망의 길이다. 그 사이에 셋째 길은 없다. 사람은 생명이나 사망 중 하나를 택한다.”3",
+      "links": [
+        {
+          "text": "1 Nephi 14:10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        }
+      ],
+      "footnoteRefs": [
+        "2",
+        "3"
+      ],
+      "blockId": "b5",
+      "officialKorean": true,
+      "quoteNote": "“단지 두 개의 교회가 있을 따름”은 니파이전서 14장 10절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.14.10"
+    },
+    {
+      "id": "p5",
+      "eng": "This point is stated most compellingly by the prophet Lehi:",
+      "kor": "이 점은 선지자 리하이가 가장 설득력 있게 말했다.",
+      "blockId": "b6"
+    },
+    {
+      "id": "p6",
+      "eng": "Because [all humans] are redeemed from the fall they have become free forever, knowing good from evil; to act for themselves and not to be acted upon, save it be by the punishment of the law at the great and last day, according to the commandments which God hath given. Wherefore, men are free according to the flesh; and all things are given them which are expedient unto man. And they are free to choose liberty and eternal life, through the great Mediator of all men, or to choose captivity and death, according to the captivity and power of the devil (2 Nephi 2:26–27).",
+      "kor": "[모든 인간은] 타락에서 구속되었으므로 선악을 분별하며 영원히 자유롭게 되었나니, 하나님께서 주신 계명에 따라, 저 큰 마지막 날에 있을 율법의 형벌에 의한 것을 제외하고는, 스스로 행하며 행함을 받지 아니하게 되었느니라. 그러한즉 육체로 말할진대 사람은 자유로우며, 사람에게 마땅한 것은 모두 그들에게 주어졌느니라. 또 그들은 자유로이 만인의 크신 중보자를 통하여 자유와 영생을 택하거나, 그렇지 아니하면 악마의 사로잡음과 능력에 따라 사로잡힘과 죽음을 택할 수도 있나니(니파이후서 2장 26절에서 27절).",
+      "quote": true,
+      "links": [
+        {
+          "text": "2 Nephi 2:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.26"
+        }
+      ],
+      "blockId": "b7",
+      "officialKorean": true,
+      "quoteNote": "니파이후서 2장 26절에서 27절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다. 영어 원문이 생략한 26절 첫 문장과 27절 끝부분은 넣지 않았습니다.",
+      "quoteRef": "2-ne.2.26"
+    },
+    {
+      "id": "p7",
+      "eng": "The doctrine is also clearly articulated only a few verses before Nephi mentions the two churches (see 1 Nephi 14:7).4 This truth revealed by the Book of Mormon about the fundamental binary nature of this world is not typical of Western thought, but it is deeply embedded in many ancient Israelite texts.",
+      "kor": "이 교리는 니파이가 두 교회를 언급하기 불과 몇 절 앞에서도 분명하게 표현되어 있다(니파이전서 14장 7절 참조).4 이 세상의 근본적인 이원적 본질에 관해 몰몬경이 밝혀 준 이 진리는 서양 사상에서는 전형적이지 않지만, 많은 고대 이스라엘 본문에는 깊이 새겨져 있다.",
+      "links": [
+        {
+          "text": "1 Nephi 14:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.7"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "blockId": "b9"
+    },
+    {
+      "id": "p8",
+      "eng": "One of Lehi’s contemporaries, Jeremiah, wrote, “Thus saith the Lord; Behold, I set before you the way of life, and the way of death” (Jeremiah 21:8). Psalm 1 declares, “For the Lord knoweth the way of the righteous: but the way of the ungodly shall perish” (Psalm 1:6).",
+      "kor": "리하이와 동시대 사람인 예레미야는 “여호와께서 말씀하시기를 보라 내가 너희 앞에 생명의 길과 사망의 길을 두었노라”고 기록했다(예레미야 21장 8절). 시편 1편은 “무릇 의인들의 길은 여호와께서 인정하시나 악인들의 길은 망하리로다”라고 선언한다(시편 1편 6절).",
+      "links": [
+        {
+          "text": "Jeremiah 21:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/21.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.21.8"
+        },
+        {
+          "text": "Psalm 1:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/1.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "ps.1.6"
+        }
+      ],
+      "blockId": "b10",
+      "officialKorean": true,
+      "quoteNote": "예레미야 21장 8절과 시편 1편 6절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "jer.21.8"
+    },
+    {
+      "id": "p9",
+      "eng": "A dramatic example of the doctrine is found in Deuteronomy, where Moses is recorded as saying, \"I have set before thee this day life and good, and death and evil,\" which the people must choose between: \"I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live.\" (Deuteronomy 30:15, 19).",
+      "kor": "이 교리의 극적인 예는 신명기에서 찾아볼 수 있다. 거기에는 모세가 “보라 내가 오늘 생명과 복과 사망과 화를 네 앞에 두었나니”라고 말한 것으로 기록되어 있으며, 백성은 그 가운데서 택해야 한다. “내가 오늘 하늘과 땅을 불러 너희에게 증거를 삼노라 내가 생명과 사망과 복과 저주를 네 앞에 두었은즉 너와 네 자손이 살기 위하여 생명을 택하고”(신명기 30장 15절, 19절).",
+      "links": [
+        {
+          "text": "Deuteronomy 30:15, 19",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/30.15,19?lang=eng#p14",
+          "kind": "scriptureRef",
+          "ref": "deut.30.15"
+        }
+      ],
+      "blockId": "b11",
+      "officialKorean": true,
+      "quoteNote": "신명기 30장 15절과 19절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "deut.30.15"
+    },
+    {
+      "id": "p10",
+      "eng": "This teaching is also evident in the Proverbs and the wisdom literature.5 Significantly, several scholars have suggested that Lehi and Nephi were strongly influenced by the wisdom tradition of their day, and 1 Nephi 8, 11-14 bear many marks of the wisdom literature.6",
+      "kor": "이 가르침은 잠언과 지혜 문학에도 분명히 나타난다.5 의미심장하게도 여러 학자들은 리하이와 니파이가 당대의 지혜 전통에서 강한 영향을 받았다고 제안했으며, 니파이전서 8장과 11장에서 14장은 지혜 문학의 특징을 많이 지니고 있다.6",
+      "footnoteRefs": [
+        "5",
+        "6"
+      ],
+      "blockId": "b12"
+    },
+    {
+      "id": "p11",
+      "eng": "The doctrine of the Two Ways was also strongly present in the Dead Sea Scrolls. For instance, the Community Rule scroll divides people into only two groups: “the Children of Light” and “the Children of Darkness.”7It can also be seen in several early Christian texts from the first through fifth centuries.8",
+      "kor": "두 길 교리는 사해 사본에도 뚜렷하게 나타난다. 예를 들어 공동체 규율(Community Rule) 두루마리는 사람들을 오직 두 무리, 곧 “빛의 자녀들”과 “어둠의 자녀들”로 나눈다.7 이 교리는 1세기부터 5세기까지의 여러 초기 기독교 본문에서도 볼 수 있다.8",
+      "footnoteRefs": [
+        "7",
+        "8"
+      ],
+      "blockId": "b13"
+    },
+    {
+      "id": "p12",
+      "eng": "One of the clearest expressions of the concept is found in Jesus’ Sermon on the Mount, where he taught, “for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat” while “strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it” (Matthew 7:13–14).",
+      "kor": "이 개념이 가장 분명하게 표현된 곳 중 하나는 예수의 산상수훈으로, 거기서 그분은 “멸망으로 인도하는 문은 크고 그 길이 넓어 그리로 들어가는 자가 많고”라고 가르치신 반면 “생명으로 인도하는 문은 좁고 길이 협착하여 찾는 자가 적음이라”고 가르치셨다(마태복음 7장 13절에서 14절).",
+      "links": [
+        {
+          "text": "Matthew 7:13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7.13-14?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "matt.7.13"
+        }
+      ],
+      "blockId": "b14",
+      "officialKorean": true,
+      "quoteNote": "마태복음 7장 13절에서 14절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "matt.7.13"
+    },
+    {
+      "id": "p13",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "heading": true,
+      "blockId": "b15"
+    },
+    {
+      "id": "p14",
+      "eng": "How are we to understand these stark dichotomies in today’s diverse society? Why is Nephi’s statement ultimately important today? While Nephi spoke of “two churches” or two ways of life, one of those ways leads into a maze of many strange roads and mists of darkness. The Savior spoke of a “broad” way, and Nephi’s great and abominable church is comparable to the great and spacious building of his father’s dream.9 Both the broad way and spacious building suggest room to wander down various paths and hallways while ultimately all ending up in the same place of darkness. Thus, Lehi’s dream mentions the one “strait and narrow path” and in contrast the many “forbidden paths” (1 Nephi 8:20, 23, 28).",
+      "kor": "오늘날의 다양한 사회에서 우리는 이 뚜렷한 이분법을 어떻게 이해해야 하는가? 니파이의 말은 왜 오늘날에도 궁극적으로 중요한가? 니파이는 “두 교회” 곧 두 가지 삶의 길에 대해 말했지만, 그 길 중 하나는 많은 이상한 길과 어둠의 안개로 이루어진 미로로 이어진다. 구주께서는 “넓은” 길에 대해 말씀하셨고, 니파이의 크고 가증한 교회는 그의 아버지의 꿈에 나오는 크고 넓은 건물에 견줄 만하다.9 넓은 길과 넓은 건물은 둘 다 여러 길과 복도를 따라 헤매 다닐 여지가 있음을 시사하지만, 결국은 모두 같은 어둠의 장소에 이르게 된다. 그래서 리하이의 꿈은 하나의 “협착하고 좁은 길”을 언급하고, 이와 대조적으로 많은 “금단의 길”을 언급한다(니파이전서 8장 20절, 23절, 28절).",
+      "links": [
+        {
+          "text": "1 Nephi 8:20, 23, 28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.20,23,28?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.20"
+        }
+      ],
+      "footnoteRefs": [
+        "9"
+      ],
+      "blockId": "b17",
+      "officialKorean": true,
+      "quoteNote": "“협착하고 좁은 길”과 “금단의 길”은 니파이전서 8장 20절과 28절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "1-ne.8.20"
+    },
+    {
+      "id": "p15",
+      "eng": "While Nephi wants all people to understand the wide range of options and paths that exist in the temporal world in which we live, when seen from the perspective of God’s one plan of happiness, mercy, and salvation, the present temporal world is a creation composed of opposites—light and dark, hot and cold, wet and dry, inanimate and animate, male and female, obedient and disobedient, sin and righteousness.",
+      "kor": "니파이는 우리가 사는 현세에 존재하는 폭넓은 선택과 길을 모든 사람이 이해하기를 바라지만, 행복과 자비와 구원에 관한 하나님의 하나뿐인 계획이라는 관점에서 볼 때 지금의 현세는 반대되는 것들로 이루어진 창조물이다. 곧 빛과 어둠, 뜨거움과 차가움, 젖음과 마름, 무생물과 생물, 남성과 여성, 순종과 불순종, 죄와 의이다.",
+      "blockId": "b18"
+    },
+    {
+      "id": "p16",
+      "eng": "As Lehi explained, “there is an opposition in all things” (2 Nephi 2:11), and this makes it possible for human beings to learn to choose good and not evil, happiness and not pain, eternal life and incorruption and not corruption and death. This helps all people to see that free choice ultimately boils down to choosing between Christ and Satan. In the end there are really only two choices.",
+      "kor": "리하이는 “모든 것에 반대되는 것이 있음”을 설명했으며(니파이후서 2장 11절), 이로 말미암아 인간은 악이 아니라 선을, 고통이 아니라 행복을, 썩음과 사망이 아니라 영생과 썩지 아니함을 택하는 법을 배울 수 있게 된다. 이는 자유로운 선택이 궁극적으로는 그리스도와 사탄 사이의 선택으로 귀결된다는 것을 모든 사람이 알도록 도와준다. 결국 선택은 참으로 두 가지뿐이다.",
+      "links": [
+        {
+          "text": "2 Nephi 2:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        }
+      ],
+      "blockId": "b19",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 2장 11절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다.",
+      "quoteRef": "2-ne.2.11"
+    },
+    {
+      "id": "p17",
+      "eng": "The prophetic world view, sometimes called the apocalyptic worldview, sees the world from this perspective of the end-of-time reality and expresses its urgent messages in terms of a stark dualism, calling people continuously back to the iron rod and to the path that leads to life and the love of God.",
+      "kor": "때로 묵시적 세계관이라 불리는 선지자적 세계관은 세상을 이러한 마지막 때의 실재라는 관점에서 바라보며, 그 긴급한 메시지를 뚜렷한 이원론으로 표현하여 사람들을 쇠막대로, 그리고 생명과 하나님의 사랑으로 이끄는 길로 끊임없이 다시 부른다.",
+      "blockId": "b20"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "eng": "The Know",
+      "kor": "✅아는 것 (Know)",
+      "hash": "d9235a7295f81f02",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Know"
+        }
+      ],
+      "id": "b1"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Toward the end of Nephi’s sweeping vision, his angelic guide informs him, “there are save two churches only.” These are “the church of the Lamb of God” and “the church of the devil.” Nephi is told that all people are a part of one or the other, “wherefore, whoso belongeth not to the church of the Lamb of God belongeth to that great church, which is the mother of abominations” (1 Nephi 14:10). In addition to Nephi’s two churches, this concept finds itself expressed in Lehi’s sermon on the opposition of all things (see 2 Nephi 2:11, 26–27), and several other places in the Book of Mormon.1",
+      "kor": "니파이의 광대한 시현이 끝나 갈 무렵, 그를 안내하던 천사는 “단지 두 개의 교회가 있을 따름이니”라고 알려 준다. 이는 “하나님의 어린 양의 교회”와 “악마의 교회”이다. 니파이는 모든 사람이 둘 중 하나에 속한다는 말을 듣는다. “그런즉 하나님의 어린 양의 교회에 속하지 아니하는 자는 가증한 것들의 어미인 저 큰 교회에 속한 것이니”(니파이전서 14장 10절). 이 개념은 니파이의 두 교회 외에도 모든 것에 반대되는 것이 있다는 리하이의 설교(니파이후서 2장 11절, 26절에서 27절 참조)와 몰몬경의 다른 여러 곳에 표현되어 있다.1",
+      "hash": "2f0101911bb49677",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Toward the end of Nephi’s sweeping vision, his angelic guide informs him, “there are save two churches only.” These are “the church of the Lamb of God” and “the church of the devil.” Nephi is told that all people are a part of one or the other, “wherefore, whoso belongeth not to the church of the Lamb of God belongeth to that great church, which is the mother of abominations” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 14:10).",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        },
+        {
+          "type": "text",
+          "text": " In addition to Nephi’s two churches, this concept finds itself expressed in Lehi’s sermon on the opposition of all things (see "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 2:11, 26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11,26-27?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        },
+        {
+          "type": "text",
+          "text": "), and several other places in the Book of Mormon."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "1",
+          "footnoteId": "fn1"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 14:10).",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        },
+        {
+          "text": "2 Nephi 2:11, 26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11,26-27?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        }
+      ],
+      "footnoteRefs": [
+        "1"
+      ],
+      "id": "b2",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이전서 14장 10절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_16_are_there_really_only_two_life_and_death_7c3c4b8e7b/kw_16_are_there_really_only_two_life_and_death_7c3c4b8e7b.jpg",
+      "alt": {
+        "eng": "Ways of Life and Death",
+        "kor": "생명의 길과 사망의 길"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b3"
+    },
+    {
+      "type": "paragraph",
+      "eng": "Today, just as in Joseph Smith’s time, there are many different churches and religions. People often sense an overwhelming array of choices, not only in religion, but in every facet of life. In ancient Judeo-Christian thought, however, there were only “two ways,” of which Nephi’s two churches are a typological representation.",
+      "kor": "조셉 스미스 시대와 마찬가지로 오늘날에도 서로 다른 교회와 종교가 많이 있다. 사람들은 종교뿐만 아니라 삶의 모든 면에서 압도될 만큼 많은 선택지를 느끼곤 한다. 그러나 고대 유대-기독교 사상에는 오직 “두 길”만 있었으며, 니파이의 두 교회는 그것을 예표적으로 나타낸 것이다.",
+      "hash": "1e4c7dd0ca9de5ad",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Today, just as in Joseph Smith’s time, there are many different churches and religions. People often sense an overwhelming array of choices, not only in religion, but in every facet of life. In ancient Judeo-Christian thought, however, there were only “two ways,” of which Nephi’s two churches are a typological representation."
+        }
+      ],
+      "id": "b4"
+    },
+    {
+      "type": "paragraph",
+      "eng": "“By this reasoning,” writes Hugh Nibley, “there are never more than ‘save two churches only’ in the world, and indeed Nephi’s much-commented remark to that effect (1 Nephi 14:10) reads more like a statement of general principle than the denunciation of one particular church among many.”2 Book of Mormon scholar Brant A. Gardner also explains, “The ‘Two Ways’ are the Way of Life and the Way of Death. There is no in-between third way. One chooses either life or death.”3",
+      "kor": "휴 니블리(Hugh Nibley)는 이렇게 쓴다. “이러한 논리에 따르면 세상에는 언제나 ‘단지 두 개의 교회가 있을 따름’이며, 참으로 그 점에 관해 많이 논평된 니파이의 말(니파이전서 14장 10절)은 여럿 가운데 특정한 한 교회를 비난하는 말이라기보다 일반 원리를 진술한 말처럼 읽힌다.”2 몰몬경 학자 브랜트 에이 가드너(Brant A. Gardner)도 이렇게 설명한다. “‘두 길’은 생명의 길과 사망의 길이다. 그 사이에 셋째 길은 없다. 사람은 생명이나 사망 중 하나를 택한다.”3",
+      "hash": "2c2495e3afc96feb",
+      "segments": [
+        {
+          "type": "text",
+          "text": "“By this reasoning,” writes Hugh Nibley, “there are never more than ‘save two churches only’ in the world, and indeed Nephi’s much-commented remark to that effect ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 14:10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        },
+        {
+          "type": "text",
+          "text": ") reads more like a statement of general principle than the denunciation of one particular church among many.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "2",
+          "footnoteId": "fn2"
+        },
+        {
+          "type": "text",
+          "text": " Book of Mormon scholar Brant A. Gardner also explains, “The ‘Two Ways’ are the Way of Life and the Way of Death. There is no in-between third way. One chooses either life or death.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "3",
+          "footnoteId": "fn3"
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 14:10",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.10?lang=eng#p9",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.10"
+        }
+      ],
+      "footnoteRefs": [
+        "2",
+        "3"
+      ],
+      "id": "b5",
+      "officialKorean": true,
+      "quoteNote": "“단지 두 개의 교회가 있을 따름”은 니파이전서 14장 10절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "This point is stated most compellingly by the prophet Lehi:",
+      "kor": "이 점은 선지자 리하이가 가장 설득력 있게 말했다.",
+      "hash": "6be12b52db88e869",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This point is stated most compellingly by the prophet Lehi:"
+        }
+      ],
+      "id": "b6"
+    },
+    {
+      "type": "quote",
+      "eng": "Because [all humans] are redeemed from the fall they have become free forever, knowing good from evil; to act for themselves and not to be acted upon, save it be by the punishment of the law at the great and last day, according to the commandments which God hath given. Wherefore, men are free according to the flesh; and all things are given them which are expedient unto man. And they are free to choose liberty and eternal life, through the great Mediator of all men, or to choose captivity and death, according to the captivity and power of the devil (2 Nephi 2:26–27).",
+      "kor": "[모든 인간은] 타락에서 구속되었으므로 선악을 분별하며 영원히 자유롭게 되었나니, 하나님께서 주신 계명에 따라, 저 큰 마지막 날에 있을 율법의 형벌에 의한 것을 제외하고는, 스스로 행하며 행함을 받지 아니하게 되었느니라. 그러한즉 육체로 말할진대 사람은 자유로우며, 사람에게 마땅한 것은 모두 그들에게 주어졌느니라. 또 그들은 자유로이 만인의 크신 중보자를 통하여 자유와 영생을 택하거나, 그렇지 아니하면 악마의 사로잡음과 능력에 따라 사로잡힘과 죽음을 택할 수도 있나니(니파이후서 2장 26절에서 27절).",
+      "hash": "b932faf6f86c984b",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Because [all humans] are redeemed from the fall they have become free forever, knowing good from evil; to act for themselves and not to be acted upon, save it be by the punishment of the law at the great and last day, according to the commandments which God hath given. Wherefore, men are free according to the flesh; and all things are given them which are expedient unto man. And they are free to choose liberty and eternal life, through the great Mediator of all men, or to choose captivity and death, according to the captivity and power of the devil ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 2:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.26"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 2:26–27",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.26-27?lang=eng#p25",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.26"
+        }
+      ],
+      "id": "b7",
+      "officialKorean": true,
+      "quoteNote": "니파이후서 2장 26절에서 27절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다. 영어 원문이 생략한 26절 첫 문장과 27절 끝부분은 넣지 않았습니다."
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_16_are_there_really_only_two_two_paths_3319e2121f/kw_16_are_there_really_only_two_two_paths_3319e2121f.jpg",
+      "alt": {
+        "eng": "Two Paths In The Forest",
+        "kor": "숲속의 두 길"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b8"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The doctrine is also clearly articulated only a few verses before Nephi mentions the two churches (see 1 Nephi 14:7).4 This truth revealed by the Book of Mormon about the fundamental binary nature of this world is not typical of Western thought, but it is deeply embedded in many ancient Israelite texts.",
+      "kor": "이 교리는 니파이가 두 교회를 언급하기 불과 몇 절 앞에서도 분명하게 표현되어 있다(니파이전서 14장 7절 참조).4 이 세상의 근본적인 이원적 본질에 관해 몰몬경이 밝혀 준 이 진리는 서양 사상에서는 전형적이지 않지만, 많은 고대 이스라엘 본문에는 깊이 새겨져 있다.",
+      "hash": "53cf9301e2238907",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The doctrine is also clearly articulated only a few verses before Nephi mentions the two churches (see "
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 14:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.7"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "4",
+          "footnoteId": "fn4"
+        },
+        {
+          "type": "text",
+          "text": " This truth revealed by the Book of Mormon about the fundamental binary nature of this world is not typical of Western thought, but it is deeply embedded in many ancient Israelite texts."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 14:7",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/14.7?lang=eng#p6",
+          "kind": "scriptureRef",
+          "ref": "1-ne.14.7"
+        }
+      ],
+      "footnoteRefs": [
+        "4"
+      ],
+      "id": "b9"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One of Lehi’s contemporaries, Jeremiah, wrote, “Thus saith the Lord; Behold, I set before you the way of life, and the way of death” (Jeremiah 21:8). Psalm 1 declares, “For the Lord knoweth the way of the righteous: but the way of the ungodly shall perish” (Psalm 1:6).",
+      "kor": "리하이와 동시대 사람인 예레미야는 “여호와께서 말씀하시기를 보라 내가 너희 앞에 생명의 길과 사망의 길을 두었노라”고 기록했다(예레미야 21장 8절). 시편 1편은 “무릇 의인들의 길은 여호와께서 인정하시나 악인들의 길은 망하리로다”라고 선언한다(시편 1편 6절).",
+      "hash": "b3c8ac3812ecf636",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One of Lehi’s contemporaries, Jeremiah, wrote, “Thus saith the Lord; Behold, I set before you the way of life, and the way of death” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Jeremiah 21:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/21.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.21.8"
+        },
+        {
+          "type": "text",
+          "text": "). Psalm 1 declares, “For the Lord knoweth the way of the righteous: but the way of the ungodly shall perish” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Psalm 1:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/1.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "ps.1.6"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Jeremiah 21:8",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/21.8?lang=eng#p7",
+          "kind": "scriptureRef",
+          "ref": "jer.21.8"
+        },
+        {
+          "text": "Psalm 1:6",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/1.6?lang=eng#p5",
+          "kind": "scriptureRef",
+          "ref": "ps.1.6"
+        }
+      ],
+      "id": "b10",
+      "officialKorean": true,
+      "quoteNote": "예레미야 21장 8절과 시편 1편 6절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "A dramatic example of the doctrine is found in Deuteronomy, where Moses is recorded as saying, \"I have set before thee this day life and good, and death and evil,\" which the people must choose between: \"I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live.\" (Deuteronomy 30:15, 19).",
+      "kor": "이 교리의 극적인 예는 신명기에서 찾아볼 수 있다. 거기에는 모세가 “보라 내가 오늘 생명과 복과 사망과 화를 네 앞에 두었나니”라고 말한 것으로 기록되어 있으며, 백성은 그 가운데서 택해야 한다. “내가 오늘 하늘과 땅을 불러 너희에게 증거를 삼노라 내가 생명과 사망과 복과 저주를 네 앞에 두었은즉 너와 네 자손이 살기 위하여 생명을 택하고”(신명기 30장 15절, 19절).",
+      "hash": "25330a9487244f03",
+      "segments": [
+        {
+          "type": "text",
+          "text": "A dramatic example of the doctrine is found in Deuteronomy, where Moses is recorded as saying, \"I have set before thee this day life and good, and death and evil,\" which the people must choose between: \"I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live.\" ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Deuteronomy 30:15, 19",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/30.15,19?lang=eng#p14",
+          "kind": "scriptureRef",
+          "ref": "deut.30.15"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Deuteronomy 30:15, 19",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/30.15,19?lang=eng#p14",
+          "kind": "scriptureRef",
+          "ref": "deut.30.15"
+        }
+      ],
+      "id": "b11",
+      "officialKorean": true,
+      "quoteNote": "신명기 30장 15절과 19절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "This teaching is also evident in the Proverbs and the wisdom literature.5 Significantly, several scholars have suggested that Lehi and Nephi were strongly influenced by the wisdom tradition of their day, and 1 Nephi 8, 11-14 bear many marks of the wisdom literature.6",
+      "kor": "이 가르침은 잠언과 지혜 문학에도 분명히 나타난다.5 의미심장하게도 여러 학자들은 리하이와 니파이가 당대의 지혜 전통에서 강한 영향을 받았다고 제안했으며, 니파이전서 8장과 11장에서 14장은 지혜 문학의 특징을 많이 지니고 있다.6",
+      "hash": "6a40f9db7361a622",
+      "segments": [
+        {
+          "type": "text",
+          "text": "This teaching is also evident in the Proverbs and the wisdom literature."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "5",
+          "footnoteId": "fn5"
+        },
+        {
+          "type": "text",
+          "text": " Significantly, several scholars have suggested that Lehi and Nephi were strongly influenced by the wisdom tradition of their day, and 1 Nephi 8, 11-14 bear many marks of the wisdom literature."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "6",
+          "footnoteId": "fn6"
+        }
+      ],
+      "footnoteRefs": [
+        "5",
+        "6"
+      ],
+      "id": "b12"
+    },
+    {
+      "type": "paragraph",
+      "eng": "The doctrine of the Two Ways was also strongly present in the Dead Sea Scrolls. For instance, the Community Rule scroll divides people into only two groups: “the Children of Light” and “the Children of Darkness.”7It can also be seen in several early Christian texts from the first through fifth centuries.8",
+      "kor": "두 길 교리는 사해 사본에도 뚜렷하게 나타난다. 예를 들어 공동체 규율(Community Rule) 두루마리는 사람들을 오직 두 무리, 곧 “빛의 자녀들”과 “어둠의 자녀들”로 나눈다.7 이 교리는 1세기부터 5세기까지의 여러 초기 기독교 본문에서도 볼 수 있다.8",
+      "hash": "d19710bd313619cc",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The doctrine of the Two Ways was also strongly present in the Dead Sea Scrolls. For instance, the Community Rule scroll divides people into only two groups: “the Children of Light” and “the Children of Darkness.”"
+        },
+        {
+          "type": "footnoteRef",
+          "label": "7",
+          "footnoteId": "fn7"
+        },
+        {
+          "type": "text",
+          "text": "It can also be seen in several early Christian texts from the first through fifth centuries."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "8",
+          "footnoteId": "fn8"
+        }
+      ],
+      "footnoteRefs": [
+        "7",
+        "8"
+      ],
+      "id": "b13"
+    },
+    {
+      "type": "paragraph",
+      "eng": "One of the clearest expressions of the concept is found in Jesus’ Sermon on the Mount, where he taught, “for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat” while “strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it” (Matthew 7:13–14).",
+      "kor": "이 개념이 가장 분명하게 표현된 곳 중 하나는 예수의 산상수훈으로, 거기서 그분은 “멸망으로 인도하는 문은 크고 그 길이 넓어 그리로 들어가는 자가 많고”라고 가르치신 반면 “생명으로 인도하는 문은 좁고 길이 협착하여 찾는 자가 적음이라”고 가르치셨다(마태복음 7장 13절에서 14절).",
+      "hash": "5d088cabec7c8cc9",
+      "segments": [
+        {
+          "type": "text",
+          "text": "One of the clearest expressions of the concept is found in Jesus’ Sermon on the Mount, where he taught, “for wide is the gate, and broad is the way, that leadeth to destruction, and many there be which go in thereat” while “strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "Matthew 7:13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7.13-14?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "matt.7.13"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "Matthew 7:13–14",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7.13-14?lang=eng#p12",
+          "kind": "scriptureRef",
+          "ref": "matt.7.13"
+        }
+      ],
+      "id": "b14",
+      "officialKorean": true,
+      "quoteNote": "마태복음 7장 13절에서 14절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "heading",
+      "eng": "The Why",
+      "kor": "✅이유 (Why)",
+      "hash": "1478ddc1f68e1826",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The Why"
+        }
+      ],
+      "id": "b15"
+    },
+    {
+      "type": "figure",
+      "src": "https://storage.googleapis.com/scripturecentral-prod-strapi-uploads/kw_16_are_there_really_only_two_last_judgment_michaelangelo_e28220abf8/kw_16_are_there_really_only_two_last_judgment_michaelangelo_e28220abf8.jpg",
+      "alt": {
+        "eng": "Last Judgement",
+        "kor": "최후의 심판"
+      },
+      "caption": {
+        "eng": "",
+        "kor": ""
+      },
+      "credit": {
+        "eng": "",
+        "kor": ""
+      },
+      "id": "b16"
+    },
+    {
+      "type": "paragraph",
+      "eng": "How are we to understand these stark dichotomies in today’s diverse society? Why is Nephi’s statement ultimately important today? While Nephi spoke of “two churches” or two ways of life, one of those ways leads into a maze of many strange roads and mists of darkness. The Savior spoke of a “broad” way, and Nephi’s great and abominable church is comparable to the great and spacious building of his father’s dream.9 Both the broad way and spacious building suggest room to wander down various paths and hallways while ultimately all ending up in the same place of darkness. Thus, Lehi’s dream mentions the one “strait and narrow path” and in contrast the many “forbidden paths” (1 Nephi 8:20, 23, 28).",
+      "kor": "오늘날의 다양한 사회에서 우리는 이 뚜렷한 이분법을 어떻게 이해해야 하는가? 니파이의 말은 왜 오늘날에도 궁극적으로 중요한가? 니파이는 “두 교회” 곧 두 가지 삶의 길에 대해 말했지만, 그 길 중 하나는 많은 이상한 길과 어둠의 안개로 이루어진 미로로 이어진다. 구주께서는 “넓은” 길에 대해 말씀하셨고, 니파이의 크고 가증한 교회는 그의 아버지의 꿈에 나오는 크고 넓은 건물에 견줄 만하다.9 넓은 길과 넓은 건물은 둘 다 여러 길과 복도를 따라 헤매 다닐 여지가 있음을 시사하지만, 결국은 모두 같은 어둠의 장소에 이르게 된다. 그래서 리하이의 꿈은 하나의 “협착하고 좁은 길”을 언급하고, 이와 대조적으로 많은 “금단의 길”을 언급한다(니파이전서 8장 20절, 23절, 28절).",
+      "hash": "5841ec9ff809a790",
+      "segments": [
+        {
+          "type": "text",
+          "text": "How are we to understand these stark dichotomies in today’s diverse society? Why is Nephi’s statement ultimately important today? While Nephi spoke of “two churches” or two ways of life, one of those ways leads into a maze of many strange roads and mists of darkness. The Savior spoke of a “broad” way, and Nephi’s great and abominable church is comparable to the great and spacious building of his father’s dream."
+        },
+        {
+          "type": "footnoteRef",
+          "label": "9",
+          "footnoteId": "fn9"
+        },
+        {
+          "type": "text",
+          "text": " Both the broad way and spacious building suggest room to wander down various paths and hallways while ultimately all ending up in the same place of darkness. Thus, Lehi’s dream mentions the one “strait and narrow path” and in contrast the many “forbidden paths” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "1 Nephi 8:20, 23, 28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.20,23,28?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.20"
+        },
+        {
+          "type": "text",
+          "text": ")."
+        }
+      ],
+      "links": [
+        {
+          "text": "1 Nephi 8:20, 23, 28",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8.20,23,28?lang=eng#p19",
+          "kind": "scriptureRef",
+          "ref": "1-ne.8.20"
+        }
+      ],
+      "footnoteRefs": [
+        "9"
+      ],
+      "id": "b17",
+      "officialKorean": true,
+      "quoteNote": "“협착하고 좁은 길”과 “금단의 길”은 니파이전서 8장 20절과 28절의 표현으로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "While Nephi wants all people to understand the wide range of options and paths that exist in the temporal world in which we live, when seen from the perspective of God’s one plan of happiness, mercy, and salvation, the present temporal world is a creation composed of opposites—light and dark, hot and cold, wet and dry, inanimate and animate, male and female, obedient and disobedient, sin and righteousness.",
+      "kor": "니파이는 우리가 사는 현세에 존재하는 폭넓은 선택과 길을 모든 사람이 이해하기를 바라지만, 행복과 자비와 구원에 관한 하나님의 하나뿐인 계획이라는 관점에서 볼 때 지금의 현세는 반대되는 것들로 이루어진 창조물이다. 곧 빛과 어둠, 뜨거움과 차가움, 젖음과 마름, 무생물과 생물, 남성과 여성, 순종과 불순종, 죄와 의이다.",
+      "hash": "341b72573bec5e36",
+      "segments": [
+        {
+          "type": "text",
+          "text": "While Nephi wants all people to understand the wide range of options and paths that exist in the temporal world in which we live, when seen from the perspective of God’s one plan of happiness, mercy, and salvation, the present temporal world is a creation composed of opposites—light and dark, hot and cold, wet and dry, inanimate and animate, male and female, obedient and disobedient, sin and righteousness."
+        }
+      ],
+      "id": "b18"
+    },
+    {
+      "type": "paragraph",
+      "eng": "As Lehi explained, “there is an opposition in all things” (2 Nephi 2:11), and this makes it possible for human beings to learn to choose good and not evil, happiness and not pain, eternal life and incorruption and not corruption and death. This helps all people to see that free choice ultimately boils down to choosing between Christ and Satan. In the end there are really only two choices.",
+      "kor": "리하이는 “모든 것에 반대되는 것이 있음”을 설명했으며(니파이후서 2장 11절), 이로 말미암아 인간은 악이 아니라 선을, 고통이 아니라 행복을, 썩음과 사망이 아니라 영생과 썩지 아니함을 택하는 법을 배울 수 있게 된다. 이는 자유로운 선택이 궁극적으로는 그리스도와 사탄 사이의 선택으로 귀결된다는 것을 모든 사람이 알도록 도와준다. 결국 선택은 참으로 두 가지뿐이다.",
+      "hash": "73dacb28cf419eb8",
+      "segments": [
+        {
+          "type": "text",
+          "text": "As Lehi explained, “there is an opposition in all things” ("
+        },
+        {
+          "type": "scriptureRef",
+          "text": "2 Nephi 2:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        },
+        {
+          "type": "text",
+          "text": "), and this makes it possible for human beings to learn to choose good and not evil, happiness and not pain, eternal life and incorruption and not corruption and death. This helps all people to see that free choice ultimately boils down to choosing between Christ and Satan. In the end there are really only two choices."
+        }
+      ],
+      "links": [
+        {
+          "text": "2 Nephi 2:11",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/2.11?lang=eng#p10",
+          "kind": "scriptureRef",
+          "ref": "2-ne.2.11"
+        }
+      ],
+      "id": "b19",
+      "officialKorean": true,
+      "quoteNote": "인용 부분은 니파이후서 2장 11절로, 교회 공식 사이트(2027-01-02 확인)의 한국어 본문을 그대로 가져왔습니다."
+    },
+    {
+      "type": "paragraph",
+      "eng": "The prophetic world view, sometimes called the apocalyptic worldview, sees the world from this perspective of the end-of-time reality and expresses its urgent messages in terms of a stark dualism, calling people continuously back to the iron rod and to the path that leads to life and the love of God.",
+      "kor": "때로 묵시적 세계관이라 불리는 선지자적 세계관은 세상을 이러한 마지막 때의 실재라는 관점에서 바라보며, 그 긴급한 메시지를 뚜렷한 이원론으로 표현하여 사람들을 쇠막대로, 그리고 생명과 하나님의 사랑으로 이끄는 길로 끊임없이 다시 부른다.",
+      "hash": "368a317eff19f9e0",
+      "segments": [
+        {
+          "type": "text",
+          "text": "The prophetic world view, sometimes called the apocalyptic worldview, sees the world from this perspective of the end-of-time reality and expresses its urgent messages in terms of a stark dualism, calling people continuously back to the iron rod and to the path that leads to life and the love of God."
+        }
+      ],
+      "id": "b20"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "fn1",
+      "label": "1",
+      "eng": "See Mack C. Stirling, “The Way of Life and the Way of Death in the Book of Mormon,” Journal of Book of Mormon Studies 6, no. 2 (1997): 152–204.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Way of Life and the Way of Death in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/way-life-and-way-death-book-mormon",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn2",
+      "label": "2",
+      "eng": "Hugh Nibley, An Approach to the Book of Mormon, third edition (Salt Lake City/Provo: Deseret Book and FARMS, 1989), 161.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn3",
+      "label": "3",
+      "eng": "Brant A. Gardner, Second Witness: Analytical and Contextual Commentary on the Book of Mormon, 6 vols. (Salt Lake City: Greg Kofford Books, 2007–2008), 1: 248.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn4",
+      "label": "4",
+      "eng": "D. John Butler, Plain and Precious Things: The Temple Religion of the Book of Mormon’s Visionary (Lexington, KY: self-published, 2012), 146–147.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn5",
+      "label": "5",
+      "eng": "See Daniel P. Bricker, “The Doctrine of the ‘Two Ways’ in Proverbs,” Journal of the Evangelical Theological Society 38, no. 4 (1995): 501–517.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Doctrine of the ‘Two Ways’ in Proverbs",
+          "url": "http://www.galaxie.com/article/jets38-4-02",
+          "kind": "external"
+        }
+      ]
+    },
+    {
+      "id": "fn6",
+      "label": "6",
+      "eng": "See Kevin Christensen, “Paradigms Regained: A Survey of Margaret Barker’s Scholarship and Its Significance for Mormon Studies,” FARMS Occasional Papers 2 (2001): 19–21; Kevin Christensen, “The Temple, The Monarchy, and Wisdom: Lehi’s World and the Scholarship of Margaret Barker,” in Glimpses of Lehi’s Jerusalem, ed. John W. Welch, David Rolph Seely, and Jo Ann H. Seely (Provo, UT: FARMS, 2004), 452–457, 488–504.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "The Temple, The Monarchy, and Wisdom: Lehi’s World and the Scholarship of Margaret Barker",
+          "url": "https://archive.bookofmormoncentral.org/content/temple-monarchy-and-wisdom-lehis-world-and-scholarship-margaret-barker",
+          "kind": "internal"
+        }
+      ]
+    },
+    {
+      "id": "fn7",
+      "label": "7",
+      "eng": "Donald W. Parry and Emanuel Tov, The Dead Sea Scrolls Reader: Volume I, second edition, revised and expanded (Leiden/Boston: Brill, 2013), 3.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn8",
+      "label": "8",
+      "eng": "Several examples are listed in Gardner, Second Witness, 1: 247–248.",
+      "kor": "",
+      "status": "collected",
+      "links": []
+    },
+    {
+      "id": "fn9",
+      "label": "9",
+      "eng": "John W. Welch, “Connections Between the Visions of Lehi and Nephi,” in Pressing Forward with the Book of Mormon, ed. John W. Welch and Melvin J. Throne (Provo: FARMS, 1999), 51–52.",
+      "kor": "",
+      "status": "collected",
+      "links": [
+        {
+          "text": "Connections Between the Visions of Lehi and Nephi",
+          "url": "https://archive.bookofmormoncentral.org/node/245",
+          "kind": "external"
+        }
+      ]
+    }
+  ],
+  "furtherReading": [
+    {
+      "type": "paragraph",
+      "eng": "Brant A. Gardner, Second Witness: Analytical and Contextual Commentary on the Book of Mormon, 6 vols. (Salt Lake City: Greg Kofford Books, 2007–2008), 1: 247–248.",
+      "kor": "",
+      "hash": "3253b666c22350b3",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Brant A. Gardner, "
+        },
+        {
+          "type": "emphasis",
+          "text": "Second Witness: Analytical and Contextual Commentary on the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": ", 6 vols. (Salt Lake City: Greg Kofford Books, 2007–2008), 1: 247–248."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "John W. Welch, “Connections Between the Visions of Lehi and Nephi,” in Pressing Forward with the Book of Mormon, ed. John W. Welch and Melvin J. Throne (Provo: FARMS, 1999), 49–53.",
+      "kor": "",
+      "hash": "531914d09ae4d5a4",
+      "segments": [
+        {
+          "type": "text",
+          "text": "John W. Welch, “"
+        },
+        {
+          "type": "link",
+          "text": "Connections Between the Visions of Lehi and Nephi",
+          "url": "http://www.archive.bookofmormoncentral.org/node/245",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",” in "
+        },
+        {
+          "type": "emphasis",
+          "text": "Pressing Forward with the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": ", ed. John W. Welch and Melvin J. Throne (Provo: FARMS, 1999), 49–53."
+        }
+      ],
+      "links": [
+        {
+          "text": "Connections Between the Visions of Lehi and Nephi",
+          "url": "http://www.archive.bookofmormoncentral.org/node/245",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Mack C. Stirling, \"The Way of Life and the Way of Death in the Book of Mormon,\" Journal of Book of Mormon Studies 6, no. 2 (1997): 152-204.",
+      "kor": "",
+      "hash": "36d13f5759d44838",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Mack C. Stirling, \""
+        },
+        {
+          "type": "link",
+          "text": "The Way of Life and the Way of Death in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/way-life-and-way-death-book-mormon",
+          "kind": "furtherReading"
+        },
+        {
+          "type": "text",
+          "text": ",\" "
+        },
+        {
+          "type": "emphasis",
+          "text": "Journal of Book of Mormon Studies"
+        },
+        {
+          "type": "text",
+          "text": " 6, no. 2 (1997): 152-204."
+        }
+      ],
+      "links": [
+        {
+          "text": "The Way of Life and the Way of Death in the Book of Mormon",
+          "url": "https://archive.bookofmormoncentral.org/content/way-life-and-way-death-book-mormon",
+          "kind": "furtherReading"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "eng": "Hugh Nibley, An Approach to the Book of Mormon, third edition (Salt Lake City/Provo: Deseret Book and FARMS, 1989), 160–161.",
+      "kor": "",
+      "hash": "ae3e0fc18a228373",
+      "segments": [
+        {
+          "type": "text",
+          "text": "Hugh Nibley, "
+        },
+        {
+          "type": "emphasis",
+          "text": "An Approach to the Book of Mormon"
+        },
+        {
+          "type": "text",
+          "text": ", third edition (Salt Lake City/Provo: Deseret Book and FARMS, 1989), 160–161."
+        }
+      ]
+    }
+  ]
+}

@@ -223,6 +223,45 @@
       ],
       "status": "draft",
       "file": "knowy-13.json"
+    },
+    {
+      "id": "knowy-14",
+      "kind": "knowy",
+      "number": 14,
+      "sourceUrl": "https://scripturecentral.org/knowhy/what-was-the-great-and-terrible-gulf-in-lehis-dream",
+      "sourceTitle": "What was the Great and Terrible Gulf in Lehi’s Dream?",
+      "titleKo": "(리하이의 꿈에 나오는 크고 두려운 심연은 무엇이었는가?)",
+      "refs": [
+        "1-ne.12.18"
+      ],
+      "status": "draft",
+      "file": "knowy-14.json"
+    },
+    {
+      "id": "knowy-15",
+      "kind": "knowy",
+      "number": 15,
+      "sourceUrl": "https://scripturecentral.org/knowhy/were-plain-and-precious-doctrines-lost",
+      "sourceTitle": "Were Plain and Precious Doctrines Lost?",
+      "titleKo": "(명백하고 귀한 교리들이 상실되었는가?)",
+      "refs": [
+        "1-ne.13.26"
+      ],
+      "status": "draft",
+      "file": "knowy-15.json"
+    },
+    {
+      "id": "knowy-16",
+      "kind": "knowy",
+      "number": 16,
+      "sourceUrl": "https://scripturecentral.org/knowhy/are-there-really-only-two-churches",
+      "sourceTitle": "Are There Really Only Two Churches?",
+      "titleKo": "(정말로 두 개의 교회만 있는가?)",
+      "refs": [
+        "1-ne.14.10"
+      ],
+      "status": "draft",
+      "file": "knowy-16.json"
     }
   ],
   "targets": [

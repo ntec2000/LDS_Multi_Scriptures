@@ -17,7 +17,7 @@
 
 | 구분 | 전체(최대) | 수집됨 | 번역 초안 | 검수 완료 |
 | --- | --- | --- | --- | --- |
-| KnoWhy | 878 | 13 | 13 | 0 |
+| KnoWhy | 878 | 16 | 16 | 0 |
 | Evidence | 566 | 3 | 3 | 0 |
 
 ## 완료한 묶음
@@ -223,13 +223,32 @@
   curl로 받은 파일을 `--html`로 넣으면 된다. 도구가 목록을 다시 만들면서
   evidence-2의 제목·구절을 글 파일 값으로 바꾸므로 원래 값으로 되돌렸다.
 
+### 8묶음 (2027-01-02) KnoWhy #14·#15·#16
+
+- KnoWhy #14 "What was the Great and Terrible Gulf in Lehi’s Dream?"
+  (리하이의 꿈에 나오는 크고 두려운 심연은 무엇이었는가?)
+  - 파일: `study/data/knowy-14.json`, 문단 16개, 그림 3개, 각주 5개,
+    연결 구절 니파이전서 12장 18절
+- KnoWhy #15 "Were Plain and Precious Doctrines Lost?"
+  (명백하고 귀한 교리들이 상실되었는가?)
+  - 파일: `study/data/knowy-15.json`, 문단 21개(목록 3항목 포함), 그림 2개,
+    각주 8개, 연결 구절 니파이전서 13장 26절
+- KnoWhy #16 "Are There Really Only Two Churches?"
+  (정말로 두 개의 교회만 있는가?)
+  - 파일: `study/data/knowy-16.json`, 문단 17개, 그림 3개, 각주 9개,
+    연결 구절 니파이전서 14장 10절
+- 세 편 모두 표는 없다. 몰몬경과 성경 인용은 교회 공식 사이트의 한국어
+  본문을 그대로 넣었다. 상태는 번역 초안(draft), 사람 검수 필요.
+- 확인이 필요한 용어: 사해 사본(Dead Sea Scrolls), 공동체 규율
+  (Community Rule), 인명 표기.
+
 ## 수집 대기
 
 - KnoWhy #22 (제목 초벌 번역만 저장, 순서가 오면 수집)
 
 ## 다음 묶음 순서
 
-1. KnoWhy #14 + Evidence #4 (특정 후 수집, 그다음 Evidence #5)
+1. KnoWhy #17 + Evidence #4 (특정 후 수집, 그다음 Evidence #5)
 2. 이후 번호 순서대로. 없는 번호는 "없음"으로 적고 건너뛴다.
 3. 새 글이 나오면 전체 범위를 갱신한다.
 
